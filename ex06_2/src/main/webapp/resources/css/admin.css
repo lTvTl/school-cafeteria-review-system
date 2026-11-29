@@ -38,3 +38,17 @@
     .admin-account { grid-template-columns: 1fr; gap: 8px; }
     .admin-account dd { margin-bottom: 12px; }
 }
+
+.classification-day { margin: 26px 0; border: 1px solid #d9e1e8; border-radius: 10px; overflow: hidden; }
+.classification-day h2 { margin: 0; padding: 14px 20px; background: #edf2f6; color: #263d56; font-size: 19px; }
+.classification-row { display: grid; grid-template-columns: minmax(0,1fr) 9em auto; gap: 14px; align-items: center; margin: 0; padding: 14px 20px; }
+.classification-row + .classification-row { border-top: 1px solid #e6ebef; }
+.classification-row label { margin: 0; overflow-wrap: anywhere; }
+.classification-row small { display: block; margin-top: 4px; color: #556575; font-weight: normal; }
+@media (max-width: 580px) {
+    .classification-row { grid-template-columns: 1fr auto; gap: 8px; }
+    .classification-row label { grid-column: 1 / -1; }
+}
+
+.preference-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; padding: 12px 0 20px; }
+.preference-filters select { margin-top: 6px; min-width: 8em; }

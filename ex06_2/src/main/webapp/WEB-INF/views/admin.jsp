@@ -5,8 +5,7 @@
 <link href="${pageContext.request.contextPath}/resources/css/admin.css" rel="stylesheet">
 
 <main class="admin-page" lang="ko">
-    <h1 class="page-header"><i class="fa fa-lock" aria-hidden="true"></i> 관리자 페이지</h1>
-    <p class="admin-intro">학교식당 리뷰 시스템의 관리자 전용 공간입니다.</p>
+    <h1 class="page-header"><i class="fa fa-dashboard" aria-hidden="true"></i> 서버 현황</h1>
     <section class="admin-monitor" id="admin-monitor" data-status-url="<c:url value='/admin/status'/>" data-memory-usage="${memoryUsage}" data-active-users="${activeUserCnt}" aria-labelledby="admin-monitor-title">
         <div class="admin-monitor-heading">
             <h2 id="admin-monitor-title">서버 현황</h2>

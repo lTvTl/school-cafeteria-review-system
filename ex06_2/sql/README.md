@@ -26,6 +26,8 @@
 - [04_add_requested_menus.sql](menu/04_add_requested_menus.sql): 추가 메뉴
 - [08_add_pork_cutlet.sql](menu/08_add_pork_cutlet.sql): 돈까스
 
+- [13_preferred_menu_test_data.sql](menu/13_preferred_menu_test_data.sql): 기존 일반 회원과 메뉴 5개로 선호 메뉴 리뷰·북마크 추가 (테스트 DB에서 실행, COMMIT).
+
 ## 확인용 SQL
 
 - [00_inspect_menu.sql](menu/00_inspect_menu.sql): 기존 메뉴 객체 확인

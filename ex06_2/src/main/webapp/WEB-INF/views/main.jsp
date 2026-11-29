@@ -38,7 +38,7 @@
                                 <c:set var="previousCategory" value="${diet.category}"/>
                             </c:if>
                             <li>
-                                <c:url var="menuCategoryUrl" value="/category"><c:param name="type" value="${diet.category}"/></c:url>
+                                <c:url var="menuCategoryUrl" value="/category"><c:param name="type" value="${diet.category}"/><c:param name="menuId" value="${empty diet.actualMenuId ? diet.plannedMenuId : diet.actualMenuId}"/></c:url>
                                 <a class="dish-link" data-category="${diet.category}" href="<c:out value='${menuCategoryUrl}'/>"><c:out value="${diet.menuName}"/></a>
                                 <c:if test="${diet.bookmarked}"><span class="bookmark-heart"><i class="fa fa-heart" aria-hidden="true"></i><span class="sr-only">북마크한 메뉴</span></span></c:if>
                                 <c:if test="${not empty diet.actualMenuId and diet.isMatched == 'N'}"><span class="menu-status">변경 전: <c:out value="${diet.plannedMenuName}"/></span></c:if>

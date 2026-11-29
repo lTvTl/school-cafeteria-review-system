@@ -30,9 +30,7 @@ public class SchoolMenuWeek {
 		long now = System.currentTimeMillis();
 		if (now >= nextFetch || !today.equals(refreshedDate)) {
 			try {
-				Map<LocalDate, List<DailyDietVO>> week = parse(Jsoup.connect(URL).timeout(5000).get());
-				if (!week.containsKey(today)) throw new IOException("Unexpected menu week");
-				importer.save(week);
+				importer.save(fetchWeek(today));
 				nextFetch = now + 15 * 60_000L;
 			} catch (IOException | RuntimeException ex) {
 				log.warn("Could not refresh school cafeteria menu", ex);
@@ -40,6 +38,26 @@ public class SchoolMenuWeek {
 			}
 		}
 		refreshedDate = today;
+	}
+
+	public static LocalDate targetMonday(LocalDate today) {
+		return today.plusDays(2).with(java.time.DayOfWeek.MONDAY);
+	}
+
+	static Map<LocalDate, List<DailyDietVO>> fetchWeek(LocalDate today) throws IOException {
+		LocalDate target = targetMonday(today);
+		Document page = Jsoup.connect(URL).timeout(5000).get();
+		Map<LocalDate, List<DailyDietVO>> week = parse(page);
+		if (!week.containsKey(target) && week.containsKey(today) && target.isAfter(today)) {
+			Element layout = page.selectFirst("#viewForm input[name=layout]");
+			if (layout == null) throw new IOException("Missing next-week form");
+			Document next = Jsoup.connect("https://www.mokpo.ac.kr/diet/www/3/view.do")
+					.timeout(5000).data("layout", layout.val(), "week", "next",
+							"monday", target.minusWeeks(1).format(DateTimeFormatter.ofPattern("uuuu.MM.dd"))).post();
+			week = parse(next);
+		}
+		if (!week.containsKey(target)) throw new IOException("Unexpected school menu week");
+		return week;
 	}
 
 	static Map<LocalDate, List<DailyDietVO>> parse(Document doc) throws IOException {

@@ -281,7 +281,12 @@
                         </sec:authorize>
                         <sec:authorize access="hasRole('ROLE_ADMIN')">
                         <li class="admin-menu">
-                            <a class="admin-link" href="${pageContext.request.contextPath}/admin"><i class="fa fa-lock fa-fw" aria-hidden="true"></i> 관리자 페이지</a>
+                            <a class="admin-link" href="#" aria-controls="admin-submenu"><i class="fa fa-lock fa-fw" aria-hidden="true"></i> 관리자 페이지<span class="fa arrow"></span></a>
+                            <ul id="admin-submenu" class="nav nav-second-level">
+                                <li><a href="${pageContext.request.contextPath}/admin/server">서버 현황</a></li>
+                                <li><a href="${pageContext.request.contextPath}/admin/menu-categories">메뉴 분류</a></li>
+                                <li><a href="${pageContext.request.contextPath}/admin/preferred-menus">선호 메뉴</a></li>
+                            </ul>
                         </li>
                         </sec:authorize>
                     </ul>

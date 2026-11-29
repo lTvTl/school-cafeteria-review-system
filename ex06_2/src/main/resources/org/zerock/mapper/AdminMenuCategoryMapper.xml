@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.zerock.mapper.AdminMenuCategoryMapper">
+    <sql id="eligible">
+        m.category = 'ETC' AND m.category_confirmed = 'N'
+        AND EXISTS (
+            SELECT 1 FROM tbl_daily_diet d
+            WHERE d.planned_menu_id = m.menu_id
+              AND d.serve_date >= TRUNC(#{monday,jdbcType=DATE})
+              AND d.serve_date &lt; TRUNC(#{monday,jdbcType=DATE}) + 5
+        )
+    </sql>
+    <select id="pending" resultType="org.zerock.domain.PendingMenuVO">
+        SELECT m.menu_id AS menuId, m.menu_name AS menuName,
+               TO_CHAR(MIN(d.serve_date), 'MM.DD (DY)', 'NLS_DATE_LANGUAGE=KOREAN') AS firstDay,
+               LISTAGG(TO_CHAR(d.serve_date, 'DY', 'NLS_DATE_LANGUAGE=KOREAN') || ' ' ||
+                   CASE d.meal_time WHEN 'BREAKFAST' THEN '조식' WHEN 'LUNCH' THEN '중식' ELSE '석식' END, ' · ')
+                   WITHIN GROUP (ORDER BY d.serve_date, CASE d.meal_time WHEN 'BREAKFAST' THEN 1 WHEN 'LUNCH' THEN 2 ELSE 3 END) AS servings
+        FROM tbl_menu m JOIN tbl_daily_diet d ON d.planned_menu_id = m.menu_id
+        WHERE m.category = 'ETC' AND m.category_confirmed = 'N'
+          AND d.serve_date >= TRUNC(#{monday,jdbcType=DATE}) AND d.serve_date &lt; TRUNC(#{monday,jdbcType=DATE}) + 5
+        GROUP BY m.menu_id, m.menu_name
+        ORDER BY MIN(d.serve_date), m.menu_name, m.menu_id
+    </select>
+    <update id="confirm">
+        UPDATE tbl_menu m SET category = #{category}, category_confirmed = 'Y'
+        WHERE m.menu_id = #{menuId} AND <include refid="eligible"/>
+    </update>
+</mapper>

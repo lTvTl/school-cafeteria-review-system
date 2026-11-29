@@ -16,7 +16,7 @@ import org.zerock.listener.SessionListener;
 @RequestMapping("/admin")
 @PreAuthorize("hasRole('ROLE_ADMIN')")
 public class AdminController {
-	@GetMapping
+	@GetMapping({"", "/server"})
 	public String admin(HttpServletRequest request, HttpServletResponse response, Model model) {
 		model.addAllAttributes(status(request, response));
 		return "admin";

@@ -1,5 +1,13 @@
 (function () {
     'use strict';
+    window.addEventListener('pageshow', function (event) {
+        if (event.persisted) return;
+        var id = new URLSearchParams(window.location.search).get('menuId');
+        if (!id || !/^[1-9][0-9]{0,18}$/.test(id)) return;
+        var row = document.querySelector('.menu-table tr[data-menu-id="' + id + '"]');
+        if (row) row.scrollIntoView({block: 'center', inline: 'nearest'});
+    });
+
     var windows = Object.create(null);
     var requests = Object.create(null);
     var links = document.querySelectorAll('.menu-popup-link');

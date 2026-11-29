@@ -31,8 +31,17 @@ public class SchoolMenuImport {
                     "SELECT DISTINCT meal_time FROM tbl_daily_diet WHERE serve_date = ?", String.class, date));
             for (DailyDietVO row : day.getValue()) {
                 if (existing.contains(row.getMealTime())) continue;
-                Long id = jdbc.queryForObject("SELECT MIN(menu_id) FROM tbl_menu WHERE menu_name = ? AND category = ?",
-                        Long.class, row.getMenuName(), row.getCategory());
+                Long id;
+                if ("ETC".equals(row.getCategory())) {
+                    id = jdbc.queryForObject("SELECT COALESCE("
+                            + "MIN(CASE WHEN category_confirmed = 'Y' THEN menu_id END), "
+                            + "MIN(CASE WHEN category = 'ETC' THEN menu_id END)) "
+                            + "FROM tbl_menu WHERE menu_name = ? AND category <> 'MAIN'",
+                            Long.class, row.getMenuName());
+                } else {
+                    id = jdbc.queryForObject("SELECT MIN(menu_id) FROM tbl_menu WHERE menu_name = ? AND category = ?",
+                            Long.class, row.getMenuName(), row.getCategory());
+                }
                 if (id == null) {
                     id = jdbc.queryForObject("SELECT seq_menu.NEXTVAL FROM dual", Long.class);
                     jdbc.update("INSERT INTO tbl_menu (menu_id, menu_name, category) VALUES (?, ?, ?)",
