@@ -5,7 +5,6 @@
 .cafeteria-main .meal-card { align-self: start; border: 1px solid #f0d8c2; border-radius: 16px; overflow: hidden; margin-bottom: 24px; background: #fff; }
 .cafeteria-main .card-heading { padding: 22px 24px; background: #fff8f0; border-bottom: 1px solid #f0d8c2; }
 .cafeteria-main h2 { margin: 0 0 8px; font-size: 23px; font-weight: bold; }
-.cafeteria-main .menu-subtitle { display: block; margin-top: 8px; font-size: 16px; font-weight: normal; color: #6c5a4e; }
 .cafeteria-main .meal-card > summary.card-heading { position: relative; padding-right: 56px; cursor: pointer; list-style: none; }
 .cafeteria-main .meal-card > summary::-webkit-details-marker { display: none; }
 .cafeteria-main .meal-card > summary:focus-visible { outline: 2px solid #a34400; outline-offset: -4px; }
