@@ -16,6 +16,69 @@
 </div>
 <!-- /.row -->
 
+<style>
+  .board-view-header {
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #FFE0C2;
+  }
+  .board-view-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #3D312A;
+    margin: 0 0 12px 0;
+    word-break: break-word;
+  }
+  .board-view-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 14px;
+    color: #7A6558;
+  }
+  .board-view-meta-left,
+  .board-view-meta-right {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .board-view-author {
+    font-weight: bold;
+    color: #3D312A;
+    font-size: 15px;
+  }
+  .board-view-bno {
+    display: inline-block;
+    background-color: #FFF0E0;
+    color: #E65C00;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 2px 10px;
+    border-radius: 12px;
+  }
+  .board-view-content {
+    min-height: 220px;
+    padding: 22px 24px;
+    margin-bottom: 22px;
+    background-color: #FFFFFF;
+    border: 1px solid #FFE8D1;
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #3D312A;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .board-view-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+</style>
+
 <div class="row">
   <div class="col-lg-12">
     <div class="panel panel-default">
@@ -24,62 +87,42 @@
       <!-- /.panel-heading -->
       <div class="panel-body">
 
-          <div class="form-group">
-          <label>번호</label> <input class="form-control" name='bno'
-            value='<c:out value="${board.bno }"/>' readonly="readonly">
-        </div>
-
-        <div class="form-group">
-          <label>제목</label> <input class="form-control" name='title'
-            value='<c:out value="${board.title }"/>' readonly="readonly">
-        </div>
-
-        <div class="form-group">
-          <label>내용</label>
-          <textarea class="form-control" rows="8" name='content'
-            readonly="readonly"><c:out value="${board.content}" /></textarea>
-        </div>
-
-        <div class="form-group">
-          <label>작성자</label>
-          <input class="form-control" value='<c:out value="${not empty board.writerName ? board.writerName : board.writer}"/>' readonly="readonly">
-          <input type="hidden" name='writer' value='<c:out value="${board.writer }"/>'>
-        </div>
-
-        <div class="row">
-          <div class="col-sm-6">
-            <div class="form-group">
-              <label>작성일</label>
-              <input class="form-control" value='<fmt:formatDate pattern="yyyy-MM-dd HH:mm" value="${board.regdate}" />' readonly="readonly">
+        <div class="board-view-header">
+          <h2 class="board-view-title"><c:out value="${board.title}" /></h2>
+          <div class="board-view-meta">
+            <div class="board-view-meta-left">
+              <span class="board-view-bno">글번호 #<c:out value="${board.bno}" /></span>
+              <span class="board-view-author">
+                <i class="fa fa-user-circle-o" style="color: #FF7A00;"></i>
+                <c:out value="${not empty board.writerName ? board.writerName : board.writer}" />
+              </span>
             </div>
-          </div>
-          <div class="col-sm-6">
-            <div class="form-group">
-              <label>수정일</label>
-              <input class="form-control" value='<fmt:formatDate pattern="yyyy-MM-dd HH:mm" value="${board.updateDate}" />' readonly="readonly">
+            <div class="board-view-meta-right">
+              <span><i class="fa fa-clock-o"></i> 작성일: <fmt:formatDate pattern="yyyy-MM-dd HH:mm" value="${board.regdate}" /></span>
+              <c:if test="${not empty board.updateDate}">
+                <span>· 수정일: <fmt:formatDate pattern="yyyy-MM-dd HH:mm" value="${board.updateDate}" /></span>
+              </c:if>
             </div>
           </div>
         </div>
 
-<%-- 		<button data-oper='modify' class="btn btn-default">
-        <a href="/board/modify?bno=<c:out value="${board.bno}"/>">Modify</a></button>
-        <button data-oper='list' class="btn btn-info">
-        <a href="/board/list">List</a></button> --%>
-<!-- <button data-oper='modify' class="btn btn-default">Modify</button>
- -->
+        <div class="board-view-content"><c:out value="${board.content}" /></div>
+        <input type="hidden" name="writer" value="<c:out value='${board.writer}'/>">
+
         <%-- TODO: [통합] 세션 유저 정보 및 관리자 권한(ROLE_ADMIN) 예외 처리 점검 --%>
         <sec:authentication property="principal" var="pinfo"/>
         <sec:authorize access="hasRole('ROLE_ADMIN')" var="isAdmin"/>
-        <sec:authorize access="isAuthenticated()">
-        <c:if test="${pinfo.username eq board.writer}">
-        	<button data-oper='modify' class="btn btn-default">수정</button>
-        </c:if>
-        <c:if test="${pinfo.username eq board.writer or isAdmin}">
-        	<button data-oper='remove' class="btn btn-danger">삭제</button>
-        </c:if>
-        </sec:authorize>
-
-<button data-oper='list' class="btn btn-info">목록</button>
+        <div class="board-view-actions">
+          <sec:authorize access="isAuthenticated()">
+            <c:if test="${pinfo.username eq board.writer}">
+              <button data-oper='modify' class="btn btn-warning"><i class="fa fa-edit"></i> 수정</button>
+            </c:if>
+            <c:if test="${pinfo.username eq board.writer or isAdmin}">
+              <button data-oper='remove' class="btn btn-danger"><i class="fa fa-trash-o"></i> 삭제</button>
+            </c:if>
+          </sec:authorize>
+          <button data-oper='list' class="btn btn-info"><i class="fa fa-list"></i> 목록</button>
+        </div>
 
 <%-- <form id='operForm' action="/boad/modify" method="get">
   <input type='hidden' id='bno' name='bno' value='<c:out value="${board.bno}"/>'>
