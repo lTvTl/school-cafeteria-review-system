@@ -36,7 +36,7 @@
 
         <div class="form-group">
           <label>내용</label>
-          <textarea class="form-control" rows="3" name='content'
+          <textarea class="form-control" rows="8" name='content'
             readonly="readonly"><c:out value="${board.content}" /></textarea>
         </div>
 
@@ -44,6 +44,21 @@
           <label>작성자</label>
           <input class="form-control" value='<c:out value="${not empty board.writerName ? board.writerName : board.writer}"/>' readonly="readonly">
           <input type="hidden" name='writer' value='<c:out value="${board.writer }"/>'>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="form-group">
+              <label>작성일</label>
+              <input class="form-control" value='<fmt:formatDate pattern="yyyy-MM-dd HH:mm" value="${board.regdate}" />' readonly="readonly">
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="form-group">
+              <label>수정일</label>
+              <input class="form-control" value='<fmt:formatDate pattern="yyyy-MM-dd HH:mm" value="${board.updateDate}" />' readonly="readonly">
+            </div>
+          </div>
         </div>
 
 <%-- 		<button data-oper='modify' class="btn btn-default">
@@ -276,6 +291,15 @@ $(document).ready(function () {
   
   var bnoValue = '<c:out value="${board.bno}"/>';
   var replyUL = $(".chat");
+  var replyer = null;
+  var isAdmin = ${isAdmin ? 'true' : 'false'};
+  
+  <sec:authorize access="isAuthenticated()">
+  	replyer = '<sec:authentication property="principal.username"/>';   
+  </sec:authorize>
+
+  var csrfHeaderName ="${_csrf.headerName}"; 
+  var csrfTokenValue="${_csrf.token}";
   
     showList(1);
     
@@ -306,12 +330,21 @@ $(document).ready(function () {
          
          for (var i = 0, len = list.length || 0; i < len; i++) {
            var displayReplyer = list[i].replyerName ? list[i].replyerName : list[i].replyer;
-           str +="<li class='left clearfix' data-rno='"+list[i].rno+"'>";
-           str +="  <div><div class='header'><strong class='primary-font'>"
+           var isOwnReply = (replyer && replyer === list[i].replyer);
+           var canRemoveReply = (isOwnReply || isAdmin);
+           str +="<li class='left clearfix' data-rno='"+list[i].rno+"' data-replyer='"+list[i].replyer+"' style='padding: 10px 0; border-bottom: 1px solid #f2e8df;'>";
+           str +="  <div><div class='header' style='display: flex; align-items: center; justify-content: space-between;'><strong class='primary-font'>"
         	   +displayReplyer+"</strong>"; 
-           str +="    <small class='pull-right text-muted'>"
-               +replyService.displayTime(list[i].replyDate)+"</small></div>";
-           str +="    <p>"+list[i].reply+"</p></div></li>";
+           str +="    <div><small class='text-muted' style='margin-right: 8px;'>"
+               +replyService.displayTime(list[i].replyDate)+"</small>";
+           if(isOwnReply){
+             str +="    <button type='button' class='btn btn-xs btn-warning btn-reply-edit' data-rno='"+list[i].rno+"' style='margin-right: 4px;'>수정</button>";
+           }
+           if(canRemoveReply){
+             str +="    <button type='button' class='btn btn-xs btn-danger btn-reply-remove' data-rno='"+list[i].rno+"' data-replyer='"+list[i].replyer+"'>삭제</button>";
+           }
+           str +="    </div></div>";
+           str +="    <p style='margin: 6px 0 0 0;'>"+list[i].reply+"</p></div></li>";
          }
          
          replyUL.html(str);
@@ -468,16 +501,12 @@ $(document).ready(function () {
     });
 
 
-  //댓글 조회 클릭 이벤트 처리 
-    $(".chat").on("click", "li", function(e){
-      
-      var rno = $(this).data("rno");
+  //댓글 수정 버튼 또는 댓글 항목 클릭 이벤트 처리
+    function openReplyModal(rno){
       if(!rno){
         return;
       }
-      
       replyService.get(rno, function(reply){
-      
         modalInputReply.val(reply.reply);
         modalInputReplyer.val(reply.replyerName ? reply.replyerName : reply.replyer).attr("readonly","readonly");
         modal.data("replyer", reply.replyer);
@@ -495,8 +524,42 @@ $(document).ready(function () {
         }
         
         $(".modal").modal("show");
-            
       });
+    }
+
+    $(".chat").on("click", ".btn-reply-edit", function(e){
+      e.stopPropagation();
+      var rno = $(this).data("rno");
+      openReplyModal(rno);
+    });
+
+    $(".chat").on("click", ".btn-reply-remove", function(e){
+      e.stopPropagation();
+      var rno = $(this).data("rno");
+      var targetReplyer = $(this).data("replyer");
+      if(!replyer){
+        alert("로그인후 삭제가 가능합니다.");
+        return;
+      }
+      if(replyer != targetReplyer && !isAdmin){
+        alert("자신이 작성한 댓글만 삭제가 가능합니다.");
+        return;
+      }
+      if(!confirm("이 댓글을 삭제하시겠습니까?")){
+        return;
+      }
+      replyService.remove(rno, targetReplyer, function(result){
+        alert(result === "success" ? "댓글이 삭제되었습니다." : result);
+        showList(pageNum);
+      });
+    });
+
+    $(".chat").on("click", "li", function(e){
+      if($(e.target).closest("button").length > 0){
+        return;
+      }
+      var rno = $(this).data("rno");
+      openReplyModal(rno);
     });
   
     
@@ -577,16 +640,6 @@ modalModBtn.on("click", function(e){
    	  });
    	  
    	});
-   	
-    var replyer = null;
-    var isAdmin = ${isAdmin ? 'true' : 'false'};
-    
-    <sec:authorize access="isAuthenticated()">
-    	replyer = '<sec:authentication property="principal.username"/>';   
-	</sec:authorize>
- 
-    var csrfHeaderName ="${_csrf.headerName}"; 
-    var csrfTokenValue="${_csrf.token}";
  
 });
 

@@ -176,6 +176,20 @@
     where trunc(r.regdate) = trunc(cast(systimestamp at time zone 'Asia/Seoul' as date))
   </select>
 
+  <select id="getDailyReviewSummary" resultType="org.zerock.domain.DailyReviewSummary">
+    select
+      nvl(round(avg(r.star_score), 2), 0) as avgRating,
+      count(*) as reviewCount,
+      count(case when r.star_score = 5 then 1 end) as star5,
+      count(case when r.star_score = 4 then 1 end) as star4,
+      count(case when r.star_score = 3 then 1 end) as star3,
+      count(case when r.star_score = 2 then 1 end) as star2,
+      count(case when r.star_score = 1 then 1 end) as star1
+    from tbl_daily_review r
+    join tbl_member m on m.userid = r.userid
+    where trunc(r.regdate) = trunc(cast(systimestamp at time zone 'Asia/Seoul' as date))
+  </select>
+
   <select id="readDailyReview" resultType="org.zerock.domain.DailyReviewVO">
     select
       r.daily_review_id as dailyReviewId,

@@ -5,6 +5,7 @@ import java.util.List;
 import org.zerock.domain.BoardAttachVO;
 import org.zerock.domain.BoardVO;
 import org.zerock.domain.Criteria;
+import org.zerock.domain.DailyReviewSummary;
 import org.zerock.domain.DailyReviewVO;
 
 /**
@@ -89,6 +90,12 @@ public interface BoardService {
 	 * @return 학식 리뷰 총 개수
 	 */
 	public int getDailyReviewTotal(Criteria cri);
+
+	/**
+	 * @brief 오늘 작성된 학식 리뷰의 평균 별점 및 별점 분포 요약 조회
+	 * @return 학식 리뷰 별점 통계 요약
+	 */
+	public DailyReviewSummary getDailyReviewSummary();
 
 	/**
 	 * @brief 특정 학식 리뷰 단건 조회

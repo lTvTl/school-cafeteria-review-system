@@ -43,12 +43,21 @@
 						</tr>
 					</thead>
 
+          <c:if test="${empty list}">
+            <tr>
+              <td colspan="5" class="text-center text-muted" style="padding: 30px 0;">등록된 게시글이 없습니다.</td>
+            </tr>
+          </c:if>
+
           <c:forEach items="${list}" var="board">
             <tr>
               <td class="text-center"><c:out value="${board.bno}" /></td>
                <td style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
                   <a class='move' href='<c:out value="${board.bno}"/>'>
-                  <c:out value="${board.title}" />   <b>[  <c:out value="${board.replyCnt}" />  ]</b>
+                  <c:out value="${board.title}" />
+                  <c:if test="${board.replyCnt > 0}">
+                    <span class="badge" style="background-color: #FFF0E0; color: #E65C00; margin-left: 6px;"><i class="fa fa-comment-o"></i> <c:out value="${board.replyCnt}" /></span>
+                  </c:if>
                   </a>
                </td>
               <td class="text-center"><c:out value="${not empty board.writerName ? board.writerName : board.writer}" /></td>
@@ -90,6 +99,9 @@
 								type='hidden' name='amount'
 								value='<c:out value="${pageMaker.cri.amount}"/>' />
 							<button class='btn btn-default'>검색</button>
+							<c:if test="${not empty pageMaker.cri.keyword}">
+								<a href="/board/list" class="btn btn-default">전체보기</a>
+							</c:if>
 						</form>
 					</div>
 				</div>

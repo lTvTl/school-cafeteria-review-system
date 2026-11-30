@@ -8,6 +8,7 @@ import org.springframework.transaction.annotation.Transactional;
 import org.zerock.domain.BoardAttachVO;
 import org.zerock.domain.BoardVO;
 import org.zerock.domain.Criteria;
+import org.zerock.domain.DailyReviewSummary;
 import org.zerock.domain.DailyReviewVO;
 import org.zerock.mapper.BoardAttachMapper;
 import org.zerock.mapper.BoardMapper;
@@ -224,6 +225,18 @@ public class BoardServiceImpl implements BoardService {
 		log.info("get daily review total count");
 
 		return mapper.getDailyReviewTotalCount(cri);
+	}
+
+	/**
+	 * @brief 오늘 작성된 학식 리뷰의 평균 별점 및 별점별 개수를 조회한다.
+	 * @return 학식 리뷰 별점 통계 요약
+	 */
+	@Override
+	public DailyReviewSummary getDailyReviewSummary() {
+
+		log.info("get daily review summary");
+
+		return mapper.getDailyReviewSummary();
 	}
 
 	/**

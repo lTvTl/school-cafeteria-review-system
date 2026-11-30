@@ -220,6 +220,7 @@ public class BoardController {
 
 		log.info("daily reviews list: " + cri);
 		model.addAttribute("reviewList", service.getDailyReviewList(cri));
+		model.addAttribute("reviewSummary", service.getDailyReviewSummary());
 
 		int total = service.getDailyReviewTotal(cri);
 		model.addAttribute("pageMaker", new PageDTO(cri, total));

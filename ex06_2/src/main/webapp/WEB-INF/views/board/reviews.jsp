@@ -36,6 +36,43 @@
 		color: #7A6558;
 		margin: 4px 0 0 0;
 	}
+	.review-summary-stats {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 12px;
+		margin-top: 10px;
+	}
+	.review-avg-badge {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		background-color: #FF7A00;
+		color: #FFFFFF;
+		font-size: 16px;
+		font-weight: bold;
+		padding: 4px 14px;
+		border-radius: 20px;
+	}
+	.review-dist-list {
+		display: inline-flex;
+		flex-wrap: wrap;
+		gap: 6px;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.review-dist-item {
+		background-color: #FFFFFF;
+		border: 1px solid #FFE0C2;
+		color: #3D312A;
+		font-size: 13px;
+		padding: 3px 10px;
+		border-radius: 14px;
+	}
+	.review-dist-item strong {
+		color: #E65C00;
+	}
 	.review-card-grid {
 		display: flex;
 		flex-direction: column;
@@ -121,6 +158,20 @@
 					오늘의 학식 리뷰 (<c:out value="${pageMaker.total}" />개)
 				</p>
 				<p class="summary-sub">오늘 작성된 학식 리뷰만 표시됩니다. 본인이 오늘 작성한 리뷰는 수정 및 삭제가 가능합니다.</p>
+				<c:if test="${not empty reviewSummary}">
+					<div class="review-summary-stats">
+						<span class="review-avg-badge">
+							★ <fmt:formatNumber value="${reviewSummary.avgRating}" pattern="0.00" /> / 5.0
+						</span>
+						<ul class="review-dist-list" aria-label="별점별 리뷰 수">
+							<li class="review-dist-item"><strong>5점</strong> <c:out value="${reviewSummary.star5}" />개</li>
+							<li class="review-dist-item"><strong>4점</strong> <c:out value="${reviewSummary.star4}" />개</li>
+							<li class="review-dist-item"><strong>3점</strong> <c:out value="${reviewSummary.star3}" />개</li>
+							<li class="review-dist-item"><strong>2점</strong> <c:out value="${reviewSummary.star2}" />개</li>
+							<li class="review-dist-item"><strong>1점</strong> <c:out value="${reviewSummary.star1}" />개</li>
+						</ul>
+					</div>
+				</c:if>
 			</div>
 			<a href="${pageContext.request.contextPath}/main#daily-reviews" class="btn btn-primary" style="background-color: #FF7A00; border-color: #E65C00;">
 				<i class="fa fa-pencil"></i> 오늘의 리뷰 작성하러 가기

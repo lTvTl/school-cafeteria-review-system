@@ -6,6 +6,7 @@ import org.apache.ibatis.annotations.Param;
 import org.zerock.domain.BoardAttachVO;
 import org.zerock.domain.BoardVO;
 import org.zerock.domain.Criteria;
+import org.zerock.domain.DailyReviewSummary;
 import org.zerock.domain.DailyReviewVO;
 
 /**
@@ -100,11 +101,17 @@ public interface BoardMapper {
 	public List<DailyReviewVO> getDailyReviewListWithPaging(Criteria cri);
 
 	/**
-	 * @brief 검색 조건에 해당하는 전체 학식 리뷰 개수 조회
+	 * @brief 오늘 작성된 전체 학식 리뷰 개수 조회
 	 * @param cri 검색 조건
 	 * @return 학식 리뷰 총 개수
 	 */
 	public int getDailyReviewTotalCount(Criteria cri);
+
+	/**
+	 * @brief 오늘 작성된 학식 리뷰의 평균 별점 및 별점별(1~5점) 개수 요약 조회
+	 * @return 오늘의 학식 리뷰 별점 통계 요약
+	 */
+	public DailyReviewSummary getDailyReviewSummary();
 
 	/**
 	 * @brief 특정 학식 리뷰 단건 조회 (당일 작성 여부 editable 포함)
