@@ -5,7 +5,7 @@
 <link href="${pageContext.request.contextPath}/resources/css/admin.css" rel="stylesheet">
 
 <main class="admin-page" lang="ko">
-    <h1 class="page-header"><i class="fa fa-dashboard" aria-hidden="true"></i> 서버 현황</h1>
+    <h1 class="page-header">서버 현황</h1>
     <section class="admin-monitor" id="admin-monitor" data-status-url="<c:url value='/admin/status'/>" data-memory-usage="${memoryUsage}" data-active-users="${activeUserCnt}" aria-labelledby="admin-monitor-title">
         <div class="admin-monitor-heading">
             <h2 id="admin-monitor-title">서버 현황</h2>
@@ -38,22 +38,6 @@
             </div>
         </div>
         <p id="admin-monitor-note" class="admin-monitor-note" role="status">2초마다 갱신 · 최근 60초 · 이 페이지를 연 이후의 측정값만 표시합니다.</p>
-    </section>
-    <section class="admin-panel" aria-labelledby="admin-access-title">
-        <div class="admin-panel-heading">
-            <span class="admin-badge">관리자 전용</span>
-            <h2 id="admin-access-title">접근 권한</h2>
-        </div>
-        <div class="admin-panel-body">
-            <dl class="admin-account">
-                <dt>로그인 계정</dt>
-                <dd><sec:authentication property="principal.username" htmlEscape="true"/></dd>
-                <dt>권한</dt>
-                <dd>관리자 <span class="admin-role">ROLE_ADMIN</span></dd>
-            </dl>
-            <p>관리자 권한이 있는 계정만 이 페이지에 접근할 수 있습니다.</p>
-            <a class="btn btn-default" href="${pageContext.request.contextPath}/main"><i class="fa fa-home" aria-hidden="true"></i> 홈으로 이동</a>
-        </div>
     </section>
 </main>
 <script src="<c:url value='/resources/js/admin-status.js'/>"></script>

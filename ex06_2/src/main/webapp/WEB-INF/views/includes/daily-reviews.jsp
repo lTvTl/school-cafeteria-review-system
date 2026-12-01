@@ -3,6 +3,7 @@
 <%@ taglib uri="http://www.springframework.org/security/tags" prefix="sec" %>
 <%@ taglib tagdir="/WEB-INF/tags" prefix="ui" %>
 <c:set var="dailyCurrentUser" value=""/>
+<sec:authorize access="hasRole('ROLE_ADMIN')" var="reviewAdmin"/>
 <sec:authorize access="isAuthenticated()"><sec:authentication property="name" var="dailyCurrentUser"/></sec:authorize>
 <section id="daily-reviews" class="review-compose" aria-labelledby="review-compose-title">
     <div class="card-heading">
@@ -70,9 +71,10 @@
                     <article class="daily-review-card">
                         <div class="daily-review-meta"><strong><c:out value="${dailyReview.userName}"/></strong><span class="daily-review-score" aria-label="${dailyReview.starScore}점">★ ${dailyReview.starScore}점</span></div>
                         <p class="daily-review-text"><c:out value="${dailyReview.reviewText}"/></p>
+                        <c:if test="${not empty dailyCurrentUser and dailyCurrentUser ne dailyReview.userid}"><a class="btn btn-default btn-xs" href="<c:url value='/reports/DAILY/${dailyReview.dailyReviewId}'/>">신고</a></c:if>
                         <p class="daily-review-date"><fmt:formatDate value="${dailyReview.regDate}" pattern="yyyy.MM.dd HH:mm"/><c:if test="${not empty dailyReview.updateDate}"> · 수정됨 <fmt:formatDate value="${dailyReview.updateDate}" pattern="MM.dd HH:mm"/></c:if></p>
-                        <c:if test="${not empty dailyCurrentUser and dailyCurrentUser eq dailyReview.userid}">
-                            <c:if test="${dailyReview.editable}"><a href="#daily-own-review">내 리뷰 수정</a></c:if>
+                        <c:if test="${reviewAdmin or (not empty dailyCurrentUser and dailyCurrentUser eq dailyReview.userid)}">
+                            <c:if test="${dailyCurrentUser eq dailyReview.userid and dailyReview.editable}"><a href="#daily-own-review">내 리뷰 수정</a></c:if>
                             <form method="post" action="<c:url value='/daily-reviews/${dailyReview.dailyReviewId}/remove'/>" class="daily-remove-review">
                                 <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}"><button type="submit" class="btn btn-default">삭제</button>
                             </form>

@@ -49,10 +49,11 @@ public class DailyReviewServiceImpl implements DailyReviewService {
             throw failure(HttpStatus.UNAUTHORIZED, "회원 정보를 확인할 수 없습니다. 다시 로그인해 주세요.");
     }
 
-    private DailyReviewVO owned(Long reviewId, String userid) {
+    private DailyReviewVO owned(Long reviewId, String userid, boolean allowAdmin) {
         DailyReviewVO review = reviewId == null || reviewId <= 0 ? null : reviews.read(reviewId);
         if (review == null) throw failure(HttpStatus.NOT_FOUND, "리뷰를 찾을 수 없습니다.");
-        if (!userid.equals(review.getUserid()))
+        if (!userid.equals(review.getUserid()) && !(allowAdmin && SecurityContextHolder.getContext().getAuthentication().getAuthorities()
+                .stream().anyMatch(role -> "ROLE_ADMIN".equals(role.getAuthority()))))
             throw failure(HttpStatus.FORBIDDEN, "본인이 작성한 리뷰만 변경할 수 있습니다.");
         return review;
     }
@@ -104,7 +105,7 @@ public class DailyReviewServiceImpl implements DailyReviewService {
         String userid = authenticatedUser();
         String content = validate(score, text);
         lock(userid);
-        DailyReviewVO review = owned(reviewId, userid);
+        DailyReviewVO review = owned(reviewId, userid, false);
         if (!review.isEditable()) throw failure(HttpStatus.FORBIDDEN, "리뷰는 작성한 당일에만 수정할 수 있습니다.");
         review.setStarScore(score);
         review.setReviewText(content);
@@ -117,8 +118,8 @@ public class DailyReviewServiceImpl implements DailyReviewService {
     public void remove(Long reviewId) {
         String userid = authenticatedUser();
         lock(userid);
-        owned(reviewId, userid);
-        if (reviews.delete(reviewId, userid) != 1)
+        DailyReviewVO review = owned(reviewId, userid, true);
+        if (reviews.delete(reviewId, review.getUserid()) != 1)
             throw failure(HttpStatus.CONFLICT, "리뷰가 이미 변경되었습니다.");
     }
 

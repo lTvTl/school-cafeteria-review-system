@@ -107,6 +107,7 @@
         </div>
 
         <div class="board-view-content"><c:out value="${board.content}" /></div>
+        <sec:authorize access="isAuthenticated()"><sec:authentication property="name" var="reportUser"/></sec:authorize><c:if test="${not empty reportUser and reportUser ne board.writer}"><a class="btn btn-default btn-xs" href="<c:url value='/reports/BOARD/${board.bno}'/>">신고</a></c:if>
         <input type="hidden" name="writer" value="<c:out value='${board.writer}'/>">
 
         <%-- TODO: [통합] 세션 유저 정보 및 관리자 권한(ROLE_ADMIN) 예외 처리 점검 --%>
@@ -344,7 +345,9 @@ $(document).ready(function () {
   var csrfHeaderName ="${_csrf.headerName}"; 
   var csrfTokenValue="${_csrf.token}";
   
-    showList(1);
+    var replyAnchor = /^#reply-(\d+)$/.exec(location.hash);
+    var pageNum = replyAnchor ? Number(new URLSearchParams(location.search).get('replyPage')) || 1 : 1;
+    showList(pageNum);
     
     function showList(page){
     	
@@ -380,6 +383,9 @@ $(document).ready(function () {
         	   +displayReplyer+"</strong>"; 
            str +="    <div><small class='text-muted' style='margin-right: 8px;'>"
                +replyService.displayTime(list[i].replyDate)+"</small>";
+           if (replyer && !isOwnReply) {
+             str += "<a class='btn btn-xs btn-default' href='<c:url value="/reports/REPLY/"/>" + list[i].rno + "'>신고</a> ";
+           }
            if(isOwnReply){
              str +="    <button type='button' class='btn btn-xs btn-warning btn-reply-edit' data-rno='"+list[i].rno+"' style='margin-right: 4px;'>수정</button>";
            }
@@ -391,6 +397,11 @@ $(document).ready(function () {
          }
          
          replyUL.html(str);
+         if (replyAnchor) {
+           var selected = replyUL.find("li[data-rno='" + replyAnchor[1] + "']")[0];
+           if (selected) selected.scrollIntoView({block: 'center'});
+           replyAnchor = null;
+         }
          
          showReplyPage(replyCnt);
 
@@ -399,7 +410,7 @@ $(document).ready(function () {
          
      }//end showList
     
-    var pageNum = 1;
+
     var replyPageFooter = $(".panel-footer");
     
     function showReplyPage(replyCnt){
@@ -598,6 +609,7 @@ $(document).ready(function () {
     });
 
     $(".chat").on("click", "li", function(e){
+      if ($(e.target).closest("a").length) return;
       if($(e.target).closest("button").length > 0){
         return;
       }
@@ -765,7 +777,7 @@ $(document).ready(function() {
     }
     operForm.append("<input type='hidden' name='writer' value='<c:out value="${board.writer}"/>'>");
     operForm.append("<input type='hidden' name='${_csrf.parameterName}' value='${_csrf.token}'>");
-    operForm.attr("action","/board/remove").attr("method","post").submit();
+    operForm.attr("action","${pageContext.request.contextPath}/board/remove").attr("method","post").submit();
     
   });
     

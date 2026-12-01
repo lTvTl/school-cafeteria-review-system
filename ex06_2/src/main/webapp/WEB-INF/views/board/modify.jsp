@@ -196,7 +196,7 @@ $(document).ready(function() {
 	    console.log(operation);
 	    
 	    if(operation === 'remove'){
-	      formObj.attr("action", "/board/remove");
+	      formObj.attr("action", "${pageContext.request.contextPath}/board/remove");
 	      
 	    }else if(operation === 'list'){
 	      //move to list

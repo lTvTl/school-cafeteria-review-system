@@ -33,13 +33,22 @@ public class DailyReviewServiceTest {
                     case "read": return existing;
                     case "findOwn": assertEquals(today, a[0]); return own;
                     case "insert": if (duplicate) throw new DuplicateKeyException("race"); inserted = (DailyReviewVO)a[0]; return writeCount;
-                    case "update": case "delete": return writeCount;
+                    case "update": return writeCount;
+                    case "delete": assertEquals(existing.getUserid(), a[1]); return writeCount;
                     case "getSummary": assertEquals(today, a[0]); DailyReviewSummary summary = new DailyReviewSummary(); summary.setReviewCount(total); return summary;
                     case "getList": assertEquals(today, a[0]); start = (Long)a[1]; end = (Long)a[2]; return Collections.emptyList();
                     default: throw new AssertionError(m.getName());
                 }
             });
         service = new DailyReviewServiceImpl(mapper);
+    }
+    @Test public void administratorCanRemoveAnotherUsersReviewButCannotEditIt() {
+        SecurityContextHolder.getContext().setAuthentication(new UsernamePasswordAuthenticationToken(
+                "admin", "unused", org.springframework.security.core.authority.AuthorityUtils.createAuthorityList("ROLE_ADMIN")));
+        expect(HttpStatus.FORBIDDEN, () -> service.modify(1L, 4, "change"));
+        existing.setEditable(false);
+        service.remove(1L);
+        assertTrue(calls.contains("delete"));
     }
     @After public void clear() { SecurityContextHolder.clearContext(); }
     private void login(String user) { SecurityContextHolder.getContext().setAuthentication(new UsernamePasswordAuthenticationToken(user,"unused",Collections.emptyList())); }

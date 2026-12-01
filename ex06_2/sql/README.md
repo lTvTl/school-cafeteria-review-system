@@ -36,3 +36,7 @@
 - [07_menu_review_test_data.sql](menu/07_menu_review_test_data.sql): 리뷰 테스트 후 **ROLLBACK**하므로 데이터가 남지 않음
 
 테스트 데이터는 테스트 DB의 별도 연결에서 실행하세요. 파일의 COMMIT/ROLLBACK은 같은 연결의 다른 미저장 작업에도 적용됩니다.
+
+신고 기능을 사용하려면 앱의 Oracle 계정에서 `menu/14_create_content_report.sql`을 한 번 실행하세요.
+
+유저 관리 기능 배포 전 앱 Oracle 계정에서 `admin/01_member_write_limits.sql`을 한 번 실행하세요. 기존 회원은 모두 작성 허용 상태로 시작합니다.

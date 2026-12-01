@@ -43,7 +43,7 @@ public class MenuReviewServiceTest {
                 case "countToday": return duplicates;
                 case "insert": inserted = (MenuReviewVO)a[0]; return 1;
                 case "update": return updateCount;
-                case "delete": return 1;
+                case "delete": assertEquals(existing.getUserid(), a[2]); return 1;
                 case "refreshAverage": return 1;
                 case "getSummary": MenuReviewSummary s = new MenuReviewSummary(); s.setReviewCount(total); return s;
                 case "getList": start=(Long)a[1]; end=(Long)a[2]; return Collections.emptyList();
@@ -53,6 +53,14 @@ public class MenuReviewServiceTest {
         service = new MenuReviewServiceImpl(menus, reviews);
     }
 
+    @Test public void administratorCanRemoveAnotherUsersReviewButCannotEditIt() {
+        SecurityContextHolder.getContext().setAuthentication(new UsernamePasswordAuthenticationToken(
+                "admin", "unused", org.springframework.security.core.authority.AuthorityUtils.createAuthorityList("ROLE_ADMIN")));
+        expect(HttpStatus.FORBIDDEN, () -> service.modify(1L, 10L, 4, "change"));
+        existing.setEditable(false);
+        service.remove(1L, 10L);
+        assertTrue(calls.contains("delete"));
+    }
     @After public void clearSecurity() { SecurityContextHolder.clearContext(); }
     private void login(String id) { SecurityContextHolder.getContext().setAuthentication(new UsernamePasswordAuthenticationToken(id,"unused",Collections.emptyList())); }
     private void expect(HttpStatus status, Runnable action) {

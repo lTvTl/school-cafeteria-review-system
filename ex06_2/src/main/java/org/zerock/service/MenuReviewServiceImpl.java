@@ -56,11 +56,12 @@ public class MenuReviewServiceImpl implements MenuReviewService {
         return text.trim();
     }
 
-    private MenuReviewVO owned(Long menuId, Long reviewId, String userid) {
+    private MenuReviewVO owned(Long menuId, Long reviewId, String userid, boolean allowAdmin) {
         MenuReviewVO review = reviewId == null || reviewId <= 0 ? null : reviews.read(reviewId);
         if (review == null || !menuId.equals(review.getMenuId()))
             throw failure(HttpStatus.NOT_FOUND, "이 음식의 리뷰를 찾을 수 없습니다.");
-        if (!userid.equals(review.getUserid()))
+        if (!userid.equals(review.getUserid()) && !(allowAdmin && SecurityContextHolder.getContext().getAuthentication().getAuthorities()
+                .stream().anyMatch(role -> "ROLE_ADMIN".equals(role.getAuthority()))))
             throw failure(HttpStatus.FORBIDDEN, "본인이 작성한 리뷰만 변경할 수 있습니다.");
         return review;
     }
@@ -120,7 +121,7 @@ public class MenuReviewServiceImpl implements MenuReviewService {
         String userid = authenticatedUser();
         String content = validate(score, text);
         lock(menuId);
-        MenuReviewVO review = owned(menuId, reviewId, userid);
+        MenuReviewVO review = owned(menuId, reviewId, userid, false);
         if (!review.isEditable()) throw failure(HttpStatus.FORBIDDEN, "리뷰는 작성한 당일에만 수정할 수 있습니다.");
         review.setStarScore(score);
         review.setReviewText(content);
@@ -134,8 +135,8 @@ public class MenuReviewServiceImpl implements MenuReviewService {
     public void remove(Long menuId, Long reviewId) {
         String userid = authenticatedUser();
         lock(menuId);
-        owned(menuId, reviewId, userid);
-        if (reviews.delete(menuId, reviewId, userid) != 1) throw failure(HttpStatus.CONFLICT, "리뷰가 이미 변경되었습니다.");
+        MenuReviewVO review = owned(menuId, reviewId, userid, true);
+        if (reviews.delete(menuId, reviewId, review.getUserid()) != 1) throw failure(HttpStatus.CONFLICT, "리뷰가 이미 변경되었습니다.");
         refresh(menuId);
     }
 

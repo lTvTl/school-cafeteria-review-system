@@ -49,13 +49,10 @@
          replydate, updatedate
  from 
    (
-    select /*+INDEX(tbl_reply idx_reply) */ 
-      rownum rn,  rno, bno, reply, replyer, replyDate, updatedate
-    from tbl_reply
-    where bno =  #{bno}
-    and rno > 0
-    and rownum <= #{cri.pageNum} * #{cri.amount}
-   ) a where rn > (#{cri.pageNum} -1) * #{cri.amount}
+    select row_number() over (order by rno) rn, rno, bno, reply, replyer, replyDate, updatedate
+    from tbl_reply where bno = #{bno} and rno > 0
+   ) a where rn between (#{cri.pageNum} - 1) * #{cri.amount} + 1 and #{cri.pageNum} * #{cri.amount}
+   order by rn
 ]]>
 
 	</select>

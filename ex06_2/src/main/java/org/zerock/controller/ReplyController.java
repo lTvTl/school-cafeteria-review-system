@@ -39,7 +39,7 @@ public class ReplyController {
 	 * @param vo 등록할 댓글 정보 (JSON)
 	 * @return 처리 결과 문자열 ResponseEntity
 	 */
-	@PreAuthorize("isAuthenticated()")
+	@PreAuthorize("isAuthenticated() and @userManagementService.canWrite(authentication.name, 'REPLY')")
 	@PostMapping(value = "/new", consumes = "application/json", produces = { MediaType.TEXT_PLAIN_VALUE })
 	public ResponseEntity<String> create(@RequestBody ReplyVO vo) {
 

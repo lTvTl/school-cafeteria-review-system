@@ -5,6 +5,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.dao.DataAccessException;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Controller;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
@@ -25,6 +26,7 @@ public class DailyReviewController {
         return "redirect:/main#daily-reviews";
     }
 
+    @PreAuthorize("isAuthenticated() and @userManagementService.canWrite(authentication.name, 'REVIEW')")
     @PostMapping
     public String register(@RequestParam(value = "starScore", required = false) String score,
             @RequestParam(value = "reviewText", required = false) String text, RedirectAttributes flash) {

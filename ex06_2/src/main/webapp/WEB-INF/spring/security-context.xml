@@ -9,7 +9,11 @@
 	<bean id="bcryptPasswordEncoder" class="org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder" />
 	<bean id="customUserDetailsService" class="org.zerock.security.CustomUserDetailsService"/>
 
-	<security:http>
+	<bean id="adminRoleRefresh" class="org.zerock.security.AdminRoleRefreshFilter">
+        <constructor-arg ref="userManagementService"/>
+    </bean>
+    <security:http>
+        <security:custom-filter before="FILTER_SECURITY_INTERCEPTOR" ref="adminRoleRefresh"/>
 		<security:intercept-url pattern="/menu/*/bookmark/**" method="POST" access="isAuthenticated()" />
 		<security:intercept-url pattern="/daily-reviews/**" method="POST" access="isAuthenticated()" />
 		<security:intercept-url pattern="/menu/*/reviews/**" method="POST" access="isAuthenticated()" />
@@ -18,6 +22,7 @@
 		<security:intercept-url pattern="/sample/member" access="hasRole('ROLE_MEMBER')" />
 		<security:intercept-url pattern="/sample/admin" access="hasRole('ROLE_ADMIN')" />
 		<security:intercept-url pattern="/mypage" access="isAuthenticated()" />
+		<security:intercept-url pattern="/reports/**" access="isAuthenticated()" />
 		<security:intercept-url pattern="/mypage/**" access="isAuthenticated()" />
 		<security:intercept-url pattern="/admin" access="hasRole('ROLE_ADMIN')" />
 		<security:intercept-url pattern="/admin/**" access="hasRole('ROLE_ADMIN')" />

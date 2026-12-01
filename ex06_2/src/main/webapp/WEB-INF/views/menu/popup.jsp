@@ -18,6 +18,7 @@
 <c:url value="/menu/${menu.menuId}" var="detailUrl" />
 <c:url value="/menu/${menu.menuId}/reviews" var="createUrl" />
 <c:set var="currentUser" value="" />
+<sec:authorize access="hasRole('ROLE_ADMIN')" var="reviewAdmin"/>
 <sec:authorize access="isAuthenticated()"><sec:authentication property="name" var="currentUser" /></sec:authorize>
 <main class="popup-shell">
     <header class="food-header">
@@ -63,15 +64,16 @@
         <h2 id="reviews-title">함께 나눈 리뷰 <span class="count"><c:out value="${summary.reviewCount}" /></span></h2>
         <c:if test="${empty reviewPage.reviews}"><p class="empty-state">아직 등록된 리뷰가 없습니다. 첫 리뷰를 작성해보세요!</p></c:if>
         <c:forEach items="${reviewPage.reviews}" var="review">
-            <article class="review-card">
+            <article class="review-card" id="review-${review.reviewId}">
                 <div class="review-meta"><strong><c:out value="${review.userName}" /></strong><span class="review-score" aria-label="${review.starScore}점">★ ${review.starScore}</span></div>
                 <p class="review-text"><c:out value="${review.reviewText}" /></p>
+                <c:if test="${not empty currentUser and currentUser ne review.userid}"><a class="btn btn-default btn-xs" href="<c:url value='/reports/MENU/${review.reviewId}'/>">신고</a></c:if>
                 <p class="review-date"><fmt:formatDate value="${review.regDate}" pattern="yyyy.MM.dd HH:mm" />
                     <c:if test="${not empty review.updateDate}"> · 수정됨 <fmt:formatDate value="${review.updateDate}" pattern="MM.dd HH:mm" /></c:if>
                 </p>
-                <c:if test="${not empty currentUser and currentUser eq review.userid}">
+                <c:if test="${reviewAdmin or (not empty currentUser and currentUser eq review.userid)}">
                     <div class="own-actions">
-                        <c:if test="${review.editable}">
+                        <c:if test="${currentUser eq review.userid and review.editable}">
                             <details class="edit-review"><summary>수정</summary>
                                 <c:url value="/menu/${menu.menuId}/reviews/${review.reviewId}/modify" var="modifyUrl" />
                                 <form method="post" action="<c:out value='${modifyUrl}'/>" class="review-form">
@@ -83,7 +85,7 @@
                                 </form>
                             </details>
                         </c:if>
-                        <c:if test="${not review.editable}"><p class="form-help">작성일이 지난 리뷰는 삭제만 가능합니다.</p></c:if>
+                        <c:if test="${currentUser eq review.userid and not review.editable}"><p class="form-help">작성일이 지난 리뷰는 삭제만 가능합니다.</p></c:if>
                         <c:url value="/menu/${menu.menuId}/reviews/${review.reviewId}/remove" var="removeUrl" />
                         <form method="post" action="<c:out value='${removeUrl}'/>" class="remove-review">
                             <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}">
@@ -107,5 +109,12 @@
     </section>
     <footer class="popup-footer"><a href="<c:url value='/category'/>">음식 카테고리로 돌아가기</a></footer>
 </main>
+<script>
+window.addEventListener('load', function () {
+    if (!/^#review-\d+$/.test(location.hash)) return;
+    var review = document.getElementById(location.hash.slice(1));
+    if (review) review.scrollIntoView({block: 'center'});
+});
+</script>
 </body>
 </html>

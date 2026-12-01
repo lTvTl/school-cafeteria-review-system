@@ -78,7 +78,7 @@ public class BoardController {
 	 * @return 게시글 목록 리다이렉트 경로
 	 */
 	@PostMapping("/register")
-	@PreAuthorize("isAuthenticated()")
+	@PreAuthorize("isAuthenticated() and @userManagementService.canWrite(authentication.name, 'BOARD')")
 	public String register(BoardVO board, RedirectAttributes rttr) {
 
 		log.info("==========================");
@@ -143,7 +143,7 @@ public class BoardController {
 	 * @return 게시글 목록 리다이렉트 경로
 	 * @todo [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동
 	 */
-	@PreAuthorize("principal.username == #writer or hasRole('ROLE_ADMIN')")
+	@PreAuthorize("isAuthenticated() and (hasRole('ROLE_ADMIN') or authentication.name == @boardServiceImpl.get(#bno)?.writer)")
 	@PostMapping("/remove")
 	public String remove(@RequestParam("bno") Long bno, Criteria cri, RedirectAttributes rttr, String writer) {
 
@@ -271,7 +271,7 @@ public class BoardController {
 	 * @param rttr 리다이렉트 알림 메시지 전달 객체
 	 * @return 학식 리뷰 확인 목록 리다이렉트 경로
 	 */
-	@PreAuthorize("isAuthenticated() and (principal.username == #userid or hasRole('ROLE_ADMIN'))")
+	@PreAuthorize("isAuthenticated() and (hasRole('ROLE_ADMIN') or authentication.name == @boardServiceImpl.getDailyReview(#dailyReviewId)?.userid)")
 	@PostMapping("/reviews/remove")
 	public String removeDailyReview(@RequestParam("dailyReviewId") Long dailyReviewId,
 			@RequestParam("userid") String userid, Criteria cri, RedirectAttributes rttr) {

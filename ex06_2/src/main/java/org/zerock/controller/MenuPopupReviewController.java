@@ -21,6 +21,7 @@ public class MenuPopupReviewController {
     @Autowired
     public MenuPopupReviewController(MenuReviewService service) { this.service = service; }
 
+    @PreAuthorize("isAuthenticated() and @userManagementService.canWrite(authentication.name, 'REVIEW')")
     @PostMapping
     public String register(@PathVariable("menuId") Long menuId,
             @RequestParam(value = "starScore", required = false) String score,

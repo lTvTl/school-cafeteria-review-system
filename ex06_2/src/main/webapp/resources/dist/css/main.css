@@ -62,16 +62,24 @@
 .cafeteria-main .meal-slot { border: 1px solid #eed4b9; border-radius: 10px; overflow: hidden; }
 .cafeteria-main .meal-slot > h3 { margin: 0; padding: 16px 22px; background: #fff3e5; color: #674d37; font-size: 16px; font-weight: 600; }
 .cafeteria-main .meal-slot ul { padding: 18px 22px 22px; }
-.cafeteria-main .meal-slot li { padding: 3px 0; border: 0; line-height: 1.65; }
+.cafeteria-main .meal-slot li { padding: 5px 0; border: 0; line-height: 1.65; }
 .cafeteria-main .meal-slot h4 { margin: 0; color: #66391d; font-size: 15px; font-weight: 700; line-height: 1.6; }
 .cafeteria-main .meal-slot .category-heading { margin: 0 0 9px; padding: 0; }
 .cafeteria-main .meal-slot li + .category-heading { margin-top: 19px; padding-top: 17px; border-top: 1px solid #ece6e0; border-radius: 0; }
 .cafeteria-main .meal-slot h3 .fa { margin-right: 8px; color: #ad530b; }
-.cafeteria-main .meal-slot .dish-link { color: #443c35; font-size: 15px; word-break: keep-all; overflow-wrap: anywhere; }
-.cafeteria-main .dish-link[data-category="MAIN"] { font-weight: 700; color: #a44908; }
+.cafeteria-main .meal-slot .dish-link { color: #332d28; font-size: 17px; line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere; }
+.cafeteria-main .meal-slot .dish-link[data-category="MAIN"] { font-size: 20px; font-weight: 700; color: #903c08; line-height: 1.5; }
 .cafeteria-main .dish-link:hover, .cafeteria-main .dish-link:focus { text-decoration: underline; }
 .cafeteria-main .review-compose { margin-bottom: 20px; }
 @media (max-width: 560px) {
     .cafeteria-main .meal-slots { grid-template-columns: minmax(0,1fr); gap: 16px; }
     .cafeteria-main .menu-grid { gap: 28px; }
 }
+
+.edit-actual-menu { float: right; border: 0; padding: 2px 7px; background: transparent; color: #86532f; }
+#actual-menu-editor { width: min(420px, 92vw); padding: 24px; border: 1px solid #eed4b9; border-radius: 12px; }
+#actual-menu-editor::backdrop { background: rgba(0,0,0,.35); }
+#actual-menu-title { margin: 0 0 20px; font-size: 20px; }
+#actual-options { max-height: 180px; overflow-y: auto; overscroll-behavior: contain; padding: 0; margin: 6px 0; list-style: none; }
+#actual-options li { padding: 8px; cursor: pointer; }
+#actual-options li:hover, #actual-options [aria-selected="true"] { background: #fff0df; }

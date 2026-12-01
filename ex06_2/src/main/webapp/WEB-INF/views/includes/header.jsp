@@ -286,6 +286,8 @@
                                 <li><a href="${pageContext.request.contextPath}/admin/server">서버 현황</a></li>
                                 <li><a href="${pageContext.request.contextPath}/admin/menu-categories">메뉴 분류</a></li>
                                 <li><a href="${pageContext.request.contextPath}/admin/preferred-menus">선호 메뉴</a></li>
+                                <li><a href="${pageContext.request.contextPath}/admin/reports">신고 목록</a></li>
+                                <li><a href="${pageContext.request.contextPath}/admin/users">유저 관리</a></li>
                             </ul>
                         </li>
                         </sec:authorize>
