@@ -40,3 +40,5 @@
 신고 기능을 사용하려면 앱의 Oracle 계정에서 `menu/14_create_content_report.sql`을 한 번 실행하세요.
 
 유저 관리 기능 배포 전 앱 Oracle 계정에서 `admin/01_member_write_limits.sql`을 한 번 실행하세요. 기존 회원은 모두 작성 허용 상태로 시작합니다.
+
+조식·중식 평가 전환: 기존 12번 SQL로 만든 DB는 서버를 중지한 뒤 `menu/15_split_daily_reviews.sql`을 한 번 실행하세요. 기존 학식 전체 리뷰가 삭제되며 메뉴별 리뷰는 유지됩니다. 신규 DB는 최신 12번만 실행합니다.

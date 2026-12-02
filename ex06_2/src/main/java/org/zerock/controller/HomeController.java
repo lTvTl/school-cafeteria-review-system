@@ -55,7 +55,8 @@ public class HomeController {
 	
 	@RequestMapping(value = "/main", method = RequestMethod.GET)
 	public String main(Principal principal, Model model,
-			@RequestParam(value = "reviewPage", defaultValue = "1") int reviewPage) {
+			@RequestParam(value = "reviewPage", defaultValue = "1") int reviewPage,
+            @RequestParam(value="reviewMeal", defaultValue="") String reviewMeal) {
 		String userid = principal == null ? null : principal.getName();
 		LocalDate today = LocalDate.now(ZoneId.of("Asia/Seoul"));
 		schoolMenuWeek.refresh(today);
@@ -70,7 +71,9 @@ public class HomeController {
 			model.addAttribute(offset == 0 ? "todayDietList" : "tomorrowDietList", saved);
 		}
 		try {
-			model.addAttribute("dailyReviewPage", dailyReviewService.getPage(reviewPage));
+			for (String meal : new String[]{"BREAKFAST", "LUNCH"}) {
+                model.addAttribute(meal + "Reviews", dailyReviewService.getPage(meal.equals(reviewMeal) ? reviewPage : 1, meal));
+            }
 		} catch (DataAccessException e) {
 			logger.error("Could not load daily reviews", e);
 			model.addAttribute("dailyReviewLoadError", "오늘의 학식 리뷰를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.");

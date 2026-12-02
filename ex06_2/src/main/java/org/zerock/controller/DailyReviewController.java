@@ -28,20 +28,23 @@ public class DailyReviewController {
 
     @PreAuthorize("isAuthenticated() and @userManagementService.canWrite(authentication.name, 'REVIEW')")
     @PostMapping
-    public String register(@RequestParam(value = "starScore", required = false) String score,
+    public String register(@RequestParam("mealTime") String mealTime, @RequestParam(value = "starScore", required = false) String score,
             @RequestParam(value = "reviewText", required = false) String text, RedirectAttributes flash) {
-        return change(flash, () -> service.register(score(score), text));
+        flash.addAttribute("reviewMeal", mealTime);
+        return change(flash, () -> service.register(score(score), text, mealTime));
     }
 
     @PostMapping("/{reviewId}/modify")
-    public String modify(@PathVariable("reviewId") Long reviewId,
+    public String modify(@PathVariable("reviewId") Long reviewId, @RequestParam(value="mealTime", required=false) String mealTime,
             @RequestParam(value = "starScore", required = false) String score,
             @RequestParam(value = "reviewText", required = false) String text, RedirectAttributes flash) {
+        if (mealTime != null) flash.addAttribute("reviewMeal", mealTime);
         return change(flash, () -> service.modify(reviewId, score(score), text));
     }
 
     @PostMapping("/{reviewId}/remove")
-    public String remove(@PathVariable("reviewId") Long reviewId, RedirectAttributes flash) {
+    public String remove(@PathVariable("reviewId") Long reviewId, @RequestParam(value="mealTime", required=false) String mealTime, RedirectAttributes flash) {
+        if (mealTime != null) flash.addAttribute("reviewMeal", mealTime);
         return change(flash, () -> service.remove(reviewId));
     }
 

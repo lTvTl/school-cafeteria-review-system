@@ -60,41 +60,44 @@ public class DailyReviewServiceImpl implements DailyReviewService {
 
     @Override
     @Transactional(readOnly = true)
-    public DailyReviewPage getPage(int requestedPage) {
+    public DailyReviewPage getPage(int requestedPage, String mealTime) {
         // Capture one database day for the entire response, even across midnight.
         Date today = reviews.today();
         DailyReviewPage result = new DailyReviewPage();
         result.setServeDate(today);
-        result.setSummary(reviews.getSummary(today));
+        result.setSummary(reviews.getSummary(today, mealTime));
         int totalPages = (int) Math.max(1L, (result.getSummary().getReviewCount() + 9L) / 10L);
         int page = Math.max(1, Math.min(requestedPage, totalPages));
         result.setPage(page);
         result.setTotalPages(totalPages);
-        result.setReviews(reviews.getList(today, (page - 1L) * 10L + 1, page * 10L));
+        result.setReviews(reviews.getList(today, (page - 1L) * 10L + 1, page * 10L, mealTime));
         String userid = currentUser();
-        if (userid != null) result.setOwnReview(reviews.findOwn(today, userid));
+        if (userid != null) result.setOwnReview(reviews.findOwn(today, userid, mealTime));
         return result;
     }
 
     @Override
     @Transactional
-    public void register(Integer score, String text) {
+    public void register(Integer score, String text, String mealTime) {
         String userid = authenticatedUser();
+        if (!"BREAKFAST".equals(mealTime) && !"LUNCH".equals(mealTime))
+            throw failure(HttpStatus.BAD_REQUEST, "조식 또는 중식을 선택해 주세요.");
         String content = validate(score, text);
         lock(userid);
         Date today = reviews.today();
-        if (reviews.findOwn(today, userid) != null)
-            throw failure(HttpStatus.CONFLICT, "오늘의 학식 리뷰를 이미 작성했습니다. 내 리뷰를 수정해 주세요.");
+        if (reviews.findOwn(today, userid, mealTime) != null)
+            throw failure(HttpStatus.CONFLICT, "해당 끼니의 리뷰를 이미 작성했습니다. 내 리뷰를 수정해 주세요.");
         DailyReviewVO review = new DailyReviewVO();
         review.setServeDate(today);
+        review.setMealTime(mealTime);
         review.setUserid(userid);
         review.setStarScore(score);
         review.setReviewText(content);
         try {
             if (reviews.insert(review) != 1)
-                throw failure(HttpStatus.CONFLICT, "날짜가 변경되었습니다. 새로고침 후 다시 작성해 주세요.");
+                throw failure(HttpStatus.CONFLICT, "오늘 해당 끼니에 등록된 식단이 없습니다.");
         } catch (DuplicateKeyException e) {
-            throw failure(HttpStatus.CONFLICT, "오늘의 학식 리뷰를 이미 작성했습니다. 내 리뷰를 수정해 주세요.");
+            throw failure(HttpStatus.CONFLICT, "해당 끼니의 리뷰를 이미 작성했습니다. 내 리뷰를 수정해 주세요.");
         }
         // Daily averages are aggregated from this table on GET, never cached on tbl_menu.
     }

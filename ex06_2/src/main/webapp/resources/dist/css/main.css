@@ -83,3 +83,6 @@
 #actual-options { max-height: 180px; overflow-y: auto; overscroll-behavior: contain; padding: 0; margin: 6px 0; list-style: none; }
 #actual-options li { padding: 8px; cursor: pointer; }
 #actual-options li:hover, #actual-options [aria-selected="true"] { background: #fff0df; }
+
+.daily-meals { display: flex; gap: 8px; margin-bottom: 16px; }
+.daily-meals [aria-current="true"] { background: #834014; color: white; }

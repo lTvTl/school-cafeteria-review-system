@@ -24,16 +24,16 @@ public class DailyReviewControllerTest {
         mvc = MockMvcBuilders.standaloneSetup(new DailyReviewController(service)).build();
     }
     @Test public void registrationUsesPrgAndIgnoresForgedUserDateAndMenu() throws Exception {
-        mvc.perform(post("/daily-reviews").param("starScore","4").param("reviewText","whole meal")
+        mvc.perform(post("/daily-reviews").param("mealTime","LUNCH").param("starScore","4").param("reviewText","whole meal")
             .param("userid","attacker").param("serveDate","2000-01-01").param("menuId","1"))
-            .andExpect(status().is3xxRedirection()).andExpect(redirectedUrl("/main#daily-reviews"))
+            .andExpect(status().is3xxRedirection()).andExpect(redirectedUrl("/main?reviewMeal=LUNCH#daily-reviews"))
             .andExpect(flash().attributeExists("dailySuccessMessage"));
-        assertArrayEquals(new Object[]{4,"whole meal"},arguments);
+        assertArrayEquals(new Object[]{4,"whole meal","LUNCH"},arguments);
     }
     @Test public void invalidScoreAndDuplicateReturnErrorFlash() throws Exception {
-        mvc.perform(post("/daily-reviews").param("starScore","4.5")).andExpect(flash().attributeExists("dailyErrorMessage")); assertNull(arguments);
+        mvc.perform(post("/daily-reviews").param("mealTime","LUNCH").param("starScore","4.5")).andExpect(flash().attributeExists("dailyErrorMessage")); assertNull(arguments);
         failure = HttpStatus.CONFLICT;
-        mvc.perform(post("/daily-reviews").param("starScore","4")).andExpect(redirectedUrl("/main#daily-reviews")).andExpect(flash().attributeExists("dailyErrorMessage"));
+        mvc.perform(post("/daily-reviews").param("mealTime","LUNCH").param("starScore","4")).andExpect(redirectedUrl("/main?reviewMeal=LUNCH#daily-reviews")).andExpect(flash().attributeExists("dailyErrorMessage"));
     }
     @Test public void ownershipFailuresAreNotReportedAsSuccess() throws Exception {
         failure = HttpStatus.FORBIDDEN;

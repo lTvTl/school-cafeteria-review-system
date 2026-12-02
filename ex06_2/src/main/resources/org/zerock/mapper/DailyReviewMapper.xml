@@ -5,6 +5,7 @@
     <sql id="today">TRUNC(CAST(SYSTIMESTAMP AT TIME ZONE 'Asia/Seoul' AS DATE))</sql>
     <resultMap id="reviewMap" type="org.zerock.domain.DailyReviewVO">
         <id property="dailyReviewId" column="daily_review_id"/>
+        <result property="mealTime" column="meal_time"/>
         <result property="serveDate" column="serve_date"/>
         <result property="userid" column="userid"/>
         <result property="userName" column="user_name"/>
@@ -24,7 +25,7 @@
         <result property="star5" column="star5"/>
     </resultMap>
     <sql id="columns">
-        r.daily_review_id, r.serve_date, r.userid, m.username AS user_name,
+        r.daily_review_id, r.meal_time, r.serve_date, r.userid, m.username AS user_name,
         r.star_score, r.review_text, r.regdate, r.updatedate,
         CASE WHEN r.serve_date = <include refid="today"/> THEN 1 ELSE 0 END AS editable
     </sql>
@@ -39,20 +40,20 @@
             COUNT(CASE WHEN star_score = 3 THEN 1 END) AS star3,
             COUNT(CASE WHEN star_score = 4 THEN 1 END) AS star4,
             COUNT(CASE WHEN star_score = 5 THEN 1 END) AS star5
-        FROM tbl_daily_review WHERE serve_date = #{serveDate,jdbcType=DATE}
+        FROM tbl_daily_review WHERE serve_date = #{serveDate,jdbcType=DATE} AND meal_time = #{mealTime}
     </select>
     <select id="getList" resultMap="reviewMap">
         SELECT * FROM (
             SELECT <include refid="columns"/>,
                 ROW_NUMBER() OVER (ORDER BY r.regdate DESC, r.daily_review_id DESC) AS rn
             FROM tbl_daily_review r JOIN tbl_member m ON m.userid = r.userid
-            WHERE r.serve_date = #{serveDate,jdbcType=DATE}
+            WHERE r.serve_date = #{serveDate,jdbcType=DATE} AND meal_time = #{mealTime}
         ) WHERE rn BETWEEN #{start} AND #{end} ORDER BY rn
     </select>
     <select id="findOwn" resultMap="reviewMap">
         SELECT <include refid="columns"/>
         FROM tbl_daily_review r JOIN tbl_member m ON m.userid = r.userid
-        WHERE r.serve_date = #{serveDate,jdbcType=DATE} AND r.userid = #{userid}
+        WHERE r.serve_date = #{serveDate,jdbcType=DATE} AND meal_time = #{mealTime} AND r.userid = #{userid}
     </select>
     <select id="read" resultMap="reviewMap">
         SELECT <include refid="columns"/>
@@ -63,10 +64,11 @@
         <selectKey keyProperty="dailyReviewId" resultType="long" order="BEFORE">
             SELECT seq_daily_review.NEXTVAL FROM dual
         </selectKey>
-        INSERT INTO tbl_daily_review (daily_review_id, serve_date, userid, star_score, review_text, regdate)
-        SELECT #{dailyReviewId}, <include refid="today"/>, #{userid}, #{starScore}, #{reviewText},
+        INSERT INTO tbl_daily_review (daily_review_id, serve_date, meal_time, userid, star_score, review_text, regdate)
+        SELECT #{dailyReviewId}, <include refid="today"/>, #{mealTime}, #{userid}, #{starScore}, #{reviewText},
             CAST(SYSTIMESTAMP AT TIME ZONE 'Asia/Seoul' AS DATE)
         FROM dual WHERE #{serveDate,jdbcType=DATE} = <include refid="today"/>
+          AND EXISTS (SELECT 1 FROM tbl_daily_diet WHERE serve_date = #{serveDate,jdbcType=DATE} AND meal_time = #{mealTime})
     </insert>
     <update id="update">
         UPDATE tbl_daily_review SET star_score = #{starScore}, review_text = #{reviewText},

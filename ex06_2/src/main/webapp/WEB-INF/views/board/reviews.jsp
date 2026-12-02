@@ -214,7 +214,7 @@
 								</div>
 							</div>
 
-							<div class="review-item-body"><c:out value="${review.reviewText}" /></div>
+							<div class="review-item-body"><strong>${review.mealTime eq 'BREAKFAST' ? '조식' : '중식'}</strong> · <c:out value="${review.reviewText}" /></div>
 							<c:if test="${not empty currentUserId and currentUserId ne review.userid}"><a class="btn btn-default btn-xs" href="<c:url value='/reports/DAILY/${review.dailyReviewId}'/>">신고</a></c:if>
 
 							<c:if test="${(not empty currentUserId and currentUserId eq review.userid) or isAdmin}">

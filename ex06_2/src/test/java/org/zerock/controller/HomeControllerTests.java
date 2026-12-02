@@ -43,7 +43,7 @@ public class HomeControllerTests {
         List<String> calls = new ArrayList<>();
         mvc(calls).perform(get("/main").principal(() -> "user0").param("reviewPage", "2"))
             .andExpect(status().isOk()).andExpect(view().name("main"))
-            .andExpect(model().attributeExists("todayDietList", "tomorrowDietList", "dailyReviewPage"))
+            .andExpect(model().attributeExists("todayDietList", "tomorrowDietList", "BREAKFASTReviews", "LUNCHReviews"))
             .andExpect(model().attributeDoesNotExist("menuReviewList", "reviewPage", "reviewPages"));
         assertEquals("[0:user0, 1:user0]", calls.toString());
     }

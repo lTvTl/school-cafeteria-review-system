@@ -105,7 +105,7 @@ public class ContentReportController {
                         : "redirect:/menu/" + row.get("PARENT_ID") + "?page=" + row.get("PAGE_NO") + "#review-" + id;
             }
         } else if (target == Target.DAILY) {
-            String title = "TO_CHAR(serve_date,'YYYY-MM-DD')";
+            String title = "TO_CHAR(serve_date,'YYYY-MM-DD') || CASE meal_time WHEN 'BREAKFAST' THEN ' 조식' ELSE ' 중식' END";
             List<Map<String,Object>> rows = db.queryForList("SELECT " + title
                     + " title, userid, star_score, review_text" + target.source, id);
             if (!rows.isEmpty()) model.addAttribute("original", rows.get(0));

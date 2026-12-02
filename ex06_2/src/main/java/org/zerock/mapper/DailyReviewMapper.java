@@ -9,9 +9,9 @@ import org.zerock.domain.DailyReviewSummary;
 public interface DailyReviewMapper {
     Date today();
     String lockUser(@Param("userid") String userid);
-    DailyReviewSummary getSummary(@Param("serveDate") Date serveDate);
-    List<DailyReviewVO> getList(@Param("serveDate") Date serveDate, @Param("start") long start, @Param("end") long end);
-    DailyReviewVO findOwn(@Param("serveDate") Date serveDate, @Param("userid") String userid);
+    DailyReviewSummary getSummary(@Param("serveDate") Date serveDate, @Param("mealTime") String mealTime);
+    List<DailyReviewVO> getList(@Param("serveDate") Date serveDate, @Param("start") long start, @Param("end") long end, @Param("mealTime") String mealTime);
+    DailyReviewVO findOwn(@Param("serveDate") Date serveDate, @Param("userid") String userid, @Param("mealTime") String mealTime);
     DailyReviewVO read(@Param("reviewId") Long reviewId);
     int insert(DailyReviewVO review);
     int update(DailyReviewVO review);

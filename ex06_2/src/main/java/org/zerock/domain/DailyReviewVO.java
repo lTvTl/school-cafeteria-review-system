@@ -7,6 +7,7 @@ import lombok.Data;
 public class DailyReviewVO {
     private Long dailyReviewId;
     private Date serveDate;
+    private String mealTime;
     private String userid;
     private String userName;
     private Integer starScore;

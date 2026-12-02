@@ -139,6 +139,7 @@
     select
       daily_review_id as dailyReviewId,
       serve_date as serveDate,
+      meal_time as mealTime,
       userid,
       user_name as userName,
       star_score as starScore,
@@ -150,7 +151,7 @@
       select
         row_number() over (order by r.regdate desc, r.daily_review_id desc) as rn,
         r.daily_review_id,
-        r.serve_date,
+        r.serve_date, r.meal_time,
         r.userid,
         m.username as user_name,
         r.star_score,
