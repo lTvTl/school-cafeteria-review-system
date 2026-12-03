@@ -77,9 +77,6 @@
 	<c:if test="${pinfo.username eq board.writer}">
   		<button type="submit" data-oper='modify' class="btn btn-default">수정</button>
 	</c:if>
-	<c:if test="${pinfo.username eq board.writer or isAdmin}">
-  		<button type="submit" data-oper='remove' class="btn btn-danger">삭제</button>
-	</c:if>
 </sec:authorize>
     
   <button type="submit" data-oper='list' class="btn btn-info">목록</button>
@@ -195,10 +192,7 @@ $(document).ready(function() {
 	    
 	    console.log(operation);
 	    
-	    if(operation === 'remove'){
-	      formObj.attr("action", "${pageContext.request.contextPath}/board/remove");
-	      
-	    }else if(operation === 'list'){
+	    if(operation === 'list'){
 	      //move to list
 	      formObj.attr("action", "/board/list").attr("method","get");
 	      

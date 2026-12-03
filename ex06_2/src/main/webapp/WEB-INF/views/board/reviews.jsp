@@ -97,12 +97,77 @@
 	.review-author-box {
 		display: flex;
 		align-items: center;
-		gap: 10px;
+		flex-wrap: wrap;
+		gap: 8px;
 	}
 	.review-author-name {
 		font-size: 17px;
 		font-weight: bold;
 		color: #3D312A;
+	}
+	.review-meal-filter {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 8px;
+		margin-bottom: 18px;
+	}
+	.review-meal-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		padding: 7px 16px;
+		border-radius: 20px;
+		background-color: #FFF8F0;
+		border: 1px solid #FFE0C2;
+		color: #5C493F;
+		font-size: 14px;
+		font-weight: bold;
+		text-decoration: none;
+		transition: all 0.15s ease;
+	}
+	.review-meal-btn:hover,
+	.review-meal-btn:focus {
+		background-color: #FFE8D1;
+		border-color: #FF7A00;
+		color: #C84B00;
+		text-decoration: none;
+	}
+	.review-meal-btn.active {
+		background-color: #FF7A00;
+		border-color: #E65C00;
+		color: #FFFFFF;
+	}
+	.review-meal-btn .meal-cnt {
+		display: inline-block;
+		padding: 1px 7px;
+		border-radius: 10px;
+		font-size: 12px;
+		background-color: rgba(255, 255, 255, 0.85);
+		color: #E65C00;
+	}
+	.review-meal-btn.active .meal-cnt {
+		background-color: rgba(255, 255, 255, 0.25);
+		color: #FFFFFF;
+	}
+	.review-meal-badge {
+		display: inline-flex;
+		align-items: center;
+		gap: 4px;
+		font-size: 13px;
+		font-weight: bold;
+		padding: 3px 10px;
+		border-radius: 14px;
+	}
+	.review-meal-badge.meal-breakfast {
+		background-color: #FFF3CD;
+		border: 1px solid #FFE08A;
+		color: #9A5B00;
+	}
+	.review-meal-badge.meal-lunch {
+		background-color: #FFE8D1;
+		border: 1px solid #FFCA99;
+		color: #C84B00;
 	}
 	.review-star-badge {
 		display: inline-block;
@@ -151,13 +216,20 @@
 
 <div class="row">
 	<div class="col-lg-12">
+		<c:set var="mealTitleLabel" value="${selectedMealTime eq 'BREAKFAST' ? '조식' : (selectedMealTime eq 'LUNCH' ? '중식' : '학식')}" />
+		<c:url var="writeReviewUrl" value="/main">
+			<c:if test="${not empty selectedMealTime}">
+				<c:param name="reviewMeal" value="${selectedMealTime}" />
+			</c:if>
+		</c:url>
+
 		<div class="review-board-summary">
 			<div>
 				<p class="summary-title">
 					<i class="fa fa-comments" style="color: #FF7A00;"></i>
-					오늘의 학식 리뷰 (<c:out value="${pageMaker.total}" />개)
+					오늘의 <c:out value="${mealTitleLabel}" /> 리뷰 (<c:out value="${pageMaker.total}" />개)
 				</p>
-				<p class="summary-sub">오늘 작성된 학식 리뷰만 표시됩니다. 본인이 오늘 작성한 리뷰는 수정 및 삭제가 가능합니다.</p>
+				<p class="summary-sub">오늘 작성된 조식·중식 리뷰가 표시됩니다. 본인이 오늘 작성한 리뷰는 수정 및 삭제가 가능합니다.</p>
 				<c:if test="${not empty reviewSummary}">
 					<div class="review-summary-stats">
 						<span class="review-avg-badge">
@@ -173,8 +245,23 @@
 					</div>
 				</c:if>
 			</div>
-			<a href="${pageContext.request.contextPath}/main#daily-reviews" class="btn btn-primary" style="background-color: #FF7A00; border-color: #E65C00;">
+			<a href="<c:out value='${writeReviewUrl}'/>#daily-reviews" class="btn btn-primary" style="background-color: #FF7A00; border-color: #E65C00;">
 				<i class="fa fa-pencil"></i> 오늘의 리뷰 작성하러 가기
+			</a>
+		</div>
+
+		<div class="review-meal-filter" role="navigation" aria-label="끼니별 리뷰 필터">
+			<a href="${pageContext.request.contextPath}/board/reviews"
+				class="review-meal-btn ${empty selectedMealTime ? 'active' : ''}">
+				전체 <span class="meal-cnt"><c:out value="${allReviewCount}" /></span>
+			</a>
+			<a href="${pageContext.request.contextPath}/board/reviews?mealTime=BREAKFAST"
+				class="review-meal-btn ${selectedMealTime eq 'BREAKFAST' ? 'active' : ''}">
+				<i class="fa fa-sun-o"></i> 조식 <span class="meal-cnt"><c:out value="${breakfastReviewCount}" /></span>
+			</a>
+			<a href="${pageContext.request.contextPath}/board/reviews?mealTime=LUNCH"
+				class="review-meal-btn ${selectedMealTime eq 'LUNCH' ? 'active' : ''}">
+				<i class="fa fa-cutlery"></i> 중식 <span class="meal-cnt"><c:out value="${lunchReviewCount}" /></span>
 			</a>
 		</div>
 
@@ -182,19 +269,26 @@
 			<c:when test="${empty reviewList}">
 				<div class="review-empty-card">
 					<i class="fa fa-comment-o fa-3x" style="color: #FFB370; margin-bottom: 12px;"></i>
-					<h4 style="margin-bottom: 6px; color: #3D312A;">아직 오늘 등록된 학식 리뷰가 없습니다.</h4>
-					<p style="margin-bottom: 0;">메인페이지에서 오늘의 첫 번째 학식 리뷰를 남겨보세요!</p>
+					<h4 style="margin-bottom: 6px; color: #3D312A;">아직 오늘 등록된 <c:out value="${mealTitleLabel}" /> 리뷰가 없습니다.</h4>
+					<p style="margin-bottom: 0;">메인페이지에서 오늘의 첫 번째 <c:out value="${mealTitleLabel}" /> 리뷰를 남겨보세요!</p>
 				</div>
 			</c:when>
 			<c:otherwise>
 				<div class="review-card-grid">
 					<c:forEach items="${reviewList}" var="review">
+						<c:set var="isOwnReview" value="${not empty currentUserId and currentUserId eq review.userid}" />
+						<c:set var="canReportReview" value="${not empty currentUserId and currentUserId ne review.userid}" />
+						<c:set var="reviewMealLabel" value="${review.mealTime eq 'BREAKFAST' ? '조식' : '중식'}" />
 						<div class="review-item-card">
 							<div class="review-item-header">
 								<div class="review-author-box">
 									<span class="review-author-name">
 										<i class="fa fa-user-circle-o" style="color: #FF7A00;"></i>
 										<c:out value="${not empty review.userName ? review.userName : review.userid}" />
+									</span>
+									<span class="review-meal-badge ${review.mealTime eq 'BREAKFAST' ? 'meal-breakfast' : 'meal-lunch'}">
+										<i class="fa ${review.mealTime eq 'BREAKFAST' ? 'fa-sun-o' : 'fa-cutlery'}"></i>
+										<c:out value="${reviewMealLabel}" />
 									</span>
 									<span class="review-star-badge">
 										<c:forEach begin="1" end="5" var="s">
@@ -214,25 +308,32 @@
 								</div>
 							</div>
 
-							<div class="review-item-body"><strong>${review.mealTime eq 'BREAKFAST' ? '조식' : '중식'}</strong> · <c:out value="${review.reviewText}" /></div>
-							<c:if test="${not empty currentUserId and currentUserId ne review.userid}"><a class="btn btn-default btn-xs" href="<c:url value='/reports/DAILY/${review.dailyReviewId}'/>">신고</a></c:if>
+							<div class="review-item-body"><c:out value="${review.reviewText}" /></div>
 
-							<c:if test="${(not empty currentUserId and currentUserId eq review.userid) or isAdmin}">
+							<c:if test="${isOwnReview or isAdmin or canReportReview}">
 								<div class="review-item-footer">
-									<c:if test="${not empty currentUserId and currentUserId eq review.userid and review.editable}">
+									<c:if test="${canReportReview}">
+										<a class="btn btn-xs btn-default" href="<c:url value='/reports/DAILY/${review.dailyReviewId}'/>">
+											<i class="fa fa-flag-o"></i> 신고
+										</a>
+									</c:if>
+									<c:if test="${isOwnReview and review.editable}">
 										<button type="button" class="btn btn-xs btn-warning btn-edit-review"
 											data-id="<c:out value='${review.dailyReviewId}'/>"
 											data-userid="<c:out value='${review.userid}'/>"
+											data-meal="<c:out value='${reviewMealLabel}'/>"
 											data-star="<c:out value='${review.starScore}'/>"
 											data-text="<c:out value='${review.reviewText}'/>">
 											<i class="fa fa-edit"></i> 수정
 										</button>
 									</c:if>
-									<button type="button" class="btn btn-xs btn-danger btn-remove-review"
-										data-id="<c:out value='${review.dailyReviewId}'/>"
-										data-userid="<c:out value='${review.userid}'/>">
-										<i class="fa fa-trash-o"></i> 삭제
-									</button>
+									<c:if test="${isOwnReview or isAdmin}">
+										<button type="button" class="btn btn-xs btn-danger btn-remove-review"
+											data-id="<c:out value='${review.dailyReviewId}'/>"
+											data-userid="<c:out value='${review.userid}'/>">
+											<i class="fa fa-trash-o"></i> 삭제
+										</button>
+									</c:if>
 								</div>
 							</c:if>
 						</div>
@@ -266,6 +367,9 @@
 		<form id="actionForm" action="${pageContext.request.contextPath}/board/reviews" method="get">
 			<input type="hidden" name="pageNum" value="<c:out value='${pageMaker.cri.pageNum}'/>">
 			<input type="hidden" name="amount" value="<c:out value='${pageMaker.cri.amount}'/>">
+			<c:if test="${not empty selectedMealTime}">
+				<input type="hidden" name="mealTime" value="<c:out value='${selectedMealTime}'/>">
+			</c:if>
 		</form>
 
 		<form id="removeReviewForm" action="${pageContext.request.contextPath}/board/reviews/remove" method="post" style="display:none;">
@@ -274,6 +378,9 @@
 			<input type="hidden" name="userid" id="removeReviewUserid">
 			<input type="hidden" name="pageNum" value="<c:out value='${pageMaker.cri.pageNum}'/>">
 			<input type="hidden" name="amount" value="<c:out value='${pageMaker.cri.amount}'/>">
+			<c:if test="${not empty selectedMealTime}">
+				<input type="hidden" name="mealTime" value="<c:out value='${selectedMealTime}'/>">
+			</c:if>
 		</form>
 
 		<!-- 당일 리뷰 수정 모달 -->
@@ -286,6 +393,9 @@
 						<input type="hidden" name="userid" id="editReviewUserid">
 						<input type="hidden" name="pageNum" value="<c:out value='${pageMaker.cri.pageNum}'/>">
 						<input type="hidden" name="amount" value="<c:out value='${pageMaker.cri.amount}'/>">
+						<c:if test="${not empty selectedMealTime}">
+							<input type="hidden" name="mealTime" value="<c:out value='${selectedMealTime}'/>">
+						</c:if>
 
 						<div class="modal-header">
 							<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
@@ -353,10 +463,12 @@ $(document).ready(function() {
 
 	$(".btn-edit-review").on("click", function() {
 		var btn = $(this);
+		var mealLabel = btn.data("meal") || "학식";
+		$("#editReviewModalLabel").text("오늘의 " + mealLabel + " 리뷰 수정");
 		$("#editReviewId").val(btn.data("id"));
 		$("#editReviewUserid").val(btn.data("userid"));
 		$("#editStarScore").val(btn.data("star"));
-		$("#editReviewText").val(btn.data("text"));
+		$("#editReviewText").val(btn.attr("data-text"));
 		$("#editReviewModal").modal("show");
 	});
 

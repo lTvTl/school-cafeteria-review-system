@@ -211,32 +211,75 @@ public class BoardController {
 	}
 
 	/**
-	 * @brief 게시판 내 학식 리뷰 확인 목록 화면을 조회한다.
-	 * @param cri 페이징 및 검색 조건
+	 * @brief 학식 리뷰 끼니 필터 파라미터를 정규화한다. (BREAKFAST, LUNCH 외의 값은 전체 조회용 null 반환)
+	 * @param mealTime 요청으로 전달된 끼니 필터 값
+	 * @return 정규화된 끼니 코드(BREAKFAST 또는 LUNCH) 또는 null
+	 */
+	private String normalizeMealTime(String mealTime) {
+		if (mealTime == null) {
+			return null;
+		}
+		String trimmed = mealTime.trim().toUpperCase();
+		if ("BREAKFAST".equals(trimmed) || "LUNCH".equals(trimmed)) {
+			return trimmed;
+		}
+		return null;
+	}
+
+	/**
+	 * @brief 학식 리뷰 확인 리다이렉트 URL을 생성한다. (페이징 및 끼니 필터 유지)
+	 * @param cri 페이징 조건
+	 * @param mealTime 정규화된 끼니 필터
+	 * @return 리다이렉트 경로 문자열
+	 */
+	private String buildReviewsRedirect(Criteria cri, String mealTime) {
+		String base = "redirect:/board/reviews" + cri.getListLink();
+		return mealTime != null ? base + "&mealTime=" + mealTime : base;
+	}
+
+	/**
+	 * @brief 게시판 내 학식 리뷰 확인 목록 화면을 조회한다. (전체/조식/중식 필터 및 끼니별 통계 연동)
+	 * @param cri 페이징 조건
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 미지정 시 전체)
 	 * @param model 뷰 데이터 모델
 	 */
 	@GetMapping("/reviews")
-	public void reviews(Criteria cri, Model model) {
+	public void reviews(Criteria cri, @RequestParam(value = "mealTime", required = false) String mealTime, Model model) {
 
-		log.info("daily reviews list: " + cri);
-		model.addAttribute("reviewList", service.getDailyReviewList(cri));
-		model.addAttribute("reviewSummary", service.getDailyReviewSummary());
+		String normalizedMealTime = normalizeMealTime(mealTime);
+		log.info("daily reviews list: " + cri + ", mealTime: " + normalizedMealTime);
 
-		int total = service.getDailyReviewTotal(cri);
+		model.addAttribute("selectedMealTime", normalizedMealTime == null ? "" : normalizedMealTime);
+		model.addAttribute("reviewList", service.getDailyReviewList(cri, normalizedMealTime));
+		model.addAttribute("reviewSummary", service.getDailyReviewSummary(normalizedMealTime));
+
+		int allCount = service.getDailyReviewTotal(cri, null);
+		int breakfastCount = service.getDailyReviewTotal(cri, "BREAKFAST");
+		int lunchCount = service.getDailyReviewTotal(cri, "LUNCH");
+		model.addAttribute("allReviewCount", allCount);
+		model.addAttribute("breakfastReviewCount", breakfastCount);
+		model.addAttribute("lunchReviewCount", lunchCount);
+
+		int total = "BREAKFAST".equals(normalizedMealTime) ? breakfastCount
+				: ("LUNCH".equals(normalizedMealTime) ? lunchCount : allCount);
 		model.addAttribute("pageMaker", new PageDTO(cri, total));
 	}
 
 	/**
 	 * @brief 당일 작성한 본인의 학식 리뷰를 수정한다. (작성일이 오늘 SYSDATE 와 같고 본인일 때만 가능)
 	 * @param review 수정할 학식 리뷰 정보 (dailyReviewId, userid, starScore, reviewText)
-	 * @param cri 페이징 및 검색 조건
+	 * @param mealTime 현재 선택된 끼니 필터 (리다이렉트 유지용)
+	 * @param cri 페이징 조건
 	 * @param rttr 리다이렉트 알림 메시지 전달 객체
 	 * @return 학식 리뷰 확인 목록 리다이렉트 경로
 	 */
 	@PreAuthorize("isAuthenticated() and principal.username == #review.userid")
 	@PostMapping("/reviews/modify")
-	public String modifyDailyReview(DailyReviewVO review, Criteria cri, RedirectAttributes rttr) {
+	public String modifyDailyReview(DailyReviewVO review,
+			@RequestParam(value = "mealTime", required = false) String mealTime,
+			Criteria cri, RedirectAttributes rttr) {
 
+		String normalizedMealTime = normalizeMealTime(mealTime);
 		log.info("modify daily review: " + review);
 
 		String text = review.getReviewText() == null ? "" : review.getReviewText().trim();
@@ -244,13 +287,13 @@ public class BoardController {
 
 		if (star == null || star < 1 || star > 5 || text.isEmpty() || text.length() > 1000) {
 			rttr.addFlashAttribute("reviewMsg", "별점(1~5점)과 리뷰 내용(1~1,000자)을 올바르게 입력해 주세요.");
-			return "redirect:/board/reviews" + cri.getListLink();
+			return buildReviewsRedirect(cri, normalizedMealTime);
 		}
 
 		DailyReviewVO current = service.getDailyReview(review.getDailyReviewId());
 		if (current == null || !current.isEditable()) {
 			rttr.addFlashAttribute("reviewMsg", "작성일이 오늘인 리뷰만 수정할 수 있습니다. (이전 날짜 리뷰는 삭제만 가능)");
-			return "redirect:/board/reviews" + cri.getListLink();
+			return buildReviewsRedirect(cri, normalizedMealTime);
 		}
 
 		review.setReviewText(text);
@@ -260,22 +303,26 @@ public class BoardController {
 			rttr.addFlashAttribute("reviewMsg", "리뷰를 수정하지 못했습니다. 당일 작성한 본인 리뷰인지 확인해 주세요.");
 		}
 
-		return "redirect:/board/reviews" + cri.getListLink();
+		return buildReviewsRedirect(cri, normalizedMealTime);
 	}
 
 	/**
 	 * @brief 학식 리뷰를 삭제한다. (이전 날짜 리뷰도 본인이거나 관리자 ROLE_ADMIN 이면 삭제 가능)
 	 * @param dailyReviewId 삭제할 학식 리뷰 번호
 	 * @param userid 리뷰 작성자 아이디
-	 * @param cri 페이징 및 검색 조건
+	 * @param mealTime 현재 선택된 끼니 필터 (리다이렉트 유지용)
+	 * @param cri 페이징 조건
 	 * @param rttr 리다이렉트 알림 메시지 전달 객체
 	 * @return 학식 리뷰 확인 목록 리다이렉트 경로
 	 */
 	@PreAuthorize("isAuthenticated() and (hasRole('ROLE_ADMIN') or authentication.name == @boardServiceImpl.getDailyReview(#dailyReviewId)?.userid)")
 	@PostMapping("/reviews/remove")
 	public String removeDailyReview(@RequestParam("dailyReviewId") Long dailyReviewId,
-			@RequestParam("userid") String userid, Criteria cri, RedirectAttributes rttr) {
+			@RequestParam("userid") String userid,
+			@RequestParam(value = "mealTime", required = false) String mealTime,
+			Criteria cri, RedirectAttributes rttr) {
 
+		String normalizedMealTime = normalizeMealTime(mealTime);
 		log.info("remove daily review: " + dailyReviewId + ", userid: " + userid);
 
 		if (service.removeDailyReview(dailyReviewId)) {
@@ -284,7 +331,7 @@ public class BoardController {
 			rttr.addFlashAttribute("reviewMsg", "이미 삭제되었거나 존재하지 않는 리뷰입니다.");
 		}
 
-		return "redirect:/board/reviews" + cri.getListLink();
+		return buildReviewsRedirect(cri, normalizedMealTime);
 	}
 
 }

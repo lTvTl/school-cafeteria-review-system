@@ -202,41 +202,44 @@ public class BoardServiceImpl implements BoardService {
 	}
 
 	/**
-	 * @brief 페이징 및 검색 조건에 맞는 학식 리뷰 목록을 조회한다.
-	 * @param cri 페이징 및 검색 조건
+	 * @brief 페이징 및 끼니 필터 조건에 맞는 학식 리뷰 목록을 조회한다.
+	 * @param cri 페이징 조건
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 학식 리뷰 목록
 	 */
 	@Override
-	public List<DailyReviewVO> getDailyReviewList(Criteria cri) {
+	public List<DailyReviewVO> getDailyReviewList(Criteria cri, String mealTime) {
 
-		log.info("get daily review list with criteria: " + cri);
+		log.info("get daily review list with criteria: " + cri + ", mealTime: " + mealTime);
 
-		return mapper.getDailyReviewListWithPaging(cri);
+		return mapper.getDailyReviewListWithPaging(cri, mealTime);
 	}
 
 	/**
-	 * @brief 검색 조건에 맞는 전체 학식 리뷰 개수를 조회한다.
-	 * @param cri 검색 조건
+	 * @brief 끼니 필터 조건에 맞는 오늘의 학식 리뷰 개수를 조회한다.
+	 * @param cri 페이징 조건
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 학식 리뷰 총 개수
 	 */
 	@Override
-	public int getDailyReviewTotal(Criteria cri) {
+	public int getDailyReviewTotal(Criteria cri, String mealTime) {
 
-		log.info("get daily review total count");
+		log.info("get daily review total count, mealTime: " + mealTime);
 
-		return mapper.getDailyReviewTotalCount(cri);
+		return mapper.getDailyReviewTotalCount(cri, mealTime);
 	}
 
 	/**
 	 * @brief 오늘 작성된 학식 리뷰의 평균 별점 및 별점별 개수를 조회한다.
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 학식 리뷰 별점 통계 요약
 	 */
 	@Override
-	public DailyReviewSummary getDailyReviewSummary() {
+	public DailyReviewSummary getDailyReviewSummary(String mealTime) {
 
-		log.info("get daily review summary");
+		log.info("get daily review summary, mealTime: " + mealTime);
 
-		return mapper.getDailyReviewSummary();
+		return mapper.getDailyReviewSummary(mealTime);
 	}
 
 	/**

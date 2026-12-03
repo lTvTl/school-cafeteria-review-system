@@ -94,24 +94,27 @@ public interface BoardMapper {
 	public List<BoardVO> getListByWriter(String writer);
 
 	/**
-	 * @brief 게시판 내 학식 리뷰 확인 목록 조회 (페이징 및 검색 포함, 당일 작성 여부 editable 계산)
-	 * @param cri 페이징 및 검색 조건
+	 * @brief 게시판 내 학식 리뷰 확인 목록 조회 (페이징 및 끼니 필터 포함, 당일 작성 여부 editable 계산)
+	 * @param cri 페이징 조건
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 학식 리뷰 목록
 	 */
-	public List<DailyReviewVO> getDailyReviewListWithPaging(Criteria cri);
+	public List<DailyReviewVO> getDailyReviewListWithPaging(@Param("cri") Criteria cri, @Param("mealTime") String mealTime);
 
 	/**
-	 * @brief 오늘 작성된 전체 학식 리뷰 개수 조회
-	 * @param cri 검색 조건
+	 * @brief 오늘 작성된 학식 리뷰 개수 조회 (끼니 필터 선택 가능)
+	 * @param cri 페이징 조건
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 학식 리뷰 총 개수
 	 */
-	public int getDailyReviewTotalCount(Criteria cri);
+	public int getDailyReviewTotalCount(@Param("cri") Criteria cri, @Param("mealTime") String mealTime);
 
 	/**
-	 * @brief 오늘 작성된 학식 리뷰의 평균 별점 및 별점별(1~5점) 개수 요약 조회
+	 * @brief 오늘 작성된 학식 리뷰의 평균 별점 및 별점별(1~5점) 개수 요약 조회 (끼니 필터 선택 가능)
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 오늘의 학식 리뷰 별점 통계 요약
 	 */
-	public DailyReviewSummary getDailyReviewSummary();
+	public DailyReviewSummary getDailyReviewSummary(@Param("mealTime") String mealTime);
 
 	/**
 	 * @brief 특정 학식 리뷰 단건 조회 (당일 작성 여부 editable 포함)

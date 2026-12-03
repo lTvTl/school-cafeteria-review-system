@@ -151,7 +151,8 @@
       select
         row_number() over (order by r.regdate desc, r.daily_review_id desc) as rn,
         r.daily_review_id,
-        r.serve_date, r.meal_time,
+        r.serve_date,
+        r.meal_time,
         r.userid,
         m.username as user_name,
         r.star_score,
@@ -162,10 +163,13 @@
       from tbl_daily_review r
       join tbl_member m on m.userid = r.userid
       where trunc(r.regdate) = trunc(cast(systimestamp at time zone 'Asia/Seoul' as date))
+      <if test="mealTime != null and mealTime != ''">
+        and r.meal_time = #{mealTime}
+      </if>
     )
     <![CDATA[
-    where rn > (#{pageNum} - 1) * #{amount}
-      and rn <= #{pageNum} * #{amount}
+    where rn > (#{cri.pageNum} - 1) * #{cri.amount}
+      and rn <= #{cri.pageNum} * #{cri.amount}
     ]]>
     order by rn
   </select>
@@ -175,6 +179,9 @@
     from tbl_daily_review r
     join tbl_member m on m.userid = r.userid
     where trunc(r.regdate) = trunc(cast(systimestamp at time zone 'Asia/Seoul' as date))
+    <if test="mealTime != null and mealTime != ''">
+      and r.meal_time = #{mealTime}
+    </if>
   </select>
 
   <select id="getDailyReviewSummary" resultType="org.zerock.domain.DailyReviewSummary">
@@ -189,12 +196,16 @@
     from tbl_daily_review r
     join tbl_member m on m.userid = r.userid
     where trunc(r.regdate) = trunc(cast(systimestamp at time zone 'Asia/Seoul' as date))
+    <if test="mealTime != null and mealTime != ''">
+      and r.meal_time = #{mealTime}
+    </if>
   </select>
 
   <select id="readDailyReview" resultType="org.zerock.domain.DailyReviewVO">
     select
       r.daily_review_id as dailyReviewId,
       r.serve_date as serveDate,
+      r.meal_time as mealTime,
       r.userid,
       m.username as userName,
       r.star_score as starScore,

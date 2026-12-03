@@ -78,24 +78,27 @@ public interface BoardService {
 	public List<BoardVO> getListByWriter(String writer);
 
 	/**
-	 * @brief 게시판 내 학식 리뷰 확인 목록 조회 (페이징 및 검색 포함)
-	 * @param cri 페이징 및 검색 조건
+	 * @brief 게시판 내 학식 리뷰 확인 목록 조회 (페이징 및 끼니 필터 포함)
+	 * @param cri 페이징 조건
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 학식 리뷰 목록
 	 */
-	public List<DailyReviewVO> getDailyReviewList(Criteria cri);
+	public List<DailyReviewVO> getDailyReviewList(Criteria cri, String mealTime);
 
 	/**
-	 * @brief 검색 조건에 해당하는 전체 학식 리뷰 개수 조회
-	 * @param cri 검색 조건
+	 * @brief 오늘 작성된 학식 리뷰 개수 조회 (끼니 필터 선택 가능)
+	 * @param cri 페이징 조건
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 학식 리뷰 총 개수
 	 */
-	public int getDailyReviewTotal(Criteria cri);
+	public int getDailyReviewTotal(Criteria cri, String mealTime);
 
 	/**
-	 * @brief 오늘 작성된 학식 리뷰의 평균 별점 및 별점 분포 요약 조회
+	 * @brief 오늘 작성된 학식 리뷰의 평균 별점 및 별점 분포 요약 조회 (끼니 필터 선택 가능)
+	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체)
 	 * @return 학식 리뷰 별점 통계 요약
 	 */
-	public DailyReviewSummary getDailyReviewSummary();
+	public DailyReviewSummary getDailyReviewSummary(String mealTime);
 
 	/**
 	 * @brief 특정 학식 리뷰 단건 조회
