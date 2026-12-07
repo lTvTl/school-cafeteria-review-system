@@ -1,0 +1,93 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>org.zerock.security.MemberTests · 학교식당 리뷰 시스템</title><link rel="stylesheet" href="style.css"></head><body><nav><a class="brand" href="index.html">학교식당 리뷰 시스템</a><input id="search" placeholder="클래스·메서드·변수·파일 검색" aria-label="문서 검색"><div id="results"></div><details open><summary>프로젝트</summary><a href="index.html">프로젝트 개요</a><a href="features.html">기능 및 요청 흐름</a><a href="packages.html">패키지 목록</a><a href="classes.html">클래스 목록</a><a href="hierarchy.html">클래스 계층 구조</a><a href="members.html">클래스 멤버</a><a href="files.html">파일 목록</a><a href="file-analysis.html">파일별 역할·설정</a><a href="javascript.html">JavaScript/JSP 함수</a><a href="methods.html">메서드 목록</a><a href="database.html">데이터베이스 매핑</a><a href="routes.html">요청·화면 연결</a><a href="graphs.html">관계 다이어그램</a><a href="todos.html">TODO 목록</a><a href="bugs.html">BUG 목록</a><a href="report.html">검증 보고서</a><a href="../index.html">Doxygen 진입점</a></details></nav><main><h1>org.zerock.security.MemberTests</h1><p class="badge">CLASS · org.zerock.security · 테스트</p><p>Member 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</p><p>패키지 org.zerock.security. 테스트 소스에 선언되어 있다. </p><p><a href="source-src_test_java_org_zerock_security_MemberTests_java.html#L23">src/test/java/org/zerock/security/MemberTests.java:23</a></p><h2>상속·구현 및 관련 클래스</h2><ul></ul><h2>UML 클래스 다이어그램</h2><p>+ public / - private / # protected / ~ package-private. {static}은 정적 멤버이다.</p><a href="uml-org_zerock_security_MemberTests.svg"><img loading="lazy" src="uml-org_zerock_security_MemberTests.svg" alt="MemberTests UML"></a><h2>멤버 변수와 상수</h2><table><thead><tr><th>접근·속성</th><th>변수 : 자료형</th><th>역할</th><th>DB 매핑</th></tr></thead><tbody><tr><td>- @Setter(onMethod_ = @Autowired) private </td><td><span id="field-pwencoder"><code>pwencoder : PasswordEncoder</code></span></td><td>pwencoder 테스트 상태 또는 검증 입력(PasswordEncoder)</td><td>직접 resultMap 연결 없음; 별칭·계산·전달 필드일 수 있음</td></tr><tr><td>- @Setter(onMethod_ = @Autowired) private </td><td><span id="field-ds"><code>ds : DataSource</code></span></td><td>ds 테스트 상태 또는 검증 입력(DataSource)</td><td>직접 resultMap 연결 없음; 별칭·계산·전달 필드일 수 있음</td></tr></tbody></table><h2>생성자 및 메서드</h2><ul><li><a href="#org_zerock_security_MemberTests_testInsertMember__">testInsertMember()</a> — testInsertMember 시나리오의 결과와 예외를 검증한다.</li><li><a href="#org_zerock_security_MemberTests_testInsertAuth__">testInsertAuth()</a> — testInsertAuth 시나리오의 결과와 예외를 검증한다.</li></ul><article id="org_zerock_security_MemberTests_testInsertMember__"><h2>testInsertMember</h2><p>testInsertMember 시나리오의 결과와 예외를 검증한다.</p><pre>@Test
+  public void testInsertMember()</pre><p>접근 제어: + · <a href="source-src_test_java_org_zerock_security_MemberTests_java.html#L50">src/test/java/org/zerock/security/MemberTests.java:50</a></p><p>본문에서 호출하는 주요 처리: ds.getConnection, con.prepareStatement, pstmt.setString, pwencoder.encode, pstmt.executeUpdate, e.printStackTrace, pstmt.close, con.close. 조건 분기 4개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody></tbody></table><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_security_MemberTests_testInsertMember__-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_security_MemberTests.html#org_zerock_security_MemberTests_testInsertMember__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.security.MemberTests.testInsertMember()</text></a></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_security_MemberTests_testInsertMember__-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_security_MemberTests.html#org_zerock_security_MemberTests_testInsertMember__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.security.MemberTests.testInsertMember()</text></a></svg><details><summary>확정하지 않은 호출 14건</summary><ul><li><code>ds.getConnection</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>con.prepareStatement</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pwencoder.encode</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.executeUpdate</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>e.printStackTrace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.close</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>con.close</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre>(i &lt;80)
+(i &lt;90)
+(pstmt != null)
+(con != null)</pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+    String sql = &quot;[비공개 테스트 값]&quot;;
+    
+    for(int i = 0; i &lt; 100; i++) {
+      
+      Connection con = null;
+      PreparedStatement pstmt = null;
+      
+      try {
+        con = ds.getConnection();
+        pstmt = con.prepareStatement(sql);
+        
+        pstmt.setString(2, pwencoder.encode(&quot;[비공개 테스트 값]&quot; + i));
+        
+        if(i &lt;80) {
+          
+          pstmt.setString(1, &quot;[비공개 테스트 값]&quot;+i);
+          pstmt.setString(3,&quot;[비공개 테스트 값]&quot;+i);
+          
+        }else if (i &lt;90) {
+          
+          pstmt.setString(1, &quot;[비공개 테스트 값]&quot;+i);
+          pstmt.setString(3,&quot;[비공개 테스트 값]&quot;+i);
+          
+        }else {
+          
+          pstmt.setString(1, &quot;[비공개 테스트 값]&quot;+i);
+          pstmt.setString(3,&quot;[비공개 테스트 값]&quot;+i);
+          
+        }
+        
+        pstmt.executeUpdate();
+        
+      }catch(Exception e) {
+        e.printStackTrace();
+      }finally {
+        if(pstmt != null) { try { pstmt.close();  } catch(Exception e) {} }
+        if(con != null) { try { con.close();  } catch(Exception e) {} }
+        
+      }
+    }//end for
+  }</code></pre></details></article><article id="org_zerock_security_MemberTests_testInsertAuth__"><h2>testInsertAuth</h2><p>testInsertAuth 시나리오의 결과와 예외를 검증한다.</p><pre>@Test
+  public void testInsertAuth()</pre><p>접근 제어: + · <a href="source-src_test_java_org_zerock_security_MemberTests_java.html#L100">src/test/java/org/zerock/security/MemberTests.java:100</a></p><p>본문에서 호출하는 주요 처리: ds.getConnection, con.prepareStatement, pstmt.setString, pstmt.executeUpdate, e.printStackTrace, pstmt.close, con.close. 조건 분기 4개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody></tbody></table><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_security_MemberTests_testInsertAuth__-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_security_MemberTests.html#org_zerock_security_MemberTests_testInsertAuth__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.security.MemberTests.testInsertAuth()</text></a></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_security_MemberTests_testInsertAuth__-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_security_MemberTests.html#org_zerock_security_MemberTests_testInsertAuth__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.security.MemberTests.testInsertAuth()</text></a></svg><details><summary>확정하지 않은 호출 12건</summary><ul><li><code>ds.getConnection</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>con.prepareStatement</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.setString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.executeUpdate</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>e.printStackTrace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>pstmt.close</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>con.close</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre>(i &lt;80)
+(i &lt;90)
+(pstmt != null)
+(con != null)</pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+    
+    
+    String sql = &quot;[비공개 테스트 값]&quot;;
+    
+    for(int i = 0; i &lt; 100; i++) {
+      
+      Connection con = null;
+      PreparedStatement pstmt = null;
+      
+      try {
+        con = ds.getConnection();
+        pstmt = con.prepareStatement(sql);
+      
+        
+        if(i &lt;80) {
+          
+          pstmt.setString(1, &quot;[비공개 테스트 값]&quot;+i);
+          pstmt.setString(2,&quot;[비공개 테스트 값]&quot;);
+          
+        }else if (i &lt;90) {
+          
+          pstmt.setString(1, &quot;[비공개 테스트 값]&quot;+i);
+          pstmt.setString(2,&quot;[비공개 테스트 값]&quot;);
+          
+        }else {
+          
+          pstmt.setString(1, &quot;[비공개 테스트 값]&quot;+i);
+          pstmt.setString(2,&quot;[비공개 테스트 값]&quot;);
+          
+        }
+        
+        pstmt.executeUpdate();
+        
+      }catch(Exception e) {
+        e.printStackTrace();
+      }finally {
+        if(pstmt != null) { try { pstmt.close();  } catch(Exception e) {} }
+        if(con != null) { try { con.close();  } catch(Exception e) {} }
+        
+      }
+    }//end for
+  }</code></pre></details></article></main><script src="search-index.js"></script><script src="search.js"></script></body></html>

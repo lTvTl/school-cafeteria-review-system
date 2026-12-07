@@ -1,0 +1,9 @@
+<map id="org.zerock.service.ReplyServiceImpl.remove" name="org.zerock.service.ReplyServiceImpl.remove">
+<area shape="rect" id="Node000001" title="댓글을 삭제하고 해당 게시글의 댓글 수를 1 감소시킨다." alt="" coords="5,48,172,91"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html#af739c69de27fbd90196a03269388fa76" title="댓글 삭제" alt="" coords="222,5,471,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,50,262,34,258,37,173,56"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html#a0317cfd1ffe1cee575c130aa51d86d4a" title="댓글 상세 조회" alt="" coords="227,56,466,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,67,214,69,209,70,173,72"/>
+<area shape="rect" id="Node000004" href="$interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a9863d5d67dba1d9b641d0731b935f680" title="댓글 수 증감" alt="" coords="220,107,473,149"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="172,86,238,102,232,103,172,91"/>
+</map>

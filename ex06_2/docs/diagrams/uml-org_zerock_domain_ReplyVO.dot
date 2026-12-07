@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_ReplyVO" [label="org.zerock.domain\nReplyVO\n- rno: Long\n- bno: Long\n- reply: String\n- replyer: String\n- replyerName: String\n- replyDate: Date\n- updateDate: Date"];
+"org_zerock_domain_ReplyPageDTO" [label="org.zerock.domain.ReplyPageDTO"];
+"org_zerock_domain_ReplyPageDTO" -> "org_zerock_domain_ReplyVO" [label="멤버 연관"];
+}

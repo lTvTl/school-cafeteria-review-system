@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="todo" kind="page">
+    <compoundname>todo</compoundname>
+    <title>할일 목록</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><variablelist>
+<varlistentry><term>페이지 <ref refid="index" kindref="compound">학교식당 리뷰 시스템</ref>  </term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000011"/><ref refid="_board_controller_8java" kindref="compound">src/main/java/org/zerock/controller/BoardController.java</ref> — [통합] 회원 모듈의 로그인 세션 사용자 정보와 작성자 일치 검증 유지</para>
+<para><anchor id="todo_1_todo000012"/><ref refid="_board_controller_8java" kindref="compound">src/main/java/org/zerock/controller/BoardController.java</ref> — [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동</para>
+<para><anchor id="todo_1_todo000013"/><ref refid="_reply_controller_8java" kindref="compound">src/main/java/org/zerock/controller/ReplyController.java</ref> — [통합] 세션 사용자 아이디와 댓글 작성자 일치 검증 유지</para>
+<para><anchor id="todo_1_todo000014"/><ref refid="_reply_controller_8java" kindref="compound">src/main/java/org/zerock/controller/ReplyController.java</ref> — [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동</para>
+<para><anchor id="todo_1_todo000015"/><ref refid="_upload_controller_8java" kindref="compound">src/main/java/org/zerock/controller/UploadController.java</ref> — Auto-generated catch block</para>
+<para><anchor id="todo_1_todo000016"/><ref refid="_upload_controller_8java" kindref="compound">src/main/java/org/zerock/controller/UploadController.java</ref> — Auto-generated catch block</para>
+<para><anchor id="todo_1_todo000017"/><ref refid="_board_v_o_8java" kindref="compound">src/main/java/org/zerock/domain/BoardVO.java</ref> — [통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 &quot;[기본 계정값 비공개]&quot;)</para>
+<para><anchor id="todo_1_todo000018"/><ref refid="_board_v_o_8java" kindref="compound">src/main/java/org/zerock/domain/BoardVO.java</ref> — [통합] 세션 유저 정보로 변경</para>
+<para><anchor id="todo_1_todo000019"/><ref refid="_reply_v_o_8java" kindref="compound">src/main/java/org/zerock/domain/ReplyVO.java</ref> — [통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 &quot;[기본 계정값 비공개]&quot;)</para>
+<para><anchor id="todo_1_todo000020"/><ref refid="_reply_v_o_8java" kindref="compound">src/main/java/org/zerock/domain/ReplyVO.java</ref> — [통합] 세션 유저 정보로 변경</para>
+<para><anchor id="todo_1_todo000021"/><ref refid="_board_mapper_8java" kindref="compound">src/main/java/org/zerock/mapper/BoardMapper.java</ref> — [통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리)</para>
+<para><anchor id="todo_1_todo000022"/><ref refid="_board_mapper_8java" kindref="compound">src/main/java/org/zerock/mapper/BoardMapper.java</ref> — [통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리)</para>
+<para><anchor id="todo_1_todo000023"/><ref refid="_board_mapper_8java" kindref="compound">src/main/java/org/zerock/mapper/BoardMapper.java</ref> — [통합] 작성자 본인 검증은 세션 유저 정보로 처리</para>
+<para><anchor id="todo_1_todo000024"/><ref refid="_reply_mapper_8java" kindref="compound">src/main/java/org/zerock/mapper/ReplyMapper.java</ref> — [통합] replyer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리)</para>
+<para><anchor id="todo_1_todo000025"/><ref refid="_member_service_impl_8java" kindref="compound">src/main/java/org/zerock/service/MemberServiceImpl.java</ref> — [추후 확장] 특정 조건이나 관리자 승인 등에 따라 추가 권한을 부여하려면 아래에 작성</para>
+<para><anchor id="todo_1_todo000026"/>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</para>
+<para><anchor id="todo_1_todo000027"/>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</para>
+<para><anchor id="todo_1_todo000028"/>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (작성자 본인 검증 필요) --&gt;</para>
+<para><anchor id="todo_1_todo000029"/>src/main/resources/org/zerock/mapper/ReplyMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</para>
+<para><anchor id="todo_1_todo000030"/>src/main/webapp/WEB-INF/views/board/get.jsp — [통합] 세션 유저 정보 및 관리자 권한(ROLE_ADMIN) 예외 처리 점검 <ndash/>%&gt;  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52dfaebc17c8fcd683bc2d6769e5e381" kindref="member">org.zerock.controller.BoardController.modify</ref>  (<ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref> board, <ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref> cri, RedirectAttributes rttr)</term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000001"/>[통합] 회원 모듈의 로그인 세션 사용자 정보와 작성자 일치 검증 유지 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a0281f3a65e3d090ec2c2d53fec3d4505" kindref="member">org.zerock.controller.BoardController.remove</ref>  (@RequestParam(&quot;bno&quot;) Long bno, <ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref> cri, RedirectAttributes rttr, String writer)</term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000002"/>[통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a1f03b05715b01e5d135c8d1fdea54cc6" kindref="member">org.zerock.controller.ReplyController.modify</ref>  (@RequestBody <ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref> vo, @PathVariable(&quot;rno&quot;) Long rno)</term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000003"/>[통합] 세션 사용자 아이디와 댓글 작성자 일치 검증 유지 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a25b0b15ab50742a2b85b1982044c4577" kindref="member">org.zerock.controller.ReplyController.remove</ref>  (@RequestBody <ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref> vo, @PathVariable(&quot;rno&quot;) Long rno)</term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000004"/>[통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a83a05a735107aad81f81f357a6975d5c" kindref="member">org.zerock.domain.BoardVO.writer</ref>  </term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000005"/>[통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 &quot;[기본 계정값 비공개]&quot;) 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1a1e17bcca1d9fbbb74c150a4663f003e3" kindref="member">org.zerock.domain.ReplyVO.replyer</ref>  </term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000006"/>[통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 &quot;[기본 계정값 비공개]&quot;) 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a5b914c33c609ade08ce5c5ce85893e0f" kindref="member">org.zerock.mapper.BoardMapper.insert</ref>  (<ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref> board)</term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000007"/>[통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리) 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a0344e4d29b641d21992676eff2a300ff" kindref="member">org.zerock.mapper.BoardMapper.insertSelectKey</ref>  (<ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref> board)</term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000008"/>[통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리) 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a0b99482ab9b9b4ed7763a5e87b45b493" kindref="member">org.zerock.mapper.BoardMapper.update</ref>  (<ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref> board)</term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000009"/>[통합] 작성자 본인 검증은 세션 유저 정보로 처리 문서화 분석: 실제 선언과 본문을 기준으로 작성.  </para>
+</listitem>
+<varlistentry><term>멤버 <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1af5a42b39dead7176d454924c8da9d828" kindref="member">org.zerock.mapper.ReplyMapper.insert</ref>  (<ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref> vo)</term></varlistentry>
+<listitem><para><anchor id="todo_1_todo000010"/>[통합] replyer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+</listitem>
+</variablelist>
+</para>
+    </detaileddescription>
+    <location file="todo"/>
+  </compounddef>
+</doxygen>

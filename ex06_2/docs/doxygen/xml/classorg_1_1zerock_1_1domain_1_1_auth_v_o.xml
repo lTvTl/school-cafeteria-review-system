@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1domain_1_1_auth_v_o" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::domain::AuthVO</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_auth_v_o_1af71c026faee1ebfa6a1f8114d26c1db6" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.AuthVO.userid</definition>
+        <argsstring></argsstring>
+        <name>userid</name>
+        <qualifiedname>org.zerock.domain.AuthVO.userid</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>userid: 회원 식별 아이디. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/AuthVO.java" line="18" column="18" bodyfile="src/main/java/org/zerock/domain/AuthVO.java" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_auth_v_o_1a040949aa7be9809afe3baaabf2120f6d" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.AuthVO.auth</definition>
+        <argsstring></argsstring>
+        <name>auth</name>
+        <qualifiedname>org.zerock.domain.AuthVO.auth</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>auth: 회원 권한 코드. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/AuthVO.java" line="23" column="18" bodyfile="src/main/java/org/zerock/domain/AuthVO.java" bodystart="23" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>회원 권한 데이터를 전달하는 객체</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1domain" kindref="compound">org.zerock.domain</ref>. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.domain.AuthVO</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/domain/AuthVO.java" line="12" column="7" bodyfile="src/main/java/org/zerock/domain/AuthVO.java" bodystart="12" bodyend="25"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o_1a040949aa7be9809afe3baaabf2120f6d" prot="private" virt="non-virtual"><scope>org::zerock::domain::AuthVO</scope><name>auth</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o_1af71c026faee1ebfa6a1f8114d26c1db6" prot="private" virt="non-virtual"><scope>org::zerock::domain::AuthVO</scope><name>userid</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

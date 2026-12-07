@@ -1,0 +1,8 @@
+<map id="org.zerock.mapper.DailyReviewMapper.findOwn" name="org.zerock.mapper.DailyReviewMapper.findOwn">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="240,63,447,105"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#afb0d61fd0202f7e2be29aa04a7527ff4" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,29,192,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,68,192,66,192,61,227,67"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3f4f52a044324dbaa67cdb3bae536df1" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="8,96,189,139"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="221,101,190,108,189,102,227,100"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="137,14,123,10,98,8,75,10,61,15,56,21,57,29,52,29,50,19,58,10,74,5,99,3,125,5,142,13"/>
+</map>

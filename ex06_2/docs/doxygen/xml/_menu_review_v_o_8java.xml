@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_review_v_o_8java" kind="file" language="Java">
+    <compoundname>MenuReviewVO.java</compoundname>
+    <includes local="no">java.util.Date</includes>
+    <includes local="no">lombok.Data</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/MenuReviewVO.java</label>
+        <link refid="_menu_review_v_o_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Date</label>
+      </node>
+      <node id="3">
+        <label>lombok.Data</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" prot="public">org::zerock::domain::MenuReviewVO</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Date;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Data;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal">@Data</highlight></codeline>
+<codeline lineno="12" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref><sp/>{</highlight></codeline>
+<codeline lineno="17" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4af71e51a42ef008ae1e3d809befbb3a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4af71e51a42ef008ae1e3d809befbb3a" kindref="member">reviewId</ref>;</highlight></codeline>
+<codeline lineno="22" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a6b990537947c31cf71214cea729398d6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a6b990537947c31cf71214cea729398d6" kindref="member">menuId</ref>;</highlight></codeline>
+<codeline lineno="27" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a43d9dcd6638a2028bb0b7358e3bddab6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a43d9dcd6638a2028bb0b7358e3bddab6" kindref="member">menuName</ref>;</highlight></codeline>
+<codeline lineno="32" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a5728509e4f09c5c7d77c246565da4a69" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a5728509e4f09c5c7d77c246565da4a69" kindref="member">dietId</ref>;</highlight></codeline>
+<codeline lineno="37" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a2b39c55bf101abf9b24d277605b9b0fe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a2b39c55bf101abf9b24d277605b9b0fe" kindref="member">userid</ref>;</highlight></codeline>
+<codeline lineno="42" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a950492c15bc55fdbe1e9c04f7aabf4a9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a950492c15bc55fdbe1e9c04f7aabf4a9" kindref="member">userName</ref>;</highlight></codeline>
+<codeline lineno="47" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a425d493d9d1a8ecf3cce552e280b4b24" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Integer<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a425d493d9d1a8ecf3cce552e280b4b24" kindref="member">starScore</ref>;</highlight></codeline>
+<codeline lineno="52" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a197ceebddde992bec8cd63d22d015f16" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a197ceebddde992bec8cd63d22d015f16" kindref="member">reviewText</ref>;</highlight></codeline>
+<codeline lineno="57" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4393a4e5f9977e32d6346956be2d3696" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Date<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4393a4e5f9977e32d6346956be2d3696" kindref="member">regDate</ref>;</highlight></codeline>
+<codeline lineno="62" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a2bd2400188b919158deaedfc75a03a3b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Date<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a2bd2400188b919158deaedfc75a03a3b" kindref="member">updateDate</ref>;</highlight></codeline>
+<codeline lineno="67" refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4e797c9d801457e7f9b0ebad9d0a98fe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4e797c9d801457e7f9b0ebad9d0a98fe" kindref="member">editable</ref>;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/MenuReviewVO.java"/>
+  </compounddef>
+</doxygen>

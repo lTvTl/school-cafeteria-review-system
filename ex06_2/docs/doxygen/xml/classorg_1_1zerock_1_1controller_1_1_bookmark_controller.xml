@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_bookmark_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::BookmarkController</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac812491d6a45887f96c93868c67e4c1b" prot="private" static="yes" mutable="no">
+        <type>final Logger</type>
+        <definition>final Logger org.zerock.controller.BookmarkController.log</definition>
+        <argsstring></argsstring>
+        <name>log</name>
+        <qualifiedname>org.zerock.controller.BookmarkController.log</qualifiedname>
+        <initializer>= Logger.getLogger(BookmarkController.class)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>log: 처리 로그 기록기.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BookmarkController.java" line="30" column="33" bodyfile="src/main/java/org/zerock/controller/BookmarkController.java" bodystart="30" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a5aeef916376ff60d0258fa929c53ff7e" compoundref="_bookmark_controller_8java" startline="87" endline="91">org.zerock.controller.BookmarkController.failed</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" prot="private" static="no" mutable="no">
+        <type>final <ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">BookmarkService</ref></type>
+        <definition>final BookmarkService org.zerock.controller.BookmarkController.service</definition>
+        <argsstring></argsstring>
+        <name>service</name>
+        <qualifiedname>org.zerock.controller.BookmarkController.service</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>service: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">BookmarkService</ref> 처리 의존 객체.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BookmarkController.java" line="36" column="35" bodyfile="src/main/java/org/zerock/controller/BookmarkController.java" bodystart="36" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" compoundref="_bookmark_controller_8java" startline="55" endline="55">org.zerock.controller.BookmarkController.add</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a3e7f15c1b6142f606700026531a18861" compoundref="_bookmark_controller_8java" startline="45" endline="45">org.zerock.controller.BookmarkController.BookmarkController</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" compoundref="_bookmark_controller_8java" startline="65" endline="65">org.zerock.controller.BookmarkController.remove</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a3e7f15c1b6142f606700026531a18861" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.controller.BookmarkController.BookmarkController</definition>
+        <argsstring>(BookmarkService service)</argsstring>
+        <name>BookmarkController</name>
+        <qualifiedname>org.zerock.controller.BookmarkController.BookmarkController</qualifiedname>
+        <param>
+          <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">BookmarkService</ref></type>
+          <declname>service</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>service</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">BookmarkService</ref> 처리 의존 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BookmarkController.java" line="45" column="12" bodyfile="src/main/java/org/zerock/controller/BookmarkController.java" bodystart="45" bodyend="45"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" compoundref="_bookmark_controller_8java" startline="36">org.zerock.controller.BookmarkController.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref></type>
+        <definition>BookmarkStatus org.zerock.controller.BookmarkController.add</definition>
+        <argsstring>(@PathVariable(&quot;menuId&quot;) Long menuId)</argsstring>
+        <name>add</name>
+        <qualifiedname>org.zerock.controller.BookmarkController.add</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: add에서 데이터를 추가한다.</para>
+<para>Spring 요청 매핑: @PostMapping(value = &quot;/add&quot;, produces = MediaType.APPLICATION_JSON_VALUE) . 본문에서 호출하는 주요 처리: service.add. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>메뉴 번호, 현재 사용자 북마크 여부, DB에서 계산한 북마크 개수. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BookmarkController.java" line="55" column="27" bodyfile="src/main/java/org/zerock/controller/BookmarkController.java" bodystart="55" bodyend="55"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" compoundref="_bookmark_controller_8java" startline="55" endline="55">org.zerock.controller.BookmarkController.add</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1aa9645e5dd8ffdcfd062852a9b768e751">org.zerock.service.BookmarkService.add</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" compoundref="_bookmark_controller_8java" startline="36">org.zerock.controller.BookmarkController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" compoundref="_bookmark_controller_8java" startline="55" endline="55">org.zerock.controller.BookmarkController.add</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref></type>
+        <definition>BookmarkStatus org.zerock.controller.BookmarkController.remove</definition>
+        <argsstring>(@PathVariable(&quot;menuId&quot;) Long menuId)</argsstring>
+        <name>remove</name>
+        <qualifiedname>org.zerock.controller.BookmarkController.remove</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: 대상 데이터를 삭제한다.</para>
+<para>Spring 요청 매핑: @PostMapping(value = &quot;/remove&quot;, produces = MediaType.APPLICATION_JSON_VALUE) . 본문에서 호출하는 주요 처리: service.remove. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>메뉴 번호, 현재 사용자 북마크 여부, DB에서 계산한 북마크 개수. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BookmarkController.java" line="65" column="27" bodyfile="src/main/java/org/zerock/controller/BookmarkController.java" bodystart="65" bodyend="65"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" compoundref="_bookmark_controller_8java" startline="65" endline="65">org.zerock.controller.BookmarkController.remove</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1af1b9924f701e2e6ebca4aa4efe9b4a10">org.zerock.service.BookmarkService.remove</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" compoundref="_bookmark_controller_8java" startline="36">org.zerock.controller.BookmarkController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" compoundref="_bookmark_controller_8java" startline="65" endline="65">org.zerock.controller.BookmarkController.remove</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac11eb5893dffa19568d71447b4efd395" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>ResponseEntity&lt; Map&lt; String, String &gt; &gt;</type>
+        <definition>ResponseEntity&lt; Map&lt; String, String &gt; &gt; org.zerock.controller.BookmarkController.rejected</definition>
+        <argsstring>(ResponseStatusException e)</argsstring>
+        <name>rejected</name>
+        <qualifiedname>org.zerock.controller.BookmarkController.rejected</qualifiedname>
+        <param>
+          <type>ResponseStatusException</type>
+          <declname>e</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: 거부된 북마크 요청을 HTTP 오류 응답으로 변환한다.</para>
+<para>본문에서 호출하는 주요 처리: ResponseEntity.status(e.getStatus()).body, ResponseEntity.status, e.getStatus, Collections.singletonMap, e.getReason. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>e</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>e 처리 데이터(ResponseStatusException). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 상태 코드와 응답 본문을 함께 담는 HTTP 응답. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BookmarkController.java" line="75" column="27" bodyfile="src/main/java/org/zerock/controller/BookmarkController.java" bodystart="75" bodyend="77"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac11eb5893dffa19568d71447b4efd395" compoundref="_bookmark_controller_8java" startline="75" endline="77">org.zerock.controller.BookmarkController.rejected</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac11eb5893dffa19568d71447b4efd395" compoundref="_bookmark_controller_8java" startline="75" endline="77">org.zerock.controller.BookmarkController.rejected</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a5aeef916376ff60d0258fa929c53ff7e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>ResponseEntity&lt; Map&lt; String, String &gt; &gt;</type>
+        <definition>ResponseEntity&lt; Map&lt; String, String &gt; &gt; org.zerock.controller.BookmarkController.failed</definition>
+        <argsstring>(DataAccessException e)</argsstring>
+        <name>failed</name>
+        <qualifiedname>org.zerock.controller.BookmarkController.failed</qualifiedname>
+        <param>
+          <type>DataAccessException</type>
+          <declname>e</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: 북마크 처리 실패를 서버 오류 응답으로 변환한다.</para>
+<para>본문에서 호출하는 주요 처리: ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body, ResponseEntity.status, Collections.singletonMap. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>e</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>e 처리 데이터(DataAccessException). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 상태 코드와 응답 본문을 함께 담는 HTTP 응답. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BookmarkController.java" line="87" column="27" bodyfile="src/main/java/org/zerock/controller/BookmarkController.java" bodystart="87" bodyend="91"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a5aeef916376ff60d0258fa929c53ff7e" compoundref="_bookmark_controller_8java" startline="87" endline="91">org.zerock.controller.BookmarkController.failed</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac812491d6a45887f96c93868c67e4c1b" compoundref="_bookmark_controller_8java" startline="30">org.zerock.controller.BookmarkController.log</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a5aeef916376ff60d0258fa929c53ff7e" compoundref="_bookmark_controller_8java" startline="87" endline="91">org.zerock.controller.BookmarkController.failed</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>메뉴 북마크 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">org.zerock.service.BookmarkService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.BookmarkController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-service</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.BookmarkService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/BookmarkController.java" line="24" column="7" bodyfile="src/main/java/org/zerock/controller/BookmarkController.java" bodystart="24" bodyend="92"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" prot="public" virt="non-virtual"><scope>org::zerock::controller::BookmarkController</scope><name>add</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a3e7f15c1b6142f606700026531a18861" prot="public" virt="non-virtual"><scope>org::zerock::controller::BookmarkController</scope><name>BookmarkController</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a5aeef916376ff60d0258fa929c53ff7e" prot="public" virt="non-virtual"><scope>org::zerock::controller::BookmarkController</scope><name>failed</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac812491d6a45887f96c93868c67e4c1b" prot="private" virt="non-virtual"><scope>org::zerock::controller::BookmarkController</scope><name>log</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac11eb5893dffa19568d71447b4efd395" prot="public" virt="non-virtual"><scope>org::zerock::controller::BookmarkController</scope><name>rejected</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" prot="public" virt="non-virtual"><scope>org::zerock::controller::BookmarkController</scope><name>remove</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" prot="private" virt="non-virtual"><scope>org::zerock::controller::BookmarkController</scope><name>service</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

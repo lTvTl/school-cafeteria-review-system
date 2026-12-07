@@ -1,0 +1,5 @@
+<map id="org.zerock.mapper.BoardMapper.getTotalCount" name="org.zerock.mapper.BoardMapper.getTotalCount">
+<area shape="rect" id="Node000001" title="검색 조건에 해당하는 게시글 총 개수 조회" alt="" coords="220,5,452,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#a048d9a8361db595c43f90517e3385420" title="검색 조건에 맞는 전체 게시글 수를 조회한다." alt="" coords="5,5,172,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,27,172,29,172,24,207,26"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="src/main/java/org/zerock/domain/BoardVO.java" name="src/main/java/org/zerock/domain/BoardVO.java">
+<area shape="rect" id="Node000001" title=" " alt="" coords="91,5,255,48"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,96,104,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,48,87,89,84,85,140,49"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="128,96,219,123"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="175,47,176,81,171,79,171,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="243,96,338,123"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="204,46,262,87,257,87,203,51"/>
+</map>

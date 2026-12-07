@@ -1,0 +1,9 @@
+<map id="org.zerock.service.ReplyServiceImpl" name="org.zerock.service.ReplyServiceImpl">
+<area shape="rect" id="Node000001" title="소스 파일: ReplyServiceImpl.java" alt="" coords="207,488,362,701"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1service_1_1_reply_service.html" title="소스 파일: ReplyService.java" alt="" coords="5,104,161,317"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,328,175,415,217,488,212,489,170,417,131,334"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html" title="소스 파일: ReplyMapper.java" alt="" coords="185,91,384,331"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="286,328,287,472,282,471,283,333"/>
+<area shape="rect" id="Node000004" href="$interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html" title="소스 파일: BoardMapper.java" alt="" coords="408,5,620,416"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="410,395,399,417,363,475,359,472,394,415,406,399"/>
+</map>

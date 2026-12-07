@@ -1,0 +1,5 @@
+<map id="org.zerock.mapper.BoardMapper.getDailyReviewTotalCount" name="org.zerock.mapper.BoardMapper.getDailyReviewTotalCount">
+<area shape="rect" id="Node000001" title="오늘 작성된 학식 리뷰 개수 조회 (끼니 필터 선택 가능)" alt="" coords="268,5,500,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#aae56693ef4577b3331c228f3baf5f693" title="끼니 필터 조건에 맞는 오늘의 학식 리뷰 개수를 조회한다." alt="" coords="5,5,220,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="249,27,220,29,220,24,254,27"/>
+</map>

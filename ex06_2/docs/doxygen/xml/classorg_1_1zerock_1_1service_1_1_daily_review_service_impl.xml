@@ -1,0 +1,645 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::DailyReviewServiceImpl</compoundname>
+    <basecompoundref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" prot="public" virt="non-virtual">org.zerock.service.DailyReviewService</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" prot="private" static="no" mutable="no">
+        <type>final <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">DailyReviewMapper</ref></type>
+        <definition>final DailyReviewMapper org.zerock.service.DailyReviewServiceImpl.reviews</definition>
+        <argsstring></argsstring>
+        <name>reviews</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.reviews</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>reviews: 리뷰 목록 또는 리뷰 데이터 접근 객체.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="30" column="37" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="30" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" compoundref="_daily_review_service_impl_8java" startline="39" endline="39">org.zerock.service.DailyReviewServiceImpl.DailyReviewServiceImpl</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" compoundref="_daily_review_service_impl_8java" startline="127" endline="141">org.zerock.service.DailyReviewServiceImpl.getPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" compoundref="_daily_review_service_impl_8java" startline="92" endline="96">org.zerock.service.DailyReviewServiceImpl.lock</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" compoundref="_daily_review_service_impl_8java" startline="189" endline="199">org.zerock.service.DailyReviewServiceImpl.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" compoundref="_daily_review_service_impl_8java" startline="108" endline="115">org.zerock.service.DailyReviewServiceImpl.owned</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" compoundref="_daily_review_service_impl_8java" startline="154" endline="176">org.zerock.service.DailyReviewServiceImpl.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" compoundref="_daily_review_service_impl_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceImpl.remove</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.service.DailyReviewServiceImpl.DailyReviewServiceImpl</definition>
+        <argsstring>(DailyReviewMapper reviews)</argsstring>
+        <name>DailyReviewServiceImpl</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.DailyReviewServiceImpl</qualifiedname>
+        <param>
+          <type><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">DailyReviewMapper</ref></type>
+          <declname>reviews</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reviews</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리뷰 목록 또는 리뷰 데이터 접근 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="39" column="12" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="39" bodyend="39"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" compoundref="_daily_review_service_impl_8java" startline="30">org.zerock.service.DailyReviewServiceImpl.reviews</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" compoundref="_daily_review_oracle_i_t_8java" startline="74" endline="83">org.zerock.service.DailyReviewOracleIT.setup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page" kindref="compound">DailyReviewPage</ref></type>
+        <definition>DailyReviewPage org.zerock.service.DailyReviewServiceImpl.getPage</definition>
+        <argsstring>(int requestedPage, String mealTime)</argsstring>
+        <name>getPage</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.getPage</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">getPage</reimplements>
+        <param>
+          <type>int</type>
+          <declname>requestedPage</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 리뷰 목록과 통계를 페이지 단위로 조회한다.</para>
+<para>읽기 전용 트랜잭션에서 실행한다. 본문에서 호출하는 주요 처리: reviews.today, result.setServeDate, result.setSummary, reviews.getSummary, Math.max, result.getSummary().getReviewCount, result.getSummary, Math.min 등. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>requestedPage</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>사용자가 요청한 페이지 번호(서비스에서 유효 범위로 보정). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조회 대상, 별점 집계, 보정한 페이지 번호 및 해당 페이지 리뷰 목록. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="127" column="28" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="127" bodyend="141"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" compoundref="_daily_review_service_impl_8java" startline="47" endline="51">org.zerock.service.DailyReviewServiceImpl.currentUser</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14">org.zerock.mapper.DailyReviewMapper.findOwn</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a84e6fb911e46d92bb9cf0461f66f52b5">org.zerock.mapper.DailyReviewMapper.getList</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" compoundref="_daily_review_service_impl_8java" startline="127" endline="141">org.zerock.service.DailyReviewServiceImpl.getPage</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1aff6056d6cdd67fb8d485b6ad7a3fa5d6">org.zerock.mapper.DailyReviewMapper.getSummary</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" compoundref="_daily_review_service_impl_8java" startline="30">org.zerock.service.DailyReviewServiceImpl.reviews</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8">org.zerock.mapper.DailyReviewMapper.today</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" compoundref="_daily_review_service_impl_8java" startline="127" endline="141">org.zerock.service.DailyReviewServiceImpl.getPage</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceImpl.register</definition>
+        <argsstring>(Integer score, String text, String mealTime)</argsstring>
+        <name>register</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.register</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">register</reimplements>
+        <param>
+          <type>Integer</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>끼니·별점·본문을 검사하여 해당 날짜·회원·끼니의 리뷰를 등록한다.</para>
+<para>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: authenticatedUser, &quot;BREAKFAST&quot;.equals, &quot;LUNCH&quot;.equals, failure, validate, lock, reviews.today, reviews.findOwn 등. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="154" column="17" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="154" bodyend="176"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" compoundref="_daily_review_service_impl_8java" startline="60" endline="64">org.zerock.service.DailyReviewServiceImpl.authenticatedUser</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" compoundref="_daily_review_service_impl_8java" startline="226" endline="228">org.zerock.service.DailyReviewServiceImpl.failure</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14">org.zerock.mapper.DailyReviewMapper.findOwn</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a7379e34cb9993f563bf0e7685b92067b">org.zerock.mapper.DailyReviewMapper.insert</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" compoundref="_daily_review_service_impl_8java" startline="92" endline="96">org.zerock.service.DailyReviewServiceImpl.lock</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" compoundref="_daily_review_service_impl_8java" startline="30">org.zerock.service.DailyReviewServiceImpl.reviews</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8">org.zerock.mapper.DailyReviewMapper.today</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" compoundref="_daily_review_service_impl_8java" startline="75" endline="83">org.zerock.service.DailyReviewServiceImpl.validate</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceImpl.modify</definition>
+        <argsstring>(Long reviewId, Integer score, String text)</argsstring>
+        <name>modify</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.modify</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f">modify</reimplements>
+        <param>
+          <type>Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <param>
+          <type>Integer</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>작성자와 당일 조건을 확인하여 학식 리뷰를 수정한다.</para>
+<para>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: authenticatedUser, validate, lock, owned, review.isEditable, failure, review.setStarScore, review.setReviewText 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>당일 끼니별 학식 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="189" column="17" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="189" bodyend="199"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" compoundref="_daily_review_service_impl_8java" startline="60" endline="64">org.zerock.service.DailyReviewServiceImpl.authenticatedUser</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" compoundref="_daily_review_service_impl_8java" startline="226" endline="228">org.zerock.service.DailyReviewServiceImpl.failure</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" compoundref="_daily_review_service_impl_8java" startline="92" endline="96">org.zerock.service.DailyReviewServiceImpl.lock</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" compoundref="_daily_review_service_impl_8java" startline="108" endline="115">org.zerock.service.DailyReviewServiceImpl.owned</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" compoundref="_daily_review_service_impl_8java" startline="30">org.zerock.service.DailyReviewServiceImpl.reviews</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a5f7633777c4132a2e0e0ec7a678cd965">org.zerock.mapper.DailyReviewMapper.update</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" compoundref="_daily_review_service_impl_8java" startline="75" endline="83">org.zerock.service.DailyReviewServiceImpl.validate</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceImpl.remove</definition>
+        <argsstring>(Long reviewId)</argsstring>
+        <name>remove</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.remove</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a">remove</reimplements>
+        <param>
+          <type>Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>작성자 또는 관리자가 학식 리뷰를 삭제한다.</para>
+<para>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: authenticatedUser, lock, owned, reviews.delete, review.getUserid, failure. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>당일 끼니별 학식 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="210" column="17" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="210" bodyend="216"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" compoundref="_daily_review_service_impl_8java" startline="60" endline="64">org.zerock.service.DailyReviewServiceImpl.authenticatedUser</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ab42b26bb796d3a9e131b0beeebc78433">org.zerock.mapper.DailyReviewMapper.delete</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" compoundref="_daily_review_service_impl_8java" startline="226" endline="228">org.zerock.service.DailyReviewServiceImpl.failure</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" compoundref="_daily_review_service_impl_8java" startline="92" endline="96">org.zerock.service.DailyReviewServiceImpl.lock</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" compoundref="_daily_review_service_impl_8java" startline="108" endline="115">org.zerock.service.DailyReviewServiceImpl.owned</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" compoundref="_daily_review_service_impl_8java" startline="30">org.zerock.service.DailyReviewServiceImpl.reviews</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.service.DailyReviewServiceImpl.currentUser</definition>
+        <argsstring>()</argsstring>
+        <name>currentUser</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.currentUser</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 로그인 사용자 아이디 또는 null을 반환한다.</para>
+<para>본문에서 호출하는 주요 처리: SecurityContextHolder.getContext().getAuthentication, SecurityContextHolder.getContext, auth.isAuthenticated, auth.getName. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. <simplesect kind="return"><para>인증된 회원 아이디. 인증이 없거나 익명 사용자이면 null. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="47" column="20" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="47" bodyend="51"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" compoundref="_daily_review_service_impl_8java" startline="60" endline="64">org.zerock.service.DailyReviewServiceImpl.authenticatedUser</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" compoundref="_daily_review_service_impl_8java" startline="127" endline="141">org.zerock.service.DailyReviewServiceImpl.getPage</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.service.DailyReviewServiceImpl.authenticatedUser</definition>
+        <argsstring>()</argsstring>
+        <name>authenticatedUser</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.authenticatedUser</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 로그인 여부를 확인하고 사용자 아이디를 반환한다.</para>
+<para>본문에서 호출하는 주요 처리: currentUser, failure. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <simplesect kind="return"><para>인증된 회원 아이디. 미인증 요청은 예외로 거부한다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="60" column="20" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="60" bodyend="64"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" compoundref="_daily_review_service_impl_8java" startline="47" endline="51">org.zerock.service.DailyReviewServiceImpl.currentUser</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" compoundref="_daily_review_service_impl_8java" startline="226" endline="228">org.zerock.service.DailyReviewServiceImpl.failure</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" compoundref="_daily_review_service_impl_8java" startline="189" endline="199">org.zerock.service.DailyReviewServiceImpl.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" compoundref="_daily_review_service_impl_8java" startline="154" endline="176">org.zerock.service.DailyReviewServiceImpl.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" compoundref="_daily_review_service_impl_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceImpl.remove</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.service.DailyReviewServiceImpl.validate</definition>
+        <argsstring>(Integer score, String text)</argsstring>
+        <name>validate</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.validate</qualifiedname>
+        <param>
+          <type>Integer</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 별점과 리뷰 본문을 검증하고 앞뒤 공백을 제거한다.</para>
+<para>본문에서 호출하는 주요 처리: failure, text.codePoints().allMatch, text.codePoints, Character.isWhitespace, Character.isSpaceChar, text.codePointCount, text.length, text.trim. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>앞뒤 공백을 제거한 리뷰 본문. 유효하지 않은 입력은 정상 반환하지 않고 예외를 발생시킨다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="75" column="20" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="75" bodyend="83"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" compoundref="_daily_review_service_impl_8java" startline="226" endline="228">org.zerock.service.DailyReviewServiceImpl.failure</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" compoundref="_daily_review_service_impl_8java" startline="189" endline="199">org.zerock.service.DailyReviewServiceImpl.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" compoundref="_daily_review_service_impl_8java" startline="154" endline="176">org.zerock.service.DailyReviewServiceImpl.register</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceImpl.lock</definition>
+        <argsstring>(String userid)</argsstring>
+        <name>lock</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.lock</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 변경 경합을 막기 위해 부모 행을 잠근다.</para>
+<para>본문에서 호출하는 주요 처리: reviews.lockUser, failure. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="92" column="18" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="92" bodyend="96"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" compoundref="_daily_review_service_impl_8java" startline="226" endline="228">org.zerock.service.DailyReviewServiceImpl.failure</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ad514af341fed1256a57e8324dfb6fdfb">org.zerock.mapper.DailyReviewMapper.lockUser</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" compoundref="_daily_review_service_impl_8java" startline="30">org.zerock.service.DailyReviewServiceImpl.reviews</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" compoundref="_daily_review_service_impl_8java" startline="189" endline="199">org.zerock.service.DailyReviewServiceImpl.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" compoundref="_daily_review_service_impl_8java" startline="154" endline="176">org.zerock.service.DailyReviewServiceImpl.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" compoundref="_daily_review_service_impl_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceImpl.remove</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+        <definition>DailyReviewVO org.zerock.service.DailyReviewServiceImpl.owned</definition>
+        <argsstring>(Long reviewId, String userid, boolean allowAdmin)</argsstring>
+        <name>owned</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.owned</qualifiedname>
+        <param>
+          <type>Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <param>
+          <type>boolean</type>
+          <declname>allowAdmin</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 대상 리뷰의 소유권과 관리자 허용 조건을 확인한다.</para>
+<para>본문에서 호출하는 주요 처리: reviews.read, failure, userid.equals, review.getUserid, SecurityContextHolder.getContext().getAuthentication().getAuthorities().stream().anyMatch, SecurityContextHolder.getContext().getAuthentication().getAuthorities().stream, SecurityContextHolder.getContext().getAuthentication().getAuthorities, SecurityContextHolder.getContext().getAuthentication 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>당일 끼니별 학식 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>allowAdmin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>관리자에게 다른 작성자의 데이터 접근을 허용할지 여부. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>존재와 소유권 검사를 통과한 리뷰. 대상이 없으면 404, 허용되지 않은 작성자이면 403 예외를 발생시킨다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="108" column="27" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="108" bodyend="115"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" compoundref="_daily_review_service_impl_8java" startline="226" endline="228">org.zerock.service.DailyReviewServiceImpl.failure</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea">org.zerock.mapper.DailyReviewMapper.read</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" compoundref="_daily_review_service_impl_8java" startline="30">org.zerock.service.DailyReviewServiceImpl.reviews</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" compoundref="_daily_review_service_impl_8java" startline="189" endline="199">org.zerock.service.DailyReviewServiceImpl.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" compoundref="_daily_review_service_impl_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceImpl.remove</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>ResponseStatusException</type>
+        <definition>static ResponseStatusException org.zerock.service.DailyReviewServiceImpl.failure</definition>
+        <argsstring>(HttpStatus status, String message)</argsstring>
+        <name>failure</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceImpl.failure</qualifiedname>
+        <param>
+          <type>HttpStatus</type>
+          <declname>status</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>message</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: HTTP 상태를 포함하는 예외 객체를 생성한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>status</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>응답 HTTP 상태. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>message</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>오류 설명. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>전달받은 HTTP 상태와 메시지를 보관하는 ResponseStatusException 객체. 이 메서드 자체는 객체를 반환한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="226" column="44" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="226" bodyend="228"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" compoundref="_daily_review_service_impl_8java" startline="60" endline="64">org.zerock.service.DailyReviewServiceImpl.authenticatedUser</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" compoundref="_daily_review_service_impl_8java" startline="92" endline="96">org.zerock.service.DailyReviewServiceImpl.lock</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" compoundref="_daily_review_service_impl_8java" startline="189" endline="199">org.zerock.service.DailyReviewServiceImpl.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" compoundref="_daily_review_service_impl_8java" startline="108" endline="115">org.zerock.service.DailyReviewServiceImpl.owned</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" compoundref="_daily_review_service_impl_8java" startline="154" endline="176">org.zerock.service.DailyReviewServiceImpl.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" compoundref="_daily_review_service_impl_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceImpl.remove</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" compoundref="_daily_review_service_impl_8java" startline="75" endline="83">org.zerock.service.DailyReviewServiceImpl.validate</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>당일 끼니별 학식 리뷰 처리를 담당하는 서비스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. 구현 인터페이스: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref>. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">org.zerock.mapper.DailyReviewMapper</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>org.zerock.service.DailyReviewServiceImpl</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.DailyReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.DailyReviewServiceImpl</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-reviews</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>org.zerock.mapper.DailyReviewMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.DailyReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" line="24" column="7" bodyfile="src/main/java/org/zerock/service/DailyReviewServiceImpl.java" bodystart="24" bodyend="229"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>authenticatedUser</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>currentUser</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>DailyReviewServiceImpl</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>failure</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>getPage</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>lock</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>modify</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>owned</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>register</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>remove</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>reviews</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceImpl</scope><name>validate</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,6 @@
+<map id="org.zerock.controller.MemberController.signupPost" name="org.zerock.controller.MemberController.signupPost">
+<area shape="rect" id="Node000001" title="회원가입 폼 제출 처리 (POST /customSignup)" alt="" coords="5,29,196,72"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="58,28,56,19,63,10,78,5,101,3,125,5,141,13,136,14,123,10,100,8,79,10,66,15,61,21,63,29"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1service_1_1_reply_service.html#a959154b56583576354bc2115436b0310" title="댓글 등록 및 게시글 댓글 수 증가" alt="" coords="244,29,410,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,48,230,50,225,51,196,53"/>
+</map>

@@ -1,0 +1,15 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_MenuCategory" [label="org.zerock.domain\n«enum» MenuCategory\n+ MAIN: MenuCategory {static}\n+ SIDE: MenuCategory {static}\n+ DESSERT: MenuCategory {static}\n+ DRINK: MenuCategory {static}\n+ ETC: MenuCategory {static}\n- label: String\n~ MenuCategory(label: String): 생성자\n+ getLabel(): String\n+ getType(): String\n+ fromType(type: String): MenuCategory {static}\n+ fromCode(code: String): MenuCategory {static}"];
+"org_zerock_controller_AdminMenuCategoryController" [label="org.zerock.controller.AdminMenuCategoryController"];
+"org_zerock_controller_CategoryController" [label="org.zerock.controller.CategoryController"];
+"org_zerock_controller_MenuController" [label="org.zerock.controller.MenuController"];
+"org_zerock_domain_PreferredMenuVO" [label="org.zerock.domain.PreferredMenuVO"];
+"org_zerock_service_MenuServiceImpl" [label="org.zerock.service.MenuServiceImpl"];
+"org_zerock_controller_CategoryControllerTest" [label="org.zerock.controller.CategoryControllerTest"];
+"org_zerock_controller_AdminMenuCategoryController" -> "org_zerock_domain_MenuCategory" [label="멤버 연관"];
+"org_zerock_controller_CategoryController" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+"org_zerock_controller_MenuController" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+"org_zerock_domain_PreferredMenuVO" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+"org_zerock_service_MenuServiceImpl" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+"org_zerock_controller_CategoryControllerTest" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+}

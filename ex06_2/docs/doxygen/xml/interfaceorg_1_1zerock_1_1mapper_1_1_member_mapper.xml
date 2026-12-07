@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kind="interface" language="Java" prot="public">
+    <compoundname>org::zerock::mapper::MemberMapper</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a7640ea1d4b43bf70770c4fa881945f24" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+        <definition>MemberVO org.zerock.mapper.MemberMapper.read</definition>
+        <argsstring>(String userid)</argsstring>
+        <name>read</name>
+        <qualifiedname>org.zerock.mapper.MemberMapper.read</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 식별 조건으로 단건 정보를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MemberMapper의 statement read에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MemberMapper.xml. SQL 종류: select; 참조 테이블: tbl_member, tbl_member_auth. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조회된 대상 데이터. 단건 Mapper 조회에서 대상 행이 없으면 null일 수 있다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MemberMapper.java" line="21" column="17"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a59df4e0871200a3ac7b68daa51b82892" compoundref="_member_service_impl_8java" startline="151" endline="153">org.zerock.service.MemberServiceImpl.get</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1ad9337489caec2a2b05a60881765a366b" compoundref="_custom_user_details_service_8java" startline="39" endline="49">org.zerock.security.CustomUserDetailsService.loadUserByUsername</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a78070c44230727c389bd0037a398781d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.MemberMapper.checkId</definition>
+        <argsstring>(String userid)</argsstring>
+        <name>checkId</name>
+        <qualifiedname>org.zerock.mapper.MemberMapper.checkId</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 아이디 사용 가능 여부를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MemberMapper의 statement checkId에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MemberMapper.xml. SQL 종류: select; 참조 테이블: tbl_member. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>checkId 처리 데이터(int) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MemberMapper.java" line="31" column="12"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" compoundref="_member_service_impl_8java" startline="57" endline="59">org.zerock.service.MemberServiceImpl.isIdDuplicate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1acccf431ad5c09d2dc5d0f5cee5c170b7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.MemberMapper.insertMember</definition>
+        <argsstring>(MemberVO member)</argsstring>
+        <name>insertMember</name>
+        <qualifiedname>org.zerock.mapper.MemberMapper.insertMember</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+          <declname>member</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: insertMember에서 데이터를 추가한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MemberMapper의 statement insertMember에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MemberMapper.xml. SQL 종류: insert; 참조 테이블: tbl_member. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>member</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>member 처리 데이터(MemberVO). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MemberMapper.java" line="41" column="12"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" compoundref="_member_service_impl_8java" startline="69" endline="86">org.zerock.service.MemberServiceImpl.register</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a9790efe8ccbd2343b829c69e084056cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.MemberMapper.insertAuth</definition>
+        <argsstring>(AuthVO auth)</argsstring>
+        <name>insertAuth</name>
+        <qualifiedname>org.zerock.mapper.MemberMapper.insertAuth</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o" kindref="compound">AuthVO</ref></type>
+          <declname>auth</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: insertAuth에서 데이터를 추가한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MemberMapper의 statement insertAuth에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MemberMapper.xml. SQL 종류: insert; 참조 테이블: tbl_member_auth. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>auth</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 권한 코드. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MemberMapper.java" line="51" column="12"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" compoundref="_member_service_impl_8java" startline="69" endline="86">org.zerock.service.MemberServiceImpl.register</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a2cb61bab65c0b1d937eec8dadf296302" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.MemberMapper.updateMember</definition>
+        <argsstring>(MemberVO member)</argsstring>
+        <name>updateMember</name>
+        <qualifiedname>org.zerock.mapper.MemberMapper.updateMember</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+          <declname>member</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 이름과 선택적 새 비밀번호를 검증하여 수정한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MemberMapper의 statement updateMember에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MemberMapper.xml. SQL 종류: update; 참조 테이블: tbl_member. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>member</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>member 처리 데이터(MemberVO). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MemberMapper.java" line="61" column="12"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1aed01f4d155495030173e8146ba52b7cf" compoundref="_member_service_impl_8java" startline="163" endline="170">org.zerock.service.MemberServiceImpl.modify</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보 계약을 선언하는 인터페이스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1mapper" kindref="compound">org.zerock.mapper</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.mapper.MemberMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/mapper/MemberMapper.java" line="11" column="18" bodyfile="src/main/java/org/zerock/mapper/MemberMapper.java" bodystart="11" bodyend="63"/>
+    <listofallmembers>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a78070c44230727c389bd0037a398781d" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MemberMapper</scope><name>checkId</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a9790efe8ccbd2343b829c69e084056cf" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MemberMapper</scope><name>insertAuth</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1acccf431ad5c09d2dc5d0f5cee5c170b7" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MemberMapper</scope><name>insertMember</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a7640ea1d4b43bf70770c4fa881945f24" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MemberMapper</scope><name>read</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a2cb61bab65c0b1d937eec8dadf296302" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MemberMapper</scope><name>updateMember</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

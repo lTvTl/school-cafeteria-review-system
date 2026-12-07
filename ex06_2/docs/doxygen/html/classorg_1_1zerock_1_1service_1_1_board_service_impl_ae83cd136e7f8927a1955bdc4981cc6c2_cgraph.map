@@ -1,0 +1,5 @@
+<map id="org.zerock.service.BoardServiceImpl.getList" name="org.zerock.service.BoardServiceImpl.getList">
+<area shape="rect" id="Node000001" title="페이징 및 검색 조건에 맞는 게시글 목록을 조회한다." alt="" coords="5,5,172,48"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a29ffa393d1b2063fd993454ba6f5c7ae" title="게시글 목록 조회 (페이징, 검색 조건 포함)" alt="" coords="220,5,452,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,24,207,26,201,27,172,29"/>
+</map>

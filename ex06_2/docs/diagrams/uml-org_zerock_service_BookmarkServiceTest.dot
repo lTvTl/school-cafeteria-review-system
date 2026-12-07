@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_BookmarkServiceTest" [label="org.zerock.service\nBookmarkServiceTest\n- service: BookmarkService\n- calls: List<String>\n- inserted: BookmarkVO\n- exists: int\n- count: int\n- missing: boolean\n- deletedUser: String\n+ setup(): void\n+ clear(): void\n- expect(status: HttpStatus, action: Runnable): void\n+ writesAndPrivateListRequireAuthentication(): void\n+ repeatedAddIsIdempotentAndUsesAuthenticatedUser(): void\n+ removalCannotDeleteAnotherUserAndNeverMakesCountNegative(): void\n+ invalidAndMissingMenusReturn404BeforeWriting(): void\n+ readsReturnActualCountAndUserList(): void"];
+"org_zerock_service_BookmarkService" [label="org.zerock.service.BookmarkService"];
+"org_zerock_domain_BookmarkVO" [label="org.zerock.domain.BookmarkVO"];
+"org_zerock_service_BookmarkServiceImpl" [label="org.zerock.service.BookmarkServiceImpl"];
+"org_zerock_service_BookmarkServiceTest" -> "org_zerock_service_BookmarkService" [label="멤버 연관"];
+"org_zerock_service_BookmarkServiceTest" -> "org_zerock_domain_BookmarkVO" [label="멤버 연관"];
+"org_zerock_service_BookmarkServiceTest" -> "org_zerock_service_BookmarkServiceImpl" [label="메서드 호출"];
+}

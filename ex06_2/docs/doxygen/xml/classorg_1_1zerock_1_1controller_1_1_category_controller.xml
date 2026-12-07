@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_category_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::CategoryController</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_category_controller_1a7e8248e3e1651c4f53f47376b6eec077" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">MenuService</ref></type>
+        <definition>MenuService org.zerock.controller.CategoryController.service</definition>
+        <argsstring></argsstring>
+        <name>service</name>
+        <qualifiedname>org.zerock.controller.CategoryController.service</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>service: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">MenuService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/CategoryController.java" line="34" column="21" bodyfile="src/main/java/org/zerock/controller/CategoryController.java" bodystart="34" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_1a53e20b737f5b1706df56acfe361aeac6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.CategoryController.category</definition>
+        <argsstring>(@RequestParam(value=&quot;type&quot;, required=false) String type, Model model, HttpServletResponse response)</argsstring>
+        <name>category</name>
+        <qualifiedname>org.zerock.controller.CategoryController.category</qualifiedname>
+        <param>
+          <type>@RequestParam(value=&quot;type&quot;, required=false) String</type>
+          <declname>type</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <param>
+          <type>HttpServletResponse</type>
+          <declname>response</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 카테고리: category에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/category&quot;) . 본문에서 호출하는 주요 처리: model.addAttribute, MenuCategory.values, Collections.emptyList, <ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5a44d8ea93af858f2048c5cd60e7ad91" kindref="member">MenuCategory.fromType</ref>, response.setStatus, category.getType, category.getLabel, service.getListByCategory 등. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>type</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 유형 또는 검색 조건 코드. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>response</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 응답. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/CategoryController.java" line="46" column="15" bodyfile="src/main/java/org/zerock/controller/CategoryController.java" bodystart="46" bodyend="75"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_1a53e20b737f5b1706df56acfe361aeac6" compoundref="_category_controller_8java" startline="46" endline="75">org.zerock.controller.CategoryController.category</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_1a53e20b737f5b1706df56acfe361aeac6" compoundref="_category_controller_8java" startline="46" endline="75">org.zerock.controller.CategoryController.category</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>음식 카테고리 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">org.zerock.service.MenuService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.CategoryController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_category_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-service</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.MenuService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/CategoryController.java" line="28" column="7" bodyfile="src/main/java/org/zerock/controller/CategoryController.java" bodystart="28" bodyend="76"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_1a53e20b737f5b1706df56acfe361aeac6" prot="public" virt="non-virtual"><scope>org::zerock::controller::CategoryController</scope><name>category</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_1a7e8248e3e1651c4f53f47376b6eec077" prot="private" virt="non-virtual"><scope>org::zerock::controller::CategoryController</scope><name>service</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

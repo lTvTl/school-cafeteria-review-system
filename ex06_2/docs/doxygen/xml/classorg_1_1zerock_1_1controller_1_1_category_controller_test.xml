@@ -1,0 +1,309 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_category_controller_test" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::CategoryControllerTest</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kindref="compound">StubMenuMapper</ref></type>
+        <definition>StubMenuMapper org.zerock.controller.CategoryControllerTest.mapper</definition>
+        <argsstring></argsstring>
+        <name>mapper</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.mapper</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mapper: <ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kindref="compound">StubMenuMapper</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="31" column="24" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="31" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a27d01116d1f0166360a54b153c5b295e" compoundref="_category_controller_test_8java" startline="70" endline="75">org.zerock.controller.CategoryControllerTest.defaultCategoryIsMain</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a084e016b63eb41bbd08d9f3384f3ffdd" compoundref="_category_controller_test_8java" startline="105" endline="111">org.zerock.controller.CategoryControllerTest.emptyCategoryIsSuccessfulEmptyList</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aa9f570c01541673c5eba321cf97a326e" compoundref="_category_controller_test_8java" startline="120" endline="127">org.zerock.controller.CategoryControllerTest.invalidCategoriesNeverReachMapper</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" compoundref="_category_controller_test_8java" startline="44" endline="61">org.zerock.controller.CategoryControllerTest.setUp</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" prot="private" static="no" mutable="no">
+        <type>MockMvc</type>
+        <definition>MockMvc org.zerock.controller.CategoryControllerTest.mvc</definition>
+        <argsstring></argsstring>
+        <name>mvc</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.mvc</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mvc: mvc 테스트 상태 또는 검증 입력(MockMvc). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="36" column="17" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="36" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a5fabff0883ab1885a39e79cb136a7d86" compoundref="_category_controller_test_8java" startline="136" endline="143">org.zerock.controller.CategoryControllerTest.databaseFailureReturnsGenericError</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a27d01116d1f0166360a54b153c5b295e" compoundref="_category_controller_test_8java" startline="70" endline="75">org.zerock.controller.CategoryControllerTest.defaultCategoryIsMain</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a084e016b63eb41bbd08d9f3384f3ffdd" compoundref="_category_controller_test_8java" startline="105" endline="111">org.zerock.controller.CategoryControllerTest.emptyCategoryIsSuccessfulEmptyList</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a08fb5c8638210463fb0dfa1f102fd5dd" compoundref="_category_controller_test_8java" startline="152" endline="158">org.zerock.controller.CategoryControllerTest.existingHomeMappingsStillResolve</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aa9f570c01541673c5eba321cf97a326e" compoundref="_category_controller_test_8java" startline="120" endline="127">org.zerock.controller.CategoryControllerTest.invalidCategoriesNeverReachMapper</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" compoundref="_category_controller_test_8java" startline="44" endline="61">org.zerock.controller.CategoryControllerTest.setUp</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CategoryControllerTest.setUp</definition>
+        <argsstring>()</argsstring>
+        <name>setUp</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.setUp</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test" kindref="compound">CategoryControllerTest</ref>: setUp에서 테스트 실행에 필요한 상태와 의존 객체를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: MenuCategory.values, row.setMenuId, category.ordinal, row.setCategory, category.name, row.setMenuName, category.getLabel, row.setAvgRating 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="44" column="13" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="44" bodyend="61"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a7191c92faf05d77eeaaf8b403bfba4e6" compoundref="_category_controller_test_8java" startline="166" endline="177">org.zerock.controller.CategoryControllerTest.homeWithDietService</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" compoundref="_category_controller_test_8java" startline="31">org.zerock.controller.CategoryControllerTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" compoundref="_category_controller_test_8java" startline="36">org.zerock.controller.CategoryControllerTest.mvc</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" compoundref="_stub_menu_mapper_8java" startline="21">org.zerock.menu.StubMenuMapper.rows</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a27d01116d1f0166360a54b153c5b295e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CategoryControllerTest.defaultCategoryIsMain</definition>
+        <argsstring>()</argsstring>
+        <name>defaultCategoryIsMain</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.defaultCategoryIsMain</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>defaultCategoryIsMain 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isOk()).andExpect(view().name(&quot;[비공개 테스트 값]&quot;)).andExpect(model().attribute(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isOk()).andExpect(view().name(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isOk()).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, get, status().isOk, status 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="70" column="13" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="70" bodyend="75"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" compoundref="_stub_menu_mapper_8java" startline="31">org.zerock.menu.StubMenuMapper.lastCategory</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" compoundref="_category_controller_test_8java" startline="31">org.zerock.controller.CategoryControllerTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" compoundref="_category_controller_test_8java" startline="36">org.zerock.controller.CategoryControllerTest.mvc</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a753fa1bfcb8f501704f44cbffb5fbd4b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CategoryControllerTest.allFiveCategoriesRetainRatingsAndBookmarks</definition>
+        <argsstring>()</argsstring>
+        <name>allFiveCategoriesRetainRatingsAndBookmarks</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.allFiveCategoriesRetainRatingsAndBookmarks</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>allFiveCategoriesRetainRatingsAndBookmarks 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: MenuCategory.values, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, category.getType())).andExpect(status().isOk()).andExpect(model().attribute(&quot;[비공개 테스트 값]&quot;, category.getType())).andExpect(model().attribute(&quot;[비공개 테스트 값]&quot;, 1)).andReturn, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, category.getType())).andExpect(status().isOk()).andExpect(model().attribute(&quot;[비공개 테스트 값]&quot;, category.getType())).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, category.getType())).andExpect(status().isOk()).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, category.getType())).andExpect, mvc.perform, get(&quot;[비공개 테스트 값]&quot;).param, get 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="85" column="13" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="85" bodyend="96"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a753fa1bfcb8f501704f44cbffb5fbd4b" compoundref="_category_controller_test_8java" startline="85" endline="96">org.zerock.controller.CategoryControllerTest.allFiveCategoriesRetainRatingsAndBookmarks</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a753fa1bfcb8f501704f44cbffb5fbd4b" compoundref="_category_controller_test_8java" startline="85" endline="96">org.zerock.controller.CategoryControllerTest.allFiveCategoriesRetainRatingsAndBookmarks</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a084e016b63eb41bbd08d9f3384f3ffdd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CategoryControllerTest.emptyCategoryIsSuccessfulEmptyList</definition>
+        <argsstring>()</argsstring>
+        <name>emptyCategoryIsSuccessfulEmptyList</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.emptyCategoryIsSuccessfulEmptyList</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>emptyCategoryIsSuccessfulEmptyList 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mapper.rows.clear, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect(status().isOk()).andExpect(model().attribute(&quot;[비공개 테스트 값]&quot;, 0)).andReturn, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect(status().isOk()).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, get(&quot;[비공개 테스트 값]&quot;).param, get, status().isOk 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="105" column="13" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="105" bodyend="111"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" compoundref="_category_controller_test_8java" startline="31">org.zerock.controller.CategoryControllerTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" compoundref="_category_controller_test_8java" startline="36">org.zerock.controller.CategoryControllerTest.mvc</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" compoundref="_stub_menu_mapper_8java" startline="21">org.zerock.menu.StubMenuMapper.rows</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aa9f570c01541673c5eba321cf97a326e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CategoryControllerTest.invalidCategoriesNeverReachMapper</definition>
+        <argsstring>()</argsstring>
+        <name>invalidCategoriesNeverReachMapper</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.invalidCategoriesNeverReachMapper</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>invalidCategoriesNeverReachMapper 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, value)).andExpect(status().isBadRequest()).andExpect(view().name(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, value)).andExpect(status().isBadRequest()).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, value)).andExpect, mvc.perform, get(&quot;[비공개 테스트 값]&quot;).param, get, status().isBadRequest, status 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="120" column="13" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="120" bodyend="127"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" compoundref="_category_controller_test_8java" startline="31">org.zerock.controller.CategoryControllerTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" compoundref="_category_controller_test_8java" startline="36">org.zerock.controller.CategoryControllerTest.mvc</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a5fabff0883ab1885a39e79cb136a7d86" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CategoryControllerTest.databaseFailureReturnsGenericError</definition>
+        <argsstring>()</argsstring>
+        <name>databaseFailureReturnsGenericError</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.databaseFailureReturnsGenericError</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>databaseFailureReturnsGenericError 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isInternalServerError()).andExpect(view().name(&quot;[비공개 테스트 값]&quot;)).andExpect(model().attribute(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andReturn, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isInternalServerError()).andExpect(view().name(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isInternalServerError()).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, get, status().isInternalServerError, status 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="136" column="13" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="136" bodyend="143"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" compoundref="_category_controller_test_8java" startline="36">org.zerock.controller.CategoryControllerTest.mvc</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a08fb5c8638210463fb0dfa1f102fd5dd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CategoryControllerTest.existingHomeMappingsStillResolve</definition>
+        <argsstring>()</argsstring>
+        <name>existingHomeMappingsStillResolve</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.existingHomeMappingsStillResolve</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>existingHomeMappingsStillResolve 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, get, view().name, view, mvc.perform(get(&quot;[비공개 테스트 값]&quot; + page)).andExpect(status().isOk()).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot; + page)).andExpect, status().isOk 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="152" column="13" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="152" bodyend="158"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" compoundref="_category_controller_test_8java" startline="36">org.zerock.controller.CategoryControllerTest.mvc</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a7191c92faf05d77eeaaf8b403bfba4e6" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller" kindref="compound">HomeController</ref></type>
+        <definition>HomeController org.zerock.controller.CategoryControllerTest.homeWithDietService</definition>
+        <argsstring>()</argsstring>
+        <name>homeWithDietService</name>
+        <qualifiedname>org.zerock.controller.CategoryControllerTest.homeWithDietService</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test" kindref="compound">CategoryControllerTest</ref>: homeWithDietService에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: java.lang.reflect.Proxy.newProxyInstance, getClass().getClassLoader, getClass, java.util.Collections.emptyList, org.springframework.test.util.ReflectionTestUtils.setField. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <simplesect kind="return"><para><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller" kindref="compound">HomeController</ref> 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="166" column="28" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="166" bodyend="177"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" compoundref="_category_controller_test_8java" startline="44" endline="61">org.zerock.controller.CategoryControllerTest.setUp</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller" kindref="compound">CategoryController</ref> 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 테스트 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.CategoryControllerTest</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-mapper</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>org.zerock.mapper.MenuMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.menu.StubMenuMapper</label>
+        <link refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java" line="26" column="7" bodyfile="src/test/java/org/zerock/controller/CategoryControllerTest.java" bodystart="26" bodyend="178"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a753fa1bfcb8f501704f44cbffb5fbd4b" prot="public" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>allFiveCategoriesRetainRatingsAndBookmarks</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a5fabff0883ab1885a39e79cb136a7d86" prot="public" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>databaseFailureReturnsGenericError</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a27d01116d1f0166360a54b153c5b295e" prot="public" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>defaultCategoryIsMain</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a084e016b63eb41bbd08d9f3384f3ffdd" prot="public" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>emptyCategoryIsSuccessfulEmptyList</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a08fb5c8638210463fb0dfa1f102fd5dd" prot="public" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>existingHomeMappingsStillResolve</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a7191c92faf05d77eeaaf8b403bfba4e6" prot="private" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>homeWithDietService</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aa9f570c01541673c5eba321cf97a326e" prot="public" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>invalidCategoriesNeverReachMapper</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" prot="private" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>mapper</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" prot="private" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>mvc</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" prot="public" virt="non-virtual"><scope>org::zerock::controller::CategoryControllerTest</scope><name>setUp</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,32 @@
+{
+  "htmlPages": 832,
+  "svgFiles": 938,
+  "invalidUtf8": [],
+  "replacementChars": [],
+  "missingLinks": [],
+  "missingFragments": [],
+  "externalAssets": [],
+  "searches": {
+    "MenuReviewServiceImpl": 18,
+    "getPage": 5,
+    "menuId": 12,
+    "org.zerock.mapper": 60,
+    "main.jsp": 1,
+    "존재하지않는검색어": 0
+  },
+  "searchPass": true,
+  "koreanTitle": true,
+  "doxygenWarnings": 0,
+  "browser": {
+    "status": "완료",
+    "nativeTitle": "학교식당 리뷰 시스템: 학교식당 리뷰 시스템",
+    "searchResults": 18,
+    "classMethods": 14,
+    "inlineGraphs": 28,
+    "sourceLines": 288,
+    "errors": []
+  },
+  "nativeDoxygenGraphFiles": 487,
+  "filterTest": true,
+  "sensitivePatterns": []
+}

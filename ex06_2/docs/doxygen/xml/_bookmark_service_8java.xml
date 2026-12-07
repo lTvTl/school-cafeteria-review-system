@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_bookmark_service_8java" kind="file" language="Java">
+    <compoundname>BookmarkService.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.zerock.domain.BookmarkStatus</includes>
+    <includes local="no">org.zerock.domain.BookmarkVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/BookmarkService.java</label>
+        <link refid="_bookmark_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.BookmarkStatus</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.BookmarkVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" prot="public">org::zerock::service::BookmarkService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BookmarkStatus;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BookmarkVO;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">BookmarkService</ref><sp/>{</highlight></codeline>
+<codeline lineno="20" refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1aa9645e5dd8ffdcfd062852a9b768e751" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1aa9645e5dd8ffdcfd062852a9b768e751" kindref="member">add</ref>(Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="28" refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1af1b9924f701e2e6ebca4aa4efe9b4a10" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/></highlight><highlight class="keyword">remove</highlight><highlight class="normal">(Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="36" refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1acc1e0a1d0df31a7952525565eab72689" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1acc1e0a1d0df31a7952525565eab72689" kindref="member">getStatus</ref>(Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="43" refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1a9f880a90da33d7d118952d0c258aa6fb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>List&lt;BookmarkVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1a9f880a90da33d7d118952d0c258aa6fb" kindref="member">getMyBookmarks</ref>();</highlight></codeline>
+<codeline lineno="44"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/BookmarkService.java"/>
+  </compounddef>
+</doxygen>

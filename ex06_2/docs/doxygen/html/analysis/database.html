@@ -1,0 +1,497 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>데이터베이스 매핑 · 학교식당 리뷰 시스템</title><link rel="stylesheet" href="style.css"></head><body><nav><a class="brand" href="index.html">학교식당 리뷰 시스템</a><input id="search" placeholder="클래스·메서드·변수·파일 검색" aria-label="문서 검색"><div id="results"></div><details open><summary>프로젝트</summary><a href="index.html">프로젝트 개요</a><a href="features.html">기능 및 요청 흐름</a><a href="packages.html">패키지 목록</a><a href="classes.html">클래스 목록</a><a href="hierarchy.html">클래스 계층 구조</a><a href="members.html">클래스 멤버</a><a href="files.html">파일 목록</a><a href="file-analysis.html">파일별 역할·설정</a><a href="javascript.html">JavaScript/JSP 함수</a><a href="methods.html">메서드 목록</a><a href="database.html">데이터베이스 매핑</a><a href="routes.html">요청·화면 연결</a><a href="graphs.html">관계 다이어그램</a><a href="todos.html">TODO 목록</a><a href="bugs.html">BUG 목록</a><a href="report.html">검증 보고서</a><a href="../index.html">Doxygen 진입점</a></details></nav><main><h1>데이터베이스 매핑</h1><h2>Mapper namespace · statement · SQL · 테이블</h2><table><thead><tr><th>Mapper 메서드</th><th>XML / 동작</th><th>테이블</th><th>SQL</th></tr></thead><tbody><tr><td><a href="class-org_zerock_mapper_AdminMenuCategoryMapper.html#org_zerock_mapper_AdminMenuCategoryMapper_pending_java_sql_Date_">org.zerock.mapper.AdminMenuCategoryMapper.pending(java.sql.Date)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_AdminMenuCategoryMapper_xml.html#L1">src/main/resources/org/zerock/mapper/AdminMenuCategoryMapper.xml:1</a><br>select</td><td>tbl_menu, tbl_daily_diet</td><td><details><summary>SQL / 바인딩 monday</summary><pre>
+        SELECT m.menu_id AS menuId, m.menu_name AS menuName,
+               TO_CHAR(MIN(d.serve_date), &#39;MM.DD (DY)&#39;, &#39;NLS_DATE_LANGUAGE=KOREAN&#39;) AS firstDay,
+               LISTAGG(TO_CHAR(d.serve_date, &#39;DY&#39;, &#39;NLS_DATE_LANGUAGE=KOREAN&#39;) || &#39; &#39; ||
+                   CASE d.meal_time WHEN &#39;BREAKFAST&#39; THEN &#39;조식&#39; WHEN &#39;LUNCH&#39; THEN &#39;중식&#39; ELSE &#39;석식&#39; END, &#39; · &#39;)
+                   WITHIN GROUP (ORDER BY d.serve_date, CASE d.meal_time WHEN &#39;BREAKFAST&#39; THEN 1 WHEN &#39;LUNCH&#39; THEN 2 ELSE 3 END) AS servings
+        FROM tbl_menu m JOIN tbl_daily_diet d ON d.planned_menu_id = m.menu_id
+        WHERE m.category = &#39;ETC&#39; AND m.category_confirmed = &#39;N&#39;
+          AND d.serve_date &gt;= TRUNC(#{monday,jdbcType=DATE}) AND d.serve_date &amp;lt; TRUNC(#{monday,jdbcType=DATE}) + 5
+        GROUP BY m.menu_id, m.menu_name
+        ORDER BY MIN(d.serve_date), m.menu_name, m.menu_id
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_AdminMenuCategoryMapper.html#org_zerock_mapper_AdminMenuCategoryMapper_confirm_long_String_java_sql_Date_">org.zerock.mapper.AdminMenuCategoryMapper.confirm(long,String,java.sql.Date)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_AdminMenuCategoryMapper_xml.html#L1">src/main/resources/org/zerock/mapper/AdminMenuCategoryMapper.xml:1</a><br>update</td><td>tbl_menu, tbl_daily_diet</td><td><details><summary>SQL / 바인딩 category, menuId, monday</summary><pre>
+        UPDATE tbl_menu m SET category = #{category}, category_confirmed = &#39;Y&#39;
+        WHERE m.menu_id = #{menuId} AND 
+        m.category = &#39;ETC&#39; AND m.category_confirmed = &#39;N&#39;
+        AND EXISTS (
+            SELECT 1 FROM tbl_daily_diet d
+            WHERE d.planned_menu_id = m.menu_id
+              AND d.serve_date &gt;= TRUNC(#{monday,jdbcType=DATE})
+              AND d.serve_date &amp;lt; TRUNC(#{monday,jdbcType=DATE}) + 5
+        )
+    
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardAttachMapper.html#org_zerock_mapper_BoardAttachMapper_insert_BoardAttachVO_">org.zerock.mapper.BoardAttachMapper.insert(BoardAttachVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardAttachMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardAttachMapper.xml:1</a><br>insert</td><td>tbl_attach</td><td><details><summary>SQL / 바인딩 uuid, uploadPath, fileName, fileType, bno</summary><pre>
+		insert into tbl_attach (uuid, uploadpath, filename,
+		filetype, bno)
+		values (#{uuid}, #{uploadPath}, #{fileName},
+		#{fileType}, #{bno} )
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardAttachMapper.html#org_zerock_mapper_BoardAttachMapper_delete_String_">org.zerock.mapper.BoardAttachMapper.delete(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardAttachMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardAttachMapper.xml:1</a><br>delete</td><td>tbl_attach</td><td><details><summary>SQL / 바인딩 uuid</summary><pre>
+
+		delete from tbl_attach where uuid = #{uuid}
+
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardAttachMapper.html#org_zerock_mapper_BoardAttachMapper_findByBno_Long_">org.zerock.mapper.BoardAttachMapper.findByBno(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardAttachMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardAttachMapper.xml:1</a><br>select</td><td>tbl_attach</td><td><details><summary>SQL / 바인딩 bno</summary><pre>
+		select * from tbl_attach where bno = #{bno}
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardAttachMapper.html#org_zerock_mapper_BoardAttachMapper_deleteAll_Long_">org.zerock.mapper.BoardAttachMapper.deleteAll(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardAttachMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardAttachMapper.xml:1</a><br>delete</td><td>tbl_attach</td><td><details><summary>SQL / 바인딩 bno</summary><pre>
+
+		delete tbl_attach where bno = #{bno}
+
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardAttachMapper.html#org_zerock_mapper_BoardAttachMapper_getOldFiles__">org.zerock.mapper.BoardAttachMapper.getOldFiles()</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardAttachMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardAttachMapper.xml:1</a><br>select</td><td>tbl_attach</td><td><details><summary>SQL / 바인딩 </summary><pre>
+
+		select * from tbl_attach where uploadpath = to_char(sysdate -1 ,&#39;yyyy\mm\dd&#39;)
+
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_getList__">org.zerock.mapper.BoardMapper.getList()</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 </summary><pre>
+	&lt;![CDATA[
+		select * from tbl_board where
+		bno &gt; 0 and rownum &lt;= 100
+		]]&gt;
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_insert_BoardVO_">org.zerock.mapper.BoardMapper.insert(BoardVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>insert</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 title, content, writer</summary><pre>
+		insert into tbl_board (bno,title,content,writer)
+		values (seq_board.nextval, #{title}, #{content}, nvl(#{writer, jdbcType=VARCHAR}, &#39;[기본 계정값 비공개]&#39;)) &lt;!-- TODO: [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_insertSelectKey_BoardVO_">org.zerock.mapper.BoardMapper.insertSelectKey(BoardVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>insert</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 bno, title, content, writer</summary><pre>
+
+		&lt;selectKey keyProperty=&quot;bno&quot; order=&quot;BEFORE&quot;
+			resultType=&quot;long&quot;&gt;
+			select seq_board.nextval from dual
+		&lt;/selectKey&gt;
+
+		insert into tbl_board (bno,title,content, writer)
+		values (#{bno},
+		#{title}, #{content}, nvl(#{writer, jdbcType=VARCHAR}, &#39;[기본 계정값 비공개]&#39;)) &lt;!-- TODO: [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_read_Long_">org.zerock.mapper.BoardMapper.read(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_member, tbl_board</td><td><details><summary>SQL / 바인딩 bno</summary><pre>
+		select bno, title, content, writer,
+		nvl((select username from tbl_member where userid = tbl_board.writer), writer) as writerName,
+		regdate, updatedate, replycnt from tbl_board where bno =
+		#{bno}
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_delete_Long_">org.zerock.mapper.BoardMapper.delete(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>delete</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 bno</summary><pre>
+		delete tbl_board where bno = #{bno}
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_update_BoardVO_">org.zerock.mapper.BoardMapper.update(BoardVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>update</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 title, content, writer, bno</summary><pre>
+		update tbl_board
+		set title= #{title},
+		content=#{content},
+		writer = nvl(#{writer, jdbcType=VARCHAR}, &#39;[기본 계정값 비공개]&#39;), &lt;!-- TODO: [통합] 세션 유저 정보로 변경 (작성자 본인 검증 필요) --&gt;
+		updateDate = sysdate
+		where bno = #{bno}
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_getListWithPaging_Criteria_">org.zerock.mapper.BoardMapper.getListWithPaging(Criteria)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 pageNum, amount</summary><pre>
+  &lt;![CDATA[
+   select 
+     bno, title, content, writer, regdate, updatedate
+   from 
+       (
+       select /*+INDEX_DESC(tbl_board pk_board) */
+         rownum rn, bno, title, content, writer, regdate, updatedate 
+       from 
+         tbl_board
+      where rownum &lt;= #{pageNum} * #{amount}
+      )
+  where rn &gt; (#{pageNum} -1) * #{amount}   
+ 
+  ]]&gt;
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_getListWithPaging_Criteria_">org.zerock.mapper.BoardMapper.getListWithPaging(Criteria)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_member, tbl_board</td><td><details><summary>SQL / 바인딩 pageNum, amount</summary><pre>
+  &lt;![CDATA[
+  select 
+    bno, title, content, writer,
+    nvl((select username from tbl_member where userid = a.writer), writer) as writerName,
+    regdate, updatedate, replycnt
+  from 
+      (
+      select /*+INDEX_DESC(tbl_board pk_board) */
+        rownum rn, bno, title, content, writer, regdate, updatedate, replycnt 
+      from 
+        tbl_board
+      where 
+  ]]&gt;
+
+  &lt;include refid=&quot;criteria&quot;&gt;&lt;/include&gt; 
+      
+  &lt;![CDATA[    
+      rownum &lt;= #{pageNum} * #{amount}
+      ) a
+  where rn &gt; (#{pageNum} -1) * #{amount}   
+  ]]&gt;
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_getTotalCount_Criteria_">org.zerock.mapper.BoardMapper.getTotalCount(Criteria)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 </summary><pre>
+  select count(*) from tbl_board where 
+  
+    &lt;include refid=&quot;criteria&quot;&gt;&lt;/include&gt; 
+    
+  bno &gt; 0  
+  
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_updateReplyCnt_Long_int_">org.zerock.mapper.BoardMapper.updateReplyCnt(Long,int)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>update</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 amount, bno</summary><pre>
+    update tbl_board set replycnt = replycnt + #{amount} where bno = #{bno}
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_getListByWriter_String_">org.zerock.mapper.BoardMapper.getListByWriter(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 writer</summary><pre>
+    select bno, title, content, writer, regdate, updatedate, replycnt
+    from tbl_board
+    where writer = #{writer}
+    order by bno desc
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_getDailyReviewListWithPaging_Criteria_String_">org.zerock.mapper.BoardMapper.getDailyReviewListWithPaging(Criteria,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_daily_review, tbl_member</td><td><details><summary>SQL / 바인딩 mealTime, cri.pageNum, cri.amount</summary><pre>
+    select
+      daily_review_id as dailyReviewId,
+      serve_date as serveDate,
+      meal_time as mealTime,
+      userid,
+      user_name as userName,
+      star_score as starScore,
+      review_text as reviewText,
+      regdate as regDate,
+      updatedate as updateDate,
+      editable
+    from (
+      select
+        row_number() over (order by r.regdate desc, r.daily_review_id desc) as rn,
+        r.daily_review_id,
+        r.serve_date,
+        r.meal_time,
+        r.userid,
+        m.username as user_name,
+        r.star_score,
+        r.review_text,
+        r.regdate,
+        r.updatedate,
+        1 as editable
+      from tbl_daily_review r
+      join tbl_member m on m.userid = r.userid
+      where trunc(r.regdate) = trunc(cast(systimestamp at time zone &#39;Asia/Seoul&#39; as date))
+      &lt;if test=&quot;mealTime != null and mealTime != &#39;&#39;&quot;&gt;
+        and r.meal_time = #{mealTime}
+      &lt;/if&gt;
+    )
+    &lt;![CDATA[
+    where rn &gt; (#{cri.pageNum} - 1) * #{cri.amount}
+      and rn &lt;= #{cri.pageNum} * #{cri.amount}
+    ]]&gt;
+    order by rn
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_getDailyReviewTotalCount_Criteria_String_">org.zerock.mapper.BoardMapper.getDailyReviewTotalCount(Criteria,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_daily_review, tbl_member</td><td><details><summary>SQL / 바인딩 mealTime</summary><pre>
+    select count(*)
+    from tbl_daily_review r
+    join tbl_member m on m.userid = r.userid
+    where trunc(r.regdate) = trunc(cast(systimestamp at time zone &#39;Asia/Seoul&#39; as date))
+    &lt;if test=&quot;mealTime != null and mealTime != &#39;&#39;&quot;&gt;
+      and r.meal_time = #{mealTime}
+    &lt;/if&gt;
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_getDailyReviewSummary_String_">org.zerock.mapper.BoardMapper.getDailyReviewSummary(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_daily_review, tbl_member</td><td><details><summary>SQL / 바인딩 mealTime</summary><pre>
+    select
+      nvl(round(avg(r.star_score), 2), 0) as avgRating,
+      count(*) as reviewCount,
+      count(case when r.star_score = 5 then 1 end) as star5,
+      count(case when r.star_score = 4 then 1 end) as star4,
+      count(case when r.star_score = 3 then 1 end) as star3,
+      count(case when r.star_score = 2 then 1 end) as star2,
+      count(case when r.star_score = 1 then 1 end) as star1
+    from tbl_daily_review r
+    join tbl_member m on m.userid = r.userid
+    where trunc(r.regdate) = trunc(cast(systimestamp at time zone &#39;Asia/Seoul&#39; as date))
+    &lt;if test=&quot;mealTime != null and mealTime != &#39;&#39;&quot;&gt;
+      and r.meal_time = #{mealTime}
+    &lt;/if&gt;
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_readDailyReview_Long_">org.zerock.mapper.BoardMapper.readDailyReview(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>select</td><td>tbl_daily_review, tbl_member</td><td><details><summary>SQL / 바인딩 dailyReviewId</summary><pre>
+    select
+      r.daily_review_id as dailyReviewId,
+      r.serve_date as serveDate,
+      r.meal_time as mealTime,
+      r.userid,
+      m.username as userName,
+      r.star_score as starScore,
+      r.review_text as reviewText,
+      r.regdate as regDate,
+      r.updatedate as updateDate,
+      case
+        when trunc(r.regdate) = trunc(cast(systimestamp at time zone &#39;Asia/Seoul&#39; as date)) then 1
+        else 0
+      end as editable
+    from tbl_daily_review r
+    join tbl_member m on m.userid = r.userid
+    where r.daily_review_id = #{dailyReviewId}
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_updateDailyReview_DailyReviewVO_">org.zerock.mapper.BoardMapper.updateDailyReview(DailyReviewVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>update</td><td>tbl_daily_review</td><td><details><summary>SQL / 바인딩 starScore, reviewText, dailyReviewId, userid</summary><pre>
+    update tbl_daily_review
+    set star_score = #{starScore},
+        review_text = #{reviewText},
+        updatedate = cast(systimestamp at time zone &#39;Asia/Seoul&#39; as date)
+    where daily_review_id = #{dailyReviewId}
+      and userid = #{userid}
+      and trunc(regdate) = trunc(cast(systimestamp at time zone &#39;Asia/Seoul&#39; as date))
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BoardMapper.html#org_zerock_mapper_BoardMapper_deleteDailyReview_Long_">org.zerock.mapper.BoardMapper.deleteDailyReview(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BoardMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BoardMapper.xml:1</a><br>delete</td><td>tbl_daily_review</td><td><details><summary>SQL / 바인딩 dailyReviewId</summary><pre>
+    delete from tbl_daily_review
+    where daily_review_id = #{dailyReviewId}
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BookmarkMapper.html#org_zerock_mapper_BookmarkMapper_lockMenu_Long_">org.zerock.mapper.BookmarkMapper.lockMenu(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BookmarkMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BookmarkMapper.xml:1</a><br>select</td><td>tbl_menu</td><td><details><summary>SQL / 바인딩 menuId</summary><pre>
+        SELECT menu_id FROM tbl_menu WHERE menu_id = #{menuId} FOR UPDATE
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BookmarkMapper.html#org_zerock_mapper_BookmarkMapper_exists_Long_String_">org.zerock.mapper.BookmarkMapper.exists(Long,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BookmarkMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BookmarkMapper.xml:1</a><br>select</td><td>tbl_bookmark</td><td><details><summary>SQL / 바인딩 menuId, userid</summary><pre>
+        SELECT COUNT(*) FROM tbl_bookmark WHERE menu_id = #{menuId} AND userid = #{userid,jdbcType=VARCHAR}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BookmarkMapper.html#org_zerock_mapper_BookmarkMapper_insert_BookmarkVO_">org.zerock.mapper.BookmarkMapper.insert(BookmarkVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BookmarkMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BookmarkMapper.xml:1</a><br>insert</td><td>tbl_bookmark</td><td><details><summary>SQL / 바인딩 bookmarkId, userid, menuId</summary><pre>
+        &lt;selectKey keyProperty=&quot;bookmarkId&quot; resultType=&quot;long&quot; order=&quot;BEFORE&quot;&gt;
+            SELECT seq_bookmark.NEXTVAL FROM dual
+        &lt;/selectKey&gt;
+        INSERT INTO tbl_bookmark(bookmark_id, userid, menu_id)
+        VALUES (#{bookmarkId}, #{userid}, #{menuId})
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BookmarkMapper.html#org_zerock_mapper_BookmarkMapper_delete_Long_String_">org.zerock.mapper.BookmarkMapper.delete(Long,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BookmarkMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BookmarkMapper.xml:1</a><br>delete</td><td>tbl_bookmark</td><td><details><summary>SQL / 바인딩 menuId, userid</summary><pre>
+        DELETE FROM tbl_bookmark WHERE menu_id = #{menuId} AND userid = #{userid}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BookmarkMapper.html#org_zerock_mapper_BookmarkMapper_countByMenu_Long_">org.zerock.mapper.BookmarkMapper.countByMenu(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BookmarkMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BookmarkMapper.xml:1</a><br>select</td><td>tbl_bookmark</td><td><details><summary>SQL / 바인딩 menuId</summary><pre>
+        SELECT COUNT(*) FROM tbl_bookmark WHERE menu_id = #{menuId}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BookmarkMapper.html#org_zerock_mapper_BookmarkMapper_getListByUser_String_">org.zerock.mapper.BookmarkMapper.getListByUser(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BookmarkMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BookmarkMapper.xml:1</a><br>select</td><td>tbl_bookmark</td><td><details><summary>SQL / 바인딩 userid</summary><pre>
+        SELECT bookmark_id, userid, menu_id, regdate FROM tbl_bookmark
+        WHERE userid = #{userid} ORDER BY regdate DESC, bookmark_id DESC
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_BookmarkMapper.html#org_zerock_mapper_BookmarkMapper_refreshCount_Long_">org.zerock.mapper.BookmarkMapper.refreshCount(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_BookmarkMapper_xml.html#L1">src/main/resources/org/zerock/mapper/BookmarkMapper.xml:1</a><br>update</td><td>tbl_menu, tbl_bookmark</td><td><details><summary>SQL / 바인딩 menuId</summary><pre>
+        UPDATE tbl_menu SET bookmark_cnt = (SELECT COUNT(*) FROM tbl_bookmark WHERE menu_id = #{menuId})
+        WHERE menu_id = #{menuId}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyDietMapper.html#org_zerock_mapper_DailyDietMapper_getDietList_int_String_">org.zerock.mapper.DailyDietMapper.getDietList(int,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyDietMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyDietMapper.xml:1</a><br>select</td><td>tbl_bookmark, tbl_daily_diet, tbl_menu</td><td><details><summary>SQL / 바인딩 userid, dayOffset</summary><pre>
+		SELECT d.diet_id dietId, d.serve_date serveDate, d.meal_time mealTime,
+			d.planned_menu_id plannedMenuId, d.actual_menu_id actualMenuId, d.is_matched isMatched,
+			NVL(a.menu_name, p.menu_name) menuName, NVL(a.category, p.category) category,
+			p.menu_name plannedMenuName,
+			CASE WHEN EXISTS (
+				SELECT 1 FROM tbl_bookmark b
+				WHERE b.userid = #{userid,jdbcType=VARCHAR}
+				AND b.menu_id = NVL(d.actual_menu_id, d.planned_menu_id)
+			) THEN 1 ELSE 0 END bookmarked
+		FROM tbl_daily_diet d JOIN tbl_menu p ON p.menu_id = d.planned_menu_id
+		LEFT JOIN tbl_menu a ON a.menu_id = d.actual_menu_id
+		WHERE d.serve_date = TRUNC(SYSDATE) + #{dayOffset}
+		ORDER BY CASE NVL(a.category, p.category)
+			WHEN &#39;MAIN&#39; THEN 1 WHEN &#39;SIDE&#39; THEN 2 WHEN &#39;DESSERT&#39; THEN 3 WHEN &#39;DRINK&#39; THEN 4 ELSE 5 END,
+			d.diet_id
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_today__">org.zerock.mapper.DailyReviewMapper.today()</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>select</td><td></td><td><details><summary>SQL / 바인딩 </summary><pre>SELECT TRUNC(CAST(SYSTIMESTAMP AT TIME ZONE &#39;Asia/Seoul&#39; AS DATE)) FROM dual</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_lockUser_String_">org.zerock.mapper.DailyReviewMapper.lockUser(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>select</td><td>tbl_member</td><td><details><summary>SQL / 바인딩 userid</summary><pre>
+        SELECT userid FROM tbl_member WHERE userid = #{userid} FOR UPDATE
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_getSummary_Date_String_">org.zerock.mapper.DailyReviewMapper.getSummary(Date,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>select</td><td>tbl_daily_review</td><td><details><summary>SQL / 바인딩 serveDate, mealTime</summary><pre>
+        SELECT NVL(ROUND(AVG(star_score), 2), 0) AS avg_rating, COUNT(*) AS review_count,
+            COUNT(CASE WHEN star_score = 1 THEN 1 END) AS star1,
+            COUNT(CASE WHEN star_score = 2 THEN 1 END) AS star2,
+            COUNT(CASE WHEN star_score = 3 THEN 1 END) AS star3,
+            COUNT(CASE WHEN star_score = 4 THEN 1 END) AS star4,
+            COUNT(CASE WHEN star_score = 5 THEN 1 END) AS star5
+        FROM tbl_daily_review WHERE serve_date = #{serveDate,jdbcType=DATE} AND meal_time = #{mealTime}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_getList_Date_long_long_String_">org.zerock.mapper.DailyReviewMapper.getList(Date,long,long,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>select</td><td>tbl_daily_review, tbl_member</td><td><details><summary>SQL / 바인딩 serveDate, mealTime, start, end</summary><pre>
+        SELECT * FROM (
+            SELECT 
+        r.daily_review_id, r.meal_time, r.serve_date, r.userid, m.username AS user_name,
+        r.star_score, r.review_text, r.regdate, r.updatedate,
+        CASE WHEN r.serve_date = &lt;include refid=&quot;today&quot;/&gt; THEN 1 ELSE 0 END AS editable
+    ,
+                ROW_NUMBER() OVER (ORDER BY r.regdate DESC, r.daily_review_id DESC) AS rn
+            FROM tbl_daily_review r JOIN tbl_member m ON m.userid = r.userid
+            WHERE r.serve_date = #{serveDate,jdbcType=DATE} AND meal_time = #{mealTime}
+        ) WHERE rn BETWEEN #{start} AND #{end} ORDER BY rn
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_findOwn_Date_String_String_">org.zerock.mapper.DailyReviewMapper.findOwn(Date,String,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>select</td><td>tbl_daily_review, tbl_member</td><td><details><summary>SQL / 바인딩 serveDate, mealTime, userid</summary><pre>
+        SELECT 
+        r.daily_review_id, r.meal_time, r.serve_date, r.userid, m.username AS user_name,
+        r.star_score, r.review_text, r.regdate, r.updatedate,
+        CASE WHEN r.serve_date = &lt;include refid=&quot;today&quot;/&gt; THEN 1 ELSE 0 END AS editable
+    
+        FROM tbl_daily_review r JOIN tbl_member m ON m.userid = r.userid
+        WHERE r.serve_date = #{serveDate,jdbcType=DATE} AND meal_time = #{mealTime} AND r.userid = #{userid}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_read_Long_">org.zerock.mapper.DailyReviewMapper.read(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>select</td><td>tbl_daily_review, tbl_member</td><td><details><summary>SQL / 바인딩 reviewId</summary><pre>
+        SELECT 
+        r.daily_review_id, r.meal_time, r.serve_date, r.userid, m.username AS user_name,
+        r.star_score, r.review_text, r.regdate, r.updatedate,
+        CASE WHEN r.serve_date = &lt;include refid=&quot;today&quot;/&gt; THEN 1 ELSE 0 END AS editable
+    
+        FROM tbl_daily_review r JOIN tbl_member m ON m.userid = r.userid
+        WHERE r.daily_review_id = #{reviewId}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_insert_DailyReviewVO_">org.zerock.mapper.DailyReviewMapper.insert(DailyReviewVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>insert</td><td>tbl_daily_review, tbl_daily_diet</td><td><details><summary>SQL / 바인딩 dailyReviewId, mealTime, userid, starScore, reviewText, serveDate</summary><pre>
+        &lt;selectKey keyProperty=&quot;dailyReviewId&quot; resultType=&quot;long&quot; order=&quot;BEFORE&quot;&gt;
+            SELECT seq_daily_review.NEXTVAL FROM dual
+        &lt;/selectKey&gt;
+        INSERT INTO tbl_daily_review (daily_review_id, serve_date, meal_time, userid, star_score, review_text, regdate)
+        SELECT #{dailyReviewId}, TRUNC(CAST(SYSTIMESTAMP AT TIME ZONE &#39;Asia/Seoul&#39; AS DATE)), #{mealTime}, #{userid}, #{starScore}, #{reviewText},
+            CAST(SYSTIMESTAMP AT TIME ZONE &#39;Asia/Seoul&#39; AS DATE)
+        FROM dual WHERE #{serveDate,jdbcType=DATE} = TRUNC(CAST(SYSTIMESTAMP AT TIME ZONE &#39;Asia/Seoul&#39; AS DATE))
+          AND EXISTS (SELECT 1 FROM tbl_daily_diet WHERE serve_date = #{serveDate,jdbcType=DATE} AND meal_time = #{mealTime})
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_update_DailyReviewVO_">org.zerock.mapper.DailyReviewMapper.update(DailyReviewVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>update</td><td>tbl_daily_review</td><td><details><summary>SQL / 바인딩 starScore, reviewText, dailyReviewId, userid</summary><pre>
+        UPDATE tbl_daily_review SET star_score = #{starScore}, review_text = #{reviewText},
+            updatedate = CAST(SYSTIMESTAMP AT TIME ZONE &#39;Asia/Seoul&#39; AS DATE)
+        WHERE daily_review_id = #{dailyReviewId} AND userid = #{userid}
+          AND serve_date = TRUNC(CAST(SYSTIMESTAMP AT TIME ZONE &#39;Asia/Seoul&#39; AS DATE))
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_DailyReviewMapper.html#org_zerock_mapper_DailyReviewMapper_delete_Long_String_">org.zerock.mapper.DailyReviewMapper.delete(Long,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_DailyReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/DailyReviewMapper.xml:1</a><br>delete</td><td>tbl_daily_review</td><td><details><summary>SQL / 바인딩 reviewId, userid</summary><pre>
+        DELETE FROM tbl_daily_review WHERE daily_review_id = #{reviewId} AND userid = #{userid}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MemberMapper.html#org_zerock_mapper_MemberMapper_read_String_">org.zerock.mapper.MemberMapper.read(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MemberMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MemberMapper.xml:1</a><br>select</td><td>tbl_member, tbl_member_auth</td><td><details><summary>SQL / 바인딩 userid</summary><pre>
+SELECT 
+  mem.userid,  userpw, username, enabled, regdate, updatedate, auth
+FROM 
+  tbl_member mem LEFT OUTER JOIN tbl_member_auth auth on mem.userid = auth.userid 
+WHERE mem.userid = #{userid} 
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MemberMapper.html#org_zerock_mapper_MemberMapper_checkId_String_">org.zerock.mapper.MemberMapper.checkId(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MemberMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MemberMapper.xml:1</a><br>select</td><td>tbl_member</td><td><details><summary>SQL / 바인딩 userid</summary><pre>
+    SELECT COUNT(*) FROM tbl_member WHERE userid = #{userid}
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MemberMapper.html#org_zerock_mapper_MemberMapper_insertMember_MemberVO_">org.zerock.mapper.MemberMapper.insertMember(MemberVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MemberMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MemberMapper.xml:1</a><br>insert</td><td>tbl_member</td><td><details><summary>SQL / 바인딩 userid, userpw, userName</summary><pre>
+    INSERT INTO tbl_member (userid, userpw, username)
+    VALUES (#{userid}, #{userpw}, #{userName})
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MemberMapper.html#org_zerock_mapper_MemberMapper_insertAuth_AuthVO_">org.zerock.mapper.MemberMapper.insertAuth(AuthVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MemberMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MemberMapper.xml:1</a><br>insert</td><td>tbl_member_auth</td><td><details><summary>SQL / 바인딩 userid, auth</summary><pre>
+    INSERT INTO tbl_member_auth (userid, auth)
+    VALUES (#{userid}, #{auth})
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MemberMapper.html#org_zerock_mapper_MemberMapper_updateMember_MemberVO_">org.zerock.mapper.MemberMapper.updateMember(MemberVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MemberMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MemberMapper.xml:1</a><br>update</td><td>tbl_member</td><td><details><summary>SQL / 바인딩 userName, userpw, userid</summary><pre>
+    UPDATE tbl_member
+    SET username = #{userName},
+        &lt;if test=&quot;userpw != null and userpw != &#39;&#39;&quot;&gt;
+        userpw = #{userpw},
+        &lt;/if&gt;
+        updatedate = SYSDATE
+    WHERE userid = #{userid}
+  </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuMapper.html#org_zerock_mapper_MenuMapper_getList__">org.zerock.mapper.MenuMapper.getList()</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuMapper.xml:1</a><br>select</td><td>tbl_menu</td><td><details><summary>SQL / 바인딩 </summary><pre>
+		select 
+		menu_id, menu_name, category, avg_rating, bookmark_cnt, regdate
+	
+		from tbl_menu
+		order by menu_name asc, menu_id asc
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuMapper.html#org_zerock_mapper_MenuMapper_getListByCategory_String_String_">org.zerock.mapper.MenuMapper.getListByCategory(String,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuMapper.xml:1</a><br>select</td><td>tbl_bookmark, tbl_menu</td><td><details><summary>SQL / 바인딩 userid, category</summary><pre>
+		select m.menu_id, m.menu_name, m.category, m.avg_rating, m.regdate,
+			(select count(*) from tbl_bookmark b where b.menu_id = m.menu_id) as bookmark_cnt,
+			case when exists (select 1 from tbl_bookmark b where b.menu_id = m.menu_id
+				and b.userid = #{userid,jdbcType=VARCHAR}) then 1 else 0 end as bookmarked
+		from tbl_menu m
+		where category = #{category, jdbcType=VARCHAR}
+		order by menu_name asc, menu_id asc
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuMapper.html#org_zerock_mapper_MenuMapper_read_Long_">org.zerock.mapper.MenuMapper.read(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuMapper.xml:1</a><br>select</td><td>tbl_menu</td><td><details><summary>SQL / 바인딩 menuId</summary><pre>
+		select 
+		menu_id, menu_name, category, avg_rating, bookmark_cnt, regdate
+	
+		from tbl_menu
+		where menu_id = #{menuId, jdbcType=NUMERIC}
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuMapper.html#org_zerock_mapper_MenuMapper_getCountByCategory_String_">org.zerock.mapper.MenuMapper.getCountByCategory(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuMapper.xml:1</a><br>select</td><td>tbl_menu</td><td><details><summary>SQL / 바인딩 category</summary><pre>
+		select count(*) from tbl_menu
+		where category = #{category, jdbcType=VARCHAR}
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuMapper.html#org_zerock_mapper_MenuMapper_getBookmarkedListByUserid_String_">org.zerock.mapper.MenuMapper.getBookmarkedListByUserid(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuMapper.xml:1</a><br>select</td><td>tbl_bookmark, tbl_menu</td><td><details><summary>SQL / 바인딩 userid</summary><pre>
+		select m.menu_id, m.menu_name, m.category, m.avg_rating,
+			(select count(*) from tbl_bookmark b2 where b2.menu_id = m.menu_id) as bookmark_cnt,
+			1 as bookmarked,
+			b.regdate as regdate
+		from tbl_bookmark b
+		join tbl_menu m on m.menu_id = b.menu_id
+		where b.userid = #{userid, jdbcType=VARCHAR}
+		order by b.regdate desc, b.bookmark_id desc
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_lockMenu_Long_">org.zerock.mapper.MenuReviewMapper.lockMenu(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>select</td><td>tbl_menu</td><td><details><summary>SQL / 바인딩 menuId</summary><pre>
+        SELECT menu_id FROM tbl_menu WHERE menu_id = #{menuId} FOR UPDATE
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_getList_Long_long_long_">org.zerock.mapper.MenuReviewMapper.getList(Long,long,long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>select</td><td>tbl_menu_review, tbl_member</td><td><details><summary>SQL / 바인딩 menuId, start, end</summary><pre>
+        SELECT * FROM (
+            SELECT 
+        r.review_id, r.menu_id, r.diet_id, r.userid, m.username AS user_name,
+        r.star_score, r.review_text, r.regdate, r.updatedate,
+        CASE WHEN TRUNC(r.regdate) = TRUNC(SYSDATE) THEN 1 ELSE 0 END AS editable
+    ,
+                ROW_NUMBER() OVER (ORDER BY r.regdate DESC, r.review_id DESC) AS rn
+            FROM tbl_menu_review r JOIN tbl_member m ON m.userid = r.userid
+            WHERE r.menu_id = #{menuId} AND r.is_deleted = 0
+        ) WHERE rn BETWEEN #{start} AND #{end} ORDER BY rn
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_getListByUserid_String_">org.zerock.mapper.MenuReviewMapper.getListByUserid(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>select</td><td>tbl_menu_review, tbl_member, tbl_menu</td><td><details><summary>SQL / 바인딩 userid</summary><pre>
+        SELECT 
+        r.review_id, r.menu_id, r.diet_id, r.userid, m.username AS user_name,
+        r.star_score, r.review_text, r.regdate, r.updatedate,
+        CASE WHEN TRUNC(r.regdate) = TRUNC(SYSDATE) THEN 1 ELSE 0 END AS editable
+    , mu.menu_name
+        FROM tbl_menu_review r
+        JOIN tbl_member m ON m.userid = r.userid
+        JOIN tbl_menu mu ON mu.menu_id = r.menu_id
+        WHERE r.userid = #{userid} AND r.is_deleted = 0
+        ORDER BY r.regdate DESC, r.review_id DESC
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_read_Long_">org.zerock.mapper.MenuReviewMapper.read(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>select</td><td>tbl_menu_review, tbl_member</td><td><details><summary>SQL / 바인딩 reviewId</summary><pre>
+        SELECT 
+        r.review_id, r.menu_id, r.diet_id, r.userid, m.username AS user_name,
+        r.star_score, r.review_text, r.regdate, r.updatedate,
+        CASE WHEN TRUNC(r.regdate) = TRUNC(SYSDATE) THEN 1 ELSE 0 END AS editable
+    
+        FROM tbl_menu_review r JOIN tbl_member m ON m.userid = r.userid
+        WHERE r.review_id = #{reviewId} AND r.is_deleted = 0
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_countToday_Long_String_">org.zerock.mapper.MenuReviewMapper.countToday(Long,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>select</td><td>tbl_menu_review</td><td><details><summary>SQL / 바인딩 menuId, userid</summary><pre>
+        SELECT COUNT(*) FROM tbl_menu_review
+        WHERE menu_id = #{menuId} AND userid = #{userid} AND TRUNC(regdate) = TRUNC(SYSDATE)
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_getSummary_Long_">org.zerock.mapper.MenuReviewMapper.getSummary(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>select</td><td>tbl_menu_review</td><td><details><summary>SQL / 바인딩 menuId</summary><pre>
+        SELECT #{menuId} AS menu_id, NVL(ROUND(AVG(star_score), 2), 0) AS avg_rating,
+            COUNT(*) AS review_count,
+            COUNT(CASE WHEN star_score = 1 THEN 1 END) AS star1,
+            COUNT(CASE WHEN star_score = 2 THEN 1 END) AS star2,
+            COUNT(CASE WHEN star_score = 3 THEN 1 END) AS star3,
+            COUNT(CASE WHEN star_score = 4 THEN 1 END) AS star4,
+            COUNT(CASE WHEN star_score = 5 THEN 1 END) AS star5
+        FROM tbl_menu_review WHERE menu_id = #{menuId} AND is_deleted = 0
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_insert_MenuReviewVO_">org.zerock.mapper.MenuReviewMapper.insert(MenuReviewVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>insert</td><td>tbl_menu_review</td><td><details><summary>SQL / 바인딩 reviewId, menuId, userid, starScore, reviewText</summary><pre>
+        &lt;selectKey keyProperty=&quot;reviewId&quot; resultType=&quot;long&quot; order=&quot;BEFORE&quot;&gt;
+            SELECT seq_menu_review.NEXTVAL FROM dual
+        &lt;/selectKey&gt;
+        INSERT INTO tbl_menu_review (review_id, menu_id, userid, star_score, review_text)
+        VALUES (#{reviewId}, #{menuId}, #{userid}, #{starScore}, #{reviewText})
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_update_MenuReviewVO_">org.zerock.mapper.MenuReviewMapper.update(MenuReviewVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>update</td><td>tbl_menu_review</td><td><details><summary>SQL / 바인딩 starScore, reviewText, reviewId, menuId, userid</summary><pre>
+        UPDATE tbl_menu_review SET star_score = #{starScore}, review_text = #{reviewText}, updatedate = SYSDATE
+        WHERE review_id = #{reviewId} AND menu_id = #{menuId} AND userid = #{userid}
+          AND TRUNC(regdate) = TRUNC(SYSDATE) AND is_deleted = 0
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_delete_Long_Long_String_">org.zerock.mapper.MenuReviewMapper.delete(Long,Long,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>update</td><td>tbl_menu_review</td><td><details><summary>SQL / 바인딩 reviewId, menuId, userid</summary><pre>
+        UPDATE tbl_menu_review SET is_deleted = 1, review_text = &#39;[deleted]&#39;, star_score = 1,
+            diet_id = NULL, updatedate = SYSDATE
+        WHERE review_id = #{reviewId} AND menu_id = #{menuId} AND userid = #{userid} AND is_deleted = 0
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_MenuReviewMapper.html#org_zerock_mapper_MenuReviewMapper_refreshAverage_Long_">org.zerock.mapper.MenuReviewMapper.refreshAverage(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_MenuReviewMapper_xml.html#L1">src/main/resources/org/zerock/mapper/MenuReviewMapper.xml:1</a><br>update</td><td>tbl_menu, tbl_menu_review</td><td><details><summary>SQL / 바인딩 menuId</summary><pre>
+        UPDATE tbl_menu SET avg_rating = (
+            SELECT NVL(ROUND(AVG(star_score), 2), 0) FROM tbl_menu_review WHERE menu_id = #{menuId} AND is_deleted = 0
+        ) WHERE menu_id = #{menuId}
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_PreferredMenuMapper.html#org_zerock_mapper_PreferredMenuMapper_list_String_Integer_String_">org.zerock.mapper.PreferredMenuMapper.list(String,Integer,String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_PreferredMenuMapper_xml.html#L1">src/main/resources/org/zerock/mapper/PreferredMenuMapper.xml:1</a><br>select</td><td>tbl_menu, tbl_menu_review, tbl_bookmark, tbl_daily_diet</td><td><details><summary>SQL / 바인딩 category, ratingBand</summary><pre>
+        SELECT m.menu_id AS menuId, m.menu_name AS menuName, m.category,
+               r.rating AS avgRating, NVL(b.cnt, 0) AS bookmarkCnt, d.last_served AS lastServed
+        FROM tbl_menu m
+        LEFT JOIN (SELECT menu_id, ROUND(AVG(star_score), 2) rating FROM tbl_menu_review
+                   WHERE is_deleted = 0 GROUP BY menu_id) r ON r.menu_id = m.menu_id
+        LEFT JOIN (SELECT menu_id, COUNT(*) cnt FROM tbl_bookmark GROUP BY menu_id) b ON b.menu_id = m.menu_id
+        LEFT JOIN (SELECT NVL(actual_menu_id, planned_menu_id) menu_id, MAX(serve_date) last_served
+                   FROM tbl_daily_diet WHERE serve_date &amp;lt;= TRUNC(SYSDATE)
+                   GROUP BY NVL(actual_menu_id, planned_menu_id)) d ON d.menu_id = m.menu_id
+        &lt;where&gt;
+            &lt;if test=&quot;category != null&quot;&gt;m.category = #{category}&lt;/if&gt;
+            &lt;if test=&quot;ratingBand != null&quot;&gt;AND TRUNC(r.rating) = #{ratingBand}&lt;/if&gt;
+        &lt;/where&gt;
+        ORDER BY
+        &lt;choose&gt;
+            &lt;when test=&quot;sort == &#39;bookmarks&#39;&quot;&gt;NVL(b.cnt, 0) DESC,&lt;/when&gt;
+            &lt;when test=&quot;sort == &#39;recent&#39;&quot;&gt;d.last_served DESC NULLS LAST,&lt;/when&gt;
+        &lt;/choose&gt;
+        NLSSORT(m.menu_name, &#39;NLS_SORT=KOREAN_M&#39;), m.menu_id
+    </pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_insert_ReplyVO_">org.zerock.mapper.ReplyMapper.insert(ReplyVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>insert</td><td>tbl_reply</td><td><details><summary>SQL / 바인딩 bno, reply, replyer</summary><pre>
+
+		insert into tbl_reply (rno, bno, reply, replyer)
+		values (seq_reply.nextval, #{bno}, #{reply}, nvl(#{replyer, jdbcType=VARCHAR}, &#39;[기본 계정값 비공개]&#39;)) &lt;!-- TODO: [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;
+
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_read_Long_">org.zerock.mapper.ReplyMapper.read(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>select</td><td>tbl_member, tbl_reply</td><td><details><summary>SQL / 바인딩 rno</summary><pre>
+
+		select rno, bno, reply, replyer,
+		nvl((select username from tbl_member where userid = tbl_reply.replyer), replyer) as replyerName,
+		replydate, updatedate from tbl_reply where rno =
+		#{rno}
+
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_delete_Long_">org.zerock.mapper.ReplyMapper.delete(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>delete</td><td>tbl_reply</td><td><details><summary>SQL / 바인딩 rno</summary><pre>
+
+		delete from tbl_reply where rno = #{rno}
+
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_update_ReplyVO_">org.zerock.mapper.ReplyMapper.update(ReplyVO)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>update</td><td>tbl_reply</td><td><details><summary>SQL / 바인딩 reply, rno</summary><pre>
+
+		update tbl_reply set reply = #{reply}, updatedate =
+		sysdate where rno =
+		#{rno}
+
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_getListWithPaging_Criteria_Long_">org.zerock.mapper.ReplyMapper.getListWithPaging(Criteria,Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>select</td><td>tbl_reply, tbl_member</td><td><details><summary>SQL / 바인딩 bno, cri.pageNum, cri.amount</summary><pre> 
+		select rno, bno, reply, replyer, replyDate, updatedate from tbl_reply where 
+		bno = #{bno} order by rno asc &lt;/select --&gt;
+
+&lt;select id=&quot;getListWithPaging&quot;
+		resultType=&quot;org.zerock.domain.ReplyVO&quot;&gt;
+
+  &lt;![CDATA[
+ select  rno, bno, reply, replyer,
+         nvl((select username from tbl_member where userid = a.replyer), replyer) as replyerName,
+         replydate, updatedate
+ from 
+   (
+    select row_number() over (order by rno) rn, rno, bno, reply, replyer, replyDate, updatedate
+    from tbl_reply where bno = #{bno} and rno &gt; 0
+   ) a where rn between (#{cri.pageNum} - 1) * #{cri.amount} + 1 and #{cri.pageNum} * #{cri.amount}
+   order by rn
+]]&gt;
+
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_getCountByBno_Long_">org.zerock.mapper.ReplyMapper.getCountByBno(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>select</td><td>tbl_reply</td><td><details><summary>SQL / 바인딩 bno</summary><pre>
+&lt;![CDATA[
+select count(rno) from tbl_reply where bno = #{bno}
+]]&gt;
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_getList_Long_">org.zerock.mapper.ReplyMapper.getList(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>select</td><td>tbl_member, tbl_reply</td><td><details><summary>SQL / 바인딩 bno</summary><pre>
+		select rno, bno, reply, replyer,
+		nvl((select username from tbl_member where userid = tbl_reply.replyer), replyer) as replyerName,
+		replydate, updatedate from tbl_reply where bno = #{bno} order by rno asc
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_deleteAll_Long_">org.zerock.mapper.ReplyMapper.deleteAll(Long)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>delete</td><td>tbl_reply</td><td><details><summary>SQL / 바인딩 bno</summary><pre>
+		delete from tbl_reply where bno = #{bno}
+	</pre></details></td></tr><tr><td>org.zerock.mapper.ReplyMapper.updateReplyCnt (Java 선언 없음)</td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>update</td><td>tbl_board</td><td><details><summary>SQL / 바인딩 amount, bno</summary><pre>
+		update tbl_board set replycnt = replycnt + #{amount} where bno = #{bno}
+	</pre></details></td></tr><tr><td><a href="class-org_zerock_mapper_ReplyMapper.html#org_zerock_mapper_ReplyMapper_getListByReplyer_String_">org.zerock.mapper.ReplyMapper.getListByReplyer(String)</a></td><td><a href="source-src_main_resources_org_zerock_mapper_ReplyMapper_xml.html#L1">src/main/resources/org/zerock/mapper/ReplyMapper.xml:1</a><br>select</td><td>tbl_reply</td><td><details><summary>SQL / 바인딩 replyer</summary><pre>
+		select rno, bno, reply, replyer, replydate, updatedate
+		from tbl_reply
+		where replyer = #{replyer}
+		order by rno desc
+	</pre></details></td></tr></tbody></table><h2>직접 JDBC SQL</h2><table><thead><tr><th>메서드</th><th>참조 테이블</th></tr></thead><tbody><tr><td><a href="class-org_zerock_controller_ContentReportController.html#org_zerock_controller_ContentReportController_submit_Target_long_String_String_Principal_RedirectAttributes_">org.zerock.controller.ContentReportController.submit(Target,long,String,String,Principal,RedirectAttributes)</a></td><td>tbl_content_report</td></tr><tr><td><a href="class-org_zerock_controller_ContentReportController.html#org_zerock_controller_ContentReportController_list_Model_">org.zerock.controller.ContentReportController.list(Model)</a></td><td>tbl_content_report</td></tr><tr><td><a href="class-org_zerock_controller_ContentReportController.html#org_zerock_controller_ContentReportController_original_Target_long_Model_">org.zerock.controller.ContentReportController.original(Target,long,Model)</a></td><td>tbl_reply, tbl_menu_review, tbl_member</td></tr><tr><td><a href="class-org_zerock_service_ActualMenuService.html#org_zerock_service_ActualMenuService_search_String_">org.zerock.service.ActualMenuService.search(String)</a></td><td>tbl_menu</td></tr><tr><td><a href="class-org_zerock_service_ActualMenuService.html#org_zerock_service_ActualMenuService_replace_long_long_String_Long_">org.zerock.service.ActualMenuService.replace(long,long,String,Long)</a></td><td>tbl_daily_diet, tbl_menu</td></tr><tr><td><a href="class-org_zerock_service_SchoolMenuImport.html#org_zerock_service_SchoolMenuImport_save_Map_LocalDate__List_DailyDietVO___">org.zerock.service.SchoolMenuImport.save(Map&lt;LocalDate, List&lt;DailyDietVO&gt;&gt;)</a></td><td>tbl_daily_diet, tbl_menu</td></tr><tr><td><a href="class-org_zerock_service_UserManagementService.html#org_zerock_service_UserManagementService_canWrite_String_String_">org.zerock.service.UserManagementService.canWrite(String,String)</a></td><td>tbl_member</td></tr><tr><td><a href="class-org_zerock_service_UserManagementService.html#org_zerock_service_UserManagementService_isAdmin_String_">org.zerock.service.UserManagementService.isAdmin(String)</a></td><td>tbl_member_auth</td></tr><tr><td><a href="class-org_zerock_service_UserManagementService.html#org_zerock_service_UserManagementService_list_String_int_">org.zerock.service.UserManagementService.list(String,int)</a></td><td>tbl_member_auth, tbl_member</td></tr><tr><td><a href="class-org_zerock_service_UserManagementService.html#org_zerock_service_UserManagementService_update_String_String_boolean_boolean_boolean_boolean_">org.zerock.service.UserManagementService.update(String,String,boolean,boolean,boolean,boolean)</a></td><td>tbl_member_auth, tbl_member</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_fixture__">org.zerock.service.MenuReviewOracleIT.fixture()</a></td><td>tbl_member</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_newMenu__">org.zerock.service.MenuReviewOracleIT.newMenu()</a></td><td>tbl_menu</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_reviewId__">org.zerock.service.MenuReviewOracleIT.reviewId()</a></td><td>tbl_menu_review</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_storedAverage__">org.zerock.service.MenuReviewOracleIT.storedAverage()</a></td><td>tbl_menu</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_cleanup__">org.zerock.service.MenuReviewOracleIT.cleanup()</a></td><td>tbl_menu_review, tbl_menu, tbl_member_auth, tbl_member</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_persistsCrudAndAverageWithRealMapper__">org.zerock.service.MenuReviewOracleIT.persistsCrudAndAverageWithRealMapper()</a></td><td>tbl_menu_review</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_enforcesDayAndOwnershipInDatabaseBackedService__">org.zerock.service.MenuReviewOracleIT.enforcesDayAndOwnershipInDatabaseBackedService()</a></td><td>tbl_menu_review</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_databaseUniqueIndexRejectsBypassedDuplicateInsert__">org.zerock.service.MenuReviewOracleIT.databaseUniqueIndexRejectsBypassedDuplicateInsert()</a></td><td>tbl_menu_review</td></tr><tr><td><a href="class-org_zerock_service_MenuReviewOracleIT.html#org_zerock_service_MenuReviewOracleIT_paginationIsStableAndMenuScoped__">org.zerock.service.MenuReviewOracleIT.paginationIsStableAndMenuScoped()</a></td><td>tbl_menu_review</td></tr></tbody></table><h2>resultMap 컬럼 연결</h2><table><thead><tr><th>형식 / 매핑</th><th>Java 필드 → SQL 컬럼</th></tr></thead><tbody><tr><td>org.zerock.domain.BookmarkVO / bookmarkMap</td><td>bookmarkId → bookmark_id, userid → userid, menuId → menu_id, regDate → regdate</td></tr><tr><td>org.zerock.domain.DailyReviewVO / reviewMap</td><td>dailyReviewId → daily_review_id, mealTime → meal_time, serveDate → serve_date, userid → userid, userName → user_name, starScore → star_score, reviewText → review_text, regDate → regdate, updateDate → updatedate, editable → editable</td></tr><tr><td>org.zerock.domain.DailyReviewSummary / summaryMap</td><td>avgRating → avg_rating, reviewCount → review_count, star1 → star1, star2 → star2, star3 → star3, star4 → star4, star5 → star5</td></tr><tr><td>org.zerock.domain.MemberVO / memberMap</td><td>userid → userid, userid → userid, userpw → userpw, userName → username, regDate → regdate, updateDate → updatedate</td></tr><tr><td>org.zerock.domain.AuthVO / authMap</td><td>userid → userid, auth → auth</td></tr><tr><td>org.zerock.domain.MenuVO / menuResultMap</td><td>menuId → menu_id, menuName → menu_name, category → category, avgRating → avg_rating, bookmarkCnt → bookmark_cnt, bookmarked → bookmarked, regDate → regdate</td></tr><tr><td>org.zerock.domain.MenuReviewVO / reviewMap</td><td>reviewId → review_id, menuId → menu_id, menuName → menu_name, dietId → diet_id, userid → userid, userName → user_name, starScore → star_score, reviewText → review_text, regDate → regdate, updateDate → updatedate, editable → editable</td></tr><tr><td>org.zerock.domain.MenuReviewSummary / summaryMap</td><td>menuId → menu_id, avgRating → avg_rating, reviewCount → review_count, star1 → star1, star2 → star2, star3 → star3, star4 → star4, star5 → star5</td></tr></tbody></table></main><script src="search-index.js"></script><script src="search.js"></script></body></html>

@@ -1,0 +1,15 @@
+var searchData=
+[
+  ['base_0',['BASE',['../classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t.html#aabb661ccf835d726296675e473b99281',1,'org::zerock::service::MenuReviewHttpIT']]],
+  ['baselinecount_1',['baselineCount',['../classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t.html#a481814b64ec6e6cce01c5c62a3bd27fc',1,'org::zerock::service::DailyReviewOracleIT']]],
+  ['bno_2',['bno',['../classorg_1_1zerock_1_1domain_1_1_board_attach_v_o.html#a035852a5941a7ebf55ca49a57602ac62',1,'org.zerock.domain.BoardAttachVO.bno'],['../classorg_1_1zerock_1_1domain_1_1_board_v_o.html#a9fb028fa034044b2070ee8ff31ff8f38',1,'org.zerock.domain.BoardVO.bno'],['../classorg_1_1zerock_1_1domain_1_1_reply_v_o.html#a6497d93af2bd7b0ab18e8d27208dd5d1',1,'org.zerock.domain.ReplyVO.bno']]],
+  ['board_3',['BOARD',['../enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target.html#a24ab2e9e22408d03186ad1db3c81876a',1,'org.zerock.controller.ContentReportController.Target.BOARD'],['../enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a3b8b78ab0c16b1f0850b431560a0498a',1,'org.zerock.service.UserManagementService.Writing.BOARD']]],
+  ['boardmapper_4',['boardMapper',['../classorg_1_1zerock_1_1service_1_1_reply_service_impl.html#aed83f4f5f99324188d9494afc423e3b5',1,'org::zerock::service::ReplyServiceImpl']]],
+  ['boardservice_5',['boardService',['../classorg_1_1zerock_1_1controller_1_1_member_controller.html#a6b8adbffbda68927f5726cf3bfad4414',1,'org::zerock::controller::MemberController']]],
+  ['bob_6',['bob',['../classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t.html#a8f95504a55d4c65f7fcaa4593f38c2e3',1,'org.zerock.service.MenuReviewHttpIT.bob'],['../classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a62fb7c505ff08115f5974d9d809565f1',1,'org.zerock.service.MenuReviewOracleIT.bob']]],
+  ['body_7',['body',['../classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response.html#a01d2dc1a34e0bfffd9471913ad59dd1f',1,'org::zerock::service::MenuReviewHttpIT::Response']]],
+  ['bookmarkcnt_8',['bookmarkCnt',['../classorg_1_1zerock_1_1domain_1_1_bookmark_status.html#a82dbd114d563b8b1479119eadca5ba0e',1,'org.zerock.domain.BookmarkStatus.bookmarkCnt'],['../classorg_1_1zerock_1_1domain_1_1_menu_v_o.html#a7d60864c9bd655215ffca5c33bf3881b',1,'org.zerock.domain.MenuVO.bookmarkCnt']]],
+  ['bookmarked_9',['bookmarked',['../classorg_1_1zerock_1_1domain_1_1_bookmark_status.html#ac7a15adaa1b0ebb18bca37586ddbeaef',1,'org.zerock.domain.BookmarkStatus.bookmarked'],['../classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o.html#a4fc7f0e3eb31acc756fb6a1dce53f698',1,'org.zerock.domain.DailyDietVO.bookmarked'],['../classorg_1_1zerock_1_1domain_1_1_menu_v_o.html#a7d5fc97211d68aa60e9e6d72a7b672b9',1,'org.zerock.domain.MenuVO.bookmarked']]],
+  ['bookmarkid_10',['bookmarkId',['../classorg_1_1zerock_1_1domain_1_1_bookmark_v_o.html#ac6350dff4bafa67a281057503dfb3cb4',1,'org::zerock::domain::BookmarkVO']]],
+  ['bookmarks_11',['bookmarks',['../classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html#a524c5060e6192c38c1f46f77d4066b76',1,'org::zerock::service::BookmarkServiceImpl']]]
+];

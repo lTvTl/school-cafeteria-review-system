@@ -1,0 +1,21 @@
+<map id="src/main/java/org/zerock/controller/PreferredMenuController.java" name="src/main/java/org/zerock/controller/PreferredMenuController.java">
+<area shape="rect" id="Node000001" title=" " alt="" coords="843,5,1094,48"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,104,97,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="840,28,693,35,509,45,308,66,207,80,109,99,97,102,96,96,108,93,206,75,307,60,508,40,692,29,845,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="121,96,306,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="840,38,605,63,322,98,321,93,605,58,845,38"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="331,96,616,139"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="855,48,605,95,604,90,850,49"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="640,96,848,139"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="918,48,812,92,810,87,913,49"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="872,104,1064,131"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="970,47,970,90,966,87,966,50"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="1089,96,1352,139"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1028,46,1150,91,1144,90,1027,51"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="1377,96,1640,139"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1095,46,1370,93,1364,93,1094,51"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1664,104,1881,131"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1094,35,1352,59,1653,93,1689,101,1684,101,1652,99,1352,64,1094,41"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1904,96,2091,139"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1095,30,1449,50,1667,68,1892,96,1886,95,1667,73,1448,55,1095,35"/>
+</map>

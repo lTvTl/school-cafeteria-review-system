@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_reply_service_impl_8java" kind="file" language="Java">
+    <compoundname>ReplyServiceImpl.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.stereotype.Service</includes>
+    <includes local="no">org.springframework.transaction.annotation.Transactional</includes>
+    <includes local="no">org.zerock.domain.Criteria</includes>
+    <includes local="no">org.zerock.domain.ReplyPageDTO</includes>
+    <includes local="no">org.zerock.domain.ReplyVO</includes>
+    <includes local="no">org.zerock.mapper.BoardMapper</includes>
+    <includes local="no">org.zerock.mapper.ReplyMapper</includes>
+    <includes local="no">lombok.Setter</includes>
+    <includes local="no">lombok.extern.log4j.Log4j</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/ReplyServiceImpl.java</label>
+        <link refid="_reply_service_impl_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="11">
+        <label>lombok.Setter</label>
+      </node>
+      <node id="12">
+        <label>lombok.extern.log4j.Log4j</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.stereotype.Service</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.transaction.annotation.Transactional</label>
+      </node>
+      <node id="6">
+        <label>org.zerock.domain.Criteria</label>
+      </node>
+      <node id="7">
+        <label>org.zerock.domain.ReplyPageDTO</label>
+      </node>
+      <node id="8">
+        <label>org.zerock.domain.ReplyVO</label>
+      </node>
+      <node id="9">
+        <label>org.zerock.mapper.BoardMapper</label>
+      </node>
+      <node id="10">
+        <label>org.zerock.mapper.ReplyMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl" prot="public">org::zerock::service::ReplyServiceImpl</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Service;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.transaction.annotation.Transactional;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.Criteria;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.ReplyPageDTO;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.ReplyVO;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.BoardMapper;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.ReplyMapper;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Setter;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.extern.log4j.Log4j;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal">@Service</highlight></codeline>
+<codeline lineno="27"><highlight class="normal">@Log4j</highlight></codeline>
+<codeline lineno="28" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl" kindref="compound">ReplyServiceImpl</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service" kindref="compound">ReplyService</ref><sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>@Setter(onMethod_<sp/>=<sp/>@Autowired)</highlight></codeline>
+<codeline lineno="34" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>private<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper" kindref="compound">ReplyMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>@Setter(onMethod_<sp/>=<sp/>@Autowired)</highlight></codeline>
+<codeline lineno="40" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1aed83f4f5f99324188d9494afc423e3b5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>private<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper" kindref="compound">BoardMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1aed83f4f5f99324188d9494afc423e3b5" kindref="member">boardMapper</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>@Override</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>public<sp/>int<sp/>register(ReplyVO<sp/>vo)<sp/>{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>log.info(&quot;register......&quot;<sp/>+<sp/>vo);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>return<sp/>mapper.insert(vo);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="60" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a224d3c72ff663263fdeefc9285823494" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a224d3c72ff663263fdeefc9285823494" kindref="member">register</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>vo)<sp/>{</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;register......&quot;</highlight><highlight class="normal"><sp/>+<sp/>vo);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1aed83f4f5f99324188d9494afc423e3b5" kindref="member">boardMapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a9863d5d67dba1d9b641d0731b935f680" kindref="member">updateReplyCnt</ref>(vo.getBno(),<sp/>1);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.insert(vo);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="78" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a104c238d7ebe8b3e8db95a6a176f28d9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/></highlight><highlight class="keyword">get</highlight><highlight class="normal">(Long<sp/>rno)<sp/>{</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;get......&quot;</highlight><highlight class="normal"><sp/>+<sp/>rno);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a0317cfd1ffe1cee575c130aa51d86d4a" kindref="member">read</ref>(rno);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="94" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1af4ef39d2dd5f6038d03a172fb610e138" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1af4ef39d2dd5f6038d03a172fb610e138" kindref="member">modify</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>vo)<sp/>{</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;modify......&quot;</highlight><highlight class="normal"><sp/>+<sp/>vo);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ae8e0730305c8adc97a2b5734b4fe5029" kindref="member">update</ref>(vo);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>@Override</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>public<sp/>int<sp/>remove(Long<sp/>rno)<sp/>{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>log.info(&quot;remove....&quot;<sp/>+<sp/>rno);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>return<sp/>mapper.delete(rno);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="120" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a09de5685a496d53837e93902cd449a2b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">remove</highlight><highlight class="normal">(Long<sp/>rno)<sp/>{</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;remove....&quot;</highlight><highlight class="normal"><sp/>+<sp/>rno);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>vo<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a0317cfd1ffe1cee575c130aa51d86d4a" kindref="member">read</ref>(rno);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1aed83f4f5f99324188d9494afc423e3b5" kindref="member">boardMapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a9863d5d67dba1d9b641d0731b935f680" kindref="member">updateReplyCnt</ref>(vo.getBno(),<sp/>-1);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1af739c69de27fbd90196a03269388fa76" kindref="member">delete</ref>(rno);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="140" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a75b14746d17eaf32511a4ba76a40bbdb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;ReplyVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a75b14746d17eaf32511a4ba76a40bbdb" kindref="member">getList</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/>cri,<sp/>Long<sp/>bno)<sp/>{</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;get<sp/>Reply<sp/>List<sp/>of<sp/>a<sp/>Board<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>bno);</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ad4195aea81469efc6e27c06a87c00edf" kindref="member">getListWithPaging</ref>(cri,<sp/>bno);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="157" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a52bfc62660c0fb6cd260fe66d80d508d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o" kindref="compound">ReplyPageDTO</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a52bfc62660c0fb6cd260fe66d80d508d" kindref="member">getListPage</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/>cri,<sp/>Long<sp/>bno)<sp/>{</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o" kindref="compound">ReplyPageDTO</ref>(<ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1aa54b50349e2445a77f8916e2a687a050" kindref="member">getCountByBno</ref>(bno),<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ad4195aea81469efc6e27c06a87c00edf" kindref="member">getListWithPaging</ref>(cri,<sp/>bno));</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="170" refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1afa1444006e9ef8063bb64172cd7b333f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;ReplyVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1afa1444006e9ef8063bb64172cd7b333f" kindref="member">getListByReplyer</ref>(String<sp/>replyer)<sp/>{</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;get<sp/>Reply<sp/>List<sp/>by<sp/>replyer:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>replyer);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a3627371a0292c401b2dd325e353d4f8f" kindref="member">getListByReplyer</ref>(replyer);</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/ReplyServiceImpl.java"/>
+  </compounddef>
+</doxygen>

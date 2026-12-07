@@ -1,0 +1,98 @@
+/**
+@mainpage 학교식당 리뷰 시스템
+
+Spring MVC·Spring Security·MyBatis·Oracle 기반 학교식당 리뷰 웹 애플리케이션이다.
+
+이 페이지와 클래스/소스 탐색은 실제 Doxygen 생성 결과이다.
+
+<a href="analysis/index.html">전체 기술 문서와 정적 분석 보충 화면 열기</a>
+
+<a href="analysis/features.html">주요 기능 및 요청 흐름</a> | <a href="analysis/routes.html">요청·화면 연결</a> | <a href="analysis/database.html">DB 매핑</a> | <a href="analysis/report.html">검증 보고서</a>
+
+@section stack 기술 스택
+Java 8 대상 Maven WAR, Spring 5.2.7.RELEASE, MyBatis 3.4.6, JSP/JSTL, Oracle, Lombok, Jsoup, JUnit 4.13.2.
+
+@section scope 분석 범위
+운영·테스트 Java 및 자체 JSP/JavaScript/CSS, Mapper XML, SQL, 비민감 설정을 분석했다. Java 자동 문서와 나머지 파일의 보충 HTML을 연결한다. 민감 설정·외부 라이브러리·기존 자동 생성 문서는 제외했다. 테스트 값과 비밀값은 소스 보기에서도 필터링한다.
+
+@section structure 전체 구조
+Controller에서 Service/Mapper/JdbcTemplate으로 처리한 뒤 JSP 또는 JSON 응답을 만든다. 학교 식단 수집은 SchoolMenuWeek와 SchoolMenuImport가 담당한다.
+<img src="analysis/system.svg" alt="전체 시스템 구조"/>
+
+@section functions 주요 기능
+- 로그인·로그아웃: 구현
+- 회원가입·학생 인증: 구현
+- 회원 권한 관리: 구현
+- 음식 메뉴 관리·카테고리: 구현(조회·수집·분류 확정·실제 메뉴 보정)
+- 당일·익일 식단 조회: 구현
+- 공지 메뉴와 실제 제공 메뉴 비교: 구현
+- 메뉴 별점·리뷰: 구현
+- 당일 끼니별 학식 리뷰: 구현
+- 선호 메뉴·북마크: 구현
+- 게시판: 구현
+- 댓글: 구현
+- 파일 첨부·업로드: 구현
+- 마이페이지: 구현
+- 관리자 페이지·서버 상태·접속자 수: 구현
+- 인기 메뉴 조회: 부분 구현
+- 콘텐츠 신고: 구현
+
+@section packages 주요 패키지
+- org.zerock.controller
+- org.zerock.domain
+- org.zerock.listener
+- org.zerock.mapper
+- org.zerock.menu
+- org.zerock.security
+- org.zerock.security.domain
+- org.zerock.service
+
+@section limitations 관계 분석 한계
+DI·프록시·리플렉션 호출의 실행 대상은 확정하지 않는다. 보충 문서에는 선언 타입 기준 호출과 확인 불가 호출을 구분한다. 집합·합성 관계는 단정하지 않는다.
+
+@bug 게시글 수정 인가가 저장된 작성자 대신 요청 writer를 비교함 — \@PreAuthorize는 \#board.writer를 비교하고 BoardMapper.update는 bno 조건만 사용한다. 요청 writer를 인증 이름으로 지정하면 다른 bno의 수정이 차단되지 않는 구조다. 실행 검증은 수행하지 않았으며 코드는 수정하지 않았다.
+
+@bug 메일 인증번호와 수신 주소를 로그에 기록함 — 실제 구현이 생성한 인증번호와 이메일 주소를 info 로그에 출력한다. 문서에는 런타임 값이 없으며 로그를 수집하지 않았다. 코드는 수정하지 않았다.
+
+@bug 존재하지 않는 댓글 삭제 시 null 역참조 — mapper.read(rno)의 null 여부 확인 없이 vo.getBno()를 호출한다. 존재하지 않는 댓글 번호이면 NullPointerException이 발생할 수 있는 분기가 확인된다. 코드는 수정하지 않았다.
+
+@todo src/main/java/org/zerock/controller/BoardController.java — [통합] 회원 모듈의 로그인 세션 사용자 정보와 작성자 일치 검증 유지
+
+@todo src/main/java/org/zerock/controller/BoardController.java — [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동
+
+@todo src/main/java/org/zerock/controller/ReplyController.java — [통합] 세션 사용자 아이디와 댓글 작성자 일치 검증 유지
+
+@todo src/main/java/org/zerock/controller/ReplyController.java — [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동
+
+@todo src/main/java/org/zerock/controller/UploadController.java — Auto-generated catch block
+
+@todo src/main/java/org/zerock/controller/UploadController.java — Auto-generated catch block
+
+@todo src/main/java/org/zerock/domain/BoardVO.java — [통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 "user00")
+
+@todo src/main/java/org/zerock/domain/BoardVO.java — [통합] 세션 유저 정보로 변경
+
+@todo src/main/java/org/zerock/domain/ReplyVO.java — [통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 "user00")
+
+@todo src/main/java/org/zerock/domain/ReplyVO.java — [통합] 세션 유저 정보로 변경
+
+@todo src/main/java/org/zerock/mapper/BoardMapper.java — [통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 "user00" 처리)
+
+@todo src/main/java/org/zerock/mapper/BoardMapper.java — [통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 "user00" 처리)
+
+@todo src/main/java/org/zerock/mapper/BoardMapper.java — [통합] 작성자 본인 검증은 세션 유저 정보로 처리
+
+@todo src/main/java/org/zerock/mapper/ReplyMapper.java — [통합] replyer 는 세션 유저 정보로 변경 (XML 에서 임시값 "user00" 처리)
+
+@todo src/main/java/org/zerock/service/MemberServiceImpl.java — [추후 확장] 특정 조건이나 관리자 승인 등에 따라 추가 권한을 부여하려면 아래에 작성
+
+@todo src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 user00 제거) -->
+
+@todo src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 user00 제거) -->
+
+@todo src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (작성자 본인 검증 필요) -->
+
+@todo src/main/resources/org/zerock/mapper/ReplyMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 user00 제거) -->
+
+@todo src/main/webapp/WEB-INF/views/board/get.jsp — [통합] 세션 유저 정보 및 관리자 권한(ROLE_ADMIN) 예외 처리 점검 --%>
+*/

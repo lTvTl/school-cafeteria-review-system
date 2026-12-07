@@ -1,0 +1,11 @@
+<map id="org.zerock.service.BookmarkOracleIT.addRemoveAndRepeatedRequestsKeepAuthoritativeCount" name="org.zerock.service.BookmarkOracleIT.addRemoveAndRepeatedRequestsKeepAuthoritativeCount">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,97,285,156"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1service_1_1_bookmark_service.html#aa9645e5dd8ffdcfd062852a9b768e751" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="333,5,524,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="229,94,332,57,353,52,348,55,334,63,231,99"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1service_1_1_bookmark_service.html#a9f880a90da33d7d118952d0c258aa6fb" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="333,72,524,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="284,108,320,106,315,107,286,113"/>
+<area shape="rect" id="Node000004" href="$interfaceorg_1_1zerock_1_1service_1_1_bookmark_service.html#af1b9924f701e2e6ebca4aa4efe9b4a10" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="333,139,524,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="285,140,320,147,314,147,285,146"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t.html#a54efd8cea89af27fd8e4e53aa44d2b7b" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="333,205,524,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="230,154,334,191,353,200,348,200,332,196,229,159"/>
+</map>

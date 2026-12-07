@@ -15,6 +15,11 @@ import org.springframework.test.context.junit4.SpringJUnit4ClassRunner;
 import lombok.Setter;
 import lombok.extern.log4j.Log4j;
 
+/**
+ * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+ * @brief Member 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스
+ * @details 패키지 org.zerock.security. 테스트 소스에 선언되어 있다.
+ */
 @RunWith(SpringJUnit4ClassRunner.class)
 @ContextConfiguration({
   "file:src/main/webapp/WEB-INF/spring/root-context.xml",
@@ -23,12 +28,25 @@ import lombok.extern.log4j.Log4j;
 @Log4j
 public class MemberTests {
 
+  /**
+   * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+   * @brief pwencoder: pwencoder 테스트 상태 또는 검증 입력(PasswordEncoder).
+   */
   @Setter(onMethod_ = @Autowired)
   private PasswordEncoder pwencoder;
   
+  /**
+   * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+   * @brief ds: ds 테스트 상태 또는 검증 입력(DataSource).
+   */
   @Setter(onMethod_ = @Autowired)
   private DataSource ds;
   
+  /**
+   * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+   * @brief testInsertMember 시나리오의 결과와 예외를 검증한다.
+   * @details 본문에서 호출하는 주요 처리: ds.getConnection, con.prepareStatement, pstmt.setString, pwencoder.encode, pstmt.executeUpdate, e.printStackTrace, pstmt.close, con.close. 조건 분기 4개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다.
+   */
   @Test
   public void testInsertMember() {
 
@@ -74,6 +92,11 @@ public class MemberTests {
     }//end for
   }
   
+  /**
+   * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+   * @brief testInsertAuth 시나리오의 결과와 예외를 검증한다.
+   * @details 본문에서 호출하는 주요 처리: ds.getConnection, con.prepareStatement, pstmt.setString, pstmt.executeUpdate, e.printStackTrace, pstmt.close, con.close. 조건 분기 4개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다.
+   */
   @Test
   public void testInsertAuth() {
     

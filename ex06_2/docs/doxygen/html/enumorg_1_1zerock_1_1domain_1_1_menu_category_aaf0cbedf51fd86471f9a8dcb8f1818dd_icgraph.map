@@ -1,0 +1,21 @@
+<map id="org.zerock.domain.MenuCategory.fromCode" name="org.zerock.domain.MenuCategory.fromCode">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="653,131,930,157"/>
+<area shape="rect" id="Node000002" href="$enumorg_1_1zerock_1_1domain_1_1_menu_category.html#a5a44d8ea93af858f2048c5cd60e7ad91" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="331,5,605,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="754,122,687,84,604,47,565,35,565,30,606,41,690,79,760,122"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o.html#a01661c877b3861824aad8fa1f0f8aa97" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="375,56,560,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="706,127,561,99,561,94,711,126"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1service_1_1_menu_service_impl.html#a0720c522b459ee5a273cf083ac5084d0" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="364,123,572,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="635,144,573,147,572,141,640,144"/>
+<area shape="rect" id="Node000007" href="$classorg_1_1zerock_1_1service_1_1_menu_service_impl.html#a4211a6136afa4557b2340902fe70a72a" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="364,189,572,232"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="706,162,573,192,572,187,711,160"/>
+<area shape="rect" id="Node000009" href="$classorg_1_1zerock_1_1controller_1_1_menu_controller.html#a7628976df10e397c8302f9cf916e96cb" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="380,280,556,323"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="756,164,606,246,525,282,524,277,604,242,751,166"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1zerock_1_1service_1_1_menu_service_test.html#a140f278e9df5c3dc2528c7bf74690747" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="19,65,269,124"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="346,127,270,116,269,111,351,125"/>
+<area shape="rect" id="Node000006" href="$classorg_1_1zerock_1_1service_1_1_menu_service_test.html#a014da80e03a590d53713e661b2ba268d" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="29,148,259,207"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="346,157,260,168,259,163,351,155"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="346,199,260,192,259,187,351,198"/>
+<area shape="rect" id="Node000008" href="$classorg_1_1zerock_1_1service_1_1_menu_service_test.html#adbc0cf9f2c5566fc5e70c2d78286fd73" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,231,283,289"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="345,230,284,241,283,236,351,228"/>
+<area shape="poly" id="edge10_Node000009_Node000009" title=" " alt="" coords="520,264,501,261,468,259,437,261,418,266,410,271,412,281,408,278,405,270,415,261,436,255,468,253,502,256,525,265"/>
+</map>

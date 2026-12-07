@@ -1,0 +1,15 @@
+<map id="org.zerock.service.DailyReviewOracleIT" name="org.zerock.service.DailyReviewOracleIT">
+<area shape="rect" id="Node000001" title="Opt in with &#45;DmenuReview.dbTest=true &#45;DdailyReview.dbTest=true." alt="" coords="218,1109,456,1637"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,568,202,824"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,821,217,1036,237,1094,231,1094,212,1038,143,826"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html" title="Opt&#45;in Oracle integration tests." alt="" coords="226,355,448,1037"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="338,1035,340,1093,334,1091,336,1040"/>
+<area shape="rect" id="Node000004" href="$interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="15,67,213,221"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="152,218,217,354,222,367,217,368,212,356,153,224"/>
+<area shape="rect" id="Node000005" href="$interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="238,5,436,283"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="337,280,340,338,334,338,337,285"/>
+<area shape="rect" id="Node000006" href="$interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="461,48,658,240"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="511,242,462,356,457,369,452,367,457,354,513,237"/>
+<area shape="rect" id="Node000007" href="$interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="472,621,624,771"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="532,768,502,896,462,1038,444,1095,439,1093,457,1037,497,895,530,773"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="org.zerock.service.MemberService" name="org.zerock.service.MemberService">
+<area shape="rect" id="Node000001" title="회원 가입 및 회원 관련 비즈니스 로직 인터페이스" alt="" coords="5,5,174,197"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_member_service_impl.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,245,174,480"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,210,92,246,87,245,89,215"/>
+</map>

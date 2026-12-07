@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_category_8java" kind="file" language="Java">
+    <compoundname>MenuCategory.java</compoundname>
+    <includes local="no">java.util.Locale</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/MenuCategory.java</label>
+        <link refid="_menu_category_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Locale</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" prot="public">org::zerock::domain::MenuCategory</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Locale;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a06be66d35772dbeb28ee774b249d6956" kindref="member">MenuCategory</ref><sp/>{</highlight></codeline>
+<codeline lineno="17" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5b7f2e1375149b84b44e73629eac5a3f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5b7f2e1375149b84b44e73629eac5a3f" kindref="member">MAIN</ref>(</highlight><highlight class="stringliteral">&quot;메인메뉴&quot;</highlight><highlight class="normal">),<sp/></highlight></codeline>
+<codeline lineno="22" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1ad26da7789e44ddbc8a964a155d4309af" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1ad26da7789e44ddbc8a964a155d4309af" kindref="member">SIDE</ref>(</highlight><highlight class="stringliteral">&quot;반찬&quot;</highlight><highlight class="normal">),<sp/></highlight></codeline>
+<codeline lineno="27" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a18447ada2a3436543ace88c8f43e0e3e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a18447ada2a3436543ace88c8f43e0e3e" kindref="member">DESSERT</ref>(</highlight><highlight class="stringliteral">&quot;디저트&quot;</highlight><highlight class="normal">),<sp/></highlight></codeline>
+<codeline lineno="32" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1abe49014601fd7748e33ea0683fa9bf68" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1abe49014601fd7748e33ea0683fa9bf68" kindref="member">DRINK</ref>(</highlight><highlight class="stringliteral">&quot;음료&quot;</highlight><highlight class="normal">),<sp/></highlight></codeline>
+<codeline lineno="37" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1ac49d5d26084fa04f308aac8b4e0d0a90" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1ac49d5d26084fa04f308aac8b4e0d0a90" kindref="member">ETC</ref>(</highlight><highlight class="stringliteral">&quot;기타&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a759eaccc991ac755e6e6ff26bebc34c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>String<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a759eaccc991ac755e6e6ff26bebc34c7" kindref="member">label</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a06be66d35772dbeb28ee774b249d6956" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a06be66d35772dbeb28ee774b249d6956" kindref="member">MenuCategory</ref>(String<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a759eaccc991ac755e6e6ff26bebc34c7" kindref="member">label</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.label<sp/>=<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a759eaccc991ac755e6e6ff26bebc34c7" kindref="member">label</ref>;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a4bc3aba8bb64a6ba3e9a276cca7439c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a4bc3aba8bb64a6ba3e9a276cca7439c1" kindref="member">getLabel</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a759eaccc991ac755e6e6ff26bebc34c7" kindref="member">label</ref>;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5ea77f1ebae4177af43dfcf27a252da6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5ea77f1ebae4177af43dfcf27a252da6" kindref="member">getType</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>name().toLowerCase(Locale.ROOT);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5a44d8ea93af858f2048c5cd60e7ad91" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a06be66d35772dbeb28ee774b249d6956" kindref="member">MenuCategory</ref><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5a44d8ea93af858f2048c5cd60e7ad91" kindref="member">fromType</ref>(String<sp/>type)<sp/>{</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" kindref="member">fromCode</ref>(type<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>?<sp/></highlight><highlight class="stringliteral">&quot;MAIN&quot;</highlight><highlight class="normal"><sp/>:<sp/>type.trim().toUpperCase(Locale.ROOT));</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a06be66d35772dbeb28ee774b249d6956" kindref="member">MenuCategory</ref><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" kindref="member">fromCode</ref>(String<sp/>code)<sp/>{</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(code<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a06be66d35772dbeb28ee774b249d6956" kindref="member">MenuCategory</ref><sp/>category<sp/>:<sp/>values())<sp/>{</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(category.name().equals(code))<sp/>{</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>category;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>IllegalArgumentException(</highlight><highlight class="stringliteral">&quot;Unsupported<sp/>menu<sp/>category&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="106"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/MenuCategory.java"/>
+  </compounddef>
+</doxygen>

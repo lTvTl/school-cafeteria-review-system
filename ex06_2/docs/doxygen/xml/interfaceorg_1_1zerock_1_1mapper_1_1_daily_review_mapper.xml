@@ -1,0 +1,410 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kind="interface" language="Java" prot="public">
+    <compoundname>org::zerock::mapper::DailyReviewMapper</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Date</type>
+        <definition>Date org.zerock.mapper.DailyReviewMapper.today</definition>
+        <argsstring>()</argsstring>
+        <name>today</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.today</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: today에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement today에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: select; 참조 테이블: 직접 테이블 참조 없음. <simplesect kind="return"><para>주간 식단 계산 기준 날짜 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="21" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" compoundref="_daily_review_service_impl_8java" startline="127" endline="141">org.zerock.service.DailyReviewServiceImpl.getPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a69b474099a9bf6e91f1d1f2a7b8f9ffe" compoundref="_daily_review_oracle_i_t_8java" startline="196" endline="200">org.zerock.service.DailyReviewOracleIT.midnightGuardRejectsStaleServerDateAtInsert</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" compoundref="_daily_review_service_impl_8java" startline="154" endline="176">org.zerock.service.DailyReviewServiceImpl.register</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ad514af341fed1256a57e8324dfb6fdfb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.mapper.DailyReviewMapper.lockUser</definition>
+        <argsstring>(@Param(&quot;userid&quot;) String userid)</argsstring>
+        <name>lockUser</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.lockUser</qualifiedname>
+        <param>
+          <type>@Param(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: lockUser에서 조회 대상 행을 잠근다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement lockUser에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: select; 참조 테이블: tbl_member. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>lockUser 처리 데이터(String) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="29" column="12"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" compoundref="_daily_review_service_impl_8java" startline="92" endline="96">org.zerock.service.DailyReviewServiceImpl.lock</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1aff6056d6cdd67fb8d485b6ad7a3fa5d6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" kindref="compound">DailyReviewSummary</ref></type>
+        <definition>DailyReviewSummary org.zerock.mapper.DailyReviewMapper.getSummary</definition>
+        <argsstring>(@Param(&quot;serveDate&quot;) Date serveDate, @Param(&quot;mealTime&quot;) String mealTime)</argsstring>
+        <name>getSummary</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.getSummary</qualifiedname>
+        <param>
+          <type>@Param(&quot;serveDate&quot;) Date</type>
+          <declname>serveDate</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;mealTime&quot;) String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 리뷰 별점 통계를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement getSummary에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: select; 참조 테이블: tbl_daily_review. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>serveDate</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>식단 제공 날짜. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>평균 별점, 리뷰 개수와 별점별 개수를 포함하는 집계 결과. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="38" column="24"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" compoundref="_daily_review_service_impl_8java" startline="127" endline="141">org.zerock.service.DailyReviewServiceImpl.getPage</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a84e6fb911e46d92bb9cf0461f66f52b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref> &gt;</type>
+        <definition>List&lt; DailyReviewVO &gt; org.zerock.mapper.DailyReviewMapper.getList</definition>
+        <argsstring>(@Param(&quot;serveDate&quot;) Date serveDate, @Param(&quot;start&quot;) long start, @Param(&quot;end&quot;) long end, @Param(&quot;mealTime&quot;) String mealTime)</argsstring>
+        <name>getList</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.getList</qualifiedname>
+        <param>
+          <type>@Param(&quot;serveDate&quot;) Date</type>
+          <declname>serveDate</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;start&quot;) long</type>
+          <declname>start</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;end&quot;) long</type>
+          <declname>end</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;mealTime&quot;) String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 목록을 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement getList에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: select; 참조 테이블: tbl_daily_review, tbl_member. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>serveDate</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>식단 제공 날짜. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>start</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>조회 시작 행 번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>end</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>조회 마지막 행 번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="49" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" compoundref="_daily_review_service_impl_8java" startline="127" endline="141">org.zerock.service.DailyReviewServiceImpl.getPage</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+        <definition>DailyReviewVO org.zerock.mapper.DailyReviewMapper.findOwn</definition>
+        <argsstring>(@Param(&quot;serveDate&quot;) Date serveDate, @Param(&quot;userid&quot;) String userid, @Param(&quot;mealTime&quot;) String mealTime)</argsstring>
+        <name>findOwn</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.findOwn</qualifiedname>
+        <param>
+          <type>@Param(&quot;serveDate&quot;) Date</type>
+          <declname>serveDate</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;mealTime&quot;) String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: findOwn에서 대상 정보를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement findOwn에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: select; 참조 테이블: tbl_daily_review, tbl_member. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>serveDate</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>식단 제공 날짜. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조회된 대상 데이터. 단건 Mapper 조회에서 대상 행이 없으면 null일 수 있다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="59" column="19"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" compoundref="_daily_review_service_impl_8java" startline="127" endline="141">org.zerock.service.DailyReviewServiceImpl.getPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" compoundref="_daily_review_service_impl_8java" startline="154" endline="176">org.zerock.service.DailyReviewServiceImpl.register</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+        <definition>DailyReviewVO org.zerock.mapper.DailyReviewMapper.read</definition>
+        <argsstring>(@Param(&quot;reviewId&quot;) Long reviewId)</argsstring>
+        <name>read</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.read</qualifiedname>
+        <param>
+          <type>@Param(&quot;reviewId&quot;) Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 식별 조건으로 단건 정보를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement read에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: select; 참조 테이블: tbl_daily_review, tbl_member. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>당일 끼니별 학식 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조회된 대상 데이터. 단건 Mapper 조회에서 대상 행이 없으면 null일 수 있다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="67" column="19"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" compoundref="_daily_review_oracle_i_t_8java" startline="168" endline="179">org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a69b474099a9bf6e91f1d1f2a7b8f9ffe" compoundref="_daily_review_oracle_i_t_8java" startline="196" endline="200">org.zerock.service.DailyReviewOracleIT.midnightGuardRejectsStaleServerDateAtInsert</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" compoundref="_daily_review_service_impl_8java" startline="108" endline="115">org.zerock.service.DailyReviewServiceImpl.owned</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" compoundref="_daily_review_oracle_i_t_8java" startline="185" endline="190">org.zerock.service.DailyReviewOracleIT.unicodeContentAndThousandCharactersRoundTrip</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a7379e34cb9993f563bf0e7685b92067b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.DailyReviewMapper.insert</definition>
+        <argsstring>(DailyReviewVO review)</argsstring>
+        <name>insert</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.insert</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+          <declname>review</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 데이터를 저장한다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement insert에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: insert; 참조 테이블: tbl_daily_review, tbl_daily_diet. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>review</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>처리할 리뷰 데이터. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="75" column="9"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a69b474099a9bf6e91f1d1f2a7b8f9ffe" compoundref="_daily_review_oracle_i_t_8java" startline="196" endline="200">org.zerock.service.DailyReviewOracleIT.midnightGuardRejectsStaleServerDateAtInsert</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" compoundref="_daily_review_service_impl_8java" startline="154" endline="176">org.zerock.service.DailyReviewServiceImpl.register</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a5f7633777c4132a2e0e0ec7a678cd965" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.DailyReviewMapper.update</definition>
+        <argsstring>(DailyReviewVO review)</argsstring>
+        <name>update</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.update</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+          <declname>review</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 데이터를 갱신한다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement update에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: update; 참조 테이블: tbl_daily_review. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>review</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>처리할 리뷰 데이터. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="83" column="9"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" compoundref="_daily_review_service_impl_8java" startline="189" endline="199">org.zerock.service.DailyReviewServiceImpl.modify</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ab42b26bb796d3a9e131b0beeebc78433" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.DailyReviewMapper.delete</definition>
+        <argsstring>(@Param(&quot;reviewId&quot;) Long reviewId, @Param(&quot;userid&quot;) String userid)</argsstring>
+        <name>delete</name>
+        <qualifiedname>org.zerock.mapper.DailyReviewMapper.delete</qualifiedname>
+        <param>
+          <type>@Param(&quot;reviewId&quot;) Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 대상 데이터의 삭제 SQL을 실행한다.</para>
+<para>MyBatis namespace org.zerock.mapper.DailyReviewMapper의 statement delete에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/DailyReviewMapper.xml. SQL 종류: delete; 참조 테이블: tbl_daily_review. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>당일 끼니별 학식 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="92" column="9"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" compoundref="_daily_review_service_impl_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceImpl.remove</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>당일 끼니별 학식 리뷰 계약을 선언하는 인터페이스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1mapper" kindref="compound">org.zerock.mapper</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.mapper.DailyReviewMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java" line="14" column="18" bodyfile="src/main/java/org/zerock/mapper/DailyReviewMapper.java" bodystart="14" bodyend="93"/>
+    <listofallmembers>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ab42b26bb796d3a9e131b0beeebc78433" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>delete</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>findOwn</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a84e6fb911e46d92bb9cf0461f66f52b5" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>getList</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1aff6056d6cdd67fb8d485b6ad7a3fa5d6" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>getSummary</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a7379e34cb9993f563bf0e7685b92067b" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>insert</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ad514af341fed1256a57e8324dfb6fdfb" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>lockUser</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>read</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>today</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a5f7633777c4132a2e0e0ec7a678cd965" prot="public" virt="non-virtual"><scope>org::zerock::mapper::DailyReviewMapper</scope><name>update</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

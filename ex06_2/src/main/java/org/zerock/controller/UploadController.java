@@ -34,8 +34,10 @@ import lombok.extern.log4j.Log4j;
 import net.coobird.thumbnailator.Thumbnailator;
 
 /**
- * @file UploadController.java
+ * 소스 파일: UploadController.java
  * @brief 첨부파일 업로드, 조회(썸네일), 다운로드 및 삭제를 처리하는 Controller 클래스
+ * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+ * @details 패키지 org.zerock.controller. 운영 소스에 선언되어 있다.
  */
 @Controller
 @Log4j
@@ -43,6 +45,8 @@ public class UploadController {
 
 	/**
 	 * @brief 기본 폼 방식 업로드 테스트 화면으로 이동한다.
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping("/uploadForm") .
 	 */
 	@GetMapping("/uploadForm")
 	public void uploadForm() {
@@ -54,6 +58,8 @@ public class UploadController {
 	 * @brief 폼 방식의 다중 파일 업로드를 처리한다.
 	 * @param uploadFile 업로드된 파일 배열
 	 * @param model 뷰 데이터 모델
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@PostMapping("/uploadFormAction") . 본문에서 호출하는 주요 처리: multipartFile.getOriginalFilename, multipartFile.getSize, multipartFile.transferTo, e.getMessage.
 	 */
 	@PostMapping("/uploadFormAction")
 	public void uploadFormPost(MultipartFile[] uploadFile, Model model) {
@@ -79,6 +85,8 @@ public class UploadController {
 
 	/**
 	 * @brief Ajax 방식 파일 업로드 화면으로 이동한다.
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping("/uploadAjax") . 메서드 인가 조건: "isAuthenticated()".
 	 */
 	@PreAuthorize("isAuthenticated()")
 	@GetMapping("/uploadAjax")
@@ -89,6 +97,8 @@ public class UploadController {
 	/**
 	 * @brief 오늘 날짜 기준의 폴더 경로(yyyy/MM/dd) 문자열을 생성한다.
 	 * @return 날짜별 폴더 경로 문자열
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details 본문에서 호출하는 주요 처리: sdf.format, str.replace.
 	 */
 	private String getFolder() {
 
@@ -105,6 +115,8 @@ public class UploadController {
 	 * @brief 대상 파일이 이미지 파일인지 MIME 타입을 검사한다.
 	 * @param file 검사할 파일 객체
 	 * @return 이미지 여부 (true: 이미지, false: 일반 파일)
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details 본문에서 호출하는 주요 처리: Files.probeContentType, file.toPath, contentType.startsWith, e.printStackTrace.
 	 */
 	private boolean checkImageType(File file) {
 
@@ -125,6 +137,8 @@ public class UploadController {
 	 * @brief Ajax를 통한 다중 파일 업로드 및 이미지 썸네일 생성을 처리한다.
 	 * @param uploadFile 업로드된 파일 배열
 	 * @return 업로드된 파일 정보(AttachFileDTO) 목록 ResponseEntity
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@PostMapping(value = "/uploadAjaxAction", produces = MediaType.APPLICATION_JSON_UTF8_VALUE) . 메서드 인가 조건: "isAuthenticated()". 본문에서 호출하는 주요 처리: getFolder, uploadPath.exists, uploadPath.mkdirs, multipartFile.getOriginalFilename, uploadFileName.substring, uploadFileName.lastIndexOf, attachDTO.setFileName, UUID.randomUUID 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	@PreAuthorize("isAuthenticated()")
 	@PostMapping(value = "/uploadAjaxAction", produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
@@ -192,6 +206,8 @@ public class UploadController {
 	 * @brief 업로드된 이미지(썸네일 또는 원본)의 바이트 데이터를 반환한다.
 	 * @param fileName 경로가 포함된 파일명
 	 * @return 이미지 바이트 배열 ResponseEntity
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping("/display") . 본문에서 호출하는 주요 처리: header.add, Files.probeContentType, file.toPath, FileCopyUtils.copyToByteArray, e.printStackTrace.
 	 */
 	@GetMapping("/display")
 	@ResponseBody
@@ -222,6 +238,8 @@ public class UploadController {
 	 * @param userAgent 브라우저 판별을 위한 User-Agent 헤더
 	 * @param fileName 다운로드할 파일 경로 및 이름
 	 * @return 파일 리소스 ResponseEntity
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping(value = "/download", produces = MediaType.APPLICATION_OCTET_STREAM_VALUE) . 본문에서 호출하는 주요 처리: resource.exists, resource.getFilename, resourceName.substring, resourceName.indexOf, userAgent.indexOf, URLEncoder.encode(resourceOriginalName, "UTF8").replaceAll, URLEncoder.encode, resourceOriginalName.getBytes 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	@GetMapping(value = "/download", produces = MediaType.APPLICATION_OCTET_STREAM_VALUE)
 	@ResponseBody
@@ -266,6 +284,8 @@ public class UploadController {
 	 * @param fileName 삭제할 대상 파일명
 	 * @param type 파일 타입 (image 또는 file)
 	 * @return 삭제 결과 문자열 ResponseEntity
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@PostMapping("/deleteFile") . 메서드 인가 조건: "isAuthenticated()". 본문에서 호출하는 주요 처리: URLDecoder.decode, file.delete, type.equals, file.getAbsolutePath().replace, file.getAbsolutePath, e.printStackTrace. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	@PreAuthorize("isAuthenticated()")
 	@PostMapping("/deleteFile")

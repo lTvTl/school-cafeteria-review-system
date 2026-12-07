@@ -1,0 +1,8 @@
+<map id="org.zerock.domain.MenuCategory.getLabel" name="org.zerock.domain.MenuCategory.getLabel">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="239,51,477,93"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o.html#a01661c877b3861824aad8fa1f0f8aa97" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,5,191,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,49,191,45,191,40,226,48"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1controller_1_1_menu_controller.html#a7628976df10e397c8302f9cf916e96cb" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="10,96,186,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,96,187,105,186,99,226,95"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="139,81,124,77,98,75,73,77,58,81,52,87,54,96,49,95,47,86,55,77,72,71,98,69,126,72,144,80"/>
+</map>

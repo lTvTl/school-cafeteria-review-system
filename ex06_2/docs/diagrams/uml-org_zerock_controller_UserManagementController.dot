@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_UserManagementController" [label="org.zerock.controller\nUserManagementController\n- users: UserManagementService\n+ UserManagementController(users: UserManagementService): 생성자\n+ list(q: String, page: int, model: Model, principal: Principal): String\n+ update(userid: String, role: String, board: boolean, reply: boolean, review: boolean, q: String, page: int, principal: Principal, flash: RedirectAttributes): String"];
+"org_zerock_service_UserManagementService" [label="org.zerock.service.UserManagementService"];
+"org_zerock_controller_UserManagementController" -> "org_zerock_service_UserManagementService" [label="생성자 전달"];
+}

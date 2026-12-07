@@ -24,20 +24,49 @@ import org.springframework.web.bind.annotation.RequestMethod;
 
 /**
  * Handles requests for the application home page.
+ * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+ * @brief 오늘·내일 식단과 메인 화면 요청을 처리하는 컨트롤러
+ * @details 패키지 org.zerock.controller. 운영 소스에 선언되어 있다.
+ * @see org.zerock.service.DailyDietService
+ * @see org.zerock.service.DailyReviewService
+ * @see org.zerock.service.SchoolMenuWeek
  */
 @Controller
 public class HomeController {
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief dailyDietService: DailyDietService 처리 의존 객체.
+	 */
 	@Autowired
 	private DailyDietService dailyDietService;
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief dailyReviewService: DailyReviewService 처리 의존 객체.
+	 */
 	@Autowired
 	private DailyReviewService dailyReviewService;
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief schoolMenuWeek: schoolMenuWeek 처리 데이터(SchoolMenuWeek).
+	 */
 	@Autowired
 	private SchoolMenuWeek schoolMenuWeek;
 	
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief logger: 처리 로그 기록기.
+	 * @details 초기화 후 참조를 다시 대입하지 않는 멤버이다.
+	 */
 	private static final Logger logger = LoggerFactory.getLogger(HomeController.class);
 	
 	/**
 	 * Simply selects the home view to render by returning its name.
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief 오늘·내일 식단과 메인 화면: 서버 시각을 모델에 넣고 메인 경로로 리다이렉트한다.
+	 * @details Spring 요청 매핑: \@RequestMapping(value = "/", method = RequestMethod.GET) . 본문에서 호출하는 주요 처리: DateFormat.getDateTimeInstance, dateFormat.format, model.addAttribute.
+	 * @param locale 요청 로캘.
+	 * @param model JSP 렌더링에 전달할 모델.
+	 * @return 처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다.
 	 */
 	@RequestMapping(value = "/", method = RequestMethod.GET)
 	public String home(Locale locale, Model model) {
@@ -53,6 +82,16 @@ public class HomeController {
 		return "redirect:/main";
 	}
 	
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief 오늘·내일 식단과 메인 화면: 식단을 갱신하고 오늘·내일 식단 및 끼니별 리뷰를 표시한다.
+	 * @details Spring 요청 매핑: \@RequestMapping(value = "/main", method = RequestMethod.GET) . 본문에서 호출하는 주요 처리: principal.getName, LocalDate.now, ZoneId.of, schoolMenuWeek.refresh, Collections.emptyList, dailyDietService.getDietList, model.addAttribute, dailyReviewService.getPage 등.
+	 * @param principal 현재 인증 주체.
+	 * @param model JSP 렌더링에 전달할 모델.
+	 * @param reviewPage reviewPage 처리 데이터(int).
+	 * @param reviewMeal reviewMeal 처리 데이터(String).
+	 * @return 처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다.
+	 */
 	@RequestMapping(value = "/main", method = RequestMethod.GET)
 	public String main(Principal principal, Model model,
 			@RequestParam(value = "reviewPage", defaultValue = "1") int reviewPage,
@@ -81,6 +120,12 @@ public class HomeController {
 		return "main";
 	}
 	
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief 오늘·내일 식단과 메인 화면: 회원가입 화면 이름을 반환한다.
+	 * @details Spring 요청 매핑: \@RequestMapping(value = "/customSignup", method = RequestMethod.GET) .
+	 * @return 처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다.
+	 */
 	@RequestMapping(value = "/customSignup", method = RequestMethod.GET)
 	public String signup() {
 		return "customSignup";

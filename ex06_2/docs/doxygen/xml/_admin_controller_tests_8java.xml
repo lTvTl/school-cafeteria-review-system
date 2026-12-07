@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_admin_controller_tests_8java" kind="file" language="Java">
+    <compoundname>AdminControllerTests.java</compoundname>
+    <includes local="no">org.junit.Assert.*</includes>
+    <includes local="no">java.util.Map</includes>
+    <includes local="no">javax.servlet.ServletContextEvent</includes>
+    <includes local="no">javax.servlet.http.HttpSessionEvent</includes>
+    <includes local="no">org.junit.Test</includes>
+    <includes local="no">org.springframework.mock.web.MockHttpServletRequest</includes>
+    <includes local="no">org.springframework.mock.web.MockHttpServletResponse</includes>
+    <includes local="no">org.springframework.mock.web.MockHttpSession</includes>
+    <includes local="no">org.springframework.mock.web.MockServletContext</includes>
+    <includes local="no">org.springframework.ui.ExtendedModelMap</includes>
+    <includes local="no">org.zerock.listener.SessionListener</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/test/java/org/zerock/controller/AdminControllerTests.java</label>
+        <link refid="_admin_controller_tests_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>java.util.Map</label>
+      </node>
+      <node id="4">
+        <label>javax.servlet.ServletContextEvent</label>
+      </node>
+      <node id="5">
+        <label>javax.servlet.http.HttpSessionEvent</label>
+      </node>
+      <node id="2">
+        <label>org.junit.Assert.*</label>
+      </node>
+      <node id="6">
+        <label>org.junit.Test</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.mock.web.MockHttpServletRequest</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.mock.web.MockHttpServletResponse</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.mock.web.MockHttpSession</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.mock.web.MockServletContext</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.ui.ExtendedModelMap</label>
+      </node>
+      <node id="12">
+        <label>org.zerock.listener.SessionListener</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_tests" prot="public">org::zerock::controller::AdminControllerTests</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <innernamespace refid="namespaceorg_1_1junit_1_1_assert">org::junit::Assert</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>org.junit.Assert.*;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Map;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.ServletContextEvent;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.http.HttpSessionEvent;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.Test;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.mock.web.MockHttpServletRequest;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.mock.web.MockHttpServletResponse;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.mock.web.MockHttpSession;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.mock.web.MockServletContext;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.ui.ExtendedModelMap;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.listener.SessionListener;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_tests" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_tests" kindref="compound">AdminControllerTests</ref><sp/>{</highlight></codeline>
+<codeline lineno="26" refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_tests_1ad9b31d24050ff7ebe297040758078d1d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_tests_1ad9b31d24050ff7ebe297040758078d1d" kindref="member">pageAndStatusUseCurrentSessionCountAndRealMemoryUsage</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockServletContext<sp/>context<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockServletContext();</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener" kindref="compound">SessionListener</ref><sp/><ref refid="namespaceorg_1_1zerock_1_1listener" kindref="compound">listener</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener" kindref="compound">SessionListener</ref>();</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="namespaceorg_1_1zerock_1_1listener" kindref="compound">listener</ref>.contextInitialized(</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ServletContextEvent(context));</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockHttpSession<sp/>session<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpSession(context);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="namespaceorg_1_1zerock_1_1listener" kindref="compound">listener</ref>.sessionCreated(</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>HttpSessionEvent(session));</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockHttpServletRequest<sp/>request<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletRequest(context);</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>request.setSession(session);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockHttpServletResponse<sp/>response<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletResponse();</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_controller" kindref="compound">AdminController</ref><sp/><ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">controller</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_controller" kindref="compound">AdminController</ref>();</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ExtendedModelMap<sp/>model<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ExtendedModelMap();</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/><ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">controller</ref>.admin(request,<sp/>response,<sp/>model));</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(1,<sp/>model.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Map&lt;String,<sp/>Object&gt;<sp/>status<sp/>=<sp/><ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">controller</ref>.status(request,<sp/>response);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>response.getHeader(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(1,<sp/>status.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>usage<sp/>=<sp/>(Double)<sp/>status.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(usage<sp/>&gt;=<sp/>0<sp/>&amp;&amp;<sp/>usage<sp/>&lt;=<sp/>100);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(usage<sp/>&gt;=<sp/>90<sp/>?<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>:<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>status.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(3,<sp/>status.size());</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="47"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/test/java/org/zerock/controller/AdminControllerTests.java"/>
+  </compounddef>
+</doxygen>

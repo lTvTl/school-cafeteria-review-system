@@ -1,0 +1,9 @@
+<map id="org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt" name="org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,64,317,123"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a59c0a3fada494cf530c1c3a050636304" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="365,5,542,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="292,61,352,49,347,51,293,66"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html#ac10322e98c55ee7ea26bb78d929e603f" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="372,72,534,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="317,91,359,93,354,94,317,96"/>
+<area shape="rect" id="Node000004" href="$interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html#a16b2fa67785cce08727ac7067421840a" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="372,139,534,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="293,121,360,138,354,138,292,126"/>
+</map>

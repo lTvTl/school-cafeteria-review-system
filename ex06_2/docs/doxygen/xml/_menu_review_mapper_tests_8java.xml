@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_review_mapper_tests_8java" kind="file" language="Java">
+    <compoundname>MenuReviewMapperTests.java</compoundname>
+    <includes local="no">org.junit.Assert.*</includes>
+    <includes local="no">java.io.InputStream</includes>
+    <includes local="no">org.apache.ibatis.builder.xml.XMLMapperBuilder</includes>
+    <includes local="no">org.apache.ibatis.session.Configuration</includes>
+    <includes local="no">org.junit.Test</includes>
+    <includes local="no">org.zerock.domain.MenuReviewVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/test/java/org/zerock/mapper/MenuReviewMapperTests.java</label>
+        <link refid="_menu_review_mapper_tests_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>java.io.InputStream</label>
+      </node>
+      <node id="4">
+        <label>org.apache.ibatis.builder.xml.XMLMapperBuilder</label>
+      </node>
+      <node id="5">
+        <label>org.apache.ibatis.session.Configuration</label>
+      </node>
+      <node id="2">
+        <label>org.junit.Assert.*</label>
+      </node>
+      <node id="6">
+        <label>org.junit.Test</label>
+      </node>
+      <node id="7">
+        <label>org.zerock.domain.MenuReviewVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests" prot="public">org::zerock::mapper::MenuReviewMapperTests</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>org.junit.Assert.*;</highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.io.InputStream;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.builder.xml.XMLMapperBuilder;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.session.Configuration;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.Test;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuReviewVO;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests" kindref="compound">MenuReviewMapperTests</ref><sp/>{</highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests_1a1f13fdfbdb25c4d8a0e0922a7f0da82a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests_1a1f13fdfbdb25c4d8a0e0922a7f0da82a" kindref="member">mapperParsesAndBindsAnonymousListingAndWrites</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Configuration<sp/>config<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Configuration();</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>resource<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>(InputStream<sp/>input<sp/>=<sp/>getClass().getClassLoader().getResourceAsStream(resource))<sp/>{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertNotNull(input);</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>XMLMapperBuilder(input,<sp/>config,<sp/>resource,<sp/>config.getSqlFragments()).parse();</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>removed<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertFalse(config.hasStatement(<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" kindref="compound">MenuReviewMapper</ref>.class.getName()<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>+<sp/>removed));</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref><sp/>review<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref>();<sp/>review.setUserid(</highlight><highlight class="stringliteral">&quot;[비공개]&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>method<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertNotNull(config.getMappedStatement(<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" kindref="compound">MenuReviewMapper</ref>.class.getName()<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>+<sp/>method).getBoundSql(review));</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(java.lang.reflect.Method<sp/>method<sp/>:<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" kindref="compound">MenuReviewMapper</ref>.class.getMethods())<sp/>{</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>+<sp/>method.getName(),<sp/>config.hasStatement(<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" kindref="compound">MenuReviewMapper</ref>.class.getName()<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>+<sp/>method.getName()));</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="41"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/test/java/org/zerock/mapper/MenuReviewMapperTests.java"/>
+  </compounddef>
+</doxygen>

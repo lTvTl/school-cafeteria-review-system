@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_mapper_xml_test_8java" kind="file" language="Java">
+    <compoundname>MenuMapperXmlTest.java</compoundname>
+    <includes local="no">org.junit.Assert.*</includes>
+    <includes local="no">java.util.HashMap</includes>
+    <includes local="no">java.util.Map</includes>
+    <includes local="no">org.apache.ibatis.mapping.BoundSql</includes>
+    <includes local="no">org.apache.ibatis.mapping.ResultMap</includes>
+    <includes local="no">org.apache.ibatis.mapping.ResultMapping</includes>
+    <includes local="no">org.apache.ibatis.session.Configuration</includes>
+    <includes local="no">org.junit.Before</includes>
+    <includes local="no">org.junit.Test</includes>
+    <includes local="no">org.zerock.domain.MenuVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/test/java/org/zerock/mapper/MenuMapperXmlTest.java</label>
+        <link refid="_menu_mapper_xml_test_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>java.util.HashMap</label>
+      </node>
+      <node id="4">
+        <label>java.util.Map</label>
+      </node>
+      <node id="5">
+        <label>org.apache.ibatis.mapping.BoundSql</label>
+      </node>
+      <node id="6">
+        <label>org.apache.ibatis.mapping.ResultMap</label>
+      </node>
+      <node id="7">
+        <label>org.apache.ibatis.mapping.ResultMapping</label>
+      </node>
+      <node id="8">
+        <label>org.apache.ibatis.session.Configuration</label>
+      </node>
+      <node id="2">
+        <label>org.junit.Assert.*</label>
+      </node>
+      <node id="9">
+        <label>org.junit.Before</label>
+      </node>
+      <node id="10">
+        <label>org.junit.Test</label>
+      </node>
+      <node id="11">
+        <label>org.zerock.domain.MenuVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test" prot="public">org::zerock::mapper::MenuMapperXmlTest</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>org.junit.Assert.*;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.HashMap;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Map;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.mapping.BoundSql;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.mapping.ResultMap;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.mapping.ResultMapping;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.session.Configuration;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.Before;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.Test;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuVO;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test" kindref="compound">MenuMapperXmlTest</ref><sp/>{</highlight></codeline>
+<codeline lineno="26" refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Configuration<sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kindref="member">configuration</ref>;</highlight></codeline>
+<codeline lineno="32" refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" kindref="member">PREFIX</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>@Before</highlight></codeline>
+<codeline lineno="40" refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a63f4cefdec6af15107b34d719aaa6612" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a63f4cefdec6af15107b34d719aaa6612" kindref="member">loadMapperFromClasspath</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kindref="member">configuration</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Configuration();</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Same<sp/>interface/XML<sp/>classpath<sp/>discovery<sp/>used<sp/>by<sp/>MyBatis-Spring<sp/>scanning.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kindref="member">configuration</ref>.addMapper(<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref>.class);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="52" refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20514396915b8de5a0efff90c59a1ed2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20514396915b8de5a0efff90c59a1ed2" kindref="member">explicitResultMapIncludesEveryColumn</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ResultMap<sp/>resultMap<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kindref="member">configuration</ref>.getResultMap(<ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" kindref="member">PREFIX</ref><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(<ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref>.class,<sp/>resultMap.getType());</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Map&lt;String,<sp/>String&gt;<sp/>actual<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>HashMap&lt;&gt;();</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(ResultMapping<sp/>mapping<sp/>:<sp/>resultMap.getResultMappings())<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>actual.put(mapping.getColumn(),<sp/>mapping.getProperty());</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(7,<sp/>actual.size());</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>actual.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>actual.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>actual.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>actual.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>actual.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>actual.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>actual.get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="75" refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4c450dc24fc11e4fb0210ff8dfda153f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4c450dc24fc11e4fb0210ff8dfda153f" kindref="member">categoryQueriesBindValuesRatherThanInterpolateSql</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Map&lt;String,<sp/>Object&gt;<sp/>params<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>HashMap&lt;&gt;();</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>injection<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>params.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>injection);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>statement<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>})<sp/>{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>BoundSql<sp/>bound<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kindref="member">configuration</ref>.getMappedStatement(<ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" kindref="member">PREFIX</ref><sp/>+<sp/>statement).getBoundSql(params);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>sql<sp/>=<sp/>bound.getSql().replaceAll(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">).trim();</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(sql.contains(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertFalse(sql.contains(injection));</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(bound.getParameterMappings().stream().anyMatch(p<sp/>-&gt;<sp/>p.getProperty().equals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">)));</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="94" refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20f4e5be30b4ec9f372da495c5cda661" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20f4e5be30b4ec9f372da495c5cda661" kindref="member">listOrderingAndDetailParameterAreRegistered</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>statement<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>})<sp/>{</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>sql<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kindref="member">configuration</ref>.getMappedStatement(<ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" kindref="member">PREFIX</ref><sp/>+<sp/>statement).getBoundSql(</highlight><highlight class="keyword">null</highlight><highlight class="normal">).getSql();</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(sql.contains(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>BoundSql<sp/>detail<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kindref="member">configuration</ref>.getMappedStatement(<ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" kindref="member">PREFIX</ref><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">).getBoundSql(</highlight><highlight class="keyword">null</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(detail.getSql().contains(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>detail.getParameterMappings().get(0).getProperty());</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="110" refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1ad48cf2708b9a2c0b0a35bd94c6e9074c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1ad48cf2708b9a2c0b0a35bd94c6e9074c" kindref="member">bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Map&lt;String,<sp/>Object&gt;<sp/>params<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>HashMap&lt;&gt;();</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>injection<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>params.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>injection);</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>BoundSql<sp/>bound<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kindref="member">configuration</ref>.getMappedStatement(<ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" kindref="member">PREFIX</ref><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">).getBoundSql(params);</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>sql<sp/>=<sp/>bound.getSql().replaceAll(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">).trim();</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(sql.contains(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(sql.contains(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(sql.contains(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(sql.contains(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertFalse(sql.contains(injection));</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(1,<sp/>bound.getParameterMappings().size());</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>bound.getParameterMappings().get(0).getProperty());</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="124"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java"/>
+  </compounddef>
+</doxygen>

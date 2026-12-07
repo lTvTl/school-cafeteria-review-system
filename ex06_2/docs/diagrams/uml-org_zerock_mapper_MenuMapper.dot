@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_MenuMapper" [label="org.zerock.mapper\n«interface» MenuMapper\n+ getList(): List<MenuVO>\n+ getListByCategory(category: String, userid: String): List<MenuVO>\n+ read(menuId: Long): MenuVO\n+ getCountByCategory(category: String): int\n+ getBookmarkedListByUserid(userid: String): List<MenuVO>"];
+"org_zerock_service_BookmarkServiceImpl" [label="org.zerock.service.BookmarkServiceImpl"];
+"org_zerock_service_MenuReviewServiceImpl" [label="org.zerock.service.MenuReviewServiceImpl"];
+"org_zerock_service_MenuServiceImpl" [label="org.zerock.service.MenuServiceImpl"];
+"org_zerock_menu_StubMenuMapper" [label="org.zerock.menu.StubMenuMapper"];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service.MenuReviewOracleIT"];
+"org_zerock_service_BookmarkServiceImpl" -> "org_zerock_mapper_MenuMapper" [label="생성자 전달"];
+"org_zerock_service_MenuReviewServiceImpl" -> "org_zerock_mapper_MenuMapper" [label="생성자 전달"];
+"org_zerock_service_MenuServiceImpl" -> "org_zerock_mapper_MenuMapper" [label="의존성 주입"];
+"org_zerock_menu_StubMenuMapper" -> "org_zerock_mapper_MenuMapper" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_MenuReviewOracleIT" -> "org_zerock_mapper_MenuMapper" [label="멤버 연관"];
+}

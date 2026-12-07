@@ -1,0 +1,7 @@
+<map id="org.zerock.service.BookmarkServiceTest" name="org.zerock.service.BookmarkServiceTest">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="80,227,324,627"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1service_1_1_bookmark_service.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,5,186,155"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,152,138,211,133,211,118,157"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1domain_1_1_bookmark_v_o.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="210,13,410,147"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="291,144,272,212,267,210,289,149"/>
+</map>

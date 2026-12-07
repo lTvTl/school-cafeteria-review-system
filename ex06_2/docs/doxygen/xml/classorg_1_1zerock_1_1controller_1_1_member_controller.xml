@@ -1,0 +1,602 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_member_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::MemberController</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1a56327e4c1b1aeafb15a70b13971fb559" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String org.zerock.controller.MemberController.UNIV_EMAIL_REGEX</definition>
+        <argsstring></argsstring>
+        <name>UNIV_EMAIL_REGEX</name>
+        <qualifiedname>org.zerock.controller.MemberController.UNIV_EMAIL_REGEX</qualifiedname>
+        <initializer>= &quot;^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.(ac\\.kr|edu)$&quot;</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>UNIV_EMAIL_REGEX: 학교 메일 도메인(.ac.kr 또는 .edu) 검증 정규식.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="49" column="29" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="49" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6183d4a1e5d7cbbc1858475e9dfe5e3a" compoundref="_member_controller_8java" startline="176" endline="195">org.zerock.controller.MemberController.sendAuthMail</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" kindref="compound">MemberService</ref></type>
+        <definition>MemberService org.zerock.controller.MemberController.memberService</definition>
+        <argsstring></argsstring>
+        <name>memberService</name>
+        <qualifiedname>org.zerock.controller.MemberController.memberService</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>memberService: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" kindref="compound">MemberService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="56" column="23" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="56" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a41452c00df7d4bae6b8057105d8dc30a" compoundref="_member_controller_8java" startline="157" endline="162">org.zerock.controller.MemberController.checkId</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1af9e09c74ecba9d99bde1dafda1f4df64" compoundref="_member_controller_8java" startline="278" endline="284">org.zerock.controller.MemberController.editMemberForm</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" compoundref="_member_controller_8java" startline="232" endline="266">org.zerock.controller.MemberController.mypage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6183d4a1e5d7cbbc1858475e9dfe5e3a" compoundref="_member_controller_8java" startline="176" endline="195">org.zerock.controller.MemberController.sendAuthMail</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a55452dd38dc9882919c119f11e719198" compoundref="_member_controller_8java" startline="99" endline="143">org.zerock.controller.MemberController.signupPost</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a813b3f2402efcac6e9b9f11bc1a38a4b" compoundref="_member_controller_8java" startline="209" endline="219">org.zerock.controller.MemberController.verifyAuthMail</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1af8ca89b3ee208f9acdc7b4b2518b2b23" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref></type>
+        <definition>MenuReviewService org.zerock.controller.MemberController.menuReviewService</definition>
+        <argsstring></argsstring>
+        <name>menuReviewService</name>
+        <qualifiedname>org.zerock.controller.MemberController.menuReviewService</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>menuReviewService: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="63" column="27" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="63" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" compoundref="_member_controller_8java" startline="232" endline="266">org.zerock.controller.MemberController.mypage</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1a1cbcacb7d7948c8d0945426b1d5ccff7" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">MenuService</ref></type>
+        <definition>MenuService org.zerock.controller.MemberController.menuService</definition>
+        <argsstring></argsstring>
+        <name>menuService</name>
+        <qualifiedname>org.zerock.controller.MemberController.menuService</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>menuService: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">MenuService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="70" column="21" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6b8adbffbda68927f5726cf3bfad4414" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" kindref="compound">BoardService</ref></type>
+        <definition>BoardService org.zerock.controller.MemberController.boardService</definition>
+        <argsstring></argsstring>
+        <name>boardService</name>
+        <qualifiedname>org.zerock.controller.MemberController.boardService</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>boardService: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" kindref="compound">BoardService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="77" column="22" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="77" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" compoundref="_member_controller_8java" startline="232" endline="266">org.zerock.controller.MemberController.mypage</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1ae9087f87481e48b2131863add2084643" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service" kindref="compound">ReplyService</ref></type>
+        <definition>ReplyService org.zerock.controller.MemberController.replyService</definition>
+        <argsstring></argsstring>
+        <name>replyService</name>
+        <qualifiedname>org.zerock.controller.MemberController.replyService</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>replyService: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service" kindref="compound">ReplyService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="84" column="22" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="84" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" compoundref="_member_controller_8java" startline="232" endline="266">org.zerock.controller.MemberController.mypage</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1a55452dd38dc9882919c119f11e719198" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MemberController.signupPost</definition>
+        <argsstring>(MemberVO member, HttpSession session, RedirectAttributes rttr, Model model)</argsstring>
+        <name>signupPost</name>
+        <qualifiedname>org.zerock.controller.MemberController.signupPost</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+          <declname>member</declname>
+        </param>
+        <param>
+          <type>HttpSession</type>
+          <declname>session</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>rttr</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>회원가입 폼 제출 처리 (POST /customSignup) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><itemizedlist>
+<listitem><para>입력값: userid(아이디), userpw(비밀번호), userName(이름) 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</listitem></itemizedlist>
+</para>
+<para>회원가입·학생 메일 인증·회원 정보: 가입 입력값과 메일 인증 상태를 검사하여 회원을 등록한다.</para>
+<para>Spring 요청 매핑: @PostMapping(&quot;/customSignup&quot;) . 본문에서 호출하는 주요 처리: member.getUserid, member.getUserid().trim, member.getUserpw, member.getUserpw().trim, member.getUserName, member.getUserName().trim, userid.isEmpty, userpw.isEmpty 등. 조건 분기 4개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>member</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>member 처리 데이터(MemberVO). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>session</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>인증 상태와 인증번호를 보관하는 HTTP 세션. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rttr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 일회성 메시지 전달 객체. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="99" column="15" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="99" bodyend="143"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" compoundref="_member_controller_8java" startline="56">org.zerock.controller.MemberController.memberService</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1a959154b56583576354bc2115436b0310">org.zerock.service.ReplyService.register</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a55452dd38dc9882919c119f11e719198" compoundref="_member_controller_8java" startline="99" endline="143">org.zerock.controller.MemberController.signupPost</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a55452dd38dc9882919c119f11e719198" compoundref="_member_controller_8java" startline="99" endline="143">org.zerock.controller.MemberController.signupPost</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1a41452c00df7d4bae6b8057105d8dc30a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MemberController.checkId</definition>
+        <argsstring>(@RequestParam(&quot;userid&quot;) String userid)</argsstring>
+        <name>checkId</name>
+        <qualifiedname>org.zerock.controller.MemberController.checkId</qualifiedname>
+        <param>
+          <type>@RequestParam(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>아이디 중복 체크 (AJAX 호출용: GET /member/checkId?userid=...) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><itemizedlist>
+<listitem><para>사용 가능: &quot;available&quot; 반환</para>
+</listitem><listitem><para>중복: &quot;duplicate&quot; 반환 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</listitem></itemizedlist>
+</para>
+<para>회원가입·학생 메일 인증·회원 정보: 아이디 사용 가능 여부를 조회한다.</para>
+<para>Spring 요청 매핑: @GetMapping(value = &quot;/member/checkId&quot;, produces = &quot;text/plain;charset=UTF-8&quot;) . 본문에서 호출하는 주요 처리: userid.trim().isEmpty, userid.trim, memberService.isIdDuplicate. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>빈 입력은 empty, 중복 아이디는 duplicate, 사용 가능한 아이디는 available. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="157" column="15" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="157" bodyend="162"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a38450a266bfee872fd51d19940b4ba8f">org.zerock.service.MemberService.isIdDuplicate</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" compoundref="_member_controller_8java" startline="56">org.zerock.controller.MemberController.memberService</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6183d4a1e5d7cbbc1858475e9dfe5e3a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MemberController.sendAuthMail</definition>
+        <argsstring>(@RequestParam(&quot;schoolEmail&quot;) String schoolEmail, HttpSession session)</argsstring>
+        <name>sendAuthMail</name>
+        <qualifiedname>org.zerock.controller.MemberController.sendAuthMail</qualifiedname>
+        <param>
+          <type>@RequestParam(&quot;schoolEmail&quot;) String</type>
+          <declname>schoolEmail</declname>
+        </param>
+        <param>
+          <type>HttpSession</type>
+          <declname>session</declname>
+        </param>
+        <briefdescription>
+<para>학교 웹메일 인증번호 발송 (AJAX 호출용: POST /member/sendMail) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><itemizedlist>
+<listitem><para>대학교 도메인(.ac.kr 또는 .edu)인지 확인 후 6자리 인증번호 발급 및 세션 저장 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</listitem></itemizedlist>
+</para>
+<para>회원가입·학생 메일 인증·회원 정보: 학교 메일 도메인을 검사하고 인증번호 발송 결과를 반환한다.</para>
+<para>Spring 요청 매핑: @PostMapping(value = &quot;/member/sendMail&quot;, produces = &quot;text/plain;charset=UTF-8&quot;) . 본문에서 호출하는 주요 처리: schoolEmail.trim().isEmpty, schoolEmail.trim, email.matches, memberService.sendSchoolEmailCode, session.setAttribute, e.getMessage. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>schoolEmail</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>학생 인증 메일 수신 주소. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>session</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>인증 상태와 인증번호를 보관하는 HTTP 세션. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>sendAuthMail 처리 데이터(String) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="176" column="15" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="176" bodyend="195"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" compoundref="_member_controller_8java" startline="56">org.zerock.controller.MemberController.memberService</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a6101625c7027385c3bfa566a1d76d7f7">org.zerock.service.MemberService.sendSchoolEmailCode</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a56327e4c1b1aeafb15a70b13971fb559" compoundref="_member_controller_8java" startline="49">org.zerock.controller.MemberController.UNIV_EMAIL_REGEX</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1a813b3f2402efcac6e9b9f11bc1a38a4b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MemberController.verifyAuthMail</definition>
+        <argsstring>(@RequestParam(&quot;code&quot;) String inputCode, HttpSession session)</argsstring>
+        <name>verifyAuthMail</name>
+        <qualifiedname>org.zerock.controller.MemberController.verifyAuthMail</qualifiedname>
+        <param>
+          <type>@RequestParam(&quot;code&quot;) String</type>
+          <declname>inputCode</declname>
+        </param>
+        <param>
+          <type>HttpSession</type>
+          <declname>session</declname>
+        </param>
+        <briefdescription>
+<para>학교 웹메일 인증번호 확인 (AJAX 호출용: POST /member/verifyMail) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><itemizedlist>
+<listitem><para>세션에 저장된 authCode와 사용자가 입력한 code가 일치하면 emailVerified = true 처리 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</listitem></itemizedlist>
+</para>
+<para>회원가입·학생 메일 인증·회원 정보: 세션 인증번호를 확인하고 메일 인증 상태를 변경한다.</para>
+<para>Spring 요청 매핑: @PostMapping(value = &quot;/member/verifyMail&quot;, produces = &quot;text/plain;charset=UTF-8&quot;) . 본문에서 호출하는 주요 처리: session.getAttribute, memberService.verifySchoolEmailCode, session.setAttribute. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>inputCode</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>사용자가 입력한 인증번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>session</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>인증 상태와 인증번호를 보관하는 HTTP 세션. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>verifyAuthMail 처리 데이터(String) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="209" column="15" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="209" bodyend="219"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" compoundref="_member_controller_8java" startline="56">org.zerock.controller.MemberController.memberService</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a4bbc2b08ff5ec97d868aeb065472a74e">org.zerock.service.MemberService.verifySchoolEmailCode</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MemberController.mypage</definition>
+        <argsstring>(Principal principal, Model model)</argsstring>
+        <name>mypage</name>
+        <qualifiedname>org.zerock.controller.MemberController.mypage</qualifiedname>
+        <param>
+          <type>Principal</type>
+          <declname>principal</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>마이페이지 조회 (GET /mypage) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><itemizedlist>
+<listitem><para>내 정보, 북마크한 선호 메뉴(myBookmarkList), 내가 작성한 메뉴 리뷰(myReviewList), 게시글(myBoardList), 댓글(myReplyList) 조회 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</listitem></itemizedlist>
+</para>
+<para>회원가입·학생 메일 인증·회원 정보: 회원·북마크·작성 리뷰·게시글·댓글 목록을 조회한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/mypage&quot;) . 본문에서 호출하는 주요 처리: principal.getName, model.addAttribute, memberService.get, Collections.emptyList, menuService.getBookmarkedListByUserid, e.getMessage, menuReviewService.getListByUserid, boardService.getListByWriter 등. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>principal</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 인증 주체. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="232" column="15" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="232" bodyend="266"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6b8adbffbda68927f5726cf3bfad4414" compoundref="_member_controller_8java" startline="77">org.zerock.controller.MemberController.boardService</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1ad7edaf7405923e0f7963bff33731d47f">org.zerock.service.MemberService.get</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1a95f9d04256f40204602a8bb12140021d">org.zerock.service.ReplyService.getListByReplyer</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af9c0aefa7cd95df25fd55f9fa2785eb6">org.zerock.service.MenuReviewService.getListByUserid</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1ab3f684a02cf1a5179130cb2e152ad7ee">org.zerock.service.BoardService.getListByWriter</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" compoundref="_member_controller_8java" startline="56">org.zerock.controller.MemberController.memberService</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1af8ca89b3ee208f9acdc7b4b2518b2b23" compoundref="_member_controller_8java" startline="63">org.zerock.controller.MemberController.menuReviewService</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" compoundref="_member_controller_8java" startline="232" endline="266">org.zerock.controller.MemberController.mypage</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1ae9087f87481e48b2131863add2084643" compoundref="_member_controller_8java" startline="84">org.zerock.controller.MemberController.replyService</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" compoundref="_member_controller_8java" startline="232" endline="266">org.zerock.controller.MemberController.mypage</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1af9e09c74ecba9d99bde1dafda1f4df64" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MemberController.editMemberForm</definition>
+        <argsstring>(Principal principal, Model model)</argsstring>
+        <name>editMemberForm</name>
+        <qualifiedname>org.zerock.controller.MemberController.editMemberForm</qualifiedname>
+        <param>
+          <type>Principal</type>
+          <declname>principal</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>마이페이지 회원 정보 수정 화면 (GET /mypage/edit) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 로그인 회원의 정보 수정 화면을 구성한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/mypage/edit&quot;) . 본문에서 호출하는 주요 처리: model.addAttribute, memberService.get, principal.getName. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>principal</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 인증 주체. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="278" column="15" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="278" bodyend="284"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1af9e09c74ecba9d99bde1dafda1f4df64" compoundref="_member_controller_8java" startline="278" endline="284">org.zerock.controller.MemberController.editMemberForm</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1ad7edaf7405923e0f7963bff33731d47f">org.zerock.service.MemberService.get</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" compoundref="_member_controller_8java" startline="56">org.zerock.controller.MemberController.memberService</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1af9e09c74ecba9d99bde1dafda1f4df64" compoundref="_member_controller_8java" startline="278" endline="284">org.zerock.controller.MemberController.editMemberForm</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_member_controller_1ac6a5cc2ba2ea6b7320b4dcc3c10f5aeb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MemberController.updateMember</definition>
+        <argsstring>(@RequestParam(&quot;userName&quot;) String userName, @RequestParam(value=&quot;userpw&quot;, required=false) String userpw, @RequestParam(value=&quot;userpwConfirm&quot;, required=false) String userpwConfirm, Authentication authentication, RedirectAttributes rttr)</argsstring>
+        <name>updateMember</name>
+        <qualifiedname>org.zerock.controller.MemberController.updateMember</qualifiedname>
+        <param>
+          <type>@RequestParam(&quot;userName&quot;) String</type>
+          <declname>userName</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;userpw&quot;, required=false) String</type>
+          <declname>userpw</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;userpwConfirm&quot;, required=false) String</type>
+          <declname>userpwConfirm</declname>
+        </param>
+        <param>
+          <type>Authentication</type>
+          <declname>authentication</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>rttr</declname>
+        </param>
+        <briefdescription>
+<para>마이페이지 회원 정보 수정 (POST /mypage/update) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><itemizedlist>
+<listitem><para>이름(userName) 수정 및 새 비밀번호(userpw, 선택 입력) 변경 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</listitem></itemizedlist>
+</para>
+<para>회원가입·학생 메일 인증·회원 정보: 이름과 선택적 새 비밀번호를 검증하여 수정한다.</para>
+<para>Spring 요청 매핑: @PostMapping(&quot;/mypage/update&quot;) . 본문에서 호출하는 주요 처리: authentication.getName, userName.trim, userpw.trim, userpwConfirm.trim, trimmedName.isEmpty, rttr.addFlashAttribute, trimmedPw.isEmpty, trimmedPw.length 등. 조건 분기 8개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 표시 이름. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userpw</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 비밀번호 입력 또는 인코딩 값(문서에 값은 노출하지 않음). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userpwConfirm</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>새 비밀번호 재확인 입력. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>authentication</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 인증 상태. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rttr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 일회성 메시지 전달 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MemberController.java" line="300" column="15" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="300" bodyend="348"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1ac6a5cc2ba2ea6b7320b4dcc3c10f5aeb" compoundref="_member_controller_8java" startline="300" endline="348">org.zerock.controller.MemberController.updateMember</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1ac6a5cc2ba2ea6b7320b4dcc3c10f5aeb" compoundref="_member_controller_8java" startline="300" endline="348">org.zerock.controller.MemberController.updateMember</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>회원가입 및 회원 인증 관련 요청을 처리하는 컨트롤러 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" kindref="compound">org.zerock.service.MemberService</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">org.zerock.service.MenuReviewService</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">org.zerock.service.MenuService</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" kindref="compound">org.zerock.service.BoardService</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service" kindref="compound">org.zerock.service.ReplyService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.MemberController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_member_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-memberService</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-menuReviewService</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>-menuService</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>-boardService</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>-replyService</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>org.zerock.service.BoardService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_board_service"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.MemberService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_member_service"/>
+      </node>
+      <node id="3">
+        <label>org.zerock.service.MenuReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service"/>
+      </node>
+      <node id="4">
+        <label>org.zerock.service.MenuService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service"/>
+      </node>
+      <node id="6">
+        <label>org.zerock.service.ReplyService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/MemberController.java" line="41" column="7" bodyfile="src/main/java/org/zerock/controller/MemberController.java" bodystart="41" bodyend="350"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6b8adbffbda68927f5726cf3bfad4414" prot="private" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>boardService</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a41452c00df7d4bae6b8057105d8dc30a" prot="public" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>checkId</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1af9e09c74ecba9d99bde1dafda1f4df64" prot="public" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>editMemberForm</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" prot="private" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>memberService</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1af8ca89b3ee208f9acdc7b4b2518b2b23" prot="private" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>menuReviewService</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a1cbcacb7d7948c8d0945426b1d5ccff7" prot="private" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>menuService</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" prot="public" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>mypage</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1ae9087f87481e48b2131863add2084643" prot="private" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>replyService</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6183d4a1e5d7cbbc1858475e9dfe5e3a" prot="public" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>sendAuthMail</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a55452dd38dc9882919c119f11e719198" prot="public" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>signupPost</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a56327e4c1b1aeafb15a70b13971fb559" prot="private" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>UNIV_EMAIL_REGEX</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1ac6a5cc2ba2ea6b7320b4dcc3c10f5aeb" prot="public" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>updateMember</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a813b3f2402efcac6e9b9f11bc1a38a4b" prot="public" virt="non-virtual"><scope>org::zerock::controller::MemberController</scope><name>verifyAuthMail</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

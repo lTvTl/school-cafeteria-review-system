@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_home_controller_8java" kind="file" language="Java">
+    <compoundname>HomeController.java</compoundname>
+    <includes local="no">java.text.DateFormat</includes>
+    <includes local="no">java.util.Date</includes>
+    <includes local="no">java.util.Locale</includes>
+    <includes local="no">java.security.Principal</includes>
+    <includes local="no">java.util.Collections</includes>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">java.time.LocalDate</includes>
+    <includes local="no">java.time.ZoneId</includes>
+    <includes local="no">org.zerock.domain.DailyDietVO</includes>
+    <includes local="no">org.zerock.service.SchoolMenuWeek</includes>
+    <includes local="no">org.slf4j.Logger</includes>
+    <includes local="no">org.slf4j.LoggerFactory</includes>
+    <includes local="no">org.springframework.stereotype.Controller</includes>
+    <includes local="no">org.springframework.ui.Model</includes>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.dao.DataAccessException</includes>
+    <includes local="no">org.zerock.service.DailyDietService</includes>
+    <includes local="no">org.zerock.service.DailyReviewService</includes>
+    <includes local="no">org.springframework.web.bind.annotation.RequestParam</includes>
+    <includes local="no">org.springframework.web.bind.annotation.RequestMapping</includes>
+    <includes local="no">org.springframework.web.bind.annotation.RequestMethod</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/controller/HomeController.java</label>
+        <link refid="_home_controller_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>java.security.Principal</label>
+      </node>
+      <node id="2">
+        <label>java.text.DateFormat</label>
+      </node>
+      <node id="8">
+        <label>java.time.LocalDate</label>
+      </node>
+      <node id="9">
+        <label>java.time.ZoneId</label>
+      </node>
+      <node id="6">
+        <label>java.util.Collections</label>
+      </node>
+      <node id="3">
+        <label>java.util.Date</label>
+      </node>
+      <node id="7">
+        <label>java.util.List</label>
+      </node>
+      <node id="4">
+        <label>java.util.Locale</label>
+      </node>
+      <node id="12">
+        <label>org.slf4j.Logger</label>
+      </node>
+      <node id="13">
+        <label>org.slf4j.LoggerFactory</label>
+      </node>
+      <node id="16">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="17">
+        <label>org.springframework.dao.DataAccessException</label>
+      </node>
+      <node id="14">
+        <label>org.springframework.stereotype.Controller</label>
+      </node>
+      <node id="15">
+        <label>org.springframework.ui.Model</label>
+      </node>
+      <node id="21">
+        <label>org.springframework.web.bind.annotation.RequestMapping</label>
+      </node>
+      <node id="22">
+        <label>org.springframework.web.bind.annotation.RequestMethod</label>
+      </node>
+      <node id="20">
+        <label>org.springframework.web.bind.annotation.RequestParam</label>
+      </node>
+      <node id="10">
+        <label>org.zerock.domain.DailyDietVO</label>
+      </node>
+      <node id="18">
+        <label>org.zerock.service.DailyDietService</label>
+      </node>
+      <node id="19">
+        <label>org.zerock.service.DailyReviewService</label>
+      </node>
+      <node id="11">
+        <label>org.zerock.service.SchoolMenuWeek</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_home_controller" prot="public">org::zerock::controller::HomeController</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.text.DateFormat;</highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Date;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Locale;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.security.Principal;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Collections;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.time.LocalDate;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.time.ZoneId;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyDietVO;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.SchoolMenuWeek;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.slf4j.Logger;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.slf4j.LoggerFactory;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Controller;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.ui.Model;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.dao.DataAccessException;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.DailyDietService;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.DailyReviewService;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.RequestParam;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.RequestMapping;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.RequestMethod;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal">@Controller</highlight></codeline>
+<codeline lineno="35" refid="classorg_1_1zerock_1_1controller_1_1_home_controller" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller" kindref="compound">HomeController</ref><sp/>{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>@Autowired</highlight></codeline>
+<codeline lineno="41" refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1abe3339afe217b7d068094007aa1b0cec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" kindref="compound">DailyDietService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1abe3339afe217b7d068094007aa1b0cec" kindref="member">dailyDietService</ref>;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>@Autowired</highlight></codeline>
+<codeline lineno="47" refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a07817432b7e4ba32e910e2cf8f4c0c61" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a07817432b7e4ba32e910e2cf8f4c0c61" kindref="member">dailyReviewService</ref>;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>@Autowired</highlight></codeline>
+<codeline lineno="53" refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a2eb883caccc1318ea71e38dbf1802d59" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" kindref="compound">SchoolMenuWeek</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a2eb883caccc1318ea71e38dbf1802d59" kindref="member">schoolMenuWeek</ref>;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="60" refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>Logger<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" kindref="member">logger</ref><sp/>=<sp/>LoggerFactory.getLogger(<ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller" kindref="compound">HomeController</ref>.class);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequestMapping(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/&quot;</highlight><highlight class="normal">,<sp/>method<sp/>=<sp/>RequestMethod.GET)</highlight></codeline>
+<codeline lineno="72" refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ad0bd0ff5facfcbaa593c838a834adc68" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ad0bd0ff5facfcbaa593c838a834adc68" kindref="member">home</ref>(Locale<sp/>locale,<sp/>Model<sp/>model)<sp/>{</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" kindref="member">logger</ref>.info(</highlight><highlight class="stringliteral">&quot;Welcome<sp/>home!<sp/>The<sp/>client<sp/>locale<sp/>is<sp/>{}.&quot;</highlight><highlight class="normal">,<sp/>locale);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Date<sp/>date<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Date();</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>DateFormat<sp/>dateFormat<sp/>=<sp/>DateFormat.getDateTimeInstance(DateFormat.LONG,<sp/>DateFormat.LONG,<sp/>locale);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>formattedDate<sp/>=<sp/>dateFormat.format(date);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;serverTime&quot;</highlight><highlight class="normal">,<sp/>formattedDate<sp/>);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;redirect:/main&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequestMapping(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/main&quot;</highlight><highlight class="normal">,<sp/>method<sp/>=<sp/>RequestMethod.GET)</highlight></codeline>
+<codeline lineno="96" refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" kindref="member">main</ref>(Principal<sp/>principal,<sp/>Model<sp/>model,</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;reviewPage&quot;</highlight><highlight class="normal">,<sp/>defaultValue<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;1&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>reviewPage,</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value=</highlight><highlight class="stringliteral">&quot;reviewMeal&quot;</highlight><highlight class="normal">,<sp/>defaultValue=</highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">)<sp/>String<sp/>reviewMeal)<sp/>{</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/>principal<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>?<sp/>null<sp/>:<sp/>principal.getName();</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>LocalDate<sp/>today<sp/>=<sp/>LocalDate.now(ZoneId.of(</highlight><highlight class="stringliteral">&quot;Asia/Seoul&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a2eb883caccc1318ea71e38dbf1802d59" kindref="member">schoolMenuWeek</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" kindref="member">refresh</ref>(today);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>offset<sp/>=<sp/>0;<sp/>offset<sp/>&lt;<sp/>2;<sp/>offset++)<sp/>{</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>List&lt;DailyDietVO&gt;<sp/>saved<sp/>=<sp/>Collections.emptyList();</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>saved<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1abe3339afe217b7d068094007aa1b0cec" kindref="member">dailyDietService</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service_1aad2a742952cca14518ebf5f3b5198424" kindref="member">getDietList</ref>(offset,<sp/>userid);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(DataAccessException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" kindref="member">logger</ref>.error(</highlight><highlight class="stringliteral">&quot;Could<sp/>not<sp/>load<sp/>saved<sp/>cafeteria<sp/>menus&quot;</highlight><highlight class="normal">,<sp/>e);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;menuLoadError&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;저장된<sp/>식단을<sp/>불러오지<sp/>못했습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(offset<sp/>==<sp/>0<sp/>?<sp/></highlight><highlight class="stringliteral">&quot;todayDietList&quot;</highlight><highlight class="normal"><sp/>:<sp/></highlight><highlight class="stringliteral">&quot;tomorrowDietList&quot;</highlight><highlight class="normal">,<sp/>saved);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>meal<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;BREAKFAST&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;LUNCH&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(meal<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;Reviews&quot;</highlight><highlight class="normal">,<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a07817432b7e4ba32e910e2cf8f4c0c61" kindref="member">dailyReviewService</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104" kindref="member">getPage</ref>(meal.equals(reviewMeal)<sp/>?<sp/>reviewPage<sp/>:<sp/>1,<sp/>meal));</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(DataAccessException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" kindref="member">logger</ref>.error(</highlight><highlight class="stringliteral">&quot;Could<sp/>not<sp/>load<sp/>daily<sp/>reviews&quot;</highlight><highlight class="normal">,<sp/>e);</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;dailyReviewLoadError&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;오늘의<sp/>학식<sp/>리뷰를<sp/>불러오지<sp/>못했습니다.<sp/>잠시<sp/>후<sp/>다시<sp/>시도해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;main&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequestMapping(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/customSignup&quot;</highlight><highlight class="normal">,<sp/>method<sp/>=<sp/>RequestMethod.GET)</highlight></codeline>
+<codeline lineno="130" refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1af072c01624a875c0d35c11f992a63b5f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1af072c01624a875c0d35c11f992a63b5f" kindref="member">signup</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;customSignup&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="134"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/controller/HomeController.java"/>
+  </compounddef>
+</doxygen>

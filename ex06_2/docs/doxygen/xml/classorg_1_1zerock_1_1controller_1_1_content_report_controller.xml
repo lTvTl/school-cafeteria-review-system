@@ -1,0 +1,372 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_content_report_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::ContentReportController</compoundname>
+    <innerclass refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target" prot="public">org::zerock::controller::ContentReportController::Target</innerclass>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a3288be724aeec8368ad90106929c90fa" prot="private" static="yes" mutable="no">
+        <type>final List&lt; String &gt;</type>
+        <definition>final List&lt;String&gt; org.zerock.controller.ContentReportController.REASONS</definition>
+        <argsstring></argsstring>
+        <name>REASONS</name>
+        <qualifiedname>org.zerock.controller.ContentReportController.REASONS</qualifiedname>
+        <initializer>= Arrays.asList(&quot;욕설·비방&quot;, &quot;광고·도배&quot;, &quot;개인정보 노출&quot;, &quot;기타&quot;)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>REASONS: 허용하는 신고 사유 목록.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/ContentReportController.java" line="101" column="31" bodyfile="src/main/java/org/zerock/controller/ContentReportController.java" bodystart="101" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a17a9a27646970ec5186c7b0c972e257f" compoundref="_content_report_controller_8java" startline="130" endline="140">org.zerock.controller.ContentReportController.form</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ae3fecd2a202bb1bd5b974e51ec6f667e" compoundref="_content_report_controller_8java" startline="155" endline="176">org.zerock.controller.ContentReportController.submit</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ac6c3e65d2902e424f8101c128450807e" prot="private" static="no" mutable="no">
+        <type>final JdbcTemplate</type>
+        <definition>final JdbcTemplate org.zerock.controller.ContentReportController.db</definition>
+        <argsstring></argsstring>
+        <name>db</name>
+        <qualifiedname>org.zerock.controller.ContentReportController.db</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>db: SQL을 실행하는 JDBC 도우미.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/ContentReportController.java" line="107" column="32" bodyfile="src/main/java/org/zerock/controller/ContentReportController.java" bodystart="107" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ad530bbffeb573322b7446b185a25d310" compoundref="_content_report_controller_8java" startline="115" endline="117">org.zerock.controller.ContentReportController.ContentReportController</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a17a9a27646970ec5186c7b0c972e257f" compoundref="_content_report_controller_8java" startline="130" endline="140">org.zerock.controller.ContentReportController.form</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a16f20fdf71a7693edf93c150eef6e9e8" compoundref="_content_report_controller_8java" startline="186" endline="191">org.zerock.controller.ContentReportController.list</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1af63fd7c5dac991164b13fb6ee8a9abf8" compoundref="_content_report_controller_8java" startline="203" endline="229">org.zerock.controller.ContentReportController.original</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ad530bbffeb573322b7446b185a25d310" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.controller.ContentReportController.ContentReportController</definition>
+        <argsstring>(DataSource dataSource)</argsstring>
+        <name>ContentReportController</name>
+        <qualifiedname>org.zerock.controller.ContentReportController.ContentReportController</qualifiedname>
+        <param>
+          <type>DataSource</type>
+          <declname>dataSource</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>콘텐츠 신고와 원문 조회 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dataSource</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>DB 연결을 제공하는 데이터 소스. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/ContentReportController.java" line="115" column="12" bodyfile="src/main/java/org/zerock/controller/ContentReportController.java" bodystart="115" bodyend="117"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ac6c3e65d2902e424f8101c128450807e" compoundref="_content_report_controller_8java" startline="107">org.zerock.controller.ContentReportController.db</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a17a9a27646970ec5186c7b0c972e257f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.ContentReportController.form</definition>
+        <argsstring>(@PathVariable(&quot;target&quot;) Target target, @PathVariable(&quot;id&quot;) long id, Principal principal, Model model)</argsstring>
+        <name>form</name>
+        <qualifiedname>org.zerock.controller.ContentReportController.form</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;target&quot;) <ref refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target" kindref="compound">Target</ref></type>
+          <declname>target</declname>
+        </param>
+        <param>
+          <type>@PathVariable(&quot;id&quot;) long</type>
+          <declname>id</declname>
+        </param>
+        <param>
+          <type>Principal</type>
+          <declname>principal</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>콘텐츠 신고와 원문 조회: 신고할 대상과 신고 사유를 화면에 전달한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/reports/{target}/{id}&quot;) . 본문에서 호출하는 주요 처리: model.containsAttribute, db.queryForObject, principal.getName, model.addAttribute. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>target</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>신고 대상 종류. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>대상 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>principal</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 인증 주체. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/ContentReportController.java" line="130" column="19" bodyfile="src/main/java/org/zerock/controller/ContentReportController.java" bodystart="130" bodyend="140"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ac6c3e65d2902e424f8101c128450807e" compoundref="_content_report_controller_8java" startline="107">org.zerock.controller.ContentReportController.db</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a17a9a27646970ec5186c7b0c972e257f" compoundref="_content_report_controller_8java" startline="130" endline="140">org.zerock.controller.ContentReportController.form</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a3288be724aeec8368ad90106929c90fa" compoundref="_content_report_controller_8java" startline="101">org.zerock.controller.ContentReportController.REASONS</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a17a9a27646970ec5186c7b0c972e257f" compoundref="_content_report_controller_8java" startline="130" endline="140">org.zerock.controller.ContentReportController.form</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ae3fecd2a202bb1bd5b974e51ec6f667e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.ContentReportController.submit</definition>
+        <argsstring>(@PathVariable(&quot;target&quot;) Target target, @PathVariable(&quot;id&quot;) long id, @RequestParam(&quot;reason&quot;) String reason, @RequestParam(value=&quot;detail&quot;, defaultValue=&quot;&quot;) String detail, Principal principal, RedirectAttributes flash)</argsstring>
+        <name>submit</name>
+        <qualifiedname>org.zerock.controller.ContentReportController.submit</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;target&quot;) <ref refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target" kindref="compound">Target</ref></type>
+          <declname>target</declname>
+        </param>
+        <param>
+          <type>@PathVariable(&quot;id&quot;) long</type>
+          <declname>id</declname>
+        </param>
+        <param>
+          <type>@RequestParam(&quot;reason&quot;) String</type>
+          <declname>reason</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;detail&quot;, defaultValue=&quot;&quot;) String</type>
+          <declname>detail</declname>
+        </param>
+        <param>
+          <type>Principal</type>
+          <declname>principal</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>flash</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>콘텐츠 신고와 원문 조회: 신고 입력을 검증하고 중복을 처리하여 저장한다.</para>
+<para>Spring 요청 매핑: @PostMapping(&quot;/reports/{target}/{id}&quot;) . 본문에서 호출하는 주요 처리: detail.trim, REASONS.contains, &quot;\uae30\ud0c0&quot;.equals, detail.isEmpty, detail.length, db.update, target.name, principal.getName 등. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>target</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>신고 대상 종류. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>대상 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reason</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>선택한 신고 사유. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>detail</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>기타 신고 사유 상세 입력. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>principal</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 인증 주체. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>flash</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 일회성 메시지 전달 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/ContentReportController.java" line="155" column="19" bodyfile="src/main/java/org/zerock/controller/ContentReportController.java" bodystart="155" bodyend="176"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a3288be724aeec8368ad90106929c90fa" compoundref="_content_report_controller_8java" startline="101">org.zerock.controller.ContentReportController.REASONS</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ae3fecd2a202bb1bd5b974e51ec6f667e" compoundref="_content_report_controller_8java" startline="155" endline="176">org.zerock.controller.ContentReportController.submit</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ae3fecd2a202bb1bd5b974e51ec6f667e" compoundref="_content_report_controller_8java" startline="155" endline="176">org.zerock.controller.ContentReportController.submit</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a16f20fdf71a7693edf93c150eef6e9e8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.ContentReportController.list</definition>
+        <argsstring>(Model model)</argsstring>
+        <name>list</name>
+        <qualifiedname>org.zerock.controller.ContentReportController.list</qualifiedname>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>콘텐츠 신고와 원문 조회: 조건에 맞는 목록을 조회한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/admin/reports&quot;) . 본문에서 호출하는 주요 처리: model.addAttribute, db.queryForList, Target.values, t.name. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/ContentReportController.java" line="186" column="19" bodyfile="src/main/java/org/zerock/controller/ContentReportController.java" bodystart="186" bodyend="191"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ac6c3e65d2902e424f8101c128450807e" compoundref="_content_report_controller_8java" startline="107">org.zerock.controller.ContentReportController.db</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a16f20fdf71a7693edf93c150eef6e9e8" compoundref="_content_report_controller_8java" startline="186" endline="191">org.zerock.controller.ContentReportController.list</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a16f20fdf71a7693edf93c150eef6e9e8" compoundref="_content_report_controller_8java" startline="186" endline="191">org.zerock.controller.ContentReportController.list</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1af63fd7c5dac991164b13fb6ee8a9abf8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.ContentReportController.original</definition>
+        <argsstring>(@PathVariable(&quot;target&quot;) Target target, @PathVariable(&quot;id&quot;) long id, Model model)</argsstring>
+        <name>original</name>
+        <qualifiedname>org.zerock.controller.ContentReportController.original</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;target&quot;) <ref refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target" kindref="compound">Target</ref></type>
+          <declname>target</declname>
+        </param>
+        <param>
+          <type>@PathVariable(&quot;id&quot;) long</type>
+          <declname>id</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>콘텐츠 신고와 원문 조회: 신고 원문 위치를 계산하거나 원문 화면을 구성한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/admin/reports/{target}/{id}&quot;) . 본문에서 호출하는 주요 처리: db.queryForObject, db.queryForList, rows.isEmpty, rows.get, row.get, model.addAttribute. 조건 분기 5개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>target</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>신고 대상 종류. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>대상 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/ContentReportController.java" line="203" column="19" bodyfile="src/main/java/org/zerock/controller/ContentReportController.java" bodystart="203" bodyend="229"/>
+        <references refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1a24ab2e9e22408d03186ad1db3c81876a" compoundref="_content_report_controller_8java" startline="40">org.zerock.controller.ContentReportController.Target.BOARD</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ac6c3e65d2902e424f8101c128450807e" compoundref="_content_report_controller_8java" startline="107">org.zerock.controller.ContentReportController.db</references>
+        <references refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1a0982cdce81673dcab004725b4ed5169c" compoundref="_content_report_controller_8java" startline="46">org.zerock.controller.ContentReportController.Target.MENU</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1af63fd7c5dac991164b13fb6ee8a9abf8" compoundref="_content_report_controller_8java" startline="203" endline="229">org.zerock.controller.ContentReportController.original</references>
+        <references refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1ab057528807b236f56a280f87467d073c" compoundref="_content_report_controller_8java" startline="34">org.zerock.controller.ContentReportController.Target.REPLY</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1af63fd7c5dac991164b13fb6ee8a9abf8" compoundref="_content_report_controller_8java" startline="203" endline="229">org.zerock.controller.ContentReportController.original</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>콘텐츠 신고와 원문 조회 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.ContentReportController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/ContentReportController.java" line="21" column="7" bodyfile="src/main/java/org/zerock/controller/ContentReportController.java" bodystart="21" bodyend="230"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ad530bbffeb573322b7446b185a25d310" prot="public" virt="non-virtual"><scope>org::zerock::controller::ContentReportController</scope><name>ContentReportController</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ac6c3e65d2902e424f8101c128450807e" prot="private" virt="non-virtual"><scope>org::zerock::controller::ContentReportController</scope><name>db</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a17a9a27646970ec5186c7b0c972e257f" prot="public" virt="non-virtual"><scope>org::zerock::controller::ContentReportController</scope><name>form</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a16f20fdf71a7693edf93c150eef6e9e8" prot="public" virt="non-virtual"><scope>org::zerock::controller::ContentReportController</scope><name>list</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1af63fd7c5dac991164b13fb6ee8a9abf8" prot="public" virt="non-virtual"><scope>org::zerock::controller::ContentReportController</scope><name>original</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a3288be724aeec8368ad90106929c90fa" prot="private" virt="non-virtual"><scope>org::zerock::controller::ContentReportController</scope><name>REASONS</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ae3fecd2a202bb1bd5b974e51ec6f667e" prot="public" virt="non-virtual"><scope>org::zerock::controller::ContentReportController</scope><name>submit</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_common_controller_8java" kind="file" language="Java">
+    <compoundname>CommonController.java</compoundname>
+    <includes local="no">org.springframework.security.core.Authentication</includes>
+    <includes local="no">org.springframework.stereotype.Controller</includes>
+    <includes local="no">org.springframework.ui.Model</includes>
+    <includes local="no">org.springframework.web.bind.annotation.GetMapping</includes>
+    <includes local="no">org.springframework.web.bind.annotation.PostMapping</includes>
+    <includes local="no">lombok.extern.log4j.Log4j</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/controller/CommonController.java</label>
+        <link refid="_common_controller_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>lombok.extern.log4j.Log4j</label>
+      </node>
+      <node id="2">
+        <label>org.springframework.security.core.Authentication</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.stereotype.Controller</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.ui.Model</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.web.bind.annotation.GetMapping</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.web.bind.annotation.PostMapping</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_common_controller" prot="public">org::zerock::controller::CommonController</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.Authentication;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Controller;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.ui.Model;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.GetMapping;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.PostMapping;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.extern.log4j.Log4j;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal">@Controller</highlight></codeline>
+<codeline lineno="17"><highlight class="normal">@Log4j</highlight></codeline>
+<codeline lineno="18" refid="classorg_1_1zerock_1_1controller_1_1_common_controller" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1controller_1_1_common_controller" kindref="compound">CommonController</ref><sp/>{</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>@GetMapping(</highlight><highlight class="stringliteral">&quot;/accessError&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="28" refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aedeb6fc34d29c2e534ec2d3f132e1713" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aedeb6fc34d29c2e534ec2d3f132e1713" kindref="member">accessDenied</ref>(Authentication<sp/>auth,<sp/>Model<sp/>model)<sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;access<sp/>Denied<sp/>:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>auth);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;msg&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;Access<sp/>Denied&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>@GetMapping(</highlight><highlight class="stringliteral">&quot;/customLogin&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="44" refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aa669c7954d0f79629eb92ccf241746d1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aa669c7954d0f79629eb92ccf241746d1" kindref="member">loginInput</ref>(String<sp/>error,<sp/>String<sp/>logout,<sp/>Model<sp/>model)<sp/>{</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;error:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>error);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;logout:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>logout);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(error<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;error&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;Login<sp/>Error<sp/>Check<sp/>Your<sp/>Account&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(logout<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;logout&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;Logout!!&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>@GetMapping(</highlight><highlight class="stringliteral">&quot;/customLogout&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="64" refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a986c2441b6a40551e6316cfd7c050d53" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a986c2441b6a40551e6316cfd7c050d53" kindref="member">logoutGET</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;custom<sp/>logout&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping(</highlight><highlight class="stringliteral">&quot;/customLogout&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="75" refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a0a7319db7b5ed331d01933fad8b6a4e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a0a7319db7b5ed331d01933fad8b6a4e2" kindref="member">logoutPost</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;post<sp/>custom<sp/>logout&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/controller/CommonController.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::PreferredMenuController</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a85e3732eebde372fac81fe4ab737ec65" prot="private" static="no" mutable="no">
+        <type>final <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" kindref="compound">PreferredMenuMapper</ref></type>
+        <definition>final PreferredMenuMapper org.zerock.controller.PreferredMenuController.mapper</definition>
+        <argsstring></argsstring>
+        <name>mapper</name>
+        <qualifiedname>org.zerock.controller.PreferredMenuController.mapper</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mapper: <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" kindref="compound">PreferredMenuMapper</ref> 처리 의존 객체.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/PreferredMenuController.java" line="27" column="39" bodyfile="src/main/java/org/zerock/controller/PreferredMenuController.java" bodystart="27" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1ae96fd1839c4e11f63f3d52bbe9a87952" compoundref="_preferred_menu_controller_8java" startline="50" endline="71">org.zerock.controller.PreferredMenuController.list</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a060f97b770e274f4045fdd3376d355c6" compoundref="_preferred_menu_controller_8java" startline="35" endline="35">org.zerock.controller.PreferredMenuController.PreferredMenuController</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a060f97b770e274f4045fdd3376d355c6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.controller.PreferredMenuController.PreferredMenuController</definition>
+        <argsstring>(PreferredMenuMapper mapper)</argsstring>
+        <name>PreferredMenuController</name>
+        <qualifiedname>org.zerock.controller.PreferredMenuController.PreferredMenuController</qualifiedname>
+        <param>
+          <type><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" kindref="compound">PreferredMenuMapper</ref></type>
+          <declname>mapper</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>관리자 선호 메뉴 조회 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>mapper</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" kindref="compound">PreferredMenuMapper</ref> 처리 의존 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/PreferredMenuController.java" line="35" column="12" bodyfile="src/main/java/org/zerock/controller/PreferredMenuController.java" bodystart="35" bodyend="35"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a85e3732eebde372fac81fe4ab737ec65" compoundref="_preferred_menu_controller_8java" startline="27">org.zerock.controller.PreferredMenuController.mapper</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1ae96fd1839c4e11f63f3d52bbe9a87952" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.PreferredMenuController.list</definition>
+        <argsstring>(@RequestParam(value=&quot;category&quot;, required=false) MenuCategory category, @RequestParam(value=&quot;band&quot;, required=false) Integer band, @RequestParam(value=&quot;sort&quot;, defaultValue=&quot;recent&quot;) String sort, @RequestParam(value=&quot;size&quot;, defaultValue=&quot;10&quot;) int size, @RequestParam(value=&quot;page&quot;, defaultValue=&quot;1&quot;) int page, Model model)</argsstring>
+        <name>list</name>
+        <qualifiedname>org.zerock.controller.PreferredMenuController.list</qualifiedname>
+        <param>
+          <type>@RequestParam(value=&quot;category&quot;, required=false) <ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref></type>
+          <declname>category</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;band&quot;, required=false) Integer</type>
+          <declname>band</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;sort&quot;, defaultValue=&quot;recent&quot;) String</type>
+          <declname>sort</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;size&quot;, defaultValue=&quot;10&quot;) int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;page&quot;, defaultValue=&quot;1&quot;) int</type>
+          <declname>page</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>관리자 선호 메뉴 조회: 조건에 맞는 목록을 조회한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/admin/preferred-menus&quot;) . 본문에서 호출하는 주요 처리: &quot;name&quot;.equals, &quot;bookmarks&quot;.equals, mapper.list, category.name, matches.isEmpty, matches.size, Math.max, Math.min 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>category</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>band</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>평점 구간 필터. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>sort</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>정렬 기준(recent, name, bookmarks). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>한 페이지 표시 개수. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>page</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 또는 응답 페이지 번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/PreferredMenuController.java" line="50" column="19" bodyfile="src/main/java/org/zerock/controller/PreferredMenuController.java" bodystart="50" bodyend="71"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1ae96fd1839c4e11f63f3d52bbe9a87952" compoundref="_preferred_menu_controller_8java" startline="50" endline="71">org.zerock.controller.PreferredMenuController.list</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper_1a6f20d19afe4231a770ddcbe6e97b0790">org.zerock.mapper.PreferredMenuMapper.list</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a85e3732eebde372fac81fe4ab737ec65" compoundref="_preferred_menu_controller_8java" startline="27">org.zerock.controller.PreferredMenuController.mapper</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1ae96fd1839c4e11f63f3d52bbe9a87952" compoundref="_preferred_menu_controller_8java" startline="50" endline="71">org.zerock.controller.PreferredMenuController.list</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>관리자 선호 메뉴 조회 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" kindref="compound">org.zerock.mapper.PreferredMenuMapper</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.PreferredMenuController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-mapper</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.mapper.PreferredMenuMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/PreferredMenuController.java" line="21" column="7" bodyfile="src/main/java/org/zerock/controller/PreferredMenuController.java" bodystart="21" bodyend="72"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1ae96fd1839c4e11f63f3d52bbe9a87952" prot="public" virt="non-virtual"><scope>org::zerock::controller::PreferredMenuController</scope><name>list</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a85e3732eebde372fac81fe4ab737ec65" prot="private" virt="non-virtual"><scope>org::zerock::controller::PreferredMenuController</scope><name>mapper</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a060f97b770e274f4045fdd3376d355c6" prot="public" virt="non-virtual"><scope>org::zerock::controller::PreferredMenuController</scope><name>PreferredMenuController</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

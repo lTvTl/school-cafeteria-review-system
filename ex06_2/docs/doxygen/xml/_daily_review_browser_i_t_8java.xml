@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_daily_review_browser_i_t_8java" kind="file" language="Java">
+    <compoundname>DailyReviewBrowserIT.java</compoundname>
+    <includes local="no">org.junit.Assert.*</includes>
+    <includes local="no">java.io.File</includes>
+    <includes local="no">java.util.*</includes>
+    <includes local="no">java.util.concurrent.TimeUnit</includes>
+    <includes local="no">org.junit.*</includes>
+    <includes local="no">org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/test/java/org/zerock/service/DailyReviewBrowserIT.java</label>
+        <link refid="_daily_review_browser_i_t_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>java.io.File</label>
+      </node>
+      <node id="4">
+        <label>java.util.*</label>
+      </node>
+      <node id="5">
+        <label>java.util.concurrent.TimeUnit</label>
+      </node>
+      <node id="6">
+        <label>org.junit.*</label>
+      </node>
+      <node id="2">
+        <label>org.junit.Assert.*</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t" prot="public">org::zerock::service::DailyReviewBrowserIT</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>org.junit.Assert.*;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.io.File;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.*;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.concurrent.TimeUnit;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.*;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t" kindref="compound">DailyReviewBrowserIT</ref><sp/>{</highlight></codeline>
+<codeline lineno="22" refid="classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t_1a682112e45ecb07e3de831749177bd6f5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t_1a682112e45ecb07e3de831749177bd6f5" kindref="member">realBrowserCrudHoverKeyboardTouchAndIsolation</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Assume.assumeTrue(Boolean.getBoolean(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kindref="compound">MenuReviewOracleIT</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1acfc25c50e8d39df5b4c5f9a257b7e207" kindref="member">connect</ref>();</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kindref="compound">MenuReviewOracleIT</ref><sp/>fixture<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kindref="compound">MenuReviewOracleIT</ref>();</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1aca0f6c2b3faeef9652ee6c845df63db9" kindref="member">fixture</ref>();</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>password=UUID.randomUUID().toString();<sp/>String<sp/>hash=</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>BCryptPasswordEncoder().encode(password);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(String<sp/>user:Arrays.asList(fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" kindref="member">alice</ref>,fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" kindref="member">bob</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kindref="compound">MenuReviewOracleIT</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" kindref="member">jdbc</ref>.update(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,hash,user);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kindref="compound">MenuReviewOracleIT</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" kindref="member">jdbc</ref>.update(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,user);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ProcessBuilder<sp/>builder=</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ProcessBuilder(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">).inheritIO();</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Map&lt;String,String&gt;<sp/>env=builder.environment();</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>env.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" kindref="member">alice</ref>);<sp/>env.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" kindref="member">bob</ref>);<sp/>env.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,password);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>env.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,String.valueOf(fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab0995fc3237bdd1695b27e01f8774dd4" kindref="member">menuId</ref>));</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>env.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,System.getProperty(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>env.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>File(System.getProperty(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">)).getAbsolutePath());</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>env.put(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,System.getProperty(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Process<sp/>process=builder.start();</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(!process.waitFor(120,TimeUnit.SECONDS)){process.destroyForcibly();fail(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);}</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,0,process.exitValue());</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">finally</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(String<sp/>user:Arrays.asList(fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" kindref="member">alice</ref>,fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" kindref="member">bob</ref>))</highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(user!=</highlight><highlight class="keyword">null</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kindref="compound">MenuReviewOracleIT</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" kindref="member">jdbc</ref>.update(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,user);</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>fixture.<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a6d7e7d176293ba9693a172aded651a71" kindref="member">cleanup</ref>();</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="49"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/test/java/org/zerock/service/DailyReviewBrowserIT.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,16 @@
+<map id="org.zerock.service.MenuServiceTest.listDetailAndCountUseSameMenuIdentifier" name="org.zerock.service.MenuServiceTest.listDetailAndCountUseSameMenuIdentifier">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,64,255,123"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_menu_service_impl.html#ab681920214a502a948b8d8417ef2bb67" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="303,5,511,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="253,61,303,51,298,53,255,66"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1service_1_1_menu_service_impl.html#a0720c522b459ee5a273cf083ac5084d0" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="303,72,511,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="255,91,290,93,284,94,256,96"/>
+<area shape="rect" id="Node000008" href="$classorg_1_1zerock_1_1service_1_1_menu_service_impl.html#a97c7afac803d83cdefa66951b78e1fe8" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="303,163,511,205"/>
+<area shape="poly" id="edge6_Node000001_Node000008" title=" " alt="" coords="222,121,327,157,322,158,221,126"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper.html#a996e36ca743bf34c27f564de8ad1362d" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="579,13,816,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="511,24,566,26,561,27,512,29"/>
+<area shape="rect" id="Node000005" href="$enumorg_1_1zerock_1_1domain_1_1_menu_category.html#aaf0cbedf51fd86471f9a8dcb8f1818dd" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="559,72,836,99"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="511,88,546,89,541,90,512,93"/>
+<area shape="rect" id="Node000007" href="$interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper.html#af76e949d5f1fb6a4c9efafdb50cc29e3" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="582,123,813,165"/>
+<area shape="poly" id="edge5_Node000004_Node000007" title=" " alt="" coords="511,109,570,121,565,121,511,114"/>
+<area shape="poly" id="edge7_Node000008_Node000008" title=" " alt="" coords="355,161,353,153,361,144,380,138,407,136,437,138,456,148,451,147,435,144,407,141,381,143,364,148,358,154,360,164"/>
+</map>

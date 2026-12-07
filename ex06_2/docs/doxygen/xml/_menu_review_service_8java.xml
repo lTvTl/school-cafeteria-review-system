@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_review_service_8java" kind="file" language="Java">
+    <compoundname>MenuReviewService.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.zerock.domain.MenuReviewPage</includes>
+    <includes local="no">org.zerock.domain.MenuReviewSummary</includes>
+    <includes local="no">org.zerock.domain.MenuReviewVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/MenuReviewService.java</label>
+        <link refid="_menu_review_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.MenuReviewPage</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.MenuReviewSummary</label>
+      </node>
+      <node id="5">
+        <label>org.zerock.domain.MenuReviewVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" prot="public">org::zerock::service::MenuReviewService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuReviewPage;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuReviewSummary;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuReviewVO;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref><sp/>{</highlight></codeline>
+<codeline lineno="22" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af46c6088de05776fdd7e3861da7e9991" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page" kindref="compound">MenuReviewPage</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af46c6088de05776fdd7e3861da7e9991" kindref="member">getPage</ref>(Long<sp/>menuId,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>page);</highlight></codeline>
+<codeline lineno="30" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary" kindref="compound">MenuReviewSummary</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572" kindref="member">getSummary</ref>(Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="38" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af9c0aefa7cd95df25fd55f9fa2785eb6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>List&lt;MenuReviewVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af9c0aefa7cd95df25fd55f9fa2785eb6" kindref="member">getListByUserid</ref>(String<sp/>userid);</highlight></codeline>
+<codeline lineno="47" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a2d4ae335092d5da9d8c598091b0ce8ad" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a2d4ae335092d5da9d8c598091b0ce8ad" kindref="member">register</ref>(Long<sp/>menuId,<sp/>Integer<sp/>score,<sp/>String<sp/>text);</highlight></codeline>
+<codeline lineno="57" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1aaa57efdf0719b5eb97066a4a7f8e2acb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1aaa57efdf0719b5eb97066a4a7f8e2acb" kindref="member">modify</ref>(Long<sp/>menuId,<sp/>Long<sp/>reviewId,<sp/>Integer<sp/>score,<sp/>String<sp/>text);</highlight></codeline>
+<codeline lineno="65" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a017e5f21a871823e1196a3ab0ce0d81b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">remove</highlight><highlight class="normal">(Long<sp/>menuId,<sp/>Long<sp/>reviewId);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/MenuReviewService.java"/>
+  </compounddef>
+</doxygen>

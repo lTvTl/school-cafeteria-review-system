@@ -1,0 +1,5 @@
+<map id="org.zerock.service.BoardServiceImpl.removeAttach" name="org.zerock.service.BoardServiceImpl.removeAttach">
+<area shape="rect" id="Node000001" title="특정 게시글의 첨부파일을 DB에서 모두 삭제한다." alt="" coords="5,5,181,48"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#ad7f906059bb18c3173df2dd2084aa80a" title="특정 게시글의 첨부파일 전체 삭제" alt="" coords="229,5,434,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,24,216,26,210,27,181,29"/>
+</map>

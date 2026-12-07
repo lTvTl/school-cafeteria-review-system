@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_daily_review_summary_8java" kind="file" language="Java">
+    <compoundname>DailyReviewSummary.java</compoundname>
+    <includes local="no">lombok.Data</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/DailyReviewSummary.java</label>
+        <link refid="_daily_review_summary_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>lombok.Data</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" prot="public">org::zerock::domain::DailyReviewSummary</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Data;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal">@Data</highlight></codeline>
+<codeline lineno="11" refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" kindref="compound">DailyReviewSummary</ref><sp/>{</highlight></codeline>
+<codeline lineno="16" refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a2bda02c7cce133835c9cc8aefb684089" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a2bda02c7cce133835c9cc8aefb684089" kindref="member">avgRating</ref>;</highlight></codeline>
+<codeline lineno="21" refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a9f2607646c963dd042b9eeef86dffad3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a9f2607646c963dd042b9eeef86dffad3" kindref="member">reviewCount</ref>;</highlight></codeline>
+<codeline lineno="26" refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a794aab887401895aaffbb3a5a6d5a177" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a794aab887401895aaffbb3a5a6d5a177" kindref="member">star1</ref>;</highlight></codeline>
+<codeline lineno="31" refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a6b62cd3a8a279a3c84373f3ef964d043" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a6b62cd3a8a279a3c84373f3ef964d043" kindref="member">star2</ref>;</highlight></codeline>
+<codeline lineno="36" refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1ad1d0f2d04ad5a7c8be7f96a2d88592d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1ad1d0f2d04ad5a7c8be7f96a2d88592d0" kindref="member">star3</ref>;</highlight></codeline>
+<codeline lineno="41" refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1aa86c5337cfdadc2fa0931471bfdd6269" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1aa86c5337cfdadc2fa0931471bfdd6269" kindref="member">star4</ref>;</highlight></codeline>
+<codeline lineno="46" refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a43379c8f87e2b2fa65c89414c263219a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a43379c8f87e2b2fa65c89414c263219a" kindref="member">star5</ref>;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/DailyReviewSummary.java"/>
+  </compounddef>
+</doxygen>

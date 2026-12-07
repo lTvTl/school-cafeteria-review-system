@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_security_CustomLoginSuccessHandler" [label="org.zerock.security\nCustomLoginSuccessHandler\n+ onAuthenticationSuccess(request: HttpServletRequest, response: HttpServletResponse, auth: Authentication): void"];
+"AuthenticationSuccessHandler" [label="AuthenticationSuccessHandler"];
+"org_zerock_security_CustomLoginSuccessHandler" -> "AuthenticationSuccessHandler" [label="인터페이스 구현",arrowhead=empty];
+}

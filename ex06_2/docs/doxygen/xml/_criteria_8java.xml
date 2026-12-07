@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_criteria_8java" kind="file" language="Java">
+    <compoundname>Criteria.java</compoundname>
+    <includes local="no">org.springframework.web.util.UriComponentsBuilder</includes>
+    <includes local="no">lombok.Getter</includes>
+    <includes local="no">lombok.Setter</includes>
+    <includes local="no">lombok.ToString</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/Criteria.java</label>
+        <link refid="_criteria_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>lombok.Getter</label>
+      </node>
+      <node id="4">
+        <label>lombok.Setter</label>
+      </node>
+      <node id="5">
+        <label>lombok.ToString</label>
+      </node>
+      <node id="2">
+        <label>org.springframework.web.util.UriComponentsBuilder</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_criteria" prot="public">org::zerock::domain::Criteria</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.util.UriComponentsBuilder;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Getter;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Setter;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.ToString;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal">@ToString</highlight></codeline>
+<codeline lineno="16"><highlight class="normal">@Setter</highlight></codeline>
+<codeline lineno="17"><highlight class="normal">@Getter</highlight></codeline>
+<codeline lineno="18" refid="classorg_1_1zerock_1_1domain_1_1_criteria" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a38811b499095e9be643a4045d07ef277" kindref="member">Criteria</ref><sp/>{</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ab72709582f73231284cf03fae8288a30" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ab72709582f73231284cf03fae8288a30" kindref="member">pageNum</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ac5f15e3845bb7e3cfb5c4ba40dbf4126" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ac5f15e3845bb7e3cfb5c4ba40dbf4126" kindref="member">amount</ref>;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="classorg_1_1zerock_1_1domain_1_1_criteria_1aa83b73c4a6dd5023f934339a1edae081" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1aa83b73c4a6dd5023f934339a1edae081" kindref="member">type</ref>;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9e16373ab433f73262a395f28ffebf1a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9e16373ab433f73262a395f28ffebf1a" kindref="member">keyword</ref>;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a38811b499095e9be643a4045d07ef277" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a38811b499095e9be643a4045d07ef277" kindref="member">Criteria</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">this</highlight><highlight class="normal">(1,<sp/>10);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="classorg_1_1zerock_1_1domain_1_1_criteria_1afbbfe421498e6d333df5941389e97822" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1afbbfe421498e6d333df5941389e97822" kindref="member">Criteria</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ab72709582f73231284cf03fae8288a30" kindref="member">pageNum</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ac5f15e3845bb7e3cfb5c4ba40dbf4126" kindref="member">amount</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.pageNum<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ab72709582f73231284cf03fae8288a30" kindref="member">pageNum</ref>;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.amount<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ac5f15e3845bb7e3cfb5c4ba40dbf4126" kindref="member">amount</ref>;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9cbac5a2deec88671f8c30f295b43215" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String[]<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9cbac5a2deec88671f8c30f295b43215" kindref="member">getTypeArr</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1aa83b73c4a6dd5023f934339a1edae081" kindref="member">type</ref><sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>?<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]<sp/>{}<sp/>:<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1aa83b73c4a6dd5023f934339a1edae081" kindref="member">type</ref>.split(</highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="classorg_1_1zerock_1_1domain_1_1_criteria_1abd0c785ad8da2f5e5e324a0439434e95" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1abd0c785ad8da2f5e5e324a0439434e95" kindref="member">getListLink</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>UriComponentsBuilder<sp/>builder<sp/>=<sp/>UriComponentsBuilder.fromPath(</highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.queryParam(</highlight><highlight class="stringliteral">&quot;pageNum&quot;</highlight><highlight class="normal">,<sp/>this.pageNum)</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.queryParam(</highlight><highlight class="stringliteral">&quot;amount&quot;</highlight><highlight class="normal">,<sp/>this.getAmount())</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.queryParam(</highlight><highlight class="stringliteral">&quot;type&quot;</highlight><highlight class="normal">,<sp/>this.getType())</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.queryParam(</highlight><highlight class="stringliteral">&quot;keyword&quot;</highlight><highlight class="normal">,<sp/>this.getKeyword());</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>builder.toUriString();</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="89"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/Criteria.java"/>
+  </compounddef>
+</doxygen>

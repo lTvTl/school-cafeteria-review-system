@@ -1,0 +1,677 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::MenuReviewHttpIT</compoundname>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response" prot="private">org::zerock::service::MenuReviewHttpIT::Response</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client" prot="private">org::zerock::service::MenuReviewHttpIT::Client</innerclass>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ae4461f4a163641a1c1e244c15645ad60" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kindref="compound">MenuReviewOracleIT</ref></type>
+        <definition>MenuReviewOracleIT org.zerock.service.MenuReviewHttpIT.fixture</definition>
+        <argsstring></argsstring>
+        <name>fixture</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.fixture</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>fixture: fixture 테스트 상태 또는 검증 입력(MenuReviewOracleIT). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="22" column="32" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="22" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" compoundref="_menu_review_http_i_t_8java" startline="150" endline="162">org.zerock.service.MenuReviewHttpIT.anonymousReadAndSecurityFiltersPreserveExistingPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" compoundref="_menu_review_http_i_t_8java" startline="198" endline="212">org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1acf48a9ce78398d06b17145110acd76dd" compoundref="_menu_review_http_i_t_8java" startline="81" endline="87">org.zerock.service.MenuReviewHttpIT.cleanup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" compoundref="_menu_review_http_i_t_8java" startline="170" endline="190">org.zerock.service.MenuReviewHttpIT.loginCrudPrgXssAndParentSummaryUseCommittedValues</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1af5f77171430a35a8cf2b3ac2820baa3f" compoundref="_menu_review_http_i_t_8java" startline="66" endline="74">org.zerock.service.MenuReviewHttpIT.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a334062f6b4a9aa9c31ce32cb3d009cf4" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.service.MenuReviewHttpIT.password</definition>
+        <argsstring></argsstring>
+        <name>password</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.password</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>password: 인증용 비밀번호(문서에 값은 노출하지 않음). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="27" column="20" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="27" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" compoundref="_menu_review_http_i_t_8java" startline="97" endline="102">org.zerock.service.MenuReviewHttpIT.login</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1af5f77171430a35a8cf2b3ac2820baa3f" compoundref="_menu_review_http_i_t_8java" startline="66" endline="74">org.zerock.service.MenuReviewHttpIT.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.service.MenuReviewHttpIT.path</definition>
+        <argsstring></argsstring>
+        <name>path</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.path</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>path: path 테스트 상태 또는 검증 입력(String). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="32" column="20" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="32" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" compoundref="_menu_review_http_i_t_8java" startline="150" endline="162">org.zerock.service.MenuReviewHttpIT.anonymousReadAndSecurityFiltersPreserveExistingPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" compoundref="_menu_review_http_i_t_8java" startline="198" endline="212">org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a471914afb2ab7444bb2b320511157c73" compoundref="_menu_review_http_i_t_8java" startline="252" endline="252">org.zerock.service.MenuReviewHttpIT.Client.get</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" compoundref="_menu_review_http_i_t_8java" startline="97" endline="102">org.zerock.service.MenuReviewHttpIT.login</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" compoundref="_menu_review_http_i_t_8java" startline="170" endline="190">org.zerock.service.MenuReviewHttpIT.loginCrudPrgXssAndParentSummaryUseCommittedValues</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1abdc3318105340e4eb8c1032e97f3aa70" compoundref="_menu_review_http_i_t_8java" startline="262" endline="262">org.zerock.service.MenuReviewHttpIT.Client.post</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9342684a4633ead87cf0e91a9036e02e" compoundref="_menu_review_http_i_t_8java" startline="133" endline="135">org.zerock.service.MenuReviewHttpIT.post</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9f02d65d2950d8fca74f82de7d1ad544" compoundref="_menu_review_http_i_t_8java" startline="142" endline="142">org.zerock.service.MenuReviewHttpIT.redirected</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a827e015b2fff9c0048b86a11e8a4c160" compoundref="_menu_review_http_i_t_8java" startline="272" endline="281">org.zerock.service.MenuReviewHttpIT.Client.request</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1af5f77171430a35a8cf2b3ac2820baa3f" compoundref="_menu_review_http_i_t_8java" startline="66" endline="74">org.zerock.service.MenuReviewHttpIT.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a7929d329b1501245748945ee5b32b44d" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client" kindref="compound">Client</ref></type>
+        <definition>Client org.zerock.service.MenuReviewHttpIT.alice</definition>
+        <argsstring></argsstring>
+        <name>alice</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.alice</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>alice: alice 테스트 상태 또는 검증 입력(Client). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="37" column="20" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="37" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" compoundref="_menu_review_http_i_t_8java" startline="150" endline="162">org.zerock.service.MenuReviewHttpIT.anonymousReadAndSecurityFiltersPreserveExistingPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" compoundref="_menu_review_http_i_t_8java" startline="198" endline="212">org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1acf48a9ce78398d06b17145110acd76dd" compoundref="_menu_review_http_i_t_8java" startline="81" endline="87">org.zerock.service.MenuReviewHttpIT.cleanup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" compoundref="_menu_review_http_i_t_8java" startline="170" endline="190">org.zerock.service.MenuReviewHttpIT.loginCrudPrgXssAndParentSummaryUseCommittedValues</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1af5f77171430a35a8cf2b3ac2820baa3f" compoundref="_menu_review_http_i_t_8java" startline="66" endline="74">org.zerock.service.MenuReviewHttpIT.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a8f95504a55d4c65f7fcaa4593f38c2e3" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client" kindref="compound">Client</ref></type>
+        <definition>Client org.zerock.service.MenuReviewHttpIT.bob</definition>
+        <argsstring></argsstring>
+        <name>bob</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.bob</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>bob: bob 테스트 상태 또는 검증 입력(Client). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="42" column="20" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="42" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" compoundref="_menu_review_http_i_t_8java" startline="198" endline="212">org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1acf48a9ce78398d06b17145110acd76dd" compoundref="_menu_review_http_i_t_8java" startline="81" endline="87">org.zerock.service.MenuReviewHttpIT.cleanup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1af5f77171430a35a8cf2b3ac2820baa3f" compoundref="_menu_review_http_i_t_8java" startline="66" endline="74">org.zerock.service.MenuReviewHttpIT.setup</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1aabb661ccf835d726296675e473b99281" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String org.zerock.service.MenuReviewHttpIT.BASE</definition>
+        <argsstring></argsstring>
+        <name>BASE</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.BASE</qualifiedname>
+        <initializer>=System.getProperty(&quot;[비공개 테스트 값]&quot;,&quot;[비공개 테스트 값]&quot;)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>BASE: BASE 테스트 상태 또는 검증 입력(String).</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="48" column="33" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="48" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a827e015b2fff9c0048b86a11e8a4c160" compoundref="_menu_review_http_i_t_8java" startline="272" endline="281">org.zerock.service.MenuReviewHttpIT.Client.request</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1aa7a814f880aa3021e511c7805ca1ac0d" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void org.zerock.service.MenuReviewHttpIT.connect</definition>
+        <argsstring>()</argsstring>
+        <name>connect</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.connect</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kindref="compound">MenuReviewHttpIT</ref>: connect에서 테스트 실행에 필요한 상태와 의존 객체를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: Assume.assumeTrue, Boolean.getBoolean, <ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1acfc25c50e8d39df5b4c5f9a257b7e207" kindref="member">MenuReviewOracleIT.connect</ref>. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="56" column="25" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="56" bodyend="59"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1acfc25c50e8d39df5b4c5f9a257b7e207" compoundref="_menu_review_oracle_i_t_8java" startline="88" endline="106">org.zerock.service.MenuReviewOracleIT.connect</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1af5f77171430a35a8cf2b3ac2820baa3f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewHttpIT.setup</definition>
+        <argsstring>()</argsstring>
+        <name>setup</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.setup</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kindref="compound">MenuReviewHttpIT</ref>: setup에서 테스트 실행에 필요한 상태와 의존 객체를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: fixture.fixture, UUID.randomUUID().toString, UUID.randomUUID, Arrays.asList, MenuReviewOracleIT.jdbc.update. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="66" column="18" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="66" bodyend="74"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a7929d329b1501245748945ee5b32b44d" compoundref="_menu_review_http_i_t_8java" startline="37">org.zerock.service.MenuReviewHttpIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" compoundref="_menu_review_oracle_i_t_8java" startline="75">org.zerock.service.MenuReviewOracleIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a8f95504a55d4c65f7fcaa4593f38c2e3" compoundref="_menu_review_http_i_t_8java" startline="42">org.zerock.service.MenuReviewHttpIT.bob</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" compoundref="_menu_review_oracle_i_t_8java" startline="80">org.zerock.service.MenuReviewOracleIT.bob</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ae4461f4a163641a1c1e244c15645ad60" compoundref="_menu_review_http_i_t_8java" startline="22">org.zerock.service.MenuReviewHttpIT.fixture</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1aca0f6c2b3faeef9652ee6c845df63db9" compoundref="_menu_review_oracle_i_t_8java" startline="126" endline="131">org.zerock.service.MenuReviewOracleIT.fixture</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" compoundref="_menu_review_oracle_i_t_8java" startline="45">org.zerock.service.MenuReviewOracleIT.jdbc</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab0995fc3237bdd1695b27e01f8774dd4" compoundref="_menu_review_oracle_i_t_8java" startline="65">org.zerock.service.MenuReviewOracleIT.menuId</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a334062f6b4a9aa9c31ce32cb3d009cf4" compoundref="_menu_review_http_i_t_8java" startline="27">org.zerock.service.MenuReviewHttpIT.password</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" compoundref="_menu_review_http_i_t_8java" startline="32">org.zerock.service.MenuReviewHttpIT.path</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1acf48a9ce78398d06b17145110acd76dd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewHttpIT.cleanup</definition>
+        <argsstring>()</argsstring>
+        <name>cleanup</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.cleanup</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kindref="compound">MenuReviewHttpIT</ref>: cleanup에서 테스트 실행 후 상태 또는 자원을 정리한다.</para>
+<para>본문에서 호출하는 주요 처리: Arrays.asList, client.post, params, token, client.get, fixture.cleanup. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="81" column="18" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="81" bodyend="87"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a7929d329b1501245748945ee5b32b44d" compoundref="_menu_review_http_i_t_8java" startline="37">org.zerock.service.MenuReviewHttpIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a8f95504a55d4c65f7fcaa4593f38c2e3" compoundref="_menu_review_http_i_t_8java" startline="42">org.zerock.service.MenuReviewHttpIT.bob</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a6d7e7d176293ba9693a172aded651a71" compoundref="_menu_review_oracle_i_t_8java" startline="176" endline="180">org.zerock.service.MenuReviewOracleIT.cleanup</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ae4461f4a163641a1c1e244c15645ad60" compoundref="_menu_review_http_i_t_8java" startline="22">org.zerock.service.MenuReviewHttpIT.fixture</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a60f6678a2b932659b928d4d3082cbd85" compoundref="_menu_review_http_i_t_8java" startline="110" endline="112">org.zerock.service.MenuReviewHttpIT.params</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a684f037eaf84a54cc2cb1e2b60511ab8" compoundref="_menu_review_http_i_t_8java" startline="120" endline="122">org.zerock.service.MenuReviewHttpIT.token</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewHttpIT.anonymousReadAndSecurityFiltersPreserveExistingPages</definition>
+        <argsstring>()</argsstring>
+        <name>anonymousReadAndSecurityFiltersPreserveExistingPages</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.anonymousReadAndSecurityFiltersPreserveExistingPages</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>anonymousReadAndSecurityFiltersPreserveExistingPages 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: alice.get, assertEquals, assertTrue, popup.body.contains, assertFalse, alice.post, params, missingCsrf.location.endsWith 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="150" column="18" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="150" bodyend="162"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a7929d329b1501245748945ee5b32b44d" compoundref="_menu_review_http_i_t_8java" startline="37">org.zerock.service.MenuReviewHttpIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a01d2dc1a34e0bfffd9471913ad59dd1f" compoundref="_menu_review_http_i_t_8java" startline="227">org.zerock.service.MenuReviewHttpIT.Response.body</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a85b6913770f60d847a75b4fbc05e5a20" compoundref="_menu_review_http_i_t_8java" startline="223">org.zerock.service.MenuReviewHttpIT.Response.code</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ae4461f4a163641a1c1e244c15645ad60" compoundref="_menu_review_http_i_t_8java" startline="22">org.zerock.service.MenuReviewHttpIT.fixture</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a471914afb2ab7444bb2b320511157c73" compoundref="_menu_review_http_i_t_8java" startline="252" endline="252">org.zerock.service.MenuReviewHttpIT.Client.get</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572">org.zerock.service.MenuReviewService.getSummary</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a83db3e30e940abb5b6e12dedfb7dbfbe" compoundref="_menu_review_http_i_t_8java" startline="231">org.zerock.service.MenuReviewHttpIT.Response.location</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab0995fc3237bdd1695b27e01f8774dd4" compoundref="_menu_review_oracle_i_t_8java" startline="65">org.zerock.service.MenuReviewOracleIT.menuId</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a60f6678a2b932659b928d4d3082cbd85" compoundref="_menu_review_http_i_t_8java" startline="110" endline="112">org.zerock.service.MenuReviewHttpIT.params</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" compoundref="_menu_review_http_i_t_8java" startline="32">org.zerock.service.MenuReviewHttpIT.path</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1abdc3318105340e4eb8c1032e97f3aa70" compoundref="_menu_review_http_i_t_8java" startline="262" endline="262">org.zerock.service.MenuReviewHttpIT.Client.post</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a97650386a7a5d4d04c4cf36606f55dad" compoundref="_menu_review_oracle_i_t_8java" startline="60">org.zerock.service.MenuReviewOracleIT.service</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a684f037eaf84a54cc2cb1e2b60511ab8" compoundref="_menu_review_http_i_t_8java" startline="120" endline="122">org.zerock.service.MenuReviewHttpIT.token</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewHttpIT.loginCrudPrgXssAndParentSummaryUseCommittedValues</definition>
+        <argsstring>()</argsstring>
+        <name>loginCrudPrgXssAndParentSummaryUseCommittedValues</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.loginCrudPrgXssAndParentSummaryUseCommittedValues</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>loginCrudPrgXssAndParentSummaryUseCommittedValues 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: alice.get, assertEquals, assertTrue, loginPrompt.location.endsWith, login, redirected, post, MenuReviewOracleIT.mapper.read(fixture.reviewId()).getUserid 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="170" column="18" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="170" bodyend="190"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a7929d329b1501245748945ee5b32b44d" compoundref="_menu_review_http_i_t_8java" startline="37">org.zerock.service.MenuReviewHttpIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" compoundref="_menu_review_oracle_i_t_8java" startline="75">org.zerock.service.MenuReviewOracleIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" compoundref="_menu_review_oracle_i_t_8java" startline="80">org.zerock.service.MenuReviewOracleIT.bob</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a01d2dc1a34e0bfffd9471913ad59dd1f" compoundref="_menu_review_http_i_t_8java" startline="227">org.zerock.service.MenuReviewHttpIT.Response.body</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a85b6913770f60d847a75b4fbc05e5a20" compoundref="_menu_review_http_i_t_8java" startline="223">org.zerock.service.MenuReviewHttpIT.Response.code</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ae4461f4a163641a1c1e244c15645ad60" compoundref="_menu_review_http_i_t_8java" startline="22">org.zerock.service.MenuReviewHttpIT.fixture</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a471914afb2ab7444bb2b320511157c73" compoundref="_menu_review_http_i_t_8java" startline="252" endline="252">org.zerock.service.MenuReviewHttpIT.Client.get</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a83db3e30e940abb5b6e12dedfb7dbfbe" compoundref="_menu_review_http_i_t_8java" startline="231">org.zerock.service.MenuReviewHttpIT.Response.location</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" compoundref="_menu_review_http_i_t_8java" startline="97" endline="102">org.zerock.service.MenuReviewHttpIT.login</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1aeb08d88d607b7f88203854db637f2012" compoundref="_menu_review_oracle_i_t_8java" startline="55">org.zerock.service.MenuReviewOracleIT.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" compoundref="_menu_review_http_i_t_8java" startline="32">org.zerock.service.MenuReviewHttpIT.path</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9342684a4633ead87cf0e91a9036e02e" compoundref="_menu_review_http_i_t_8java" startline="133" endline="135">org.zerock.service.MenuReviewHttpIT.post</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a8e2348c467215db6a965730066b7ab0a">org.zerock.mapper.MenuReviewMapper.read</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9f02d65d2950d8fca74f82de7d1ad544" compoundref="_menu_review_http_i_t_8java" startline="142" endline="142">org.zerock.service.MenuReviewHttpIT.redirected</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a361f6f2e70ac8e3cd321bad1d44d5829" compoundref="_menu_review_oracle_i_t_8java" startline="163" endline="163">org.zerock.service.MenuReviewOracleIT.reviewId</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a07c0d25d714aca04a78264eebbd24997" compoundref="_menu_review_oracle_i_t_8java" startline="170" endline="170">org.zerock.service.MenuReviewOracleIT.storedAverage</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</definition>
+        <argsstring>()</argsstring>
+        <name>authenticatedTamperingDuplicatesAndPastDateAreBlocked</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>authenticatedTamperingDuplicatesAndPastDateAreBlocked 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: login, redirected, post, fixture.reviewId, alice.get, assertTrue, duplicate.body.contains, assertFalse 등. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="198" column="18" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="198" bodyend="212"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a7929d329b1501245748945ee5b32b44d" compoundref="_menu_review_http_i_t_8java" startline="37">org.zerock.service.MenuReviewHttpIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" compoundref="_menu_review_oracle_i_t_8java" startline="75">org.zerock.service.MenuReviewOracleIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a8f95504a55d4c65f7fcaa4593f38c2e3" compoundref="_menu_review_http_i_t_8java" startline="42">org.zerock.service.MenuReviewHttpIT.bob</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" compoundref="_menu_review_oracle_i_t_8java" startline="80">org.zerock.service.MenuReviewOracleIT.bob</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a01d2dc1a34e0bfffd9471913ad59dd1f" compoundref="_menu_review_http_i_t_8java" startline="227">org.zerock.service.MenuReviewHttpIT.Response.body</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a85b6913770f60d847a75b4fbc05e5a20" compoundref="_menu_review_http_i_t_8java" startline="223">org.zerock.service.MenuReviewHttpIT.Response.code</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ae4461f4a163641a1c1e244c15645ad60" compoundref="_menu_review_http_i_t_8java" startline="22">org.zerock.service.MenuReviewHttpIT.fixture</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a471914afb2ab7444bb2b320511157c73" compoundref="_menu_review_http_i_t_8java" startline="252" endline="252">org.zerock.service.MenuReviewHttpIT.Client.get</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572">org.zerock.service.MenuReviewService.getSummary</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" compoundref="_menu_review_oracle_i_t_8java" startline="45">org.zerock.service.MenuReviewOracleIT.jdbc</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" compoundref="_menu_review_http_i_t_8java" startline="97" endline="102">org.zerock.service.MenuReviewHttpIT.login</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab0995fc3237bdd1695b27e01f8774dd4" compoundref="_menu_review_oracle_i_t_8java" startline="65">org.zerock.service.MenuReviewOracleIT.menuId</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a1f622c0274e3978bebf2d6ef2122f924" compoundref="_menu_review_oracle_i_t_8java" startline="70">org.zerock.service.MenuReviewOracleIT.otherMenuId</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" compoundref="_menu_review_http_i_t_8java" startline="32">org.zerock.service.MenuReviewHttpIT.path</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9342684a4633ead87cf0e91a9036e02e" compoundref="_menu_review_http_i_t_8java" startline="133" endline="135">org.zerock.service.MenuReviewHttpIT.post</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9f02d65d2950d8fca74f82de7d1ad544" compoundref="_menu_review_http_i_t_8java" startline="142" endline="142">org.zerock.service.MenuReviewHttpIT.redirected</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a361f6f2e70ac8e3cd321bad1d44d5829" compoundref="_menu_review_oracle_i_t_8java" startline="163" endline="163">org.zerock.service.MenuReviewOracleIT.reviewId</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a97650386a7a5d4d04c4cf36606f55dad" compoundref="_menu_review_oracle_i_t_8java" startline="60">org.zerock.service.MenuReviewOracleIT.service</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a07c0d25d714aca04a78264eebbd24997" compoundref="_menu_review_oracle_i_t_8java" startline="170" endline="170">org.zerock.service.MenuReviewOracleIT.storedAverage</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewHttpIT.login</definition>
+        <argsstring>(Client client, String user)</argsstring>
+        <name>login</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.login</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client" kindref="compound">Client</ref></type>
+          <declname>client</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>user</declname>
+        </param>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kindref="compound">MenuReviewHttpIT</ref>: login에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: token, client.get, client.post, params, assertEquals, assertFalse, response.location.contains, assertTrue 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>client</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>client 테스트 상태 또는 검증 입력(Client). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>user</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>user 테스트 상태 또는 검증 입력(String). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="97" column="18" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="97" bodyend="102"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a85b6913770f60d847a75b4fbc05e5a20" compoundref="_menu_review_http_i_t_8java" startline="223">org.zerock.service.MenuReviewHttpIT.Response.code</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a83db3e30e940abb5b6e12dedfb7dbfbe" compoundref="_menu_review_http_i_t_8java" startline="231">org.zerock.service.MenuReviewHttpIT.Response.location</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a60f6678a2b932659b928d4d3082cbd85" compoundref="_menu_review_http_i_t_8java" startline="110" endline="112">org.zerock.service.MenuReviewHttpIT.params</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a334062f6b4a9aa9c31ce32cb3d009cf4" compoundref="_menu_review_http_i_t_8java" startline="27">org.zerock.service.MenuReviewHttpIT.password</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" compoundref="_menu_review_http_i_t_8java" startline="32">org.zerock.service.MenuReviewHttpIT.path</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a684f037eaf84a54cc2cb1e2b60511ab8" compoundref="_menu_review_http_i_t_8java" startline="120" endline="122">org.zerock.service.MenuReviewHttpIT.token</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" compoundref="_menu_review_http_i_t_8java" startline="198" endline="212">org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" compoundref="_menu_review_http_i_t_8java" startline="170" endline="190">org.zerock.service.MenuReviewHttpIT.loginCrudPrgXssAndParentSummaryUseCommittedValues</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a60f6678a2b932659b928d4d3082cbd85" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Map&lt; String, String &gt;</type>
+        <definition>Map&lt; String, String &gt; org.zerock.service.MenuReviewHttpIT.params</definition>
+        <argsstring>(String... pairs)</argsstring>
+        <name>params</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.params</qualifiedname>
+        <param>
+          <type>String...</type>
+          <declname>pairs</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kindref="compound">MenuReviewHttpIT</ref>: params에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: result.put. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pairs</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>pairs 테스트 상태 또는 검증 입력(String...). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Map&lt;String,String&gt; 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="110" column="17" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="110" bodyend="112"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" compoundref="_menu_review_http_i_t_8java" startline="150" endline="162">org.zerock.service.MenuReviewHttpIT.anonymousReadAndSecurityFiltersPreserveExistingPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1acf48a9ce78398d06b17145110acd76dd" compoundref="_menu_review_http_i_t_8java" startline="81" endline="87">org.zerock.service.MenuReviewHttpIT.cleanup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" compoundref="_menu_review_http_i_t_8java" startline="97" endline="102">org.zerock.service.MenuReviewHttpIT.login</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9342684a4633ead87cf0e91a9036e02e" compoundref="_menu_review_http_i_t_8java" startline="133" endline="135">org.zerock.service.MenuReviewHttpIT.post</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a684f037eaf84a54cc2cb1e2b60511ab8" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.service.MenuReviewHttpIT.token</definition>
+        <argsstring>(String html)</argsstring>
+        <name>token</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.token</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>html</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kindref="compound">MenuReviewHttpIT</ref>: token에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: Pattern.compile(&quot;[비공개 테스트 값]&quot;).matcher, Pattern.compile, assertTrue, m.find, m.group. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>html</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>html 테스트 상태 또는 검증 입력(String). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>String 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="120" column="20" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="120" bodyend="122"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" compoundref="_menu_review_http_i_t_8java" startline="150" endline="162">org.zerock.service.MenuReviewHttpIT.anonymousReadAndSecurityFiltersPreserveExistingPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1acf48a9ce78398d06b17145110acd76dd" compoundref="_menu_review_http_i_t_8java" startline="81" endline="87">org.zerock.service.MenuReviewHttpIT.cleanup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" compoundref="_menu_review_http_i_t_8java" startline="97" endline="102">org.zerock.service.MenuReviewHttpIT.login</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9342684a4633ead87cf0e91a9036e02e" compoundref="_menu_review_http_i_t_8java" startline="133" endline="135">org.zerock.service.MenuReviewHttpIT.post</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9342684a4633ead87cf0e91a9036e02e" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response" kindref="compound">Response</ref></type>
+        <definition>Response org.zerock.service.MenuReviewHttpIT.post</definition>
+        <argsstring>(Client client, String url, String... fields)</argsstring>
+        <name>post</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.post</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client" kindref="compound">Client</ref></type>
+          <declname>client</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>url</declname>
+        </param>
+        <param>
+          <type>String...</type>
+          <declname>fields</declname>
+        </param>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kindref="compound">MenuReviewHttpIT</ref>: post에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: params, form.put, token, client.get, client.post. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>client</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>client 테스트 상태 또는 검증 입력(Client). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>url</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>url 테스트 상태 또는 검증 입력(String). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>fields</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>fields 테스트 상태 또는 검증 입력(String...). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response" kindref="compound">Response</ref> 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="133" column="22" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="133" bodyend="135"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a60f6678a2b932659b928d4d3082cbd85" compoundref="_menu_review_http_i_t_8java" startline="110" endline="112">org.zerock.service.MenuReviewHttpIT.params</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" compoundref="_menu_review_http_i_t_8java" startline="32">org.zerock.service.MenuReviewHttpIT.path</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a684f037eaf84a54cc2cb1e2b60511ab8" compoundref="_menu_review_http_i_t_8java" startline="120" endline="122">org.zerock.service.MenuReviewHttpIT.token</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" compoundref="_menu_review_http_i_t_8java" startline="198" endline="212">org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" compoundref="_menu_review_http_i_t_8java" startline="170" endline="190">org.zerock.service.MenuReviewHttpIT.loginCrudPrgXssAndParentSummaryUseCommittedValues</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9f02d65d2950d8fca74f82de7d1ad544" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewHttpIT.redirected</definition>
+        <argsstring>(Response result)</argsstring>
+        <name>redirected</name>
+        <qualifiedname>org.zerock.service.MenuReviewHttpIT.redirected</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response" kindref="compound">Response</ref></type>
+          <declname>result</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kindref="compound">MenuReviewHttpIT</ref>: redirected에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: assertEquals, assertTrue, result.location.endsWith. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>result</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>result 테스트 상태 또는 검증 입력(Response). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="142" column="18" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="142" bodyend="142"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a85b6913770f60d847a75b4fbc05e5a20" compoundref="_menu_review_http_i_t_8java" startline="223">org.zerock.service.MenuReviewHttpIT.Response.code</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a83db3e30e940abb5b6e12dedfb7dbfbe" compoundref="_menu_review_http_i_t_8java" startline="231">org.zerock.service.MenuReviewHttpIT.Response.location</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" compoundref="_menu_review_http_i_t_8java" startline="32">org.zerock.service.MenuReviewHttpIT.path</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" compoundref="_menu_review_http_i_t_8java" startline="198" endline="212">org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" compoundref="_menu_review_http_i_t_8java" startline="170" endline="190">org.zerock.service.MenuReviewHttpIT.loginCrudPrgXssAndParentSummaryUseCommittedValues</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Opt-in test of the deployed JSP, Security filter chain, PRG and Oracle persistence. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>MenuReviewHttp 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 테스트 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.MenuReviewHttpIT</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-fixture</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>-alice</edgelabel>
+          <edgelabel>-bob</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>org.zerock.mapper.MenuMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper"/>
+      </node>
+      <node id="4">
+        <label>org.zerock.mapper.MenuReviewMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper"/>
+      </node>
+      <node id="6">
+        <label>org.zerock.service.MenuReviewHttpIT.Client</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.MenuReviewOracleIT</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>#menus</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>#mapper</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>#service</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>org.zerock.service.MenuReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/service/MenuReviewHttpIT.java" line="17" column="7" bodyfile="src/test/java/org/zerock/service/MenuReviewHttpIT.java" bodystart="17" bodyend="283"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a7929d329b1501245748945ee5b32b44d" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>alice</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>anonymousReadAndSecurityFiltersPreserveExistingPages</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>authenticatedTamperingDuplicatesAndPastDateAreBlocked</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1aabb661ccf835d726296675e473b99281" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>BASE</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a8f95504a55d4c65f7fcaa4593f38c2e3" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>bob</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1acf48a9ce78398d06b17145110acd76dd" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>cleanup</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1aa7a814f880aa3021e511c7805ca1ac0d" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>connect</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ae4461f4a163641a1c1e244c15645ad60" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>fixture</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>login</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>loginCrudPrgXssAndParentSummaryUseCommittedValues</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a60f6678a2b932659b928d4d3082cbd85" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>params</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a334062f6b4a9aa9c31ce32cb3d009cf4" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>password</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>path</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9342684a4633ead87cf0e91a9036e02e" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>post</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9f02d65d2950d8fca74f82de7d1ad544" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>redirected</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1af5f77171430a35a8cf2b3ac2820baa3f" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>setup</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a684f037eaf84a54cc2cb1e2b60511ab8" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuReviewHttpIT</scope><name>token</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

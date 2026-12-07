@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_page_d_t_o_8java" kind="file" language="Java">
+    <compoundname>PageDTO.java</compoundname>
+    <includes local="no">lombok.Getter</includes>
+    <includes local="no">lombok.ToString</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/PageDTO.java</label>
+        <link refid="_page_d_t_o_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>lombok.Getter</label>
+      </node>
+      <node id="3">
+        <label>lombok.ToString</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o" prot="public">org::zerock::domain::PageDTO</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Getter;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.ToString;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal">@Getter</highlight></codeline>
+<codeline lineno="14"><highlight class="normal">@ToString</highlight></codeline>
+<codeline lineno="15" refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a2685587b081799bf49178fcbd3ac457e" kindref="member">PageDTO</ref><sp/>{</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a051bbb8b63bd291c6d34c80aef0a0757" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a051bbb8b63bd291c6d34c80aef0a0757" kindref="member">startPage</ref>;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1aac6435aadb08f666467f6aab63b3a6d7" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1aac6435aadb08f666467f6aab63b3a6d7" kindref="member">endPage</ref>;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a53380cf2a1afd91ab5b98e9944211975" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1ae5c3e1de378511f1978ea9d4de8f2414" kindref="member">prev</ref>,<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a53380cf2a1afd91ab5b98e9944211975" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1afdf478f87a4c2eb0d56ac0767afe68d7" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1afdf478f87a4c2eb0d56ac0767afe68d7" kindref="member">total</ref>;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1af330bed928a6220c5d57f560e958f9b9" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1af330bed928a6220c5d57f560e958f9b9" kindref="member">cri</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a2685587b081799bf49178fcbd3ac457e" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a2685587b081799bf49178fcbd3ac457e" kindref="member">PageDTO</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1af330bed928a6220c5d57f560e958f9b9" kindref="member">cri</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1afdf478f87a4c2eb0d56ac0767afe68d7" kindref="member">total</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>this.cri<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1af330bed928a6220c5d57f560e958f9b9" kindref="member">cri</ref>;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>this.total<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1afdf478f87a4c2eb0d56ac0767afe68d7" kindref="member">total</ref>;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>this.endPage<sp/>=<sp/>(int)<sp/>(Math.ceil(<ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1af330bed928a6220c5d57f560e958f9b9" kindref="member">cri</ref>.getPageNum()<sp/>/<sp/>10.0))<sp/>*<sp/>10;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>this.startPage<sp/>=<sp/>this.endPage<sp/>-<sp/>9;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>realEnd<sp/>=<sp/>(int)<sp/>(Math.ceil((<ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1afdf478f87a4c2eb0d56ac0767afe68d7" kindref="member">total</ref><sp/>*<sp/>1.0)<sp/>/<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1af330bed928a6220c5d57f560e958f9b9" kindref="member">cri</ref>.getAmount()));</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(realEnd<sp/>&lt;<sp/>this.endPage)<sp/>{</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>this.endPage<sp/>=<sp/>realEnd;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>this.prev<sp/>=<sp/>this.startPage<sp/>&gt;<sp/>1;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>this.next<sp/>=<sp/>this.endPage<sp/>&lt;<sp/>realEnd;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/></highlight></codeline>
+<codeline lineno="69"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/PageDTO.java"/>
+  </compounddef>
+</doxygen>

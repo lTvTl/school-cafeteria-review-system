@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1domain_1_1_criteria" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::domain::Criteria</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_criteria_1ab72709582f73231284cf03fae8288a30" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.Criteria.pageNum</definition>
+        <argsstring></argsstring>
+        <name>pageNum</name>
+        <qualifiedname>org.zerock.domain.Criteria.pageNum</qualifiedname>
+        <briefdescription>
+<para>현재 페이지 번호 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/Criteria.java" line="23" column="13" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="23" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1domain_1_1_criteria_1afbbfe421498e6d333df5941389e97822" compoundref="_criteria_8java" startline="56" endline="59">org.zerock.domain.Criteria.Criteria</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_criteria_1ac5f15e3845bb7e3cfb5c4ba40dbf4126" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.Criteria.amount</definition>
+        <argsstring></argsstring>
+        <name>amount</name>
+        <qualifiedname>org.zerock.domain.Criteria.amount</qualifiedname>
+        <briefdescription>
+<para>한 페이지당 출력할 데이터 개수 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/Criteria.java" line="28" column="13" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="28" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1domain_1_1_criteria_1afbbfe421498e6d333df5941389e97822" compoundref="_criteria_8java" startline="56" endline="59">org.zerock.domain.Criteria.Criteria</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_criteria_1aa83b73c4a6dd5023f934339a1edae081" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.Criteria.type</definition>
+        <argsstring></argsstring>
+        <name>type</name>
+        <qualifiedname>org.zerock.domain.Criteria.type</qualifiedname>
+        <briefdescription>
+<para>검색 조건 타입 (T: 제목, C: 내용, W: 작성자 조합) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/Criteria.java" line="33" column="16" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="33" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9cbac5a2deec88671f8c30f295b43215" compoundref="_criteria_8java" startline="67" endline="70">org.zerock.domain.Criteria.getTypeArr</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_criteria_1a9e16373ab433f73262a395f28ffebf1a" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.Criteria.keyword</definition>
+        <argsstring></argsstring>
+        <name>keyword</name>
+        <qualifiedname>org.zerock.domain.Criteria.keyword</qualifiedname>
+        <briefdescription>
+<para>검색 키워드 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/Criteria.java" line="38" column="16" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="38" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1domain_1_1_criteria_1a38811b499095e9be643a4045d07ef277" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.domain.Criteria.Criteria</definition>
+        <argsstring>()</argsstring>
+        <name>Criteria</name>
+        <qualifiedname>org.zerock.domain.Criteria.Criteria</qualifiedname>
+        <briefdescription>
+<para>기본 생성자 (1페이지, 10개씩 기본 설정) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>본문에서 호출하는 주요 처리: this. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/Criteria.java" line="45" column="8" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="45" bodyend="47"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a299beafec653392ee4b88d96777742c7" compoundref="_reply_controller_8java" startline="159" endline="168">org.zerock.controller.ReplyController.getList</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1domain_1_1_criteria_1afbbfe421498e6d333df5941389e97822" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.domain.Criteria.Criteria</definition>
+        <argsstring>(int pageNum, int amount)</argsstring>
+        <name>Criteria</name>
+        <qualifiedname>org.zerock.domain.Criteria.Criteria</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>pageNum</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>amount</declname>
+        </param>
+        <briefdescription>
+<para>페이지 번호와 출력 개수를 지정하는 생성자 </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pageNum</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이지 번호 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>amount</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이지당 데이터 개수 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/Criteria.java" line="56" column="8" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="56" bodyend="59"/>
+        <references refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ac5f15e3845bb7e3cfb5c4ba40dbf4126" compoundref="_criteria_8java" startline="28">org.zerock.domain.Criteria.amount</references>
+        <references refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ab72709582f73231284cf03fae8288a30" compoundref="_criteria_8java" startline="23">org.zerock.domain.Criteria.pageNum</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1domain_1_1_criteria_1a9cbac5a2deec88671f8c30f295b43215" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String[]</type>
+        <definition>String[] org.zerock.domain.Criteria.getTypeArr</definition>
+        <argsstring>()</argsstring>
+        <name>getTypeArr</name>
+        <qualifiedname>org.zerock.domain.Criteria.getTypeArr</qualifiedname>
+        <briefdescription>
+<para>검색 조건 문자열을 배열로 분리하여 반환 </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>검색 조건 배열 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</simplesect>
+본문에서 호출하는 주요 처리: type.split. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/Criteria.java" line="67" column="15" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="67" bodyend="70"/>
+        <references refid="classorg_1_1zerock_1_1domain_1_1_criteria_1aa83b73c4a6dd5023f934339a1edae081" compoundref="_criteria_8java" startline="33">org.zerock.domain.Criteria.type</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1domain_1_1_criteria_1abd0c785ad8da2f5e5e324a0439434e95" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.domain.Criteria.getListLink</definition>
+        <argsstring>()</argsstring>
+        <name>getListLink</name>
+        <qualifiedname>org.zerock.domain.Criteria.getListLink</qualifiedname>
+        <briefdescription>
+<para>페이징 및 검색 조건을 쿼리 스트링 형태로 생성하여 반환 </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>URL 쿼리 스트링 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</simplesect>
+본문에서 호출하는 주요 처리: UriComponentsBuilder.fromPath(&quot;&quot;).queryParam(&quot;pageNum&quot;, this.pageNum).queryParam(&quot;amount&quot;, this.getAmount()).queryParam(&quot;type&quot;, this.getType()).queryParam, UriComponentsBuilder.fromPath(&quot;&quot;).queryParam(&quot;pageNum&quot;, this.pageNum).queryParam(&quot;amount&quot;, this.getAmount()).queryParam, UriComponentsBuilder.fromPath(&quot;&quot;).queryParam(&quot;pageNum&quot;, this.pageNum).queryParam, UriComponentsBuilder.fromPath(&quot;&quot;).queryParam, UriComponentsBuilder.fromPath, this.getAmount, this.getType, this.getKeyword 등. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/Criteria.java" line="78" column="15" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="78" bodyend="88"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a5fd9193f779cdcfd59add5f047c477dc" compoundref="_board_controller_8java" startline="262" endline="265">org.zerock.controller.BoardController.buildReviewsRedirect</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>소스 파일: <ref refid="_criteria_8java" kindref="compound">Criteria.java</ref> </para>
+    </briefdescription>
+    <detaileddescription>
+<para>게시판 및 댓글의 페이징·검색 조건을 담는 클래스 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1domain" kindref="compound">org.zerock.domain</ref>. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.domain.Criteria</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_criteria"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/domain/Criteria.java" line="18" column="7" bodyfile="src/main/java/org/zerock/domain/Criteria.java" bodystart="18" bodyend="89"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ac5f15e3845bb7e3cfb5c4ba40dbf4126" prot="private" virt="non-virtual"><scope>org::zerock::domain::Criteria</scope><name>amount</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a38811b499095e9be643a4045d07ef277" prot="public" virt="non-virtual"><scope>org::zerock::domain::Criteria</scope><name>Criteria</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1afbbfe421498e6d333df5941389e97822" prot="public" virt="non-virtual"><scope>org::zerock::domain::Criteria</scope><name>Criteria</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1abd0c785ad8da2f5e5e324a0439434e95" prot="public" virt="non-virtual"><scope>org::zerock::domain::Criteria</scope><name>getListLink</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9cbac5a2deec88671f8c30f295b43215" prot="public" virt="non-virtual"><scope>org::zerock::domain::Criteria</scope><name>getTypeArr</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9e16373ab433f73262a395f28ffebf1a" prot="private" virt="non-virtual"><scope>org::zerock::domain::Criteria</scope><name>keyword</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ab72709582f73231284cf03fae8288a30" prot="private" virt="non-virtual"><scope>org::zerock::domain::Criteria</scope><name>pageNum</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1aa83b73c4a6dd5023f934339a1edae081" prot="private" virt="non-virtual"><scope>org::zerock::domain::Criteria</scope><name>type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

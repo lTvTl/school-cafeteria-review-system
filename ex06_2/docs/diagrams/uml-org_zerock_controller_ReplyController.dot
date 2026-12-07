@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_ReplyController" [label="org.zerock.controller\nReplyController\n- service: ReplyService\n+ create(vo: ReplyVO): ResponseEntity<String>\n+ get(rno: Long): ResponseEntity<ReplyVO>\n+ modify(vo: ReplyVO, rno: Long): ResponseEntity<String>\n+ remove(vo: ReplyVO, rno: Long): ResponseEntity<String>\n+ getList(page: int, bno: Long): ResponseEntity<ReplyPageDTO>"];
+"org_zerock_service_ReplyService" [label="org.zerock.service.ReplyService"];
+"org_zerock_domain_Criteria" [label="org.zerock.domain.Criteria"];
+"org_zerock_controller_ReplyController" -> "org_zerock_service_ReplyService" [label="멤버 연관"];
+"org_zerock_controller_ReplyController" -> "org_zerock_domain_Criteria" [label="메서드 호출"];
+}

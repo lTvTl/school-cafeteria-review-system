@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_CategoryControllerTest" [label="org.zerock.controller\nCategoryControllerTest\n- mapper: StubMenuMapper\n- mvc: MockMvc\n+ setUp(): void\n+ defaultCategoryIsMain(): void\n+ allFiveCategoriesRetainRatingsAndBookmarks(): void\n+ emptyCategoryIsSuccessfulEmptyList(): void\n+ invalidCategoriesNeverReachMapper(): void\n+ databaseFailureReturnsGenericError(): void\n+ existingHomeMappingsStillResolve(): void\n- homeWithDietService(): HomeController"];
+"org_zerock_menu_StubMenuMapper" [label="org.zerock.menu.StubMenuMapper"];
+"org_zerock_domain_MenuCategory" [label="org.zerock.domain.MenuCategory"];
+"org_zerock_controller_CategoryControllerTest" -> "org_zerock_menu_StubMenuMapper" [label="멤버 연관"];
+"org_zerock_controller_CategoryControllerTest" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+}

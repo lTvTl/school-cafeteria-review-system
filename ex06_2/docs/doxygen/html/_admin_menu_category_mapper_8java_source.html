@@ -1,0 +1,141 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: src/main/java/org/zerock/mapper/AdminMenuCategoryMapper.java 소스 파일</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_admin_menu_category_mapper_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">AdminMenuCategoryMapper.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_admin_menu_category_mapper_8java.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno"><a class="line" href="namespaceorg_1_1zerock_1_1mapper.html">    1</a></span><span class="keyword">package </span>org.zerock.mapper;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> java.util.List;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> org.apache.ibatis.annotations.Param;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> org.zerock.domain.PendingMenuVO;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html">   12</a></span><span class="keyword">public</span> <span class="keyword">interface </span><a class="code hl_interface" href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html">AdminMenuCategoryMapper</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html#ac914e96a28854246c753973fb879c358">   20</a></span>    List&lt;PendingMenuVO&gt; <a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html#ac914e96a28854246c753973fb879c358">pending</a>(@Param(<span class="stringliteral">&quot;monday&quot;</span>) java.sql.Date monday);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html#af2d1f9aca9bb0709e95c1931c18cc5e8">   30</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html#af2d1f9aca9bb0709e95c1931c18cc5e8">confirm</a>(@Param(<span class="stringliteral">&quot;menuId&quot;</span>) <span class="keywordtype">long</span> menuId, @Param(<span class="stringliteral">&quot;category&quot;</span>) String category, @Param(<span class="stringliteral">&quot;monday&quot;</span>) java.sql.Date monday);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+</div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_html"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html">org.zerock.mapper.AdminMenuCategoryMapper</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00012">AdminMenuCategoryMapper.java:12</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_html_ac914e96a28854246c753973fb879c358"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html#ac914e96a28854246c753973fb879c358">org.zerock.mapper.AdminMenuCategoryMapper.pending</a></div><div class="ttdeci">List&lt; PendingMenuVO &gt; pending(@Param(&quot;monday&quot;) java.sql.Date monday)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_html_af2d1f9aca9bb0709e95c1931c18cc5e8"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html#af2d1f9aca9bb0709e95c1931c18cc5e8">org.zerock.mapper.AdminMenuCategoryMapper.confirm</a></div><div class="ttdeci">int confirm(@Param(&quot;menuId&quot;) long menuId, @Param(&quot;category&quot;) String category, @Param(&quot;monday&quot;) java.sql.Date monday)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_5eb159725f84c66aafd839904a4acdd0.html">main</a></li><li class="navelem"><a href="dir_fd3f6763802dee1ad875f6c80eac0bda.html">java</a></li><li class="navelem"><a href="dir_daf7592b8ade76cad5a1e82d805df54b.html">org</a></li><li class="navelem"><a href="dir_c5810a85b6f22c3f1e9346166b9756db.html">zerock</a></li><li class="navelem"><a href="dir_4f5c4690bf14315809d2c6124239f786.html">mapper</a></li><li class="navelem"><a href="_admin_menu_category_mapper_8java.html">AdminMenuCategoryMapper.java</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

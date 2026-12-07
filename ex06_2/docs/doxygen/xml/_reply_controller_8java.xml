@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_reply_controller_8java" kind="file" language="Java">
+    <compoundname>ReplyController.java</compoundname>
+    <includes local="no">org.springframework.http.HttpStatus</includes>
+    <includes local="no">org.springframework.http.MediaType</includes>
+    <includes local="no">org.springframework.http.ResponseEntity</includes>
+    <includes local="no">org.springframework.security.access.prepost.PreAuthorize</includes>
+    <includes local="no">org.springframework.web.bind.annotation.DeleteMapping</includes>
+    <includes local="no">org.springframework.web.bind.annotation.GetMapping</includes>
+    <includes local="no">org.springframework.web.bind.annotation.PathVariable</includes>
+    <includes local="no">org.springframework.web.bind.annotation.PostMapping</includes>
+    <includes local="no">org.springframework.web.bind.annotation.RequestBody</includes>
+    <includes local="no">org.springframework.web.bind.annotation.RequestMapping</includes>
+    <includes local="no">org.springframework.web.bind.annotation.RequestMethod</includes>
+    <includes local="no">org.springframework.web.bind.annotation.RestController</includes>
+    <includes local="no">org.zerock.domain.Criteria</includes>
+    <includes local="no">org.zerock.domain.ReplyPageDTO</includes>
+    <includes local="no">org.zerock.domain.ReplyVO</includes>
+    <includes local="no">org.zerock.service.ReplyService</includes>
+    <includes local="no">lombok.AllArgsConstructor</includes>
+    <includes local="no">lombok.extern.log4j.Log4j</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/controller/ReplyController.java</label>
+        <link refid="_reply_controller_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>lombok.AllArgsConstructor</label>
+      </node>
+      <node id="19">
+        <label>lombok.extern.log4j.Log4j</label>
+      </node>
+      <node id="2">
+        <label>org.springframework.http.HttpStatus</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.http.MediaType</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.http.ResponseEntity</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.security.access.prepost.PreAuthorize</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.web.bind.annotation.DeleteMapping</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.web.bind.annotation.GetMapping</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.web.bind.annotation.PathVariable</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.web.bind.annotation.PostMapping</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.web.bind.annotation.RequestBody</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.web.bind.annotation.RequestMapping</label>
+      </node>
+      <node id="12">
+        <label>org.springframework.web.bind.annotation.RequestMethod</label>
+      </node>
+      <node id="13">
+        <label>org.springframework.web.bind.annotation.RestController</label>
+      </node>
+      <node id="14">
+        <label>org.zerock.domain.Criteria</label>
+      </node>
+      <node id="15">
+        <label>org.zerock.domain.ReplyPageDTO</label>
+      </node>
+      <node id="16">
+        <label>org.zerock.domain.ReplyVO</label>
+      </node>
+      <node id="17">
+        <label>org.zerock.service.ReplyService</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_reply_controller" prot="public">org::zerock::controller::ReplyController</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.HttpStatus;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.MediaType;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.ResponseEntity;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.access.prepost.PreAuthorize;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.DeleteMapping;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.GetMapping;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.PathVariable;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.PostMapping;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.RequestBody;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.RequestMapping;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.RequestMethod;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.RestController;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.Criteria;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.ReplyPageDTO;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.ReplyVO;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.ReplyService;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.AllArgsConstructor;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.extern.log4j.Log4j;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal">@RequestMapping(</highlight><highlight class="stringliteral">&quot;/replies/&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="32"><highlight class="normal">@RestController</highlight></codeline>
+<codeline lineno="33"><highlight class="normal">@Log4j</highlight></codeline>
+<codeline lineno="34"><highlight class="normal">@AllArgsConstructor</highlight></codeline>
+<codeline lineno="35" refid="classorg_1_1zerock_1_1controller_1_1_reply_controller" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller" kindref="compound">ReplyController</ref><sp/>{</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa0365c3754928eccc4acb4e4a7ab7f01" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service" kindref="compound">ReplyService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa0365c3754928eccc4acb4e4a7ab7f01" kindref="member">service</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>@PreAuthorize(</highlight><highlight class="stringliteral">&quot;isAuthenticated()<sp/>and<sp/>@userManagementService.canWrite(authentication.name,<sp/>&apos;REPLY&apos;)&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/new&quot;</highlight><highlight class="normal">,<sp/>consumes<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;application/json&quot;</highlight><highlight class="normal">,<sp/>produces<sp/>=<sp/>{<sp/>MediaType.TEXT_PLAIN_VALUE<sp/>})</highlight></codeline>
+<codeline lineno="51" refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a98922715a5a6b4751c733aa6728d7e97" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>ResponseEntity&lt;String&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a98922715a5a6b4751c733aa6728d7e97" kindref="member">create</ref>(@RequestBody<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>vo)<sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;ReplyVO:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>vo);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>insertCount<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa0365c3754928eccc4acb4e4a7ab7f01" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1a959154b56583576354bc2115436b0310" kindref="member">register</ref>(vo);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;Reply<sp/>INSERT<sp/>COUNT:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>insertCount);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>insertCount<sp/>==<sp/>1<sp/>?<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseEntity&lt;&gt;(</highlight><highlight class="stringliteral">&quot;success&quot;</highlight><highlight class="normal">,<sp/>HttpStatus.OK)</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseEntity&lt;&gt;(HttpStatus.INTERNAL_SERVER_ERROR);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>@GetMapping(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/{rno}&quot;</highlight><highlight class="normal">,<sp/>produces<sp/>=<sp/>{<sp/>MediaType.APPLICATION_XML_VALUE,<sp/>MediaType.APPLICATION_JSON_UTF8_VALUE<sp/>})</highlight></codeline>
+<codeline lineno="71" refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa27cada1553ce11922f50aa0c2a7f66a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>ResponseEntity&lt;ReplyVO&gt;<sp/></highlight><highlight class="keyword">get</highlight><highlight class="normal">(@PathVariable(</highlight><highlight class="stringliteral">&quot;rno&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>rno)<sp/>{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;get:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>rno);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseEntity&lt;&gt;(<ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa0365c3754928eccc4acb4e4a7ab7f01" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1acf525e1b3fd61a5b0ff54166b32b8bfe" kindref="member">get</ref>(rno),<sp/>HttpStatus.OK);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/>@PreAuthorize(</highlight><highlight class="stringliteral">&quot;principal.username<sp/>==<sp/>#vo.replyer&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequestMapping(method<sp/>=<sp/>{<sp/>RequestMethod.PUT,</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>RequestMethod.PATCH<sp/>},<sp/>value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/{rno}&quot;</highlight><highlight class="normal">,<sp/>consumes<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;application/json&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="90" refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a1f03b05715b01e5d135c8d1fdea54cc6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>ResponseEntity&lt;String&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a1f03b05715b01e5d135c8d1fdea54cc6" kindref="member">modify</ref>(@RequestBody<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>vo,<sp/>@PathVariable(</highlight><highlight class="stringliteral">&quot;rno&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>rno)<sp/>{</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;rno:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>rno);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;modify:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>vo);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa0365c3754928eccc4acb4e4a7ab7f01" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1a89700f6b6d8103551c4966a948784fa7" kindref="member">modify</ref>(vo)<sp/>==<sp/>1<sp/>?<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseEntity&lt;&gt;(</highlight><highlight class="stringliteral">&quot;success&quot;</highlight><highlight class="normal">,<sp/>HttpStatus.OK)</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseEntity&lt;&gt;(HttpStatus.INTERNAL_SERVER_ERROR);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>@DeleteMapping(value<sp/>=<sp/>&quot;/{rno}&quot;,<sp/>produces<sp/>=<sp/>{<sp/>MediaType.TEXT_PLAIN_VALUE<sp/>})</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>public<sp/>ResponseEntity&lt;String&gt;<sp/>remove(@PathVariable(&quot;rno&quot;)<sp/>Long<sp/>rno)<sp/>{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>log.info(&quot;remove:<sp/>&quot;<sp/>+<sp/>rno);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>return<sp/>service.remove(rno)<sp/>==<sp/>1<sp/>?<sp/>new<sp/>ResponseEntity&lt;&gt;(&quot;success&quot;,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>HttpStatus.OK)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>:<sp/>new<sp/>ResponseEntity&lt;&gt;(HttpStatus.INTERNAL_SERVER_ERROR);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>@PreAuthorize(</highlight><highlight class="stringliteral">&quot;principal.username<sp/>==<sp/>#vo.replyer<sp/>or<sp/>hasRole(&apos;ROLE_ADMIN&apos;)&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/>@DeleteMapping(</highlight><highlight class="stringliteral">&quot;/{rno}&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="122" refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a25b0b15ab50742a2b85b1982044c4577" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>ResponseEntity&lt;String&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a25b0b15ab50742a2b85b1982044c4577" kindref="member">remove</ref>(@RequestBody<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>vo,<sp/>@PathVariable(</highlight><highlight class="stringliteral">&quot;rno&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>rno)<sp/>{</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;remove:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>rno);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;replyer:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>vo.getReplyer());</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa0365c3754928eccc4acb4e4a7ab7f01" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1ad9837fc1feae8fa315df3ec44c264289" kindref="member">remove</ref>(rno)<sp/>==<sp/>1<sp/>?<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseEntity&lt;&gt;(</highlight><highlight class="stringliteral">&quot;success&quot;</highlight><highlight class="normal">,<sp/>HttpStatus.OK)</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseEntity&lt;&gt;(HttpStatus.INTERNAL_SERVER_ERROR);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>@GetMapping(value<sp/>=<sp/>&quot;/pages/{bno}/{page}&quot;,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>produces<sp/>=<sp/>{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>MediaType.APPLICATION_XML_VALUE,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>MediaType.APPLICATION_JSON_UTF8_VALUE<sp/>})</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>public<sp/>ResponseEntity&lt;List&lt;ReplyVO&gt;&gt;<sp/>getList(</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>@PathVariable(&quot;page&quot;)<sp/>int<sp/>page,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>@PathVariable(&quot;bno&quot;)<sp/>Long<sp/>bno)<sp/>{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>log.info(&quot;getList.................&quot;);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Criteria<sp/>cri<sp/>=<sp/>new<sp/>Criteria(page,10);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>log.info(cri);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>return<sp/>new<sp/>ResponseEntity&lt;&gt;(service.getList(cri,<sp/>bno),<sp/>HttpStatus.OK);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>@GetMapping(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/pages/{bno}/{page}&quot;</highlight><highlight class="normal">,<sp/>produces<sp/>=<sp/>{<sp/>MediaType.APPLICATION_XML_VALUE,</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MediaType.APPLICATION_JSON_UTF8_VALUE<sp/>})</highlight></codeline>
+<codeline lineno="159" refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a299beafec653392ee4b88d96777742c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>ResponseEntity&lt;ReplyPageDTO&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a299beafec653392ee4b88d96777742c7" kindref="member">getList</ref>(@PathVariable(</highlight><highlight class="stringliteral">&quot;page&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>page,<sp/>@PathVariable(</highlight><highlight class="stringliteral">&quot;bno&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>bno)<sp/>{</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/>cri<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a38811b499095e9be643a4045d07ef277" kindref="member">Criteria</ref>(page,<sp/>10);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;get<sp/>Reply<sp/>List<sp/>bno:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>bno);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;cri:&quot;</highlight><highlight class="normal"><sp/>+<sp/>cri);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseEntity&lt;&gt;(<ref refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa0365c3754928eccc4acb4e4a7ab7f01" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1afd6500272b7465c24742a4be76423d68" kindref="member">getListPage</ref>(cri,<sp/>bno),<sp/>HttpStatus.OK);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/controller/ReplyController.java"/>
+  </compounddef>
+</doxygen>

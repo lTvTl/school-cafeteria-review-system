@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_member_service_8java" kind="file" language="Java">
+    <compoundname>MemberService.java</compoundname>
+    <includes local="no">org.zerock.domain.MemberVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/MemberService.java</label>
+        <link refid="_member_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.domain.MemberVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" prot="public">org::zerock::service::MemberService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MemberVO;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" kindref="compound">MemberService</ref><sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>아이디<sp/>중복<sp/>여부<sp/>확인<sp/>(중복이면<sp/>true,<sp/>사용<sp/>가능하면<sp/>false)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a38450a266bfee872fd51d19940b4ba8f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a38450a266bfee872fd51d19940b4ba8f" kindref="member">isIdDuplicate</ref>(String<sp/>userid);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>회원<sp/>가입<sp/>처리<sp/>(비밀번호<sp/>암호화<sp/>후<sp/>회원<sp/>테이블<sp/>+<sp/>권한<sp/>테이블<sp/>저장)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1aad974c73d91d89d446c0ccf8c4bd7dfd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1aad974c73d91d89d446c0ccf8c4bd7dfd" kindref="member">register</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/>member);</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>학교<sp/>웹메일로<sp/>인증번호<sp/>발송</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a6101625c7027385c3bfa566a1d76d7f7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a6101625c7027385c3bfa566a1d76d7f7" kindref="member">sendSchoolEmailCode</ref>(String<sp/>schoolEmail);</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>사용자가<sp/>입력한<sp/>인증번호<sp/>검증</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a4bbc2b08ff5ec97d868aeb065472a74e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a4bbc2b08ff5ec97d868aeb065472a74e" kindref="member">verifySchoolEmailCode</ref>(String<sp/>inputCode,<sp/>String<sp/>savedCode);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>회원<sp/>정보<sp/>조회<sp/>(마이페이지용)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1ad7edaf7405923e0f7963bff33731d47f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/></highlight><highlight class="keyword">get</highlight><highlight class="normal">(String<sp/>userid);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>회원<sp/>정보<sp/>수정<sp/>(이름<sp/>및<sp/>선택적<sp/>비밀번호<sp/>변경)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1aab854ee9f4d9c772546de679eaeb07f1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1aab854ee9f4d9c772546de679eaeb07f1" kindref="member">modify</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/>member);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/MemberService.java"/>
+  </compounddef>
+</doxygen>

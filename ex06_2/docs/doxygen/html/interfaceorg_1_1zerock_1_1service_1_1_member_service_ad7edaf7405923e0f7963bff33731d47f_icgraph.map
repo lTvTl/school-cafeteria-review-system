@@ -1,0 +1,9 @@
+<map id="org.zerock.service.MemberService.get" name="org.zerock.service.MemberService.get">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="244,75,423,117"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_member_controller.html#af9e09c74ecba9d99bde1dafda1f4df64" title="마이페이지 회원 정보 수정 화면 (GET /mypage/edit) 문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,29,196,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,76,196,72,196,67,231,75"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1controller_1_1_member_controller.html#abf057078c871a6fb15406b65e8ebaca8" title="마이페이지 조회 (GET /mypage)" alt="" coords="5,120,196,163"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="226,117,197,125,196,120,231,116"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="137,15,124,10,100,8,79,10,65,15,60,21,62,29,56,29,55,19,62,10,77,5,101,3,125,5,142,13"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="137,105,124,101,100,99,79,101,65,105,60,111,62,120,56,119,55,110,62,101,77,95,101,93,125,96,142,104"/>
+</map>

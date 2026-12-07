@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_UserManagementService" [label="org.zerock.service\nUserManagementService\n- db: JdbcTemplate\n+ UserManagementService(source: DataSource): 생성자\n+ canWrite(userid: String, kind: String): boolean\n+ isAdmin(userid: String): boolean\n+ list(search: String, page: int): List<Map<String,Object>>\n+ update(actor: String, userid: String, admin: boolean, board: boolean, reply: boolean, review: boolean): void"];
+"org_zerock_controller_UserManagementController" [label="org.zerock.controller.UserManagementController"];
+"org_zerock_security_AdminRoleRefreshFilter" [label="org.zerock.security.AdminRoleRefreshFilter"];
+"org_zerock_controller_UserManagementController" -> "org_zerock_service_UserManagementService" [label="생성자 전달"];
+"org_zerock_security_AdminRoleRefreshFilter" -> "org_zerock_service_UserManagementService" [label="생성자 전달"];
+}

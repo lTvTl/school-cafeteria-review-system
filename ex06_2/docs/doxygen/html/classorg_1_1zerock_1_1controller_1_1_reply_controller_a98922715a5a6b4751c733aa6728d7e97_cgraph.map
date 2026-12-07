@@ -1,0 +1,5 @@
+<map id="org.zerock.controller.ReplyController.create" name="org.zerock.controller.ReplyController.create">
+<area shape="rect" id="Node000001" title="신규 댓글을 등록한다." alt="" coords="5,5,183,48"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1service_1_1_reply_service.html#a959154b56583576354bc2115436b0310" title="댓글 등록 및 게시글 댓글 수 증가" alt="" coords="231,5,397,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,24,217,26,212,27,183,29"/>
+</map>

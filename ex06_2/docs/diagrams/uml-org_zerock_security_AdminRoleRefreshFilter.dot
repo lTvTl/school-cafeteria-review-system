@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_security_AdminRoleRefreshFilter" [label="org.zerock.security\nAdminRoleRefreshFilter\n- users: UserManagementService\n+ AdminRoleRefreshFilter(users: UserManagementService): 생성자\n# shouldNotFilter(request: HttpServletRequest): boolean\n# doFilterInternal(request: HttpServletRequest, response: HttpServletResponse, chain: FilterChain): void"];
+"OncePerRequestFilter" [label="OncePerRequestFilter"];
+"org_zerock_service_UserManagementService" [label="org.zerock.service.UserManagementService"];
+"org_zerock_security_AdminRoleRefreshFilter" -> "OncePerRequestFilter" [label="상속",arrowhead=empty];
+"org_zerock_security_AdminRoleRefreshFilter" -> "org_zerock_service_UserManagementService" [label="생성자 전달"];
+}

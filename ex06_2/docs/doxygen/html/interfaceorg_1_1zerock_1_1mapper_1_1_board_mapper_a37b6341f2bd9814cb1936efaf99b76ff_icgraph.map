@@ -1,0 +1,5 @@
+<map id="org.zerock.mapper.BoardMapper.updateDailyReview" name="org.zerock.mapper.BoardMapper.updateDailyReview">
+<area shape="rect" id="Node000001" title="당일 작성한 본인의 학식 리뷰 수정 (작성일이 오늘 SYSDATE 와 같을 때만 수정 가능)" alt="" coords="261,5,514,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#ab77feb3347f0c6599e03411a12ece995" title="당일 작성한 본인의 학식 리뷰를 수정한다." alt="" coords="5,5,213,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="242,27,213,29,213,24,248,27"/>
+</map>

@@ -29,9 +29,12 @@ import lombok.AllArgsConstructor;
 import lombok.extern.log4j.Log4j;
 
 /**
- * @file BoardController.java
+ * 소스 파일: BoardController.java
  * @brief 커뮤니티 게시판 웹 요청을 처리하는 Spring MVC Controller 클래스
  * @details 게시글 목록, 등록, 상세 조회, 수정, 삭제 및 첨부파일 목록 조회를 담당한다.
+ * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+ * @details 패키지 org.zerock.controller. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다.
+ * @see org.zerock.service.BoardService
  */
 @Controller
 @Log4j
@@ -39,13 +42,17 @@ import lombok.extern.log4j.Log4j;
 @AllArgsConstructor
 public class BoardController {
 
-	/** @brief 게시판 비즈니스 로직 Service */
+	/** @brief 게시판 비즈니스 로직 Service
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 */
 	private BoardService service;
 	
 	/**
 	 * @brief 게시글 목록 화면 및 페이징 정보를 조회한다.
 	 * @param cri 페이징 및 검색 조건
 	 * @param model 뷰에 전달할 데이터 모델
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping("/list") . 본문에서 호출하는 주요 처리: model.addAttribute, service.getList, service.getTotal.
 	 */
 	@GetMapping("/list")
 	public void list(Criteria cri, Model model) {
@@ -64,6 +71,8 @@ public class BoardController {
 	
 	/**
 	 * @brief 게시글 작성 화면으로 이동한다. (로그인 사용자 전용)
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping("/register") . 메서드 인가 조건: "isAuthenticated()".
 	 */
 	@GetMapping("/register")
 	@PreAuthorize("isAuthenticated()")
@@ -76,6 +85,8 @@ public class BoardController {
 	 * @param board 등록할 게시글 정보
 	 * @param rttr 리다이렉트 시 일회성 알림 메시지 전달 객체
 	 * @return 게시글 목록 리다이렉트 경로
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@PostMapping("/register") . 메서드 인가 조건: "isAuthenticated() and @userManagementService.canWrite(authentication.name, \'BOARD\')". 본문에서 호출하는 주요 처리: board.getAttachList, board.getAttachList().forEach, service.register, rttr.addFlashAttribute, board.getBno. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	@PostMapping("/register")
 	@PreAuthorize("isAuthenticated() and @userManagementService.canWrite(authentication.name, 'BOARD')")
@@ -106,6 +117,8 @@ public class BoardController {
 	 * @param bno 조회할 게시글 번호
 	 * @param cri 기존 페이징 및 검색 조건 유지용 객체
 	 * @param model 뷰에 전달할 데이터 모델
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping({"/get", "/modify"}) . 본문에서 호출하는 주요 처리: model.addAttribute, service.get.
 	 */
 	@GetMapping({ "/get", "/modify" })
 	public void get(@RequestParam("bno") Long bno, @ModelAttribute("cri") Criteria cri, Model model) {
@@ -115,12 +128,16 @@ public class BoardController {
 	}
 
 	/**
-	 * @brief 게시글을 수정한다. (작성자 본인만 가능)
+	 * @brief 요청 작성자 필드와 인증 이름을 비교한 뒤 지정 게시글을 수정한다.
+	 * @details 인가식은 요청의 writer를 비교하며 저장된 게시글 작성자를 조회하지 않는다.
+	 *          이 조건의 한계는 문서화 결과 보고서의 게시글 수정 인가 결함을 참조한다.
 	 * @param board 수정할 게시글 정보
 	 * @param cri 페이징 및 검색 조건
 	 * @param rttr 리다이렉트 알림 메시지 전달 객체
 	 * @return 게시글 목록 리다이렉트 경로
 	 * @todo [통합] 회원 모듈의 로그인 세션 사용자 정보와 작성자 일치 검증 유지
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@PostMapping("/modify") . 메서드 인가 조건: "principal.username == \#board.writer". 본문에서 호출하는 주요 처리: service.modify, rttr.addFlashAttribute, cri.getListLink. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	@PreAuthorize("principal.username == #board.writer")
 	@PostMapping("/modify")
@@ -142,6 +159,8 @@ public class BoardController {
 	 * @param writer 게시글 작성자 아이디
 	 * @return 게시글 목록 리다이렉트 경로
 	 * @todo [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@PostMapping("/remove") . 메서드 인가 조건: "isAuthenticated() and (hasRole(\'ROLE_ADMIN\') or authentication.name == @boardServiceImpl.get(\#bno)?.writer)". 본문에서 호출하는 주요 처리: service.getAttachList, service.remove, deleteFiles, rttr.addFlashAttribute, cri.getListLink. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	@PreAuthorize("isAuthenticated() and (hasRole('ROLE_ADMIN') or authentication.name == @boardServiceImpl.get(#bno)?.writer)")
 	@PostMapping("/remove")
@@ -164,6 +183,8 @@ public class BoardController {
 	/**
 	 * @brief 서버 디스크(C:/upload)에 저장된 실제 첨부파일 및 썸네일을 삭제한다.
 	 * @param attachList 삭제할 첨부파일 목록
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details 본문에서 호출하는 주요 처리: attachList.size, attachList.forEach, Paths.get, attach.getUploadPath, attach.getUuid, attach.getFileName, Files.deleteIfExists, Files.probeContentType(file).startsWith 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	private void deleteFiles(List<BoardAttachVO> attachList) {
 
@@ -199,6 +220,8 @@ public class BoardController {
 	 * @brief 특정 게시글의 첨부파일 목록을 JSON으로 반환한다.
 	 * @param bno 게시글 번호
 	 * @return 첨부파일 목록 ResponseEntity
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping(value = "/getAttachList", produces = MediaType.APPLICATION_JSON_UTF8_VALUE) . 본문에서 호출하는 주요 처리: service.getAttachList.
 	 */
 	@GetMapping(value = "/getAttachList", produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
 	@ResponseBody
@@ -214,6 +237,8 @@ public class BoardController {
 	 * @brief 학식 리뷰 끼니 필터 파라미터를 정규화한다. (BREAKFAST, LUNCH 외의 값은 전체 조회용 null 반환)
 	 * @param mealTime 요청으로 전달된 끼니 필터 값
 	 * @return 정규화된 끼니 코드(BREAKFAST 또는 LUNCH) 또는 null
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details 본문에서 호출하는 주요 처리: mealTime.trim().toUpperCase, mealTime.trim, "BREAKFAST".equals, "LUNCH".equals. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	private String normalizeMealTime(String mealTime) {
 		if (mealTime == null) {
@@ -231,6 +256,8 @@ public class BoardController {
 	 * @param cri 페이징 조건
 	 * @param mealTime 정규화된 끼니 필터
 	 * @return 리다이렉트 경로 문자열
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details 본문에서 호출하는 주요 처리: cri.getListLink.
 	 */
 	private String buildReviewsRedirect(Criteria cri, String mealTime) {
 		String base = "redirect:/board/reviews" + cri.getListLink();
@@ -242,6 +269,8 @@ public class BoardController {
 	 * @param cri 페이징 조건
 	 * @param mealTime 끼니 필터 (BREAKFAST, LUNCH 또는 미지정 시 전체)
 	 * @param model 뷰 데이터 모델
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@GetMapping("/reviews") . 본문에서 호출하는 주요 처리: normalizeMealTime, model.addAttribute, service.getDailyReviewList, service.getDailyReviewSummary, service.getDailyReviewTotal, "BREAKFAST".equals, "LUNCH".equals.
 	 */
 	@GetMapping("/reviews")
 	public void reviews(Criteria cri, @RequestParam(value = "mealTime", required = false) String mealTime, Model model) {
@@ -272,6 +301,8 @@ public class BoardController {
 	 * @param cri 페이징 조건
 	 * @param rttr 리다이렉트 알림 메시지 전달 객체
 	 * @return 학식 리뷰 확인 목록 리다이렉트 경로
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@PostMapping("/reviews/modify") . 메서드 인가 조건: "isAuthenticated() and principal.username == \#review.userid". 본문에서 호출하는 주요 처리: normalizeMealTime, review.getReviewText, review.getReviewText().trim, review.getStarScore, text.isEmpty, text.length, rttr.addFlashAttribute, buildReviewsRedirect 등. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	@PreAuthorize("isAuthenticated() and principal.username == #review.userid")
 	@PostMapping("/reviews/modify")
@@ -314,6 +345,8 @@ public class BoardController {
 	 * @param cri 페이징 조건
 	 * @param rttr 리다이렉트 알림 메시지 전달 객체
 	 * @return 학식 리뷰 확인 목록 리다이렉트 경로
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @details Spring 요청 매핑: \@PostMapping("/reviews/remove") . 메서드 인가 조건: "isAuthenticated() and (hasRole(\'ROLE_ADMIN\') or authentication.name == @boardServiceImpl.getDailyReview(\#dailyReviewId)?.userid)". 본문에서 호출하는 주요 처리: normalizeMealTime, service.removeDailyReview, rttr.addFlashAttribute, buildReviewsRedirect. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
 	@PreAuthorize("isAuthenticated() and (hasRole('ROLE_ADMIN') or authentication.name == @boardServiceImpl.getDailyReview(#dailyReviewId)?.userid)")
 	@PostMapping("/reviews/remove")

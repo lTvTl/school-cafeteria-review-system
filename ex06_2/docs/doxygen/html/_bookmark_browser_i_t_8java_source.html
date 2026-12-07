@@ -1,0 +1,182 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: src/test/java/org/zerock/service/BookmarkBrowserIT.java 소스 파일</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_bookmark_browser_i_t_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">BookmarkBrowserIT.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_bookmark_browser_i_t_8java.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>org.zerock.service;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> <span class="keyword">static</span> org.junit.Assert.*;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> java.io.File;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> java.util.*;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> java.util.concurrent.TimeUnit;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> org.junit.*;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t.html">   15</a></span><span class="keyword">public</span> <span class="keyword">class </span><a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t.html">BookmarkBrowserIT</a> {</div>
+<div class="foldopen" id="foldopen00022" data-start="{" data-end="}">
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t.html#a8e9e9ccbc20f47ae4f7970ac3973658b">   22</a></span>    @Test <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t.html#a8e9e9ccbc20f47ae4f7970ac3973658b">categoryHeartsAndReadOnlyHomeStateWorkInRealBrowser</a>() throws Exception {</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        Assume.assumeTrue(Boolean.getBoolean(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));<a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#acfc25c50e8d39df5b4c5f9a257b7e207">connect</a>();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a> fixture=<span class="keyword">new</span> <a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>();Long dietId=<span class="keyword">null</span>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>            fixture.<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#aca0f6c2b3faeef9652ee6c845df63db9">fixture</a>();String password=UUID.randomUUID().toString();String hash=<span class="keyword">new</span> BCryptPasswordEncoder().encode(password);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>            <span class="keywordflow">for</span>(String user:Arrays.asList(fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a0b438381bac21dacbf1065ef89d2ed1a">alice</a>,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a62fb7c505ff08115f5974d9d809565f1">bob</a>)) {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>                <a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.update(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,hash,user);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>                <a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.update(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,user);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>            }</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>            String menuName=<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>+fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>            <a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.update(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,menuName,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>            <a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.update(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a1f622c0274e3978bebf2d6ef2122f924">otherMenuId</a>);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>            dietId=<a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.queryForObject(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,Long.class);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            <a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.update(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,dietId,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            ProcessBuilder builder=<span class="keyword">new</span> ProcessBuilder(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>).inheritIO();Map&lt;String,String&gt; env=builder.environment();</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a0b438381bac21dacbf1065ef89d2ed1a">alice</a>);env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a62fb7c505ff08115f5974d9d809565f1">bob</a>);env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,password);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>            env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,String.valueOf(fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>));env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,String.valueOf(fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a1f622c0274e3978bebf2d6ef2122f924">otherMenuId</a>));env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,menuName);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,System.getProperty(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>            env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<span class="keyword">new</span> File(System.getProperty(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>)).getAbsolutePath());</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>            env.put(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,System.getProperty(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>            Process process=builder.start();<span class="keywordflow">if</span>(!process.waitFor(120,TimeUnit.SECONDS)){process.destroyForcibly();fail(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>);}assertEquals(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,0,process.exitValue());</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        } <span class="keywordflow">finally</span> {</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>            <span class="keywordflow">if</span>(dietId!=<span class="keyword">null</span>)<a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.update(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,dietId);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>            <span class="keywordflow">for</span>(Long <span class="keywordtype">id</span>:Arrays.asList(fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a1f622c0274e3978bebf2d6ef2122f924">otherMenuId</a>))<span class="keywordflow">if</span>(<span class="keywordtype">id</span>!=<span class="keyword">null</span>)<a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.update(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<span class="keywordtype">id</span>);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>            <span class="comment">// Restore this test&#39;s renamed fixture so the shared name-guarded cleanup recognizes it.</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>            <span class="keywordflow">if</span>(fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>!=<span class="keyword">null</span>)<a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.update(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>,<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>+fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>            fixture.<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a6d7e7d176293ba9693a172aded651a71">cleanup</a>();</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>            <span class="keywordflow">if</span>(fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>!=<span class="keyword">null</span>)assertEquals(Integer.valueOf(0),<a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">MenuReviewOracleIT</a>.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">jdbc</a>.queryForObject(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,Integer.class,fixture.<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">menuId</a>));</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        }</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    }</div>
+</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
+</div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t_html"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t.html">org.zerock.service.BookmarkBrowserIT</a></div><div class="ttdoc">Opt-in browser/API test using UUID accounts and fixture menus only.</div><div class="ttdef"><b>정의</b> <a href="#l00015">BookmarkBrowserIT.java:15</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t_html_a8e9e9ccbc20f47ae4f7970ac3973658b"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t.html#a8e9e9ccbc20f47ae4f7970ac3973658b">org.zerock.service.BookmarkBrowserIT.categoryHeartsAndReadOnlyHomeStateWorkInRealBrowser</a></div><div class="ttdeci">void categoryHeartsAndReadOnlyHomeStateWorkInRealBrowser()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00022">BookmarkBrowserIT.java:22</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html">org.zerock.service.MenuReviewOracleIT</a></div><div class="ttdoc">Opt-in Oracle integration tests.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00035">MenuReviewOracleIT.java:35</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html_a0b438381bac21dacbf1065ef89d2ed1a"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a0b438381bac21dacbf1065ef89d2ed1a">org.zerock.service.MenuReviewOracleIT.alice</a></div><div class="ttdeci">String alice</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00075">MenuReviewOracleIT.java:75</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html_a1f622c0274e3978bebf2d6ef2122f924"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a1f622c0274e3978bebf2d6ef2122f924">org.zerock.service.MenuReviewOracleIT.otherMenuId</a></div><div class="ttdeci">Long otherMenuId</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00070">MenuReviewOracleIT.java:70</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html_a5e392978acd35752df089391375f7063"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a5e392978acd35752df089391375f7063">org.zerock.service.MenuReviewOracleIT.jdbc</a></div><div class="ttdeci">static JdbcTemplate jdbc</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00045">MenuReviewOracleIT.java:45</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html_a62fb7c505ff08115f5974d9d809565f1"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a62fb7c505ff08115f5974d9d809565f1">org.zerock.service.MenuReviewOracleIT.bob</a></div><div class="ttdeci">String bob</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00080">MenuReviewOracleIT.java:80</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html_a6d7e7d176293ba9693a172aded651a71"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a6d7e7d176293ba9693a172aded651a71">org.zerock.service.MenuReviewOracleIT.cleanup</a></div><div class="ttdeci">void cleanup()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00176">MenuReviewOracleIT.java:176</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html_ab0995fc3237bdd1695b27e01f8774dd4"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ab0995fc3237bdd1695b27e01f8774dd4">org.zerock.service.MenuReviewOracleIT.menuId</a></div><div class="ttdeci">Long menuId</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00065">MenuReviewOracleIT.java:65</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html_aca0f6c2b3faeef9652ee6c845df63db9"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#aca0f6c2b3faeef9652ee6c845df63db9">org.zerock.service.MenuReviewOracleIT.fixture</a></div><div class="ttdeci">void fixture()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00126">MenuReviewOracleIT.java:126</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_html_acfc25c50e8d39df5b4c5f9a257b7e207"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#acfc25c50e8d39df5b4c5f9a257b7e207">org.zerock.service.MenuReviewOracleIT.connect</a></div><div class="ttdeci">static void connect()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_oracle_i_t_8java_source.html#l00088">MenuReviewOracleIT.java:88</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_120ed4da3e3217b1e7fc0b4f48568e79.html">test</a></li><li class="navelem"><a href="dir_97debbc39e3b917fca663601bb2b0709.html">java</a></li><li class="navelem"><a href="dir_96589a7c16c3e343f1421d4211dea239.html">org</a></li><li class="navelem"><a href="dir_927797a40f68b75e5b2981f64c26aa75.html">zerock</a></li><li class="navelem"><a href="dir_e7f80afafa1d46737a9340a6edf89a64.html">service</a></li><li class="navelem"><a href="_bookmark_browser_i_t_8java.html">BookmarkBrowserIT.java</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

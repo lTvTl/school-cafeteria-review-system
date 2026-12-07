@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_ac79e669b1eff14c28a57ae6b076d22c" kind="dir">
+    <compoundname>src/main/java/org/zerock/domain</compoundname>
+    <innerfile refid="_attach_file_d_t_o_8java">AttachFileDTO.java</innerfile>
+    <innerfile refid="_auth_v_o_8java">AuthVO.java</innerfile>
+    <innerfile refid="_board_attach_v_o_8java">BoardAttachVO.java</innerfile>
+    <innerfile refid="_board_v_o_8java">BoardVO.java</innerfile>
+    <innerfile refid="_bookmark_status_8java">BookmarkStatus.java</innerfile>
+    <innerfile refid="_bookmark_v_o_8java">BookmarkVO.java</innerfile>
+    <innerfile refid="_criteria_8java">Criteria.java</innerfile>
+    <innerfile refid="_daily_diet_v_o_8java">DailyDietVO.java</innerfile>
+    <innerfile refid="_daily_review_page_8java">DailyReviewPage.java</innerfile>
+    <innerfile refid="_daily_review_summary_8java">DailyReviewSummary.java</innerfile>
+    <innerfile refid="_daily_review_v_o_8java">DailyReviewVO.java</innerfile>
+    <innerfile refid="_member_v_o_8java">MemberVO.java</innerfile>
+    <innerfile refid="_menu_category_8java">MenuCategory.java</innerfile>
+    <innerfile refid="_menu_review_page_8java">MenuReviewPage.java</innerfile>
+    <innerfile refid="_menu_review_summary_8java">MenuReviewSummary.java</innerfile>
+    <innerfile refid="_menu_review_v_o_8java">MenuReviewVO.java</innerfile>
+    <innerfile refid="_menu_v_o_8java">MenuVO.java</innerfile>
+    <innerfile refid="_page_d_t_o_8java">PageDTO.java</innerfile>
+    <innerfile refid="_pending_menu_v_o_8java">PendingMenuVO.java</innerfile>
+    <innerfile refid="_preferred_menu_v_o_8java">PreferredMenuVO.java</innerfile>
+    <innerfile refid="_reply_page_d_t_o_8java">ReplyPageDTO.java</innerfile>
+    <innerfile refid="_reply_v_o_8java">ReplyVO.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/main/java/org/zerock/domain/"/>
+  </compounddef>
+</doxygen>

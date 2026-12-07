@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuService" [label="org.zerock.service\n«interface» MenuService\n+ getList(): List<MenuVO>\n+ getListByCategory(category: String): List<MenuVO>\n+ get(menuId: Long): MenuVO\n+ getCountByCategory(category: String): int\n+ getBookmarkedListByUserid(userid: String): List<MenuVO>"];
+"org_zerock_controller_CategoryController" [label="org.zerock.controller.CategoryController"];
+"org_zerock_controller_MemberController" [label="org.zerock.controller.MemberController"];
+"org_zerock_service_MenuServiceImpl" [label="org.zerock.service.MenuServiceImpl"];
+"org_zerock_controller_CategoryController" -> "org_zerock_service_MenuService" [label="멤버 연관"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_MenuService" [label="의존성 주입"];
+"org_zerock_service_MenuServiceImpl" -> "org_zerock_service_MenuService" [label="인터페이스 구현",arrowhead=empty];
+}

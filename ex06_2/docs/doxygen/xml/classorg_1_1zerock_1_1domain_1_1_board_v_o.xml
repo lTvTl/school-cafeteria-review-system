@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1domain_1_1_board_v_o" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::domain::BoardVO</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a9fb028fa034044b2070ee8ff31ff8f38" prot="private" static="no" mutable="no">
+        <type>Long</type>
+        <definition>Long org.zerock.domain.BoardVO.bno</definition>
+        <argsstring></argsstring>
+        <name>bno</name>
+        <qualifiedname>org.zerock.domain.BoardVO.bno</qualifiedname>
+        <briefdescription>
+<para>게시글 번호 (PK, seq_board) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="22" column="14" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a059f5bc6758ad99f35b9c285f92cb64d" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.BoardVO.title</definition>
+        <argsstring></argsstring>
+        <name>title</name>
+        <qualifiedname>org.zerock.domain.BoardVO.title</qualifiedname>
+        <briefdescription>
+<para>게시글 제목 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="27" column="16" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a150468b78e1418701f4d1b2cf008ba3f" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.BoardVO.content</definition>
+        <argsstring></argsstring>
+        <name>content</name>
+        <qualifiedname>org.zerock.domain.BoardVO.content</qualifiedname>
+        <briefdescription>
+<para>게시글 본문 내용 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="32" column="16" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a83a05a735107aad81f81f357a6975d5c" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.BoardVO.writer</definition>
+        <argsstring></argsstring>
+        <name>writer</name>
+        <qualifiedname>org.zerock.domain.BoardVO.writer</qualifiedname>
+        <briefdescription>
+<para>작성자 아이디 </para>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="todo_1_todo000005"><xreftitle>할일</xreftitle><xrefdescription><para>[통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 &quot;[기본 계정값 비공개]&quot;) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="39" column="16" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1acd06876b4a6b2720694f91fe4d9c5d70" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.BoardVO.writerName</definition>
+        <argsstring></argsstring>
+        <name>writerName</name>
+        <qualifiedname>org.zerock.domain.BoardVO.writerName</qualifiedname>
+        <briefdescription>
+<para>작성자 이름 (tbl_member.username 조인 표시용) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="44" column="16" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a21ea51ce3639ef93fdcc03c6e8a7cfc2" prot="private" static="no" mutable="no">
+        <type>Date</type>
+        <definition>Date org.zerock.domain.BoardVO.regdate</definition>
+        <argsstring></argsstring>
+        <name>regdate</name>
+        <qualifiedname>org.zerock.domain.BoardVO.regdate</qualifiedname>
+        <briefdescription>
+<para>게시글 작성일 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="49" column="14" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a2193f589cda6fabcb65135a68d2dd9e9" prot="private" static="no" mutable="no">
+        <type>Date</type>
+        <definition>Date org.zerock.domain.BoardVO.updateDate</definition>
+        <argsstring></argsstring>
+        <name>updateDate</name>
+        <qualifiedname>org.zerock.domain.BoardVO.updateDate</qualifiedname>
+        <briefdescription>
+<para>게시글 수정일 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="54" column="14" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a86a6d6bef091a486735a0130244b0146" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.BoardVO.replyCnt</definition>
+        <argsstring></argsstring>
+        <name>replyCnt</name>
+        <qualifiedname>org.zerock.domain.BoardVO.replyCnt</qualifiedname>
+        <briefdescription>
+<para>게시글에 달린 댓글 수 (tbl_board.replycnt) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="59" column="13" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a5760f8ad595200743ec4f0c68c023879" prot="private" static="no" mutable="no">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o" kindref="compound">BoardAttachVO</ref> &gt;</type>
+        <definition>List&lt;BoardAttachVO&gt; org.zerock.domain.BoardVO.attachList</definition>
+        <argsstring></argsstring>
+        <name>attachList</name>
+        <qualifiedname>org.zerock.domain.BoardVO.attachList</qualifiedname>
+        <briefdescription>
+<para>게시글에 등록된 첨부파일 목록 (tbl_attach, bno 기준) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/BoardVO.java" line="64" column="14" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="64" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>소스 파일: <ref refid="_board_v_o_8java" kindref="compound">BoardVO.java</ref> </para>
+    </briefdescription>
+    <detaileddescription>
+<para>게시글 정보를 담는 VO 클래스 (tbl_board)</para>
+<para>Lombok @Data 로 getter/setter/toString/equals/hashCode 가 자동 생성된다. 다중 파일 업로드를 위해 첨부파일 목록(attachList)을 포함한다. 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1domain" kindref="compound">org.zerock.domain</ref>. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.domain.BoardVO</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_board_v_o"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/domain/BoardVO.java" line="17" column="7" bodyfile="src/main/java/org/zerock/domain/BoardVO.java" bodystart="17" bodyend="65"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a5760f8ad595200743ec4f0c68c023879" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>attachList</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a9fb028fa034044b2070ee8ff31ff8f38" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>bno</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a150468b78e1418701f4d1b2cf008ba3f" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>content</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a21ea51ce3639ef93fdcc03c6e8a7cfc2" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>regdate</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a86a6d6bef091a486735a0130244b0146" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>replyCnt</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a059f5bc6758ad99f35b9c285f92cb64d" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>title</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a2193f589cda6fabcb65135a68d2dd9e9" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>updateDate</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a83a05a735107aad81f81f357a6975d5c" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>writer</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1acd06876b4a6b2720694f91fe4d9c5d70" prot="private" virt="non-virtual"><scope>org::zerock::domain::BoardVO</scope><name>writerName</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

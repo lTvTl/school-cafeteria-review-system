@@ -1,0 +1,8 @@
+<map id="org.zerock.mapper.BoardMapper.updateReplyCnt" name="org.zerock.mapper.BoardMapper.updateReplyCnt">
+<area shape="rect" id="Node000001" title="댓글 수 증감" alt="" coords="220,63,473,105"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_reply_service_impl.html#a224d3c72ff663263fdeefc9285823494" title="댓글을 등록하고 해당 게시글의 댓글 수를 1 증가시킨다." alt="" coords="5,29,172,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,66,172,64,172,59,207,65"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_reply_service_impl.html#a09de5685a496d53837e93902cd449a2b" title="댓글을 삭제하고 해당 게시글의 댓글 수를 1 감소시킨다." alt="" coords="5,96,172,139"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="202,103,173,109,172,104,207,102"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="129,15,115,10,88,8,64,10,49,15,43,21,45,29,40,29,38,19,46,10,63,5,89,3,116,5,134,13"/>
+</map>

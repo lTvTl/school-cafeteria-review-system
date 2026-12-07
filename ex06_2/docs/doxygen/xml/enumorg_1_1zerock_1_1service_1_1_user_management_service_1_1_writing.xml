@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing" kind="enum" language="Java" prot="public">
+    <compoundname>org::zerock::service::UserManagementService::Writing</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a3b8b78ab0c16b1f0850b431560a0498a" prot="public" static="no" mutable="no">
+        <type></type>
+        <definition>org.zerock.service.UserManagementService.Writing.BOARD</definition>
+        <argsstring></argsstring>
+        <name>BOARD</name>
+        <qualifiedname>org.zerock.service.UserManagementService.Writing.BOARD</qualifiedname>
+        <initializer>=(&quot;board_write_blocked&quot;)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>BOARD: BOARD 처리 데이터(Writing).</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="31" column="1" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a8a133547cf17195d063aac36c0b76063" prot="public" static="no" mutable="no">
+        <type></type>
+        <definition>org.zerock.service.UserManagementService.Writing.REPLY</definition>
+        <argsstring></argsstring>
+        <name>REPLY</name>
+        <qualifiedname>org.zerock.service.UserManagementService.Writing.REPLY</qualifiedname>
+        <initializer>=(&quot;reply_write_blocked&quot;)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>REPLY: REPLY 처리 데이터(Writing).</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="36" column="1" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a97016c3859bdda1f9ce0a2546e4acbb9" prot="public" static="no" mutable="no">
+        <type></type>
+        <definition>org.zerock.service.UserManagementService.Writing.REVIEW</definition>
+        <argsstring></argsstring>
+        <name>REVIEW</name>
+        <qualifiedname>org.zerock.service.UserManagementService.Writing.REVIEW</qualifiedname>
+        <initializer>=(&quot;review_write_blocked&quot;)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>REVIEW: REVIEW 처리 데이터(Writing).</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="41" column="1" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1ab6a458507a6c512ec23b2ab015b70aba" prot="public" static="no" mutable="no">
+        <type>final String</type>
+        <definition>final String org.zerock.service.UserManagementService.Writing.column</definition>
+        <argsstring></argsstring>
+        <name>column</name>
+        <qualifiedname>org.zerock.service.UserManagementService.Writing.column</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>column: 작성 제한에 대응하는 DB 컬럼명.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="47" column="22" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="47" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a538b7cca41fc5980911052ee8012a5e0" compoundref="_user_management_service_8java" startline="82" endline="85">org.zerock.service.UserManagementService.canWrite</referencedby>
+        <referencedby refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a5ff43e62ea6eb368d00c4172972d5f0b" compoundref="_user_management_service_8java" startline="54" endline="54">org.zerock.service.UserManagementService.Writing.Writing</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a5ff43e62ea6eb368d00c4172972d5f0b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.service.UserManagementService.Writing.Writing</definition>
+        <argsstring>(String column)</argsstring>
+        <name>Writing</name>
+        <qualifiedname>org.zerock.service.UserManagementService.Writing.Writing</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>column</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>작성 제한 종류별 DB 컬럼 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>column</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>작성 제한에 대응하는 DB 컬럼명. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="54" column="9" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="54" bodyend="54"/>
+        <references refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1ab6a458507a6c512ec23b2ab015b70aba" compoundref="_user_management_service_8java" startline="47">org.zerock.service.UserManagementService.Writing.column</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>작성 제한 종류별 DB 컬럼 값을 정의하는 열거형</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing" kindref="compound">org.zerock.service.UserManagementService.Writing</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.UserManagementService.Writing</label>
+        <link refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/UserManagementService.java" line="25" column="11" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="25" bodyend="55"/>
+    <listofallmembers>
+      <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a3b8b78ab0c16b1f0850b431560a0498a" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService::Writing</scope><name>BOARD</name></member>
+      <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1ab6a458507a6c512ec23b2ab015b70aba" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService::Writing</scope><name>column</name></member>
+      <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a8a133547cf17195d063aac36c0b76063" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService::Writing</scope><name>REPLY</name></member>
+      <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a97016c3859bdda1f9ce0a2546e4acbb9" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService::Writing</scope><name>REVIEW</name></member>
+      <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a5ff43e62ea6eb368d00c4172972d5f0b" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService::Writing</scope><name>Writing</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

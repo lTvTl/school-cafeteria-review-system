@@ -1,0 +1,8 @@
+<map id="org.zerock.controller.BoardController.register" name="org.zerock.controller.BoardController.register">
+<area shape="rect" id="Node000001" title="신규 게시글 및 첨부파일을 등록한다." alt="" coords="5,63,183,105"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#a63e444bb17620974891c5e894ee0b6c6" title="게시글 작성 화면으로 이동한다." alt="" coords="231,29,408,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,68,218,65,212,67,183,74"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1service_1_1_board_service.html#ab6a8c8670b5dcd8d7175d2520c1ecfdc" title="게시글 및 첨부파일 등록" alt="" coords="236,96,402,139"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="183,94,223,102,218,103,183,100"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="277,28,275,19,282,10,297,5,319,3,343,5,360,14,354,14,342,10,319,8,298,10,285,15,280,21,281,30"/>
+</map>

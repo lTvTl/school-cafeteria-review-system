@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_category_controller_test_8java" kind="file" language="Java">
+    <compoundname>CategoryControllerTest.java</compoundname>
+    <includes local="no">org.junit.Assert.*</includes>
+    <includes local="no">org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get</includes>
+    <includes local="no">org.springframework.test.web.servlet.result.MockMvcResultMatchers.*</includes>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.junit.Before</includes>
+    <includes local="no">org.junit.Test</includes>
+    <includes local="no">org.springframework.dao.DataAccessResourceFailureException</includes>
+    <includes local="no">org.springframework.test.web.servlet.MockMvc</includes>
+    <includes local="no">org.springframework.test.web.servlet.MvcResult</includes>
+    <includes local="no">org.springframework.test.web.servlet.setup.MockMvcBuilders</includes>
+    <includes local="no">org.springframework.web.servlet.view.InternalResourceViewResolver</includes>
+    <includes local="no">org.zerock.domain.MenuCategory</includes>
+    <includes local="no">org.zerock.domain.MenuVO</includes>
+    <includes local="no">org.zerock.menu.StubMenuMapper</includes>
+    <includes local="no">org.zerock.service.MenuServiceImpl</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/test/java/org/zerock/controller/CategoryControllerTest.java</label>
+        <link refid="_category_controller_test_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>java.util.List</label>
+      </node>
+      <node id="2">
+        <label>org.junit.Assert.*</label>
+      </node>
+      <node id="6">
+        <label>org.junit.Before</label>
+      </node>
+      <node id="7">
+        <label>org.junit.Test</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.dao.DataAccessResourceFailureException</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.test.web.servlet.MockMvc</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.test.web.servlet.MvcResult</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.test.web.servlet.result.MockMvcResultMatchers.*</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.test.web.servlet.setup.MockMvcBuilders</label>
+      </node>
+      <node id="12">
+        <label>org.springframework.web.servlet.view.InternalResourceViewResolver</label>
+      </node>
+      <node id="13">
+        <label>org.zerock.domain.MenuCategory</label>
+      </node>
+      <node id="14">
+        <label>org.zerock.domain.MenuVO</label>
+      </node>
+      <node id="15">
+        <label>org.zerock.menu.StubMenuMapper</label>
+      </node>
+      <node id="16">
+        <label>org.zerock.service.MenuServiceImpl</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test" prot="public">org::zerock::controller::CategoryControllerTest</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>org.junit.Assert.*;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.Before;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.Test;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.dao.DataAccessResourceFailureException;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.test.web.servlet.MockMvc;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.test.web.servlet.MvcResult;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.test.web.servlet.setup.MockMvcBuilders;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.servlet.view.InternalResourceViewResolver;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuCategory;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuVO;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.menu.StubMenuMapper;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.MenuServiceImpl;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test" kindref="compound">CategoryControllerTest</ref><sp/>{</highlight></codeline>
+<codeline lineno="31" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kindref="compound">StubMenuMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" kindref="member">mapper</ref>;</highlight></codeline>
+<codeline lineno="36" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>MockMvc<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kindref="member">mvc</ref>;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>@Before</highlight></codeline>
+<codeline lineno="44" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" kindref="member">setUp</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" kindref="member">mapper</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kindref="compound">StubMenuMapper</ref>();</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref><sp/>category<sp/>:<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.values())<sp/>{</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/>row<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref>();</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>row.setMenuId((</highlight><highlight class="keywordtype">long</highlight><highlight class="normal">)<sp/>category.ordinal()<sp/>+<sp/>1);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>row.setCategory(category.name());</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>row.setMenuName(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>+<sp/>category.getLabel());</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>row.setAvgRating(4.25);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>row.setBookmarkCnt(12);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" kindref="member">mapper</ref>.<ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" kindref="member">rows</ref>.add(row);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" kindref="compound">MenuServiceImpl</ref><sp/><ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">service</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" kindref="compound">MenuServiceImpl</ref>();</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">service</ref>.setMapper(<ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" kindref="member">mapper</ref>);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Register<sp/>both<sp/>controllers:<sp/>duplicate<sp/>/category<sp/>mappings<sp/>fail<sp/>setup.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kindref="member">mvc</ref><sp/>=<sp/>MockMvcBuilders.standaloneSetup(<ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a7191c92faf05d77eeaaf8b403bfba4e6" kindref="member">homeWithDietService</ref>(),<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller" kindref="compound">CategoryController</ref>(<ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">service</ref>),<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_controller" kindref="compound">AdminController</ref>())</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.setViewResolvers(</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>InternalResourceViewResolver(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.build();</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="70" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a27d01116d1f0166360a54b153c5b295e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a27d01116d1f0166360a54b153c5b295e" kindref="member">defaultCategoryIsMain</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kindref="member">mvc</ref>.perform(</highlight><highlight class="keyword">get</highlight><highlight class="normal">(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">)).andExpect(status().isOk()).andExpect(view().name(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(model().attribute(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(model().attribute(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>1));</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" kindref="member">mapper</ref>.<ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" kindref="member">lastCategory</ref>);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>@SuppressWarnings(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="85" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a753fa1bfcb8f501704f44cbffb5fbd4b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a753fa1bfcb8f501704f44cbffb5fbd4b" kindref="member">allFiveCategoriesRetainRatingsAndBookmarks</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref><sp/>category<sp/>:<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.values())<sp/>{</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MvcResult<sp/>result<sp/>=<sp/>mvc.perform(get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">).param(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>category.getType()))</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(status().isOk()).andExpect(model().attribute(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>category.getType()))</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(model().attribute(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>1)).andReturn();</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>List&lt;MenuVO&gt;<sp/>rows<sp/>=<sp/>(List&lt;MenuVO&gt;)<sp/>result.getModelAndView().getModel().get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(1,<sp/>rows.size());</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(category.name(),<sp/>rows.get(0).getCategory());</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(Double.valueOf(4.25),<sp/>rows.get(0).getAvgRating());</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(12,<sp/>rows.get(0).getBookmarkCnt());</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="105" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a084e016b63eb41bbd08d9f3384f3ffdd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a084e016b63eb41bbd08d9f3384f3ffdd" kindref="member">emptyCategoryIsSuccessfulEmptyList</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" kindref="member">mapper</ref>.<ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" kindref="member">rows</ref>.clear();</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MvcResult<sp/>result<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kindref="member">mvc</ref>.perform(</highlight><highlight class="keyword">get</highlight><highlight class="normal">(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">).param(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(status().isOk()).andExpect(model().attribute(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>0)).andReturn();</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(((List&lt;?&gt;)<sp/>result.getModelAndView().getModel().get(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">)).isEmpty());</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertFalse(result.getModelAndView().getModel().containsKey(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="120" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aa9f570c01541673c5eba321cf97a326e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aa9f570c01541673c5eba321cf97a326e" kindref="member">invalidCategoriesNeverReachMapper</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>value<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>})<sp/>{</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kindref="member">mvc</ref>.perform(</highlight><highlight class="keyword">get</highlight><highlight class="normal">(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">).param(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>value)).andExpect(status().isBadRequest())</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(view().name(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(model().attribute(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(0,<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" kindref="member">mapper</ref>.<ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" kindref="member">calls</ref>);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="136" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a5fabff0883ab1885a39e79cb136a7d86" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a5fabff0883ab1885a39e79cb136a7d86" kindref="member">databaseFailureReturnsGenericError</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mapper.failure<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>DataAccessResourceFailureException(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MvcResult<sp/>result<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kindref="member">mvc</ref>.perform(</highlight><highlight class="keyword">get</highlight><highlight class="normal">(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">)).andExpect(status().isInternalServerError())</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(view().name(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andExpect(model().attribute(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.andReturn();</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertFalse(result.getModelAndView().getModel().toString().contains(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test</highlight></codeline>
+<codeline lineno="152" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a08fb5c8638210463fb0dfa1f102fd5dd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a08fb5c8638210463fb0dfa1f102fd5dd" kindref="member">existingHomeMappingsStillResolve</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kindref="member">mvc</ref>.perform(</highlight><highlight class="keyword">get</highlight><highlight class="normal">(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">)).andExpect(view().name(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>/mypage<sp/>moved<sp/>to<sp/>MemberController<sp/>in<sp/>520fd1d;<sp/>this<sp/>fixture<sp/>tests<sp/>HomeController<sp/>mappings.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>page<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>})<sp/>{</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kindref="member">mvc</ref>.perform(</highlight><highlight class="keyword">get</highlight><highlight class="normal">(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>+<sp/>page)).andExpect(status().isOk()).andExpect(view().name(page));</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166" refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a7191c92faf05d77eeaaf8b403bfba4e6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller" kindref="compound">HomeController</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a7191c92faf05d77eeaaf8b403bfba4e6" kindref="member">homeWithDietService</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller" kindref="compound">HomeController</ref><sp/>home<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_home_controller" kindref="compound">HomeController</ref>();</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" kindref="compound">org.zerock.service.DailyDietService</ref><sp/>reviews<sp/>=<sp/>(org.zerock.service.DailyDietService)<sp/>java.lang.reflect.Proxy.newProxyInstance(</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>getClass().getClassLoader(),<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Class&lt;?&gt;[]{org.zerock.service.DailyDietService.class},</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(proxy,<sp/>method,<sp/>args)<sp/>-&gt;<sp/>java.util.Collections.emptyList());</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>org.springframework.test.util.ReflectionTestUtils.setField(home,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>reviews);</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">org.zerock.service.DailyReviewService</ref><sp/>dailyReviews<sp/>=<sp/>(org.zerock.service.DailyReviewService)<sp/>java.lang.reflect.Proxy.newProxyInstance(</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>getClass().getClassLoader(),<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Class&lt;?&gt;[]{org.zerock.service.DailyReviewService.class},</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(proxy,<sp/>method,<sp/>args)<sp/>-&gt;<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyReviewPage());</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>org.springframework.test.util.ReflectionTestUtils.setField(home,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>dailyReviews);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>home;</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="178"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/test/java/org/zerock/controller/CategoryControllerTest.java"/>
+  </compounddef>
+</doxygen>

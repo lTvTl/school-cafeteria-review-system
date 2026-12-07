@@ -1,0 +1,3 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_CommonController" [label="org.zerock.controller\nCommonController\n+ accessDenied(auth: Authentication, model: Model): void\n+ loginInput(error: String, logout: String, model: Model): void\n+ logoutGET(): void\n+ logoutPost(): void"];
+}

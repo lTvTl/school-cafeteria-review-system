@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::domain::MenuReviewSummary</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a69f0c1cfa43faf8040eca240a07f6be9" prot="private" static="no" mutable="no">
+        <type>Long</type>
+        <definition>Long org.zerock.domain.MenuReviewSummary.menuId</definition>
+        <argsstring></argsstring>
+        <name>menuId</name>
+        <qualifiedname>org.zerock.domain.MenuReviewSummary.menuId</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>menuId: 음식 메뉴 식별번호. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="16" column="18" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1aab2f665fa60fdf0471dfd53481088092" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double org.zerock.domain.MenuReviewSummary.avgRating</definition>
+        <argsstring></argsstring>
+        <name>avgRating</name>
+        <qualifiedname>org.zerock.domain.MenuReviewSummary.avgRating</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>avgRating: 리뷰에서 계산한 평균 별점. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="21" column="20" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a55da3a15dd8a7f81e9a293672fcda5c8" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.MenuReviewSummary.reviewCount</definition>
+        <argsstring></argsstring>
+        <name>reviewCount</name>
+        <qualifiedname>org.zerock.domain.MenuReviewSummary.reviewCount</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>reviewCount: 리뷰 전체 개수. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="26" column="17" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a9c9fe33568377016d9c883bf2a668bb9" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.MenuReviewSummary.star1</definition>
+        <argsstring></argsstring>
+        <name>star1</name>
+        <qualifiedname>org.zerock.domain.MenuReviewSummary.star1</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>star1: 1점 리뷰 개수. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="31" column="17" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a5f58d1b5ef541b1240c505b3619f7a6d" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.MenuReviewSummary.star2</definition>
+        <argsstring></argsstring>
+        <name>star2</name>
+        <qualifiedname>org.zerock.domain.MenuReviewSummary.star2</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>star2: 2점 리뷰 개수. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="36" column="17" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a52f9192ea4e451f081af81648cb78e77" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.MenuReviewSummary.star3</definition>
+        <argsstring></argsstring>
+        <name>star3</name>
+        <qualifiedname>org.zerock.domain.MenuReviewSummary.star3</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>star3: 3점 리뷰 개수. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="41" column="17" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a7dd7ea91436a8b29b940f10405998c31" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.MenuReviewSummary.star4</definition>
+        <argsstring></argsstring>
+        <name>star4</name>
+        <qualifiedname>org.zerock.domain.MenuReviewSummary.star4</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>star4: 4점 리뷰 개수. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="46" column="17" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a42d1d36be639687cf88ac285460d2b33" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.MenuReviewSummary.star5</definition>
+        <argsstring></argsstring>
+        <name>star5</name>
+        <qualifiedname>org.zerock.domain.MenuReviewSummary.star5</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>star5: 5점 리뷰 개수. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="51" column="17" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="51" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>메뉴 리뷰 별점 집계 데이터를 전달하는 객체</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1domain" kindref="compound">org.zerock.domain</ref>. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.domain.MenuReviewSummary</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/domain/MenuReviewSummary.java" line="11" column="7" bodyfile="src/main/java/org/zerock/domain/MenuReviewSummary.java" bodystart="11" bodyend="52"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1aab2f665fa60fdf0471dfd53481088092" prot="private" virt="non-virtual"><scope>org::zerock::domain::MenuReviewSummary</scope><name>avgRating</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a69f0c1cfa43faf8040eca240a07f6be9" prot="private" virt="non-virtual"><scope>org::zerock::domain::MenuReviewSummary</scope><name>menuId</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a55da3a15dd8a7f81e9a293672fcda5c8" prot="private" virt="non-virtual"><scope>org::zerock::domain::MenuReviewSummary</scope><name>reviewCount</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a9c9fe33568377016d9c883bf2a668bb9" prot="private" virt="non-virtual"><scope>org::zerock::domain::MenuReviewSummary</scope><name>star1</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a5f58d1b5ef541b1240c505b3619f7a6d" prot="private" virt="non-virtual"><scope>org::zerock::domain::MenuReviewSummary</scope><name>star2</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a52f9192ea4e451f081af81648cb78e77" prot="private" virt="non-virtual"><scope>org::zerock::domain::MenuReviewSummary</scope><name>star3</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a7dd7ea91436a8b29b940f10405998c31" prot="private" virt="non-virtual"><scope>org::zerock::domain::MenuReviewSummary</scope><name>star4</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a42d1d36be639687cf88ac285460d2b33" prot="private" virt="non-virtual"><scope>org::zerock::domain::MenuReviewSummary</scope><name>star5</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

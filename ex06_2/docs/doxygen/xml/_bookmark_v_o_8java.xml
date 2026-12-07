@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_bookmark_v_o_8java" kind="file" language="Java">
+    <compoundname>BookmarkVO.java</compoundname>
+    <includes local="no">java.util.Date</includes>
+    <includes local="no">lombok.Data</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/BookmarkVO.java</label>
+        <link refid="_bookmark_v_o_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Date</label>
+      </node>
+      <node id="3">
+        <label>lombok.Data</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" prot="public">org::zerock::domain::BookmarkVO</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Date;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Data;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal">@Data</highlight></codeline>
+<codeline lineno="12" refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kindref="compound">BookmarkVO</ref><sp/>{</highlight></codeline>
+<codeline lineno="17" refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1ac6350dff4bafa67a281057503dfb3cb4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1ac6350dff4bafa67a281057503dfb3cb4" kindref="member">bookmarkId</ref>;</highlight></codeline>
+<codeline lineno="22" refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1a456b2059f776bab4ceb9ea8cae49dd6f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1a456b2059f776bab4ceb9ea8cae49dd6f" kindref="member">userid</ref>;</highlight></codeline>
+<codeline lineno="27" refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1a5862e5dcc7b1d452235009c5c21e27b8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1a5862e5dcc7b1d452235009c5c21e27b8" kindref="member">menuId</ref>;</highlight></codeline>
+<codeline lineno="32" refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1ac2dedb2f653056981122ac3b6d1cff5a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Date<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1ac2dedb2f653056981122ac3b6d1cff5a" kindref="member">regDate</ref>;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/BookmarkVO.java"/>
+  </compounddef>
+</doxygen>

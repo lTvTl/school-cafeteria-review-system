@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_bookmark_service_impl_8java" kind="file" language="Java">
+    <compoundname>BookmarkServiceImpl.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.dao.DuplicateKeyException</includes>
+    <includes local="no">org.springframework.http.HttpStatus</includes>
+    <includes local="no">org.springframework.security.authentication.AnonymousAuthenticationToken</includes>
+    <includes local="no">org.springframework.security.core.Authentication</includes>
+    <includes local="no">org.springframework.security.core.context.SecurityContextHolder</includes>
+    <includes local="no">org.springframework.stereotype.Service</includes>
+    <includes local="no">org.springframework.transaction.annotation.Transactional</includes>
+    <includes local="no">org.springframework.web.server.ResponseStatusException</includes>
+    <includes local="no">org.zerock.domain.BookmarkStatus</includes>
+    <includes local="no">org.zerock.domain.BookmarkVO</includes>
+    <includes local="no">org.zerock.mapper.BookmarkMapper</includes>
+    <includes local="no">org.zerock.mapper.MenuMapper</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/BookmarkServiceImpl.java</label>
+        <link refid="_bookmark_service_impl_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.dao.DuplicateKeyException</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.http.HttpStatus</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.authentication.AnonymousAuthenticationToken</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.security.core.Authentication</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.security.core.context.SecurityContextHolder</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.stereotype.Service</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.transaction.annotation.Transactional</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.web.server.ResponseStatusException</label>
+      </node>
+      <node id="12">
+        <label>org.zerock.domain.BookmarkStatus</label>
+      </node>
+      <node id="13">
+        <label>org.zerock.domain.BookmarkVO</label>
+      </node>
+      <node id="14">
+        <label>org.zerock.mapper.BookmarkMapper</label>
+      </node>
+      <node id="15">
+        <label>org.zerock.mapper.MenuMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl" prot="public">org::zerock::service::BookmarkServiceImpl</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.dao.DuplicateKeyException;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.HttpStatus;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.authentication.AnonymousAuthenticationToken;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.Authentication;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.context.SecurityContextHolder;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Service;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.transaction.annotation.Transactional;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.server.ResponseStatusException;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BookmarkStatus;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BookmarkVO;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.BookmarkMapper;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.MenuMapper;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal">@Service</highlight></codeline>
+<codeline lineno="26" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1af0146ce33e692aa199ae08eec3ccb232" kindref="member">BookmarkServiceImpl</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">BookmarkService</ref><sp/>{</highlight></codeline>
+<codeline lineno="32" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1adb260c0296ab12685a7605caed255573" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1adb260c0296ab12685a7605caed255573" kindref="member">menus</ref>;</highlight></codeline>
+<codeline lineno="38" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" kindref="compound">BookmarkMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>@Autowired</highlight></codeline>
+<codeline lineno="48" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1af0146ce33e692aa199ae08eec3ccb232" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1af0146ce33e692aa199ae08eec3ccb232" kindref="member">BookmarkServiceImpl</ref>(<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1adb260c0296ab12685a7605caed255573" kindref="member">menus</ref>,<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" kindref="compound">BookmarkMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.menus<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1adb260c0296ab12685a7605caed255573" kindref="member">menus</ref>;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.bookmarks<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ab4ecb9a472a3b33faf5ffb606f4b796d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ab4ecb9a472a3b33faf5ffb606f4b796d" kindref="member">currentUser</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Authentication<sp/>auth<sp/>=<sp/>SecurityContextHolder.getContext().getAuthentication();</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>auth<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>!auth.isAuthenticated()<sp/>||<sp/>auth<sp/>instanceof<sp/>AnonymousAuthenticationToken<sp/>?<sp/>null<sp/>:<sp/>auth.getName();</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9ae94ed0e8d05256818b9ff9b63aed66" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9ae94ed0e8d05256818b9ff9b63aed66" kindref="member">authenticatedUser</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>user<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ab4ecb9a472a3b33faf5ffb606f4b796d" kindref="member">currentUser</ref>();</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(user<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.UNAUTHORIZED,<sp/></highlight><highlight class="stringliteral">&quot;로그인<sp/>후<sp/>북마크해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>user;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a1026e19abdaa310cc3b9f4db59e2699a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a1026e19abdaa310cc3b9f4db59e2699a" kindref="member">validateId</ref>(Long<sp/>menuId)<sp/>{</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(menuId<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>menuId<sp/>&lt;=<sp/>0)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.NOT_FOUND,<sp/></highlight><highlight class="stringliteral">&quot;음식을<sp/>찾을<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="99" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9f88fa4c7fdd590b28f21e8ca74c79da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9f88fa4c7fdd590b28f21e8ca74c79da" kindref="member">add</ref>(Long<sp/>menuId)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" kindref="member">change</ref>(menuId,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);<sp/>}</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="112" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ae5b02abe420ceb69b45bc26cf4080a22" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/></highlight><highlight class="keyword">remove</highlight><highlight class="normal">(Long<sp/>menuId)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" kindref="member">change</ref>(menuId,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);<sp/>}</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" kindref="member">change</ref>(Long<sp/>menuId,<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9f88fa4c7fdd590b28f21e8ca74c79da" kindref="member">add</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9ae94ed0e8d05256818b9ff9b63aed66" kindref="member">authenticatedUser</ref>();</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a1026e19abdaa310cc3b9f4db59e2699a" kindref="member">validateId</ref>(menuId);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>All<sp/>bookmark<sp/>mutations<sp/>lock<sp/>the<sp/>same<sp/>parent<sp/>row,<sp/>including<sp/>repeated<sp/>requests.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>This<sp/>lock<sp/>order<sp/>also<sp/>agrees<sp/>with<sp/>the<sp/>existing<sp/>menu<sp/>review<sp/>service.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1ac73ce839902c93ccb57b5e33e14a797f" kindref="member">lockMenu</ref>(menuId)<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.NOT_FOUND,<sp/></highlight><highlight class="stringliteral">&quot;음식을<sp/>찾을<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9f88fa4c7fdd590b28f21e8ca74c79da" kindref="member">add</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a8374dc1d5a2a6f682d398dd04dcb614b" kindref="member">exists</ref>(menuId,<sp/>userid)<sp/>==<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kindref="compound">BookmarkVO</ref><sp/>row<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kindref="compound">BookmarkVO</ref>();<sp/>row.setUserid(userid);<sp/>row.setMenuId(menuId);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a49bca131e86a88c04fad99a9179140f4" kindref="member">insert</ref>(row)<sp/>!=<sp/>1)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>IllegalStateException(</highlight><highlight class="stringliteral">&quot;Bookmark<sp/>insert<sp/>failed&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(DuplicateKeyException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>UNIQUE<sp/>key<sp/>also<sp/>protects<sp/>against<sp/>inserts<sp/>outside<sp/>this<sp/>service.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a8374dc1d5a2a6f682d398dd04dcb614b" kindref="member">exists</ref>(menuId,<sp/>userid)<sp/>==<sp/>0)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/>e;</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a7bfc04ed8be9a0c9d546bd54b7c4d43f" kindref="member">delete</ref>(menuId,<sp/>userid);<sp/></highlight><highlight class="comment">//<sp/>Idempotent:<sp/>deleting<sp/>a<sp/>missing<sp/>bookmark<sp/>is<sp/>successful.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a52d7b9aafa5372a3262b4cf087fd300d" kindref="member">refreshCount</ref>(menuId)<sp/>!=<sp/>1)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>IllegalStateException(</highlight><highlight class="stringliteral">&quot;Bookmark<sp/>count<sp/>update<sp/>failed&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ac36ad450ff1a0aa61669913c651ad4ef" kindref="member">status</ref>(menuId,<sp/>userid);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ac36ad450ff1a0aa61669913c651ad4ef" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ac36ad450ff1a0aa61669913c651ad4ef" kindref="member">status</ref>(Long<sp/>menuId,<sp/>String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref>(menuId,<sp/>userid<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>&amp;&amp;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a8374dc1d5a2a6f682d398dd04dcb614b" kindref="member">exists</ref>(menuId,<sp/>userid)<sp/>&gt;<sp/>0,<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a80fe22128bb045980b586364b32bb89e" kindref="member">countByMenu</ref>(menuId));</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional(readOnly<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="169" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a0d58ec54c2212ab8048426370e9f9d39" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a0d58ec54c2212ab8048426370e9f9d39" kindref="member">getStatus</ref>(Long<sp/>menuId)<sp/>{</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a1026e19abdaa310cc3b9f4db59e2699a" kindref="member">validateId</ref>(menuId);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1adb260c0296ab12685a7605caed255573" kindref="member">menus</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" kindref="member">read</ref>(menuId)<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.NOT_FOUND,<sp/></highlight><highlight class="stringliteral">&quot;음식을<sp/>찾을<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ac36ad450ff1a0aa61669913c651ad4ef" kindref="member">status</ref>(menuId,<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ab4ecb9a472a3b33faf5ffb606f4b796d" kindref="member">currentUser</ref>());</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional(readOnly<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="184" refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a61dbf3a705e9159f7b7675054b87905b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>List&lt;<ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kindref="compound">BookmarkVO</ref>&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a61dbf3a705e9159f7b7675054b87905b" kindref="member">getMyBookmarks</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kindref="member">bookmarks</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1acae8889e3befed82fc869e8e1c0726c4" kindref="member">getListByUser</ref>(<ref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9ae94ed0e8d05256818b9ff9b63aed66" kindref="member">authenticatedUser</ref>());<sp/>}</highlight></codeline>
+<codeline lineno="185"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/BookmarkServiceImpl.java"/>
+  </compounddef>
+</doxygen>

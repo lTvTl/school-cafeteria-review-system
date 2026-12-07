@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_b4858b8d5110c9ec18b5ae22812cabc3" kind="dir">
+    <compoundname>src/test/java/org/zerock/mapper</compoundname>
+    <innerfile refid="_bookmark_mapper_xml_test_8java">BookmarkMapperXmlTest.java</innerfile>
+    <innerfile refid="_daily_diet_mapper_tests_8java">DailyDietMapperTests.java</innerfile>
+    <innerfile refid="_daily_review_mapper_xml_test_8java">DailyReviewMapperXmlTest.java</innerfile>
+    <innerfile refid="_menu_mapper_xml_test_8java">MenuMapperXmlTest.java</innerfile>
+    <innerfile refid="_menu_review_mapper_tests_8java">MenuReviewMapperTests.java</innerfile>
+    <innerfile refid="_menu_review_mapper_xml_test_8java">MenuReviewMapperXmlTest.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/test/java/org/zerock/mapper/"/>
+  </compounddef>
+</doxygen>

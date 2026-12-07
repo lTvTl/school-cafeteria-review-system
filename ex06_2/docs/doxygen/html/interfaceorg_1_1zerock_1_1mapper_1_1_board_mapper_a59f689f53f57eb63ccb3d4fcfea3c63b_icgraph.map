@@ -1,0 +1,5 @@
+<map id="org.zerock.mapper.BoardMapper.delete" name="org.zerock.mapper.BoardMapper.delete">
+<area shape="rect" id="Node000001" title="게시글 삭제" alt="" coords="220,13,469,40"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#a15b44ece45b93f5ae3cd908bdd22a466" title="게시글 삭제 시 외래키로 연결된 댓글과 첨부파일을 먼저 삭제한 뒤 게시글을 삭제한다." alt="" coords="5,5,172,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,27,172,29,172,24,206,26"/>
+</map>

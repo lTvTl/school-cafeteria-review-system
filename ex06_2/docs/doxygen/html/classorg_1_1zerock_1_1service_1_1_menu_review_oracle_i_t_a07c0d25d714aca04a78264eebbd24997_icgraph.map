@@ -1,0 +1,19 @@
+<map id="org.zerock.service.MenuReviewOracleIT.storedAverage" name="org.zerock.service.MenuReviewOracleIT.storedAverage">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="330,303,538,345"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t.html#a4bf2e02e7b70ca7d40cc50132a0fae3d" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="13,5,274,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="418,287,398,241,368,184,329,127,306,101,280,78,265,67,263,62,283,74,309,97,333,124,373,181,403,239,423,288"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t.html#a9f82df278f1564863abd95216065ff31" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="15,88,272,147"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="407,290,355,225,319,190,280,161,261,150,260,145,283,156,323,186,358,221,413,290"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a77e815594a2b78bca7d479f6a3415fae" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="34,171,253,229"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="382,295,334,269,281,244,252,232,251,227,283,239,337,265,387,294"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#a36d8e29ddf7000ed0a6945c6eebf6c17" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="11,253,276,312"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="312,308,277,304,276,299,317,306"/>
+<area shape="rect" id="Node000006" href="$classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#affe77c3408d453d7ad0b5294bd7b2a01" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="27,336,260,395"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="312,342,262,351,259,346,317,340"/>
+<area shape="rect" id="Node000007" href="$classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t.html#a4ab117e4813daf202ec589e79c9fc8eb" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,419,282,477"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="382,355,337,383,283,409,253,420,250,416,281,404,334,379,387,352"/>
+<area shape="rect" id="Node000008" href="$classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ac4b97a1a0d407788e71cc15231d3a843" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="20,501,267,560"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="412,356,358,427,323,462,283,492,262,503,259,498,280,487,319,458,355,423,408,360"/>
+<area shape="rect" id="Node000009" href="$classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t.html#a307e60d75c2370454db626bbfe9890a8" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="27,584,260,643"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="422,358,403,409,373,467,333,524,309,551,283,574,261,588,259,583,280,570,306,547,329,521,368,464,398,407,418,362"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="org.zerock.service.UserManagementService.isAdmin" name="org.zerock.service.UserManagementService.isAdmin">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="532,39,767,81"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter.html#a73e86e8a788c0c1d0c7f69822c4d3579" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="260,5,473,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="514,44,473,42,473,37,519,44"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_user_management_service.html#adefb7e1e55cdad5f7f2c056d7a046365" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="249,72,484,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="519,75,485,82,484,77,514,76"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1controller_1_1_user_management_controller.html#a78f62832cdd5663b8f070cf393ded824" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,72,201,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="230,94,201,96,201,91,236,93"/>
+</map>

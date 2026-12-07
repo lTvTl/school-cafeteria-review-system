@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_DailyDietServiceImpl" [label="org.zerock.service\nDailyDietServiceImpl\n- mapper: DailyDietMapper\n+ getDietList(dayOffset: int, userid: String): List<DailyDietVO>"];
+"org_zerock_service_DailyDietService" [label="org.zerock.service.DailyDietService"];
+"org_zerock_mapper_DailyDietMapper" [label="org.zerock.mapper.DailyDietMapper"];
+"org_zerock_service_DailyDietServiceImpl" -> "org_zerock_service_DailyDietService" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_DailyDietServiceImpl" -> "org_zerock_mapper_DailyDietMapper" [label="멤버 연관"];
+}

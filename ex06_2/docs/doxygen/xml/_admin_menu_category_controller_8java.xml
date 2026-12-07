@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_admin_menu_category_controller_8java" kind="file" language="Java">
+    <compoundname>AdminMenuCategoryController.java</compoundname>
+    <includes local="no">java.time.LocalDate</includes>
+    <includes local="no">java.time.ZoneId</includes>
+    <includes local="no">java.sql.Date</includes>
+    <includes local="no">org.zerock.service.SchoolMenuWeek</includes>
+    <includes local="no">java.util.Arrays</includes>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">java.util.LinkedHashMap</includes>
+    <includes local="no">java.util.stream.Collectors</includes>
+    <includes local="no">org.zerock.domain.PendingMenuVO</includes>
+    <includes local="no">org.springframework.security.access.prepost.PreAuthorize</includes>
+    <includes local="no">org.springframework.stereotype.Controller</includes>
+    <includes local="no">org.springframework.ui.Model</includes>
+    <includes local="no">org.springframework.web.bind.annotation.*</includes>
+    <includes local="no">org.springframework.web.servlet.mvc.support.RedirectAttributes</includes>
+    <includes local="no">org.zerock.domain.MenuCategory</includes>
+    <includes local="no">org.zerock.mapper.AdminMenuCategoryMapper</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/controller/AdminMenuCategoryController.java</label>
+        <link refid="_admin_menu_category_controller_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>java.sql.Date</label>
+      </node>
+      <node id="2">
+        <label>java.time.LocalDate</label>
+      </node>
+      <node id="3">
+        <label>java.time.ZoneId</label>
+      </node>
+      <node id="6">
+        <label>java.util.Arrays</label>
+      </node>
+      <node id="8">
+        <label>java.util.LinkedHashMap</label>
+      </node>
+      <node id="7">
+        <label>java.util.List</label>
+      </node>
+      <node id="9">
+        <label>java.util.stream.Collectors</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.security.access.prepost.PreAuthorize</label>
+      </node>
+      <node id="12">
+        <label>org.springframework.stereotype.Controller</label>
+      </node>
+      <node id="13">
+        <label>org.springframework.ui.Model</label>
+      </node>
+      <node id="14">
+        <label>org.springframework.web.bind.annotation.*</label>
+      </node>
+      <node id="15">
+        <label>org.springframework.web.servlet.mvc.support.RedirectAttributes</label>
+      </node>
+      <node id="16">
+        <label>org.zerock.domain.MenuCategory</label>
+      </node>
+      <node id="10">
+        <label>org.zerock.domain.PendingMenuVO</label>
+      </node>
+      <node id="17">
+        <label>org.zerock.mapper.AdminMenuCategoryMapper</label>
+      </node>
+      <node id="5">
+        <label>org.zerock.service.SchoolMenuWeek</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller" prot="public">org::zerock::controller::AdminMenuCategoryController</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.time.LocalDate;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.time.ZoneId;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.sql.Date;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.SchoolMenuWeek;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Arrays;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.LinkedHashMap;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.stream.Collectors;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.PendingMenuVO;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.access.prepost.PreAuthorize;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Controller;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.ui.Model;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.*;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.servlet.mvc.support.RedirectAttributes;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuCategory;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.AdminMenuCategoryMapper;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal">@Controller</highlight></codeline>
+<codeline lineno="28"><highlight class="normal">@RequestMapping(</highlight><highlight class="stringliteral">&quot;/admin/menu-categories&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="29"><highlight class="normal">@PreAuthorize(</highlight><highlight class="stringliteral">&quot;hasRole(&apos;ROLE_ADMIN&apos;)&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="30" refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller" refkind="compound"><highlight class="normal">public<sp/>class<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1abf2d4582d1fb537748226a43121d25ce" kindref="member">AdminMenuCategoryController</ref><sp/>{</highlight></codeline>
+<codeline lineno="36" refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a68043a9f2dee517b8796968feb54426a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>List&lt;MenuCategory&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a68043a9f2dee517b8796968feb54426a" kindref="member">OPTIONS</ref><sp/>=<sp/>Arrays.asList(</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1ad26da7789e44ddbc8a964a155d4309af" kindref="member">SIDE</ref>,<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a18447ada2a3436543ace88c8f43e0e3e" kindref="member">DESSERT</ref>,<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1abe49014601fd7748e33ea0683fa9bf68" kindref="member">DRINK</ref>,<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1ac49d5d26084fa04f308aac8b4e0d0a90" kindref="member">ETC</ref>);</highlight></codeline>
+<codeline lineno="43" refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1aa281e3f6190e2d6cab9c21d0a89a1e4e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper" kindref="compound">AdminMenuCategoryMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1aa281e3f6190e2d6cab9c21d0a89a1e4e" kindref="member">mapper</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7ae5589db55a680657d5aa30d0d4614a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" kindref="compound">SchoolMenuWeek</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7ae5589db55a680657d5aa30d0d4614a" kindref="member">schoolMenuWeek</ref>;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1abf2d4582d1fb537748226a43121d25ce" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1abf2d4582d1fb537748226a43121d25ce" kindref="member">AdminMenuCategoryController</ref>(<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper" kindref="compound">AdminMenuCategoryMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1aa281e3f6190e2d6cab9c21d0a89a1e4e" kindref="member">mapper</ref>,<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" kindref="compound">SchoolMenuWeek</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7ae5589db55a680657d5aa30d0d4614a" kindref="member">schoolMenuWeek</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.mapper<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1aa281e3f6190e2d6cab9c21d0a89a1e4e" kindref="member">mapper</ref>;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.schoolMenuWeek<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7ae5589db55a680657d5aa30d0d4614a" kindref="member">schoolMenuWeek</ref>;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>@GetMapping</highlight></codeline>
+<codeline lineno="72" refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1ae83e3516adf05e41fc8ff70eb10759f1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1ae83e3516adf05e41fc8ff70eb10759f1" kindref="member">list</ref>(Model<sp/>model)<sp/>{</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>LocalDate<sp/>today<sp/>=<sp/>LocalDate.now(ZoneId.of(</highlight><highlight class="stringliteral">&quot;Asia/Seoul&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>LocalDate<sp/>monday<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" kindref="compound">SchoolMenuWeek</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a23024482a26c39c03797b0ae8d8ab71e" kindref="member">targetMonday</ref>(today);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7ae5589db55a680657d5aa30d0d4614a" kindref="member">schoolMenuWeek</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" kindref="member">refresh</ref>(today);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;weekTitle&quot;</highlight><highlight class="normal">,<sp/>monday.isAfter(today)<sp/>?<sp/></highlight><highlight class="stringliteral">&quot;다음<sp/>주&quot;</highlight><highlight class="normal"><sp/>:<sp/></highlight><highlight class="stringliteral">&quot;이번<sp/>주&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;period&quot;</highlight><highlight class="normal">,<sp/>monday<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>~<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>monday.plusDays(4));</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;days&quot;</highlight><highlight class="normal">,<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1aa281e3f6190e2d6cab9c21d0a89a1e4e" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_1ac914e96a28854246c753973fb879c358" kindref="member">pending</ref>(Date.valueOf(monday)).stream().collect(Collectors.groupingBy(</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>PendingMenuVO::getFirstDay,<sp/>LinkedHashMap::new,<sp/>Collectors.toList())));</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;options&quot;</highlight><highlight class="normal">,<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a68043a9f2dee517b8796968feb54426a" kindref="member">OPTIONS</ref>);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;admin-menu-categories&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping(</highlight><highlight class="stringliteral">&quot;/{menuId}&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="94" refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7d527bae6850ef8d01fa4c6d2b456a3d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7d527bae6850ef8d01fa4c6d2b456a3d" kindref="member">confirm</ref>(@PathVariable(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>menuId,</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(</highlight><highlight class="stringliteral">&quot;category&quot;</highlight><highlight class="normal">)<sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref><sp/>category,<sp/>RedirectAttributes<sp/>redirect)<sp/>{</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>message;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!<ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a68043a9f2dee517b8796968feb54426a" kindref="member">OPTIONS</ref>.contains(category))<sp/>{</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>message<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;선택할<sp/>수<sp/>없는<sp/>카테고리입니다.&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>if<sp/>(<ref refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1aa281e3f6190e2d6cab9c21d0a89a1e4e" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_1af2d1f9aca9bb0709e95c1931c18cc5e8" kindref="member">confirm</ref>(menuId,<sp/>category.name(),<sp/>Date.valueOf(<ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" kindref="compound">SchoolMenuWeek</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a23024482a26c39c03797b0ae8d8ab71e" kindref="member">targetMonday</ref>(LocalDate.now(ZoneId.of(</highlight><highlight class="stringliteral">&quot;Asia/Seoul&quot;</highlight><highlight class="normal">)))))<sp/>==<sp/>1)<sp/>{</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>message<sp/>=<sp/>category.getLabel()<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;로<sp/>확정했습니다.&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>message<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;이미<sp/>처리됐거나<sp/>현재<sp/>분류<sp/>대상이<sp/>아닙니다.&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>redirect.addFlashAttribute(</highlight><highlight class="stringliteral">&quot;categoryMessage&quot;</highlight><highlight class="normal">,<sp/>message);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;redirect:/admin/menu-categories&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="107"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/controller/AdminMenuCategoryController.java"/>
+  </compounddef>
+</doxygen>

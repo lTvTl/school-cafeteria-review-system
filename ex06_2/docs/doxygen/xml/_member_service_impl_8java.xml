@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_member_service_impl_8java" kind="file" language="Java">
+    <compoundname>MemberServiceImpl.java</compoundname>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.mail.SimpleMailMessage</includes>
+    <includes local="no">org.springframework.mail.javamail.JavaMailSender</includes>
+    <includes local="no">org.springframework.mail.javamail.JavaMailSenderImpl</includes>
+    <includes local="no">org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder</includes>
+    <includes local="no">org.springframework.security.crypto.password.PasswordEncoder</includes>
+    <includes local="no">org.springframework.stereotype.Service</includes>
+    <includes local="no">org.springframework.transaction.annotation.Transactional</includes>
+    <includes local="no">org.zerock.domain.AuthVO</includes>
+    <includes local="no">org.zerock.domain.MemberVO</includes>
+    <includes local="no">org.zerock.mapper.MemberMapper</includes>
+    <includes local="no">lombok.Setter</includes>
+    <includes local="no">lombok.extern.log4j.Log4j</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/MemberServiceImpl.java</label>
+        <link refid="_member_service_impl_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>lombok.Setter</label>
+      </node>
+      <node id="14">
+        <label>lombok.extern.log4j.Log4j</label>
+      </node>
+      <node id="2">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.mail.SimpleMailMessage</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.mail.javamail.JavaMailSender</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.mail.javamail.JavaMailSenderImpl</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.security.crypto.password.PasswordEncoder</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.stereotype.Service</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.transaction.annotation.Transactional</label>
+      </node>
+      <node id="10">
+        <label>org.zerock.domain.AuthVO</label>
+      </node>
+      <node id="11">
+        <label>org.zerock.domain.MemberVO</label>
+      </node>
+      <node id="12">
+        <label>org.zerock.mapper.MemberMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_member_service_impl" prot="public">org::zerock::service::MemberServiceImpl</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.mail.SimpleMailMessage;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.mail.javamail.JavaMailSender;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.mail.javamail.JavaMailSenderImpl;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.crypto.password.PasswordEncoder;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Service;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.transaction.annotation.Transactional;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.AuthVO;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MemberVO;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.MemberMapper;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Setter;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.extern.log4j.Log4j;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal">@Log4j</highlight></codeline>
+<codeline lineno="25"><highlight class="normal">@Service</highlight></codeline>
+<codeline lineno="26" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl" kindref="compound">MemberServiceImpl</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" kindref="compound">MemberService</ref><sp/>{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/>@Setter(onMethod_<sp/>=<sp/>@Autowired)</highlight></codeline>
+<codeline lineno="33" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>private<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kindref="compound">MemberMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" kindref="member">memberMapper</ref>;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>@Setter(onMethod_<sp/>=<sp/>@Autowired(required<sp/>=<sp/>false))</highlight></codeline>
+<codeline lineno="40" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>private<sp/>PasswordEncoder<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" kindref="member">pwencoder</ref><sp/>=<sp/>new<sp/>BCryptPasswordEncoder();</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>@Setter(onMethod_<sp/>=<sp/>@Autowired(required<sp/>=<sp/>false))</highlight></codeline>
+<codeline lineno="47" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>private<sp/>JavaMailSender<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" kindref="member">mailSender</ref>;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="57" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" kindref="member">isIdDuplicate</ref>(String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" kindref="member">memberMapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a78070c44230727c389bd0037a398781d" kindref="member">checkId</ref>(userid)<sp/>&gt;<sp/>0;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="69" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" kindref="member">register</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/>member)<sp/>{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;회원가입<sp/>요청<sp/>처리:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>member.getUserid());</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1.<sp/>비밀번호<sp/>BCrypt<sp/>암호화</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>encodedPw<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" kindref="member">pwencoder</ref>.encode(member.getUserpw());</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>member.setUserpw(encodedPw);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>2.<sp/>tbl_member<sp/>테이블에<sp/>회원<sp/>저장<sp/>(userid,<sp/>userpw,<sp/>userName)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" kindref="member">memberMapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1acccf431ad5c09d2dc5d0f5cee5c170b7" kindref="member">insertMember</ref>(member);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>3.<sp/>tbl_member_auth<sp/>테이블에<sp/>기본<sp/>권한(ROLE_USER)<sp/>부여</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o" kindref="compound">AuthVO</ref><sp/>auth<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o" kindref="compound">AuthVO</ref>();</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>auth.setUserid(member.getUserid());</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>auth.setAuth(</highlight><highlight class="stringliteral">&quot;ROLE_USER&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" kindref="member">memberMapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a9790efe8ccbd2343b829c69e084056cf" kindref="member">insertAuth</ref>(auth);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>TODO:<sp/>[추후<sp/>확장]<sp/>특정<sp/>조건이나<sp/>관리자<sp/>승인<sp/>등에<sp/>따라<sp/>추가<sp/>권한을<sp/>부여하려면<sp/>아래에<sp/>작성</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="97" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ae5ceebc8a761236eeb30ed3d19a7d7a1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ae5ceebc8a761236eeb30ed3d19a7d7a1" kindref="member">sendSchoolEmailCode</ref>(String<sp/>schoolEmail)<sp/>{</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1.<sp/>6자리<sp/>난수<sp/>인증코드<sp/>생성<sp/>(100000<sp/>~<sp/>999999)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>randomNum<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>java.util.Random().nextInt(900000)<sp/>+<sp/>100000;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>code<sp/>=<sp/>String.valueOf(randomNum);</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;==================================================&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;[학교<sp/>웹메일<sp/>인증]<sp/>수신<sp/>이메일:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>schoolEmail);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;[학교<sp/>웹메일<sp/>인증]<sp/>발급된<sp/>인증번호:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>code);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.info(</highlight><highlight class="stringliteral">&quot;==================================================&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>2.<sp/>JavaMailSender를<sp/>통해<sp/>실제<sp/>이메일<sp/>발송</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" kindref="member">mailSender</ref><sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>IllegalStateException(</highlight><highlight class="stringliteral">&quot;root-context.xml에<sp/>mailSender가<sp/>설정되지<sp/>않았습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>SimpleMailMessage<sp/>message<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>SimpleMailMessage();</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" kindref="member">mailSender</ref><sp/>instanceof<sp/>JavaMailSenderImpl)<sp/>{</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>fromUser<sp/>=<sp/>((JavaMailSenderImpl)<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" kindref="member">mailSender</ref>).getUsername();</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(fromUser<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>&amp;&amp;<sp/>!fromUser.isEmpty())<sp/>{</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>message.setFrom(fromUser);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>message.setTo(schoolEmail);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>message.setSubject(</highlight><highlight class="stringliteral">&quot;[학식<sp/>리뷰<sp/>시스템]<sp/>학교<sp/>웹메일<sp/>회원가입<sp/>인증번호<sp/>안내&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>message.setText(</highlight><highlight class="stringliteral">&quot;안녕하세요.\n\n요청하신<sp/>학교<sp/>웹메일<sp/>회원가입<sp/>인증번호는<sp/>[&quot;</highlight><highlight class="normal"><sp/>+<sp/>code<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;]<sp/>입니다.\n회원가입<sp/>화면에<sp/>6자리<sp/>인증번호를<sp/>입력해주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" kindref="member">mailSender</ref>.send(message);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>code;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="136" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a1c1772ef0172586043a053a3384dd69d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a1c1772ef0172586043a053a3384dd69d" kindref="member">verifySchoolEmailCode</ref>(String<sp/>inputCode,<sp/>String<sp/>savedCode)<sp/>{</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(inputCode<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>savedCode<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>savedCode.equals(inputCode.trim());</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="151" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a59df4e0871200a3ac7b68daa51b82892" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/></highlight><highlight class="keyword">get</highlight><highlight class="normal">(String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" kindref="member">memberMapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a7640ea1d4b43bf70770c4fa881945f24" kindref="member">read</ref>(userid);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="163" refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1aed01f4d155495030173e8146ba52b7cf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1aed01f4d155495030173e8146ba52b7cf" kindref="member">modify</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/>member)<sp/>{</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(member.getUserpw()<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>&amp;&amp;<sp/>!member.getUserpw().trim().isEmpty())<sp/>{</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>member.setUserpw(<ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" kindref="member">pwencoder</ref>.encode(member.getUserpw().trim()));</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>member.setUserpw(</highlight><highlight class="keyword">null</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" kindref="member">memberMapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a2cb61bab65c0b1d937eec8dadf296302" kindref="member">updateMember</ref>(member)<sp/>==<sp/>1;</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/MemberServiceImpl.java"/>
+  </compounddef>
+</doxygen>

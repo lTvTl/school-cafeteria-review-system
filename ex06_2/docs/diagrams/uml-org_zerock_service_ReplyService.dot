@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_ReplyService" [label="org.zerock.service\n«interface» ReplyService\n+ register(vo: ReplyVO): int\n+ get(rno: Long): ReplyVO\n+ modify(vo: ReplyVO): int\n+ remove(rno: Long): int\n+ getList(cri: Criteria, bno: Long): List<ReplyVO>\n+ getListPage(cri: Criteria, bno: Long): ReplyPageDTO\n+ getListByReplyer(replyer: String): List<ReplyVO>"];
+"org_zerock_controller_MemberController" [label="org.zerock.controller.MemberController"];
+"org_zerock_controller_ReplyController" [label="org.zerock.controller.ReplyController"];
+"org_zerock_service_ReplyServiceImpl" [label="org.zerock.service.ReplyServiceImpl"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_ReplyService" [label="의존성 주입"];
+"org_zerock_controller_ReplyController" -> "org_zerock_service_ReplyService" [label="멤버 연관"];
+"org_zerock_service_ReplyServiceImpl" -> "org_zerock_service_ReplyService" [label="인터페이스 구현",arrowhead=empty];
+}

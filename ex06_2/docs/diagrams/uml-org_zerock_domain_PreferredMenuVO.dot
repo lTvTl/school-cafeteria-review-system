@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_PreferredMenuVO" [label="org.zerock.domain\nPreferredMenuVO\n- lastServed: Date\n+ getCategoryLabel(): String"];
+"org_zerock_domain_MenuVO" [label="org.zerock.domain.MenuVO"];
+"org_zerock_domain_MenuCategory" [label="org.zerock.domain.MenuCategory"];
+"org_zerock_domain_PreferredMenuVO" -> "org_zerock_domain_MenuVO" [label="상속",arrowhead=empty];
+"org_zerock_domain_PreferredMenuVO" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+}

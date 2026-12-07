@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_user_management_controller_8java" kind="file" language="Java">
+    <compoundname>UserManagementController.java</compoundname>
+    <includes local="no">java.security.Principal</includes>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">java.util.Map</includes>
+    <includes local="no">org.springframework.security.access.prepost.PreAuthorize</includes>
+    <includes local="no">org.springframework.stereotype.Controller</includes>
+    <includes local="no">org.springframework.ui.Model</includes>
+    <includes local="no">org.springframework.web.bind.annotation.*</includes>
+    <includes local="no">org.springframework.web.servlet.mvc.support.RedirectAttributes</includes>
+    <includes local="no">org.zerock.service.UserManagementService</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/controller/UserManagementController.java</label>
+        <link refid="_user_management_controller_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.security.Principal</label>
+      </node>
+      <node id="3">
+        <label>java.util.List</label>
+      </node>
+      <node id="4">
+        <label>java.util.Map</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.security.access.prepost.PreAuthorize</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.stereotype.Controller</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.ui.Model</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.web.bind.annotation.*</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.web.servlet.mvc.support.RedirectAttributes</label>
+      </node>
+      <node id="10">
+        <label>org.zerock.service.UserManagementService</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller" prot="public">org::zerock::controller::UserManagementController</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.security.Principal;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Map;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.access.prepost.PreAuthorize;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Controller;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.ui.Model;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.*;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.servlet.mvc.support.RedirectAttributes;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.UserManagementService;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal">@Controller</highlight></codeline>
+<codeline lineno="20"><highlight class="normal">@RequestMapping(</highlight><highlight class="stringliteral">&quot;/admin/users&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="21"><highlight class="normal">@PreAuthorize(</highlight><highlight class="stringliteral">&quot;hasRole(&apos;ROLE_ADMIN&apos;)&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="22" refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller" refkind="compound"><highlight class="normal">public<sp/>class<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1adf91d556ffaa5f3766290033c145e18c" kindref="member">UserManagementController</ref><sp/>{</highlight></codeline>
+<codeline lineno="28" refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">UserManagementService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" kindref="member">users</ref>;</highlight></codeline>
+<codeline lineno="35" refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1adf91d556ffaa5f3766290033c145e18c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1adf91d556ffaa5f3766290033c145e18c" kindref="member">UserManagementController</ref>(<ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">UserManagementService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" kindref="member">users</ref>)<sp/>{<sp/>this.users<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" kindref="member">users</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>@GetMapping</highlight></codeline>
+<codeline lineno="48" refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a749619b1bed5b6b1cd21b1fcb8c3ea47" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a749619b1bed5b6b1cd21b1fcb8c3ea47" kindref="member">list</ref>(@RequestParam(value=</highlight><highlight class="stringliteral">&quot;q&quot;</highlight><highlight class="normal">,<sp/>defaultValue=</highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">)<sp/>String<sp/>q,</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value=</highlight><highlight class="stringliteral">&quot;page&quot;</highlight><highlight class="normal">,<sp/>defaultValue=</highlight><highlight class="stringliteral">&quot;1&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>page,<sp/>Model<sp/>model,<sp/>Principal<sp/>principal)<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>page<sp/>=<sp/>Math.max(1,<sp/>page);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>List&lt;Map&lt;String,Object&gt;&gt;<sp/>rows<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" kindref="member">users</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a131b4550904dc44a6f34665892182601" kindref="member">list</ref>(q.trim(),<sp/>page);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;users&quot;</highlight><highlight class="normal">,<sp/>rows.subList(0,<sp/>Math.min(rows.size(),<sp/>20)));</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;more&quot;</highlight><highlight class="normal">,<sp/>rows.size()<sp/>&gt;<sp/>20);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;page&quot;</highlight><highlight class="normal">,<sp/>page);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;q&quot;</highlight><highlight class="normal">,<sp/>q);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>model.addAttribute(</highlight><highlight class="stringliteral">&quot;actor&quot;</highlight><highlight class="normal">,<sp/>principal.getName());</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;admin-users&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping</highlight></codeline>
+<codeline lineno="77" refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a78f62832cdd5663b8f070cf393ded824" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a78f62832cdd5663b8f070cf393ded824" kindref="member">update</ref>(@RequestParam(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid,<sp/>@RequestParam(</highlight><highlight class="stringliteral">&quot;role&quot;</highlight><highlight class="normal">)<sp/>String<sp/>role,</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value=</highlight><highlight class="stringliteral">&quot;board&quot;</highlight><highlight class="normal">,<sp/>defaultValue=</highlight><highlight class="stringliteral">&quot;false&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>board,</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value=</highlight><highlight class="stringliteral">&quot;reply&quot;</highlight><highlight class="normal">,<sp/>defaultValue=</highlight><highlight class="stringliteral">&quot;false&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>reply,</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value=</highlight><highlight class="stringliteral">&quot;review&quot;</highlight><highlight class="normal">,<sp/>defaultValue=</highlight><highlight class="stringliteral">&quot;false&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>review,</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value=</highlight><highlight class="stringliteral">&quot;q&quot;</highlight><highlight class="normal">,<sp/>defaultValue=</highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">)<sp/>String<sp/>q,<sp/>@RequestParam(value=</highlight><highlight class="stringliteral">&quot;page&quot;</highlight><highlight class="normal">,<sp/>defaultValue=</highlight><highlight class="stringliteral">&quot;1&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>page,</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Principal<sp/>principal,<sp/>RedirectAttributes<sp/>flash)<sp/>{</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!</highlight><highlight class="stringliteral">&quot;admin&quot;</highlight><highlight class="normal">.equals(role)<sp/>&amp;&amp;<sp/>!</highlight><highlight class="stringliteral">&quot;user&quot;</highlight><highlight class="normal">.equals(role))</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>org.springframework.web.server.ResponseStatusException(org.springframework.http.HttpStatus.BAD_REQUEST);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" kindref="member">users</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1adefb7e1e55cdad5f7f2c056d7a046365" kindref="member">update</ref>(principal.getName(),<sp/>userid,<sp/></highlight><highlight class="stringliteral">&quot;admin&quot;</highlight><highlight class="normal">.equals(role),<sp/>board,<sp/>reply,<sp/>review);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>flash.addAttribute(</highlight><highlight class="stringliteral">&quot;q&quot;</highlight><highlight class="normal">,<sp/>q);</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>flash.addAttribute(</highlight><highlight class="stringliteral">&quot;page&quot;</highlight><highlight class="normal">,<sp/>page);</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>flash.addFlashAttribute(</highlight><highlight class="stringliteral">&quot;notice&quot;</highlight><highlight class="normal">,<sp/>userid<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>계정<sp/>설정을<sp/>저장했습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;redirect:/admin/users&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="91"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/controller/UserManagementController.java"/>
+  </compounddef>
+</doxygen>

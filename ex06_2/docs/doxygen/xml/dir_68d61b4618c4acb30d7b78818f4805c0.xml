@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_68d61b4618c4acb30d7b78818f4805c0" kind="dir">
+    <compoundname>src/test/java/org/zerock/security</compoundname>
+    <innerfile refid="_member_tests_8java">MemberTests.java</innerfile>
+    <innerfile refid="_menu_review_security_tests_8java">MenuReviewSecurityTests.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/test/java/org/zerock/security/"/>
+  </compounddef>
+</doxygen>

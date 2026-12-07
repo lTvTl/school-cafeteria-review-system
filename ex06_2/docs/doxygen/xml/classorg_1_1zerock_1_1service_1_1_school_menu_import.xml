@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_school_menu_import" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::SchoolMenuImport</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_school_menu_import_1abed2fd4e5df9669b7ed9a6e2223828d6" prot="private" static="no" mutable="no">
+        <type>final JdbcTemplate</type>
+        <definition>final JdbcTemplate org.zerock.service.SchoolMenuImport.jdbc</definition>
+        <argsstring></argsstring>
+        <name>jdbc</name>
+        <qualifiedname>org.zerock.service.SchoolMenuImport.jdbc</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>jdbc: SQL을 실행하는 JDBC 도우미.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuImport.java" line="27" column="32" bodyfile="src/main/java/org/zerock/service/SchoolMenuImport.java" bodystart="27" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1a79809e82056ddb6d321c6eb88ac48507" compoundref="_school_menu_import_8java" startline="46" endline="78">org.zerock.service.SchoolMenuImport.save</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_school_menu_import_1a676a3dbb11e819cf2a92e48dd5acf2d2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.service.SchoolMenuImport.SchoolMenuImport</definition>
+        <argsstring>(DataSource dataSource)</argsstring>
+        <name>SchoolMenuImport</name>
+        <qualifiedname>org.zerock.service.SchoolMenuImport.SchoolMenuImport</qualifiedname>
+        <param>
+          <type>DataSource</type>
+          <declname>dataSource</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>수집 식단의 데이터베이스 저장 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dataSource</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>DB 연결을 제공하는 데이터 소스. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuImport.java" line="35" column="12" bodyfile="src/main/java/org/zerock/service/SchoolMenuImport.java" bodystart="35" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_school_menu_import_1a79809e82056ddb6d321c6eb88ac48507" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.SchoolMenuImport.save</definition>
+        <argsstring>(Map&lt; LocalDate, List&lt; DailyDietVO &gt; &gt; week)</argsstring>
+        <name>save</name>
+        <qualifiedname>org.zerock.service.SchoolMenuImport.save</qualifiedname>
+        <param>
+          <type>Map&lt; LocalDate, List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" kindref="compound">DailyDietVO</ref> &gt; &gt;</type>
+          <declname>week</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>수집 식단의 데이터베이스 저장: 기존 끼니를 보존하면서 수집 식단과 메뉴를 저장한다.</para>
+<para>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: jdbc.execute, week.entrySet, Date.valueOf, day.getKey, jdbc.queryForList, day.getValue, existing.contains, row.getMealTime 등. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>week</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>날짜별 수집 식단 목록. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuImport.java" line="46" column="17" bodyfile="src/main/java/org/zerock/service/SchoolMenuImport.java" bodystart="46" bodyend="78"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1abed2fd4e5df9669b7ed9a6e2223828d6" compoundref="_school_menu_import_8java" startline="27">org.zerock.service.SchoolMenuImport.jdbc</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" compoundref="_school_menu_week_8java" startline="63" endline="75">org.zerock.service.SchoolMenuWeek.refresh</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>수집 식단의 데이터베이스 저장 기능을 담당하는 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.SchoolMenuImport</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_school_menu_import"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/SchoolMenuImport.java" line="21" column="7" bodyfile="src/main/java/org/zerock/service/SchoolMenuImport.java" bodystart="21" bodyend="79"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1abed2fd4e5df9669b7ed9a6e2223828d6" prot="private" virt="non-virtual"><scope>org::zerock::service::SchoolMenuImport</scope><name>jdbc</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1a79809e82056ddb6d321c6eb88ac48507" prot="public" virt="non-virtual"><scope>org::zerock::service::SchoolMenuImport</scope><name>save</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1a676a3dbb11e819cf2a92e48dd5acf2d2" prot="public" virt="non-virtual"><scope>org::zerock::service::SchoolMenuImport</scope><name>SchoolMenuImport</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

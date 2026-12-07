@@ -1,0 +1,490 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::menu::StubMenuMapper</compoundname>
+    <basecompoundref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" prot="public" virt="non-virtual">org.zerock.mapper.MenuMapper</basecompoundref>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" prot="public" static="no" mutable="no">
+        <type>final List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref> &gt;</type>
+        <definition>final List&lt;MenuVO&gt; org.zerock.menu.StubMenuMapper.rows</definition>
+        <argsstring></argsstring>
+        <name>rows</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.rows</qualifiedname>
+        <initializer>= new ArrayList&lt;&gt;()</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>rows: rows 테스트 상태 또는 검증 입력(List&lt;MenuVO&gt;).</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="21" column="19" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="21" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a54253be030126841740ac16cf72ee554" compoundref="_menu_service_test_8java" startline="112" endline="133">org.zerock.service.MenuServiceTest.bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a084e016b63eb41bbd08d9f3384f3ffdd" compoundref="_category_controller_test_8java" startline="105" endline="111">org.zerock.controller.CategoryControllerTest.emptyCategoryIsSuccessfulEmptyList</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" compoundref="_stub_menu_mapper_8java" startline="107" endline="114">org.zerock.menu.StubMenuMapper.getBookmarkedListByUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa48f07fabad87c02ecc0b57546062ccf" compoundref="_stub_menu_mapper_8java" startline="50" endline="53">org.zerock.menu.StubMenuMapper.getList</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" compoundref="_stub_menu_mapper_8java" startline="64" endline="72">org.zerock.menu.StubMenuMapper.getListByCategory</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a140f278e9df5c3dc2528c7bf74690747" compoundref="_menu_service_test_8java" startline="69" endline="79">org.zerock.service.MenuServiceTest.listDetailAndCountUseSameMenuIdentifier</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1acd2b63e93c9e4e41ce0f466325ede4dc" compoundref="_stub_menu_mapper_8java" startline="82" endline="85">org.zerock.menu.StubMenuMapper.read</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" compoundref="_category_controller_test_8java" startline="44" endline="61">org.zerock.controller.CategoryControllerTest.setUp</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1aecb204046fc5cd439c926b47337553e3" compoundref="_bookmark_service_test_8java" startline="64" endline="81">org.zerock.service.BookmarkServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.menu.StubMenuMapper.calls</definition>
+        <argsstring></argsstring>
+        <name>calls</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.calls</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>calls: calls 테스트 상태 또는 검증 입력(int). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="26" column="12" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="26" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a54253be030126841740ac16cf72ee554" compoundref="_menu_service_test_8java" startline="112" endline="133">org.zerock.service.MenuServiceTest.bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1adbc0cf9f2c5566fc5e70c2d78286fd73" compoundref="_menu_service_test_8java" startline="99" endline="104">org.zerock.service.MenuServiceTest.categoryReadsAuthenticatedBookmarkStateInOneQuery</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" compoundref="_stub_menu_mapper_8java" startline="107" endline="114">org.zerock.menu.StubMenuMapper.getBookmarkedListByUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa48f07fabad87c02ecc0b57546062ccf" compoundref="_stub_menu_mapper_8java" startline="50" endline="53">org.zerock.menu.StubMenuMapper.getList</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" compoundref="_stub_menu_mapper_8java" startline="64" endline="72">org.zerock.menu.StubMenuMapper.getListByCategory</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aa9f570c01541673c5eba321cf97a326e" compoundref="_category_controller_test_8java" startline="120" endline="127">org.zerock.controller.CategoryControllerTest.invalidCategoriesNeverReachMapper</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1acd2b63e93c9e4e41ce0f466325ede4dc" compoundref="_stub_menu_mapper_8java" startline="82" endline="85">org.zerock.menu.StubMenuMapper.read</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a014da80e03a590d53713e661b2ba268d" compoundref="_menu_service_test_8java" startline="55" endline="61">org.zerock.service.MenuServiceTest.rejectsInvalidCodesBeforeBothQueries</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ac393b93cf6fba724b34da2e34c2fe4a7" compoundref="_menu_service_test_8java" startline="87" endline="92">org.zerock.service.MenuServiceTest.rejectsInvalidMenuIdsWithoutQuery</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" prot="public" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.menu.StubMenuMapper.lastCategory</definition>
+        <argsstring></argsstring>
+        <name>lastCategory</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.lastCategory</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>lastCategory: lastCategory 테스트 상태 또는 검증 입력(String). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="31" column="15" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="31" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a27d01116d1f0166360a54b153c5b295e" compoundref="_category_controller_test_8java" startline="70" endline="75">org.zerock.controller.CategoryControllerTest.defaultCategoryIsMain</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" compoundref="_stub_menu_mapper_8java" startline="64" endline="72">org.zerock.menu.StubMenuMapper.getListByCategory</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" prot="public" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.menu.StubMenuMapper.lastUserid</definition>
+        <argsstring></argsstring>
+        <name>lastUserid</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.lastUserid</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>lastUserid: lastUserid 테스트 상태 또는 검증 입력(String). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="36" column="15" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="36" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a54253be030126841740ac16cf72ee554" compoundref="_menu_service_test_8java" startline="112" endline="133">org.zerock.service.MenuServiceTest.bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1adbc0cf9f2c5566fc5e70c2d78286fd73" compoundref="_menu_service_test_8java" startline="99" endline="104">org.zerock.service.MenuServiceTest.categoryReadsAuthenticatedBookmarkStateInOneQuery</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" compoundref="_stub_menu_mapper_8java" startline="107" endline="114">org.zerock.menu.StubMenuMapper.getBookmarkedListByUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" compoundref="_stub_menu_mapper_8java" startline="64" endline="72">org.zerock.menu.StubMenuMapper.getListByCategory</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" prot="public" static="no" mutable="no">
+        <type>RuntimeException</type>
+        <definition>RuntimeException org.zerock.menu.StubMenuMapper.failure</definition>
+        <argsstring></argsstring>
+        <name>failure</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.failure</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>failure: failure 테스트 상태 또는 검증 입력(RuntimeException). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="41" column="25" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="41" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" compoundref="_stub_menu_mapper_8java" startline="107" endline="114">org.zerock.menu.StubMenuMapper.getBookmarkedListByUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" compoundref="_stub_menu_mapper_8java" startline="64" endline="72">org.zerock.menu.StubMenuMapper.getListByCategory</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa48f07fabad87c02ecc0b57546062ccf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref> &gt;</type>
+        <definition>List&lt; MenuVO &gt; org.zerock.menu.StubMenuMapper.getList</definition>
+        <argsstring>()</argsstring>
+        <name>getList</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.getList</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a85c9f9fb2d591cb08225c60b3f8efb19">getList</reimplements>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>StubMenu: 목록을 조회한다.</para>
+<para>테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <simplesect kind="return"><para>List&lt;MenuVO&gt; 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="50" column="13" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="50" bodyend="53"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" compoundref="_stub_menu_mapper_8java" startline="21">org.zerock.menu.StubMenuMapper.rows</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref> &gt;</type>
+        <definition>List&lt; MenuVO &gt; org.zerock.menu.StubMenuMapper.getListByCategory</definition>
+        <argsstring>(String category, String userid)</argsstring>
+        <name>getListByCategory</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.getListByCategory</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>category</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>StubMenu: getListByCategory에서 지정 조건에 맞는 목록을 조회한다.</para>
+<para>본문에서 호출하는 주요 처리: rows.stream().filter((row)-&gt;category.equals(row.getCategory())).collect, rows.stream().filter, rows.stream, category.equals, row.getCategory, Collectors.toList. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>category</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>List&lt;MenuVO&gt; 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="64" column="13" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="64" bodyend="72"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" compoundref="_stub_menu_mapper_8java" startline="41">org.zerock.menu.StubMenuMapper.failure</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" compoundref="_stub_menu_mapper_8java" startline="31">org.zerock.menu.StubMenuMapper.lastCategory</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" compoundref="_stub_menu_mapper_8java" startline="36">org.zerock.menu.StubMenuMapper.lastUserid</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" compoundref="_stub_menu_mapper_8java" startline="21">org.zerock.menu.StubMenuMapper.rows</references>
+        <referencedby refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aaaf3a44649b093b6da3e4b8d5437507b" compoundref="_stub_menu_mapper_8java" startline="95" endline="97">org.zerock.menu.StubMenuMapper.getCountByCategory</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1acd2b63e93c9e4e41ce0f466325ede4dc" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref></type>
+        <definition>MenuVO org.zerock.menu.StubMenuMapper.read</definition>
+        <argsstring>(Long menuId)</argsstring>
+        <name>read</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.read</qualifiedname>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>StubMenu: 식별 조건으로 단건 정보를 조회한다.</para>
+<para>본문에서 호출하는 주요 처리: rows.stream().filter((row)-&gt;menuId.equals(row.getMenuId())).findFirst().orElse, rows.stream().filter((row)-&gt;menuId.equals(row.getMenuId())).findFirst, rows.stream().filter, rows.stream, menuId.equals, row.getMenuId. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref> 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="82" column="15" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="82" bodyend="85"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" compoundref="_stub_menu_mapper_8java" startline="21">org.zerock.menu.StubMenuMapper.rows</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aaaf3a44649b093b6da3e4b8d5437507b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.menu.StubMenuMapper.getCountByCategory</definition>
+        <argsstring>(String category)</argsstring>
+        <name>getCountByCategory</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.getCountByCategory</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>category</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>StubMenu: getCountByCategory에서 조건에 맞는 건수 또는 존재 여부를 조회한다.</para>
+<para>본문에서 호출하는 주요 처리: getListByCategory(category, null).size, getListByCategory. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>category</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="95" column="12" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="95" bodyend="97"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" compoundref="_stub_menu_mapper_8java" startline="64" endline="72">org.zerock.menu.StubMenuMapper.getListByCategory</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref> &gt;</type>
+        <definition>List&lt; MenuVO &gt; org.zerock.menu.StubMenuMapper.getBookmarkedListByUserid</definition>
+        <argsstring>(String userid)</argsstring>
+        <name>getBookmarkedListByUserid</name>
+        <qualifiedname>org.zerock.menu.StubMenuMapper.getBookmarkedListByUserid</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>StubMenu: getBookmarkedListByUserid에서 대상 정보를 조회한다.</para>
+<para>본문에서 호출하는 주요 처리: rows.stream().filter(MenuVO::isBookmarked).collect, rows.stream().filter, rows.stream, Collectors.toList. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>List&lt;MenuVO&gt; 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="107" column="13" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="107" bodyend="114"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" compoundref="_stub_menu_mapper_8java" startline="41">org.zerock.menu.StubMenuMapper.failure</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" compoundref="_stub_menu_mapper_8java" startline="36">org.zerock.menu.StubMenuMapper.lastUserid</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" compoundref="_stub_menu_mapper_8java" startline="21">org.zerock.menu.StubMenuMapper.rows</references>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a0e420717652f6fefd687dd9f0da71be5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref> &gt;</type>
+        <definition>List&lt; MenuVO &gt; org.zerock.mapper.MenuMapper.getListByCategory</definition>
+        <argsstring>(@Param(&quot;category&quot;) String category, @Param(&quot;userid&quot;) String userid)</argsstring>
+        <name>getListByCategory</name>
+        <qualifiedname>org.zerock.mapper.MenuMapper.getListByCategory</qualifiedname>
+        <param>
+          <type>@Param(&quot;category&quot;) String</type>
+          <declname>category</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 메뉴 조회: getListByCategory에서 지정 조건에 맞는 목록을 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MenuMapper의 statement getListByCategory에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MenuMapper.xml. SQL 종류: select; 참조 테이블: tbl_bookmark, tbl_menu. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>category</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MenuMapper.java" line="31" column="13"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a4211a6136afa4557b2340902fe70a72a" compoundref="_menu_service_impl_8java" startline="52" endline="57">org.zerock.service.MenuServiceImpl.getListByCategory</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1ad1bdfa900ec7ca8918ecd1405fd3cb09" compoundref="_bookmark_oracle_i_t_8java" startline="118" endline="127">org.zerock.service.BookmarkOracleIT.usersAreIndependentAndCategoryLoadsBothStateAndCount</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref></type>
+        <definition>MenuVO org.zerock.mapper.MenuMapper.read</definition>
+        <argsstring>(@Param(&quot;menuId&quot;) Long menuId)</argsstring>
+        <name>read</name>
+        <qualifiedname>org.zerock.mapper.MenuMapper.read</qualifiedname>
+        <param>
+          <type>@Param(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 메뉴 조회: 식별 조건으로 단건 정보를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MenuMapper의 statement read에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MenuMapper.xml. SQL 종류: select; 참조 테이블: tbl_menu. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조회된 대상 데이터. 단건 Mapper 조회에서 대상 행이 없으면 null일 수 있다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MenuMapper.java" line="40" column="15"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ab681920214a502a948b8d8417ef2bb67" compoundref="_menu_service_impl_8java" startline="68" endline="73">org.zerock.service.MenuServiceImpl.get</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a0d58ec54c2212ab8048426370e9f9d39" compoundref="_bookmark_service_impl_8java" startline="169" endline="173">org.zerock.service.BookmarkServiceImpl.getStatus</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aef379bd650d50ffdf2e3b217b9f7199b" compoundref="_menu_review_service_impl_8java" startline="62" endline="67">org.zerock.service.MenuReviewServiceImpl.requireMenu</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1af76e949d5f1fb6a4c9efafdb50cc29e3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.MenuMapper.getCountByCategory</definition>
+        <argsstring>(@Param(&quot;category&quot;) String category)</argsstring>
+        <name>getCountByCategory</name>
+        <qualifiedname>org.zerock.mapper.MenuMapper.getCountByCategory</qualifiedname>
+        <param>
+          <type>@Param(&quot;category&quot;) String</type>
+          <declname>category</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 메뉴 조회: getCountByCategory에서 조건에 맞는 건수 또는 존재 여부를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MenuMapper의 statement getCountByCategory에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MenuMapper.xml. SQL 종류: select; 참조 테이블: tbl_menu. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>category</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>countByCategory 처리 데이터(int) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MenuMapper.java" line="49" column="12"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a0720c522b459ee5a273cf083ac5084d0" compoundref="_menu_service_impl_8java" startline="83" endline="86">org.zerock.service.MenuServiceImpl.getCountByCategory</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1ae2cbcb17bf75dd292f03e0d61a81808b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref> &gt;</type>
+        <definition>List&lt; MenuVO &gt; org.zerock.mapper.MenuMapper.getBookmarkedListByUserid</definition>
+        <argsstring>(@Param(&quot;userid&quot;) String userid)</argsstring>
+        <name>getBookmarkedListByUserid</name>
+        <qualifiedname>org.zerock.mapper.MenuMapper.getBookmarkedListByUserid</qualifiedname>
+        <param>
+          <type>@Param(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 메뉴 조회: getBookmarkedListByUserid에서 대상 정보를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.MenuMapper의 statement getBookmarkedListByUserid에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MenuMapper.xml. SQL 종류: select; 참조 테이블: tbl_bookmark, tbl_menu. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/MenuMapper.java" line="58" column="13"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1aa4678c40c5a9c99ec5afd024f5b35ec7" compoundref="_menu_service_impl_8java" startline="96" endline="101">org.zerock.service.MenuServiceImpl.getBookmarkedListByUserid</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Test fixture only: production always uses MyBatis and Oracle. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>StubMenu 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1menu" kindref="compound">org.zerock.menu</ref>. 테스트 소스에 선언되어 있다. 구현 인터페이스: <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref>. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>org.zerock.menu.StubMenuMapper</label>
+        <link refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.mapper.MenuMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.menu.StubMenuMapper</label>
+        <link refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.mapper.MenuMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/menu/StubMenuMapper.java" line="15" column="7" bodyfile="src/test/java/org/zerock/menu/StubMenuMapper.java" bodystart="15" bodyend="115"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>calls</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>failure</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>getBookmarkedListByUserid</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1ae2cbcb17bf75dd292f03e0d61a81808b" prot="public" virt="non-virtual" ambiguityscope="org::zerock::mapper::MenuMapper."><scope>org::zerock::menu::StubMenuMapper</scope><name>getBookmarkedListByUserid</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aaaf3a44649b093b6da3e4b8d5437507b" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>getCountByCategory</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1af76e949d5f1fb6a4c9efafdb50cc29e3" prot="public" virt="non-virtual" ambiguityscope="org::zerock::mapper::MenuMapper."><scope>org::zerock::menu::StubMenuMapper</scope><name>getCountByCategory</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa48f07fabad87c02ecc0b57546062ccf" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>getList</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>getListByCategory</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a0e420717652f6fefd687dd9f0da71be5" prot="public" virt="non-virtual" ambiguityscope="org::zerock::mapper::MenuMapper."><scope>org::zerock::menu::StubMenuMapper</scope><name>getListByCategory</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>lastCategory</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>lastUserid</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1acd2b63e93c9e4e41ce0f466325ede4dc" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>read</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" prot="public" virt="non-virtual" ambiguityscope="org::zerock::mapper::MenuMapper."><scope>org::zerock::menu::StubMenuMapper</scope><name>read</name></member>
+      <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" prot="public" virt="non-virtual"><scope>org::zerock::menu::StubMenuMapper</scope><name>rows</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

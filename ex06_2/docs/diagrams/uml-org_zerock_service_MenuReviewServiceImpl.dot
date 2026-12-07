@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuReviewServiceImpl" [label="org.zerock.service\nMenuReviewServiceImpl\n- menus: MenuMapper\n- reviews: MenuReviewMapper\n+ MenuReviewServiceImpl(menus: MenuMapper, reviews: MenuReviewMapper): 생성자\n- requireMenu(menuId: Long): MenuVO\n- lock(menuId: Long): void\n- authenticatedUser(): String\n- validate(score: Integer, text: String): String\n- owned(menuId: Long, reviewId: Long, userid: String, allowAdmin: boolean): MenuReviewVO\n+ getPage(menuId: Long, requestedPage: int): MenuReviewPage\n+ getSummary(menuId: Long): MenuReviewSummary\n+ getListByUserid(userid: String): List<MenuReviewVO>\n+ register(menuId: Long, score: Integer, text: String): void\n+ modify(menuId: Long, reviewId: Long, score: Integer, text: String): void\n+ remove(menuId: Long, reviewId: Long): void\n- refresh(menuId: Long): void\n- failure(status: HttpStatus, message: String): ResponseStatusException {static}"];
+"org_zerock_service_MenuReviewService" [label="org.zerock.service.MenuReviewService"];
+"org_zerock_mapper_MenuMapper" [label="org.zerock.mapper.MenuMapper"];
+"org_zerock_mapper_MenuReviewMapper" [label="org.zerock.mapper.MenuReviewMapper"];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service.MenuReviewOracleIT"];
+"org_zerock_service_MenuReviewServiceTest" [label="org.zerock.service.MenuReviewServiceTest"];
+"org_zerock_service_MenuReviewServiceImpl" -> "org_zerock_service_MenuReviewService" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_MenuReviewServiceImpl" -> "org_zerock_mapper_MenuMapper" [label="생성자 전달"];
+"org_zerock_service_MenuReviewServiceImpl" -> "org_zerock_mapper_MenuReviewMapper" [label="생성자 전달"];
+"org_zerock_service_MenuReviewOracleIT" -> "org_zerock_service_MenuReviewServiceImpl" [label="메서드 호출"];
+"org_zerock_service_MenuReviewServiceTest" -> "org_zerock_service_MenuReviewServiceImpl" [label="메서드 호출"];
+}

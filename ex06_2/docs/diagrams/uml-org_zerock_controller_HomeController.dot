@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_HomeController" [label="org.zerock.controller\nHomeController\n- dailyDietService: DailyDietService\n- dailyReviewService: DailyReviewService\n- schoolMenuWeek: SchoolMenuWeek\n- logger: Logger {static}\n+ home(locale: Locale, model: Model): String\n+ main(principal: Principal, model: Model, reviewPage: int, reviewMeal: String): String\n+ signup(): String"];
+"org_zerock_service_DailyDietService" [label="org.zerock.service.DailyDietService"];
+"org_zerock_service_DailyReviewService" [label="org.zerock.service.DailyReviewService"];
+"org_zerock_service_SchoolMenuWeek" [label="org.zerock.service.SchoolMenuWeek"];
+"org_zerock_controller_HomeController" -> "org_zerock_service_DailyDietService" [label="의존성 주입"];
+"org_zerock_controller_HomeController" -> "org_zerock_service_DailyReviewService" [label="의존성 주입"];
+"org_zerock_controller_HomeController" -> "org_zerock_service_SchoolMenuWeek" [label="의존성 주입"];
+}

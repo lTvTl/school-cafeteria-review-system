@@ -1,0 +1,15 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuReviewService" [label="org.zerock.service\n«interface» MenuReviewService\n+ getPage(menuId: Long, page: int): MenuReviewPage\n+ getSummary(menuId: Long): MenuReviewSummary\n+ getListByUserid(userid: String): List<MenuReviewVO>\n+ register(menuId: Long, score: Integer, text: String): void\n+ modify(menuId: Long, reviewId: Long, score: Integer, text: String): void\n+ remove(menuId: Long, reviewId: Long): void"];
+"org_zerock_controller_MemberController" [label="org.zerock.controller.MemberController"];
+"org_zerock_controller_MenuController" [label="org.zerock.controller.MenuController"];
+"org_zerock_controller_MenuPopupReviewController" [label="org.zerock.controller.MenuPopupReviewController"];
+"org_zerock_service_MenuReviewServiceImpl" [label="org.zerock.service.MenuReviewServiceImpl"];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service.MenuReviewOracleIT"];
+"org_zerock_service_MenuReviewServiceTest" [label="org.zerock.service.MenuReviewServiceTest"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_MenuReviewService" [label="의존성 주입"];
+"org_zerock_controller_MenuController" -> "org_zerock_service_MenuReviewService" [label="생성자 전달"];
+"org_zerock_controller_MenuPopupReviewController" -> "org_zerock_service_MenuReviewService" [label="생성자 전달"];
+"org_zerock_service_MenuReviewServiceImpl" -> "org_zerock_service_MenuReviewService" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_MenuReviewOracleIT" -> "org_zerock_service_MenuReviewService" [label="멤버 연관"];
+"org_zerock_service_MenuReviewServiceTest" -> "org_zerock_service_MenuReviewService" [label="멤버 연관"];
+}

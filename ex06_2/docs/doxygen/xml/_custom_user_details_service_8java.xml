@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_custom_user_details_service_8java" kind="file" language="Java">
+    <compoundname>CustomUserDetailsService.java</compoundname>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.security.core.userdetails.UserDetails</includes>
+    <includes local="no">org.springframework.security.core.userdetails.UserDetailsService</includes>
+    <includes local="no">org.springframework.security.core.userdetails.UsernameNotFoundException</includes>
+    <includes local="no">org.zerock.domain.MemberVO</includes>
+    <includes local="no">org.zerock.mapper.MemberMapper</includes>
+    <includes local="no">org.zerock.security.domain.CustomUser</includes>
+    <includes local="no">lombok.Setter</includes>
+    <includes local="no">lombok.extern.log4j.Log4j</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/security/CustomUserDetailsService.java</label>
+        <link refid="_custom_user_details_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>lombok.Setter</label>
+      </node>
+      <node id="10">
+        <label>lombok.extern.log4j.Log4j</label>
+      </node>
+      <node id="2">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.security.core.userdetails.UserDetails</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.security.core.userdetails.UserDetailsService</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.security.core.userdetails.UsernameNotFoundException</label>
+      </node>
+      <node id="6">
+        <label>org.zerock.domain.MemberVO</label>
+      </node>
+      <node id="7">
+        <label>org.zerock.mapper.MemberMapper</label>
+      </node>
+      <node id="8">
+        <label>org.zerock.security.domain.CustomUser</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service" prot="public">org::zerock::security::CustomUserDetailsService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1security">org::zerock::security</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.security;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.userdetails.UserDetails;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.userdetails.UserDetailsService;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.userdetails.UsernameNotFoundException;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MemberVO;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.MemberMapper;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.security.domain.CustomUser;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Setter;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.extern.log4j.Log4j;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal">@Log4j</highlight></codeline>
+<codeline lineno="21" refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service" kindref="compound">CustomUserDetailsService</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/>UserDetailsService<sp/>{</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>@Setter(onMethod_<sp/>=<sp/>{<sp/>@Autowired<sp/>})</highlight></codeline>
+<codeline lineno="28" refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1aae80e2482c9aea75fa0dfb07548519fa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kindref="compound">MemberMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1aae80e2482c9aea75fa0dfb07548519fa" kindref="member">memberMapper</ref>;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="39" refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1ad9337489caec2a2b05a60881765a366b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>UserDetails<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1ad9337489caec2a2b05a60881765a366b" kindref="member">loadUserByUsername</ref>(String<sp/>userName)<sp/></highlight><highlight class="keywordflow">throws</highlight><highlight class="normal"><sp/>UsernameNotFoundException<sp/>{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.warn(</highlight><highlight class="stringliteral">&quot;Load<sp/>User<sp/>By<sp/>UserName<sp/>:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>userName);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>userName<sp/>means<sp/>userid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/>vo<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1aae80e2482c9aea75fa0dfb07548519fa" kindref="member">memberMapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a7640ea1d4b43bf70770c4fa881945f24" kindref="member">read</ref>(userName);</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log.warn(</highlight><highlight class="stringliteral">&quot;queried<sp/>by<sp/>member<sp/>mapper:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>vo);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>vo<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>?<sp/>null<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1aa2605cecc995d956c56c0ef366a40c93" kindref="member">CustomUser</ref>(vo);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/security/CustomUserDetailsService.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+<map id="org.zerock.mapper.BoardMapper.update" name="org.zerock.mapper.BoardMapper.update">
+<area shape="rect" id="Node000001" title="게시글 수정" alt="" coords="220,13,473,40"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#ad7995107a6b1c58f51aaf23fa98eaab7" title="게시글 본문과 첨부파일 목록을 수정한다." alt="" coords="5,5,172,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,27,172,29,172,24,207,26"/>
+</map>

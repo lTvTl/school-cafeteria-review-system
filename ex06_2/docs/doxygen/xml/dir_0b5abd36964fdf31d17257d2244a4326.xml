@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_0b5abd36964fdf31d17257d2244a4326" kind="dir">
+    <compoundname>src/test/java/org/zerock/controller</compoundname>
+    <innerfile refid="_admin_controller_tests_8java">AdminControllerTests.java</innerfile>
+    <innerfile refid="_bookmark_controller_test_8java">BookmarkControllerTest.java</innerfile>
+    <innerfile refid="_category_controller_test_8java">CategoryControllerTest.java</innerfile>
+    <innerfile refid="_daily_review_controller_test_8java">DailyReviewControllerTest.java</innerfile>
+    <innerfile refid="_home_controller_tests_8java">HomeControllerTests.java</innerfile>
+    <innerfile refid="_menu_controller_test_8java">MenuControllerTest.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/test/java/org/zerock/controller/"/>
+  </compounddef>
+</doxygen>

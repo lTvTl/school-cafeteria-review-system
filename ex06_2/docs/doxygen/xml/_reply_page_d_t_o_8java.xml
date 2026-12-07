@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_reply_page_d_t_o_8java" kind="file" language="Java">
+    <compoundname>ReplyPageDTO.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">lombok.AllArgsConstructor</includes>
+    <includes local="no">lombok.Data</includes>
+    <includes local="no">lombok.Getter</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/ReplyPageDTO.java</label>
+        <link refid="_reply_page_d_t_o_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>lombok.AllArgsConstructor</label>
+      </node>
+      <node id="4">
+        <label>lombok.Data</label>
+      </node>
+      <node id="5">
+        <label>lombok.Getter</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o" prot="public">org::zerock::domain::ReplyPageDTO</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.AllArgsConstructor;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Data;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Getter;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal">@Data</highlight></codeline>
+<codeline lineno="16"><highlight class="normal">@AllArgsConstructor</highlight></codeline>
+<codeline lineno="17"><highlight class="normal">@Getter</highlight></codeline>
+<codeline lineno="18" refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o" kindref="compound">ReplyPageDTO</ref><sp/>{</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o_1a61b8e8a17be9f32231a5325aef8ea6e9" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o_1a61b8e8a17be9f32231a5325aef8ea6e9" kindref="member">replyCnt</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o_1a90eadbd69ebcf8d52f384f5474dd43c8" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>List&lt;ReplyVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o_1a90eadbd69ebcf8d52f384f5474dd43c8" kindref="member">list</ref>;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/ReplyPageDTO.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_2e61ec86bd0b0ea42a99c827ad588c1e" kind="dir">
+    <compoundname>src/test/java/org/zerock/menu</compoundname>
+    <innerfile refid="_stub_menu_mapper_8java">StubMenuMapper.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/test/java/org/zerock/menu/"/>
+  </compounddef>
+</doxygen>

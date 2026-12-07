@@ -1,0 +1,3 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_UploadController" [label="org.zerock.controller\nUploadController\n+ uploadForm(): void\n+ uploadFormPost(uploadFile: MultipartFile[], model: Model): void\n+ uploadAjax(): void\n- getFolder(): String\n- checkImageType(file: File): boolean\n+ uploadAjaxPost(uploadFile: MultipartFile[]): ResponseEntity<List<AttachFileDTO>>\n+ getFile(fileName: String): ResponseEntity<byte[]>\n+ downloadFile(userAgent: String, fileName: String): ResponseEntity<Resource>\n+ deleteFile(fileName: String, type: String): ResponseEntity<String>"];
+}

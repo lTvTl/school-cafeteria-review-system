@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_DailyReviewBrowserIT" [label="org.zerock.service\nDailyReviewBrowserIT\n+ realBrowserCrudHoverKeyboardTouchAndIsolation(): void"];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service.MenuReviewOracleIT"];
+"org_zerock_service_DailyReviewBrowserIT" -> "org_zerock_service_MenuReviewOracleIT" [label="메서드 호출"];
+}

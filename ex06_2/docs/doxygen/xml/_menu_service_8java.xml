@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_service_8java" kind="file" language="Java">
+    <compoundname>MenuService.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.zerock.domain.MenuVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/MenuService.java</label>
+        <link refid="_menu_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.MenuVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" prot="public">org::zerock::service::MenuService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuVO;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">MenuService</ref><sp/>{</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1ae03ce75a97ae5b8f8068b6e78080dc2c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1ae03ce75a97ae5b8f8068b6e78080dc2c" kindref="member">getList</ref>();</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a97f49eff68ed1c45bbd2a16c38277826" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a97f49eff68ed1c45bbd2a16c38277826" kindref="member">getListByCategory</ref>(String<sp/>category);</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a9477e5d024d35ba1fa13b751530bd6b5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/></highlight><highlight class="keyword">get</highlight><highlight class="normal">(Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a63184d9d9e102b89f271a660f8fc72c9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a63184d9d9e102b89f271a660f8fc72c9" kindref="member">getCountByCategory</ref>(String<sp/>category);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a6bc66464532869dd3f554e14d5d8b341" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a6bc66464532869dd3f554e14d5d8b341" kindref="member">getBookmarkedListByUserid</ref>(String<sp/>userid);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/MenuService.java"/>
+  </compounddef>
+</doxygen>

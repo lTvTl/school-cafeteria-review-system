@@ -1,0 +1,6 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuReviewHttpIT_Client" [label="org.zerock.service\nClient\n~ cookies: CookieManager\n~ get(path: String): Response\n~ post(path: String, values: Map<String,String>): Response\n~ request(path: String, values: Map<String,String>): Response"];
+"org_zerock_service_MenuReviewHttpIT" [label="org.zerock.service.MenuReviewHttpIT"];
+"org_zerock_service_MenuReviewHttpIT" -> "org_zerock_service_MenuReviewHttpIT_Client" [label="멤버 연관"];
+"org_zerock_service_MenuReviewHttpIT" -> "org_zerock_service_MenuReviewHttpIT_Client" [label="멤버 연관"];
+}

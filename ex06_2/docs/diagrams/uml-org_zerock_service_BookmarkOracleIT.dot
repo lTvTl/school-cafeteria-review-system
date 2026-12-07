@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_BookmarkOracleIT" [label="org.zerock.service\nBookmarkOracleIT\n- mapper: BookmarkMapper {static}\n- diets: DailyDietMapper {static}\n- fixture: MenuReviewOracleIT\n- service: BookmarkService\n- dietId: Long\n+ connect(): void {static}\n+ setup(): void\n- transactional(delegate: BookmarkMapper): BookmarkService\n+ cleanup(): void\n- storedCount(): int\n+ addRemoveAndRepeatedRequestsKeepAuthoritativeCount(): void\n+ usersAreIndependentAndCategoryLoadsBothStateAndCount(): void\n+ missingMenuAndAnonymousWritesAreBlocked(): void\n+ uniqueConstraintStopsOutOfServiceDuplicate(): void\n+ countFailureRollsBackInsertAndDelete(): void\n+ bookmarkDoesNotChangeFoodReviewsAndDietReadsTheSameState(): void\n- simultaneous(first: String, second: String, removeFirst: boolean): void\n+ concurrentDuplicateHasExactlyOneRow(): void\n+ concurrentDifferentUsersAndMixedMutationsKeepCount(): void"];
+"org_zerock_mapper_BookmarkMapper" [label="org.zerock.mapper.BookmarkMapper"];
+"org_zerock_mapper_DailyDietMapper" [label="org.zerock.mapper.DailyDietMapper"];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service.MenuReviewOracleIT"];
+"org_zerock_service_BookmarkService" [label="org.zerock.service.BookmarkService"];
+"org_zerock_service_BookmarkServiceImpl" [label="org.zerock.service.BookmarkServiceImpl"];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_mapper_BookmarkMapper" [label="멤버 연관"];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_mapper_DailyDietMapper" [label="멤버 연관"];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_service_MenuReviewOracleIT" [label="멤버 연관"];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_service_BookmarkService" [label="멤버 연관"];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_service_BookmarkServiceImpl" [label="메서드 호출"];
+}

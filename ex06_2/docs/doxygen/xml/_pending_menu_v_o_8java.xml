@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_pending_menu_v_o_8java" kind="file" language="Java">
+    <compoundname>PendingMenuVO.java</compoundname>
+    <includes local="no">lombok.Getter</includes>
+    <includes local="no">lombok.Setter</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/PendingMenuVO.java</label>
+        <link refid="_pending_menu_v_o_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>lombok.Getter</label>
+      </node>
+      <node id="3">
+        <label>lombok.Setter</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o" prot="public">org::zerock::domain::PendingMenuVO</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Getter;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Setter;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal">@Getter</highlight></codeline>
+<codeline lineno="12"><highlight class="normal">@Setter</highlight></codeline>
+<codeline lineno="13" refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o" kindref="compound">PendingMenuVO</ref><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/>{</highlight></codeline>
+<codeline lineno="18" refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o_1a8e25dde9e3e324a8a382bd6a8757c412" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o_1a8e25dde9e3e324a8a382bd6a8757c412" kindref="member">firstDay</ref>;</highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o_1a12d48d257b458c3b49c7c5d0844536d1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o_1a12d48d257b458c3b49c7c5d0844536d1" kindref="member">servings</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/PendingMenuVO.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_custom_access_denied_handler_8java" kind="file" language="Java">
+    <compoundname>CustomAccessDeniedHandler.java</compoundname>
+    <includes local="no">java.io.IOException</includes>
+    <includes local="no">javax.servlet.ServletException</includes>
+    <includes local="no">javax.servlet.http.HttpServletRequest</includes>
+    <includes local="no">javax.servlet.http.HttpServletResponse</includes>
+    <includes local="no">org.springframework.security.access.AccessDeniedException</includes>
+    <includes local="no">org.springframework.security.web.access.AccessDeniedHandler</includes>
+    <includes local="no">lombok.extern.log4j.Log4j</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/security/CustomAccessDeniedHandler.java</label>
+        <link refid="_custom_access_denied_handler_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.io.IOException</label>
+      </node>
+      <node id="3">
+        <label>javax.servlet.ServletException</label>
+      </node>
+      <node id="4">
+        <label>javax.servlet.http.HttpServletRequest</label>
+      </node>
+      <node id="5">
+        <label>javax.servlet.http.HttpServletResponse</label>
+      </node>
+      <node id="8">
+        <label>lombok.extern.log4j.Log4j</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.access.AccessDeniedException</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.security.web.access.AccessDeniedHandler</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler" prot="public">org::zerock::security::CustomAccessDeniedHandler</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1security">org::zerock::security</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.security;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.io.IOException;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.ServletException;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.http.HttpServletRequest;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.http.HttpServletResponse;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.access.AccessDeniedException;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.web.access.AccessDeniedHandler;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.extern.log4j.Log4j;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal">@Log4j</highlight></codeline>
+<codeline lineno="20" refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler" kindref="compound">CustomAccessDeniedHandler</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/>AccessDeniedHandler<sp/>{</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="33" refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler_1a586edcec413417f73212e515834c290b" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler_1a586edcec413417f73212e515834c290b" kindref="member">handle</ref>(HttpServletRequest<sp/>request,<sp/></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>HttpServletResponse<sp/>response,<sp/>AccessDeniedException<sp/>accessException)</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throws</highlight><highlight class="normal"><sp/>IOException,<sp/>ServletException<sp/>{</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/>log.error(</highlight><highlight class="stringliteral">&quot;Access<sp/>Denied<sp/>Handler&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>log.error(</highlight><highlight class="stringliteral">&quot;Redirect....&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>response.sendRedirect(</highlight><highlight class="stringliteral">&quot;/accessError&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/security/CustomAccessDeniedHandler.java"/>
+  </compounddef>
+</doxygen>

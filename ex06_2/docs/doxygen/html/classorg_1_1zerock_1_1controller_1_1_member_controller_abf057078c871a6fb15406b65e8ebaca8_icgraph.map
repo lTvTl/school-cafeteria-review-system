@@ -1,0 +1,4 @@
+<map id="org.zerock.controller.MemberController.mypage" name="org.zerock.controller.MemberController.mypage">
+<area shape="rect" id="Node000001" title="마이페이지 조회 (GET /mypage)" alt="" coords="5,29,196,72"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="130,14,120,10,100,8,83,10,72,15,68,21,69,30,64,28,62,19,69,10,81,5,101,3,121,5,135,14"/>
+</map>

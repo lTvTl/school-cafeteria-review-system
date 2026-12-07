@@ -1,0 +1,879 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: org.zerock.service.DailyReviewServiceImpl 클래스 참조</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html','','classorg_1_1zerock_1_1service_1_1_daily_review_service_impl-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">org.zerock.service.DailyReviewServiceImpl 클래스 참조</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성.  
+ <a href="#details">더 자세히 ...</a></p>
+<div class="dynheader">
+org.zerock.service.DailyReviewServiceImpl에 대한 상속 다이어그램 : </div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl__inherit__graph.svg" width="186" height="507"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+org.zerock.service.DailyReviewServiceImpl에 대한 협력 다이어그램:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl__coll__graph.svg" width="384" height="638"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 멤버 함수</h2></td></tr>
+<tr class="memitem:ad733513cba189720ce8e3eed2f1fabab" id="r_ad733513cba189720ce8e3eed2f1fabab"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad733513cba189720ce8e3eed2f1fabab">DailyReviewServiceImpl</a> (<a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html">DailyReviewMapper</a> reviews)</td></tr>
+<tr class="memdesc:ad733513cba189720ce8e3eed2f1fabab"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:afb0d61fd0202f7e2be29aa04a7527ff4" id="r_afb0d61fd0202f7e2be29aa04a7527ff4"><td class="memItemLeft"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_page.html">DailyReviewPage</a>&#160;</td><td class="memItemRight"><a class="el" href="#afb0d61fd0202f7e2be29aa04a7527ff4">getPage</a> (int requestedPage, String mealTime)</td></tr>
+<tr class="memdesc:afb0d61fd0202f7e2be29aa04a7527ff4"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a3f4f52a044324dbaa67cdb3bae536df1" id="r_a3f4f52a044324dbaa67cdb3bae536df1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3f4f52a044324dbaa67cdb3bae536df1">register</a> (Integer score, String text, String mealTime)</td></tr>
+<tr class="memdesc:a3f4f52a044324dbaa67cdb3bae536df1"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a43564e5adda30ae6ef429ac403befa18" id="r_a43564e5adda30ae6ef429ac403befa18"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a43564e5adda30ae6ef429ac403befa18">modify</a> (Long reviewId, Integer score, String text)</td></tr>
+<tr class="memdesc:a43564e5adda30ae6ef429ac403befa18"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a65f73083ea56744c995f5e5fe5de7763" id="r_a65f73083ea56744c995f5e5fe5de7763"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a65f73083ea56744c995f5e5fe5de7763">remove</a> (Long reviewId)</td></tr>
+<tr class="memdesc:a65f73083ea56744c995f5e5fe5de7763"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private 멤버 함수</h2></td></tr>
+<tr class="memitem:ab98e410b030edd780d42cae839089a08" id="r_ab98e410b030edd780d42cae839089a08"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="#ab98e410b030edd780d42cae839089a08">currentUser</a> ()</td></tr>
+<tr class="memdesc:ab98e410b030edd780d42cae839089a08"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:aacf11b6fdaf9fb704797438215bda087" id="r_aacf11b6fdaf9fb704797438215bda087"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="#aacf11b6fdaf9fb704797438215bda087">authenticatedUser</a> ()</td></tr>
+<tr class="memdesc:aacf11b6fdaf9fb704797438215bda087"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a3d729e5bd9cd5767ab7b4fcd60a59169" id="r_a3d729e5bd9cd5767ab7b4fcd60a59169"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="#a3d729e5bd9cd5767ab7b4fcd60a59169">validate</a> (Integer score, String text)</td></tr>
+<tr class="memdesc:a3d729e5bd9cd5767ab7b4fcd60a59169"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a2763d63905f09819479f0f17adc6ea0a" id="r_a2763d63905f09819479f0f17adc6ea0a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2763d63905f09819479f0f17adc6ea0a">lock</a> (String userid)</td></tr>
+<tr class="memdesc:a2763d63905f09819479f0f17adc6ea0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a5dcaf32c0ed7b59b5517a96f39bce426" id="r_a5dcaf32c0ed7b59b5517a96f39bce426"><td class="memItemLeft"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5dcaf32c0ed7b59b5517a96f39bce426">owned</a> (Long reviewId, String userid, boolean allowAdmin)</td></tr>
+<tr class="memdesc:a5dcaf32c0ed7b59b5517a96f39bce426"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+정적 Private 멤버 함수</h2></td></tr>
+<tr class="memitem:a7d94839261ef391ff3331db637717a1d" id="r_a7d94839261ef391ff3331db637717a1d"><td class="memItemLeft">static ResponseStatusException&#160;</td><td class="memItemRight"><a class="el" href="#a7d94839261ef391ff3331db637717a1d">failure</a> (HttpStatus status, String message)</td></tr>
+<tr class="memdesc:a7d94839261ef391ff3331db637717a1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private 속성</h2></td></tr>
+<tr class="memitem:a805ff2c4c3b71ad8fc0be1b791449844" id="r_a805ff2c4c3b71ad8fc0be1b791449844"><td class="memItemLeft">final <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html">DailyReviewMapper</a>&#160;</td><td class="memItemRight"><a class="el" href="#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a></td></tr>
+<tr class="memdesc:a805ff2c4c3b71ad8fc0be1b791449844"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">상세한 설명</h2>
+<div class="textblock"><p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰 처리를 담당하는 서비스</p>
+<p>패키지 <a class="el" href="namespaceorg_1_1zerock_1_1service.html">org.zerock.service</a>. 운영 소스에 선언되어 있다. 구현 인터페이스: <a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성.">DailyReviewService</a>. </p><dl class="section see"><dt>참고</dt><dd><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성.">org.zerock.mapper.DailyReviewMapper</a> </dd></dl>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00024">24</a> 번째 라인에서 정의되었습니다.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">생성자 &amp; 소멸자 문서화</h2>
+<a id="ad733513cba189720ce8e3eed2f1fabab" name="ad733513cba189720ce8e3eed2f1fabab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad733513cba189720ce8e3eed2f1fabab">&#9670;&#160;</a></span>DailyReviewServiceImpl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">org.zerock.service.DailyReviewServiceImpl.DailyReviewServiceImpl </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html">DailyReviewMapper</a></td>          <td class="paramname"><span class="paramname"><em>reviews</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰 객체의 초기 상태와 의존 객체를 설정한다.</p>
+<p>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reviews</td><td>리뷰 목록 또는 리뷰 데이터 접근 객체. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00039">39</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   39</span>{ this.reviews = reviews; }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00030">reviews</a>.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_oracle_i_t_8java_source.html#l00074">org.zerock.service.DailyReviewOracleIT.setup()</a>, <a class="el" href="_daily_review_service_test_8java_source.html#l00084">org.zerock.service.DailyReviewServiceTest.setup()</a>.</p>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_ad733513cba189720ce8e3eed2f1fabab_icgraph.svg" width="442" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">멤버 함수 문서화</h2>
+<a id="aacf11b6fdaf9fb704797438215bda087" name="aacf11b6fdaf9fb704797438215bda087"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacf11b6fdaf9fb704797438215bda087">&#9670;&#160;</a></span>authenticatedUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">String org.zerock.service.DailyReviewServiceImpl.authenticatedUser </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰: 로그인 여부를 확인하고 사용자 아이디를 반환한다.</p>
+<p>본문에서 호출하는 주요 처리: currentUser, failure. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="section return"><dt>반환값</dt><dd>인증된 회원 아이디. 미인증 요청은 예외로 거부한다. </dd></dl>
+<dl class="exception"><dt>예외</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ResponseStatusException</td><td>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00060">60</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>                                       {</div>
+<div class="line"><span class="lineno">   61</span>        String user = currentUser();</div>
+<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">if</span> (user == <span class="keyword">null</span>) <span class="keywordflow">throw</span> failure(HttpStatus.UNAUTHORIZED, <span class="stringliteral">&quot;로그인 후 리뷰를 작성해 주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">   63</span>        <span class="keywordflow">return</span> user;</div>
+<div class="line"><span class="lineno">   64</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00047">currentUser()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00226">failure()</a>.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00189">modify()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00154">register()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00210">remove()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_aacf11b6fdaf9fb704797438215bda087_cgraph.svg" width="510" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_aacf11b6fdaf9fb704797438215bda087_icgraph.svg" width="484" height="187"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab98e410b030edd780d42cae839089a08" name="ab98e410b030edd780d42cae839089a08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab98e410b030edd780d42cae839089a08">&#9670;&#160;</a></span>currentUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">String org.zerock.service.DailyReviewServiceImpl.currentUser </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰: 로그인 사용자 아이디 또는 null을 반환한다.</p>
+<p>본문에서 호출하는 주요 처리: SecurityContextHolder.getContext().getAuthentication, SecurityContextHolder.getContext, auth.isAuthenticated, auth.getName. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. </p><dl class="section return"><dt>반환값</dt><dd>인증된 회원 아이디. 인증이 없거나 익명 사용자이면 null. </dd></dl>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00047">47</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   47</span>                                 {</div>
+<div class="line"><span class="lineno">   48</span>        Authentication auth = SecurityContextHolder.getContext().getAuthentication();</div>
+<div class="line"><span class="lineno">   49</span>        <span class="keywordflow">return</span> auth == <span class="keyword">null</span> || !auth.isAuthenticated() || auth instanceof AnonymousAuthenticationToken</div>
+<div class="line"><span class="lineno">   50</span>                ? null : auth.getName();</div>
+<div class="line"><span class="lineno">   51</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00060">authenticatedUser()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00127">getPage()</a>.</p>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_ab98e410b030edd780d42cae839089a08_icgraph.svg" width="739" height="211"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a7d94839261ef391ff3331db637717a1d" name="a7d94839261ef391ff3331db637717a1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d94839261ef391ff3331db637717a1d">&#9670;&#160;</a></span>failure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ResponseStatusException org.zerock.service.DailyReviewServiceImpl.failure </td>
+          <td>(</td>
+          <td class="paramtype">HttpStatus</td>          <td class="paramname"><span class="paramname"><em>status</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>message</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰: HTTP 상태를 포함하는 예외 객체를 생성한다.</p>
+<p>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">status</td><td>응답 HTTP 상태. </td></tr>
+    <tr><td class="paramname">message</td><td>오류 설명. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>전달받은 HTTP 상태와 메시지를 보관하는 ResponseStatusException 객체. 이 메서드 자체는 객체를 반환한다. </dd></dl>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00226">226</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  226</span>                                                                                      {</div>
+<div class="line"><span class="lineno">  227</span>        <span class="keywordflow">return</span> <span class="keyword">new</span> ResponseStatusException(status, message);</div>
+<div class="line"><span class="lineno">  228</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00060">authenticatedUser()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00092">lock()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00189">modify()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00108">owned()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00154">register()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00210">remove()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00075">validate()</a>.</p>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a7d94839261ef391ff3331db637717a1d_icgraph.svg" width="706" height="382"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="afb0d61fd0202f7e2be29aa04a7527ff4" name="afb0d61fd0202f7e2be29aa04a7527ff4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb0d61fd0202f7e2be29aa04a7527ff4">&#9670;&#160;</a></span>getPage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_page.html">DailyReviewPage</a> org.zerock.service.DailyReviewServiceImpl.getPage </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>requestedPage</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>mealTime</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰: 리뷰 목록과 통계를 페이지 단위로 조회한다.</p>
+<p>읽기 전용 트랜잭션에서 실행한다. 본문에서 호출하는 주요 처리: reviews.today, result.setServeDate, result.setSummary, reviews.getSummary, Math.max, result.getSummary().getReviewCount, result.getSummary, Math.min 등. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">requestedPage</td><td>사용자가 요청한 페이지 번호(서비스에서 유효 범위로 보정). </td></tr>
+    <tr><td class="paramname">mealTime</td><td>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>조회 대상, 별점 집계, 보정한 페이지 번호 및 해당 페이지 리뷰 목록. </dd></dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html#a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00127">127</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  127</span>                                                                       {</div>
+<div class="line"><span class="lineno">  128</span>        <span class="comment">// Capture one database day for the entire response, even across midnight.</span></div>
+<div class="line"><span class="lineno">  129</span>        Date today = reviews.today();</div>
+<div class="line"><span class="lineno">  130</span>        DailyReviewPage result = <span class="keyword">new</span> DailyReviewPage();</div>
+<div class="line"><span class="lineno">  131</span>        result.setServeDate(today);</div>
+<div class="line"><span class="lineno">  132</span>        result.setSummary(reviews.getSummary(today, mealTime));</div>
+<div class="line"><span class="lineno">  133</span>        <span class="keywordtype">int</span> totalPages = (int) Math.max(1L, (result.getSummary().getReviewCount() + 9L) / 10L);</div>
+<div class="line"><span class="lineno">  134</span>        <span class="keywordtype">int</span> page = Math.max(1, Math.min(requestedPage, totalPages));</div>
+<div class="line"><span class="lineno">  135</span>        result.setPage(page);</div>
+<div class="line"><span class="lineno">  136</span>        result.setTotalPages(totalPages);</div>
+<div class="line"><span class="lineno">  137</span>        result.setReviews(reviews.getList(today, (page - 1L) * 10L + 1, page * 10L, mealTime));</div>
+<div class="line"><span class="lineno">  138</span>        String userid = currentUser();</div>
+<div class="line"><span class="lineno">  139</span>        <span class="keywordflow">if</span> (userid != <span class="keyword">null</span>) result.setOwnReview(reviews.findOwn(today, userid, mealTime));</div>
+<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  141</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00047">currentUser()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a8b492540a9d7f7d03faac78fe5e09f14">org.zerock.mapper.DailyReviewMapper.findOwn()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a84e6fb911e46d92bb9cf0461f66f52b5">org.zerock.mapper.DailyReviewMapper.getList()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00127">getPage()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#aff6056d6cdd67fb8d485b6ad7a3fa5d6">org.zerock.mapper.DailyReviewMapper.getSummary()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00030">reviews</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a4b88e45a2e548a9646653a2c8b459da8">org.zerock.mapper.DailyReviewMapper.today()</a>.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00127">getPage()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_afb0d61fd0202f7e2be29aa04a7527ff4_cgraph.svg" width="452" height="320"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_afb0d61fd0202f7e2be29aa04a7527ff4_icgraph.svg" width="198" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a2763d63905f09819479f0f17adc6ea0a" name="a2763d63905f09819479f0f17adc6ea0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2763d63905f09819479f0f17adc6ea0a">&#9670;&#160;</a></span>lock()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void org.zerock.service.DailyReviewServiceImpl.lock </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>userid</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰: 변경 경합을 막기 위해 부모 행을 잠근다.</p>
+<p>본문에서 호출하는 주요 처리: reviews.lockUser, failure. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">userid</td><td>회원 식별 아이디. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>예외</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ResponseStatusException</td><td>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00092">92</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   92</span>                                     {</div>
+<div class="line"><span class="lineno">   93</span>        <span class="comment">// A stable parent row serializes register/modify/delete even when no review exists yet.</span></div>
+<div class="line"><span class="lineno">   94</span>        <span class="keywordflow">if</span> (reviews.lockUser(userid) == <span class="keyword">null</span>)</div>
+<div class="line"><span class="lineno">   95</span>            <span class="keywordflow">throw</span> failure(HttpStatus.UNAUTHORIZED, <span class="stringliteral">&quot;회원 정보를 확인할 수 없습니다. 다시 로그인해 주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">   96</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00226">failure()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#ad514af341fed1256a57e8324dfb6fdfb">org.zerock.mapper.DailyReviewMapper.lockUser()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00030">reviews</a>.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00189">modify()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00154">register()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00210">remove()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a2763d63905f09819479f0f17adc6ea0a_cgraph.svg" width="428" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a2763d63905f09819479f0f17adc6ea0a_icgraph.svg" width="403" height="187"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a43564e5adda30ae6ef429ac403befa18" name="a43564e5adda30ae6ef429ac403befa18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43564e5adda30ae6ef429ac403befa18">&#9670;&#160;</a></span>modify()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void org.zerock.service.DailyReviewServiceImpl.modify </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>reviewId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Integer</td>          <td class="paramname"><span class="paramname"><em>score</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>text</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>작성자와 당일 조건을 확인하여 학식 리뷰를 수정한다.</p>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: authenticatedUser, validate, lock, owned, review.isEditable, failure, review.setStarScore, review.setReviewText 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reviewId</td><td>당일 끼니별 학식 리뷰 식별번호. </td></tr>
+    <tr><td class="paramname">score</td><td>요청 별점(리뷰 서비스에서 1~5 검증). </td></tr>
+    <tr><td class="paramname">text</td><td>입력 리뷰 본문. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>예외</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ResponseStatusException</td><td>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html#ac10322e98c55ee7ea26bb78d929e603f">org.zerock.service.DailyReviewService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00189">189</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  189</span>                                                                  {</div>
+<div class="line"><span class="lineno">  190</span>        String userid = authenticatedUser();</div>
+<div class="line"><span class="lineno">  191</span>        String content = validate(score, text);</div>
+<div class="line"><span class="lineno">  192</span>        lock(userid);</div>
+<div class="line"><span class="lineno">  193</span>        DailyReviewVO review = owned(reviewId, userid, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  194</span>        <span class="keywordflow">if</span> (!review.isEditable()) <span class="keywordflow">throw</span> failure(HttpStatus.FORBIDDEN, <span class="stringliteral">&quot;리뷰는 작성한 당일에만 수정할 수 있습니다.&quot;</span>);</div>
+<div class="line"><span class="lineno">  195</span>        review.setStarScore(score);</div>
+<div class="line"><span class="lineno">  196</span>        review.setReviewText(content);</div>
+<div class="line"><span class="lineno">  197</span>        <span class="keywordflow">if</span> (reviews.update(review) != 1)</div>
+<div class="line"><span class="lineno">  198</span>            <span class="keywordflow">throw</span> failure(HttpStatus.FORBIDDEN, <span class="stringliteral">&quot;리뷰 수정 가능 시간이 지났습니다.&quot;</span>);</div>
+<div class="line"><span class="lineno">  199</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00060">authenticatedUser()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00226">failure()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00092">lock()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00108">owned()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00030">reviews</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a5f7633777c4132a2e0e0ec7a678cd965">org.zerock.mapper.DailyReviewMapper.update()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00075">validate()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a43564e5adda30ae6ef429ac403befa18_cgraph.svg" width="736" height="371"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a5dcaf32c0ed7b59b5517a96f39bce426" name="a5dcaf32c0ed7b59b5517a96f39bce426"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dcaf32c0ed7b59b5517a96f39bce426">&#9670;&#160;</a></span>owned()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> org.zerock.service.DailyReviewServiceImpl.owned </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>reviewId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>userid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>allowAdmin</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰: 대상 리뷰의 소유권과 관리자 허용 조건을 확인한다.</p>
+<p>본문에서 호출하는 주요 처리: reviews.read, failure, userid.equals, review.getUserid, SecurityContextHolder.getContext().getAuthentication().getAuthorities().stream().anyMatch, SecurityContextHolder.getContext().getAuthentication().getAuthorities().stream, SecurityContextHolder.getContext().getAuthentication().getAuthorities, SecurityContextHolder.getContext().getAuthentication 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reviewId</td><td>당일 끼니별 학식 리뷰 식별번호. </td></tr>
+    <tr><td class="paramname">userid</td><td>회원 식별 아이디. </td></tr>
+    <tr><td class="paramname">allowAdmin</td><td>관리자에게 다른 작성자의 데이터 접근을 허용할지 여부. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>존재와 소유권 검사를 통과한 리뷰. 대상이 없으면 404, 허용되지 않은 작성자이면 403 예외를 발생시킨다. </dd></dl>
+<dl class="exception"><dt>예외</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ResponseStatusException</td><td>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00108">108</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>                                                                                  {</div>
+<div class="line"><span class="lineno">  109</span>        DailyReviewVO review = reviewId == <span class="keyword">null</span> || reviewId &lt;= 0 ? null : reviews.read(reviewId);</div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">if</span> (review == <span class="keyword">null</span>) <span class="keywordflow">throw</span> failure(HttpStatus.NOT_FOUND, <span class="stringliteral">&quot;리뷰를 찾을 수 없습니다.&quot;</span>);</div>
+<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">if</span> (!userid.equals(review.getUserid()) &amp;&amp; !(allowAdmin &amp;&amp; SecurityContextHolder.getContext().getAuthentication().getAuthorities()</div>
+<div class="line"><span class="lineno">  112</span>                .stream().anyMatch(role -&gt; <span class="stringliteral">&quot;ROLE_ADMIN&quot;</span>.equals(role.getAuthority()))))</div>
+<div class="line"><span class="lineno">  113</span>            <span class="keywordflow">throw</span> failure(HttpStatus.FORBIDDEN, <span class="stringliteral">&quot;본인이 작성한 리뷰만 변경할 수 있습니다.&quot;</span>);</div>
+<div class="line"><span class="lineno">  114</span>        <span class="keywordflow">return</span> review;</div>
+<div class="line"><span class="lineno">  115</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00226">failure()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a0f3298726942ca01a083dc5b925f96ea">org.zerock.mapper.DailyReviewMapper.read()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00030">reviews</a>.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00189">modify()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00210">remove()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a5dcaf32c0ed7b59b5517a96f39bce426_cgraph.svg" width="443" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a5dcaf32c0ed7b59b5517a96f39bce426_icgraph.svg" width="416" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a3f4f52a044324dbaa67cdb3bae536df1" name="a3f4f52a044324dbaa67cdb3bae536df1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f4f52a044324dbaa67cdb3bae536df1">&#9670;&#160;</a></span>register()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void org.zerock.service.DailyReviewServiceImpl.register </td>
+          <td>(</td>
+          <td class="paramtype">Integer</td>          <td class="paramname"><span class="paramname"><em>score</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>mealTime</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>끼니·별점·본문을 검사하여 해당 날짜·회원·끼니의 리뷰를 등록한다.</p>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: authenticatedUser, "BREAKFAST".equals, "LUNCH".equals, failure, validate, lock, reviews.today, reviews.findOwn 등. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">score</td><td>요청 별점(리뷰 서비스에서 1~5 검증). </td></tr>
+    <tr><td class="paramname">text</td><td>입력 리뷰 본문. </td></tr>
+    <tr><td class="paramname">mealTime</td><td>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>예외</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ResponseStatusException</td><td>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html#a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00154">154</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  154</span>                                                                      {</div>
+<div class="line"><span class="lineno">  155</span>        String userid = authenticatedUser();</div>
+<div class="line"><span class="lineno">  156</span>        <span class="keywordflow">if</span> (!<span class="stringliteral">&quot;BREAKFAST&quot;</span>.equals(mealTime) &amp;&amp; !<span class="stringliteral">&quot;LUNCH&quot;</span>.equals(mealTime))</div>
+<div class="line"><span class="lineno">  157</span>            <span class="keywordflow">throw</span> failure(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;조식 또는 중식을 선택해 주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">  158</span>        String content = validate(score, text);</div>
+<div class="line"><span class="lineno">  159</span>        lock(userid);</div>
+<div class="line"><span class="lineno">  160</span>        Date today = reviews.today();</div>
+<div class="line"><span class="lineno">  161</span>        <span class="keywordflow">if</span> (reviews.findOwn(today, userid, mealTime) != <span class="keyword">null</span>)</div>
+<div class="line"><span class="lineno">  162</span>            <span class="keywordflow">throw</span> failure(HttpStatus.CONFLICT, <span class="stringliteral">&quot;해당 끼니의 리뷰를 이미 작성했습니다. 내 리뷰를 수정해 주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">  163</span>        DailyReviewVO review = <span class="keyword">new</span> DailyReviewVO();</div>
+<div class="line"><span class="lineno">  164</span>        review.setServeDate(today);</div>
+<div class="line"><span class="lineno">  165</span>        review.setMealTime(mealTime);</div>
+<div class="line"><span class="lineno">  166</span>        review.setUserid(userid);</div>
+<div class="line"><span class="lineno">  167</span>        review.setStarScore(score);</div>
+<div class="line"><span class="lineno">  168</span>        review.setReviewText(content);</div>
+<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  170</span>            <span class="keywordflow">if</span> (reviews.insert(review) != 1)</div>
+<div class="line"><span class="lineno">  171</span>                <span class="keywordflow">throw</span> failure(HttpStatus.CONFLICT, <span class="stringliteral">&quot;오늘 해당 끼니에 등록된 식단이 없습니다.&quot;</span>);</div>
+<div class="line"><span class="lineno">  172</span>        } <span class="keywordflow">catch</span> (DuplicateKeyException e) {</div>
+<div class="line"><span class="lineno">  173</span>            <span class="keywordflow">throw</span> failure(HttpStatus.CONFLICT, <span class="stringliteral">&quot;해당 끼니의 리뷰를 이미 작성했습니다. 내 리뷰를 수정해 주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">  174</span>        }</div>
+<div class="line"><span class="lineno">  175</span>        <span class="comment">// Daily averages are aggregated from this table on GET, never cached on tbl_menu.</span></div>
+<div class="line"><span class="lineno">  176</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00060">authenticatedUser()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00226">failure()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a8b492540a9d7f7d03faac78fe5e09f14">org.zerock.mapper.DailyReviewMapper.findOwn()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a7379e34cb9993f563bf0e7685b92067b">org.zerock.mapper.DailyReviewMapper.insert()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00092">lock()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00030">reviews</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a4b88e45a2e548a9646653a2c8b459da8">org.zerock.mapper.DailyReviewMapper.today()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00075">validate()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a3f4f52a044324dbaa67cdb3bae536df1_cgraph.svg" width="740" height="438"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a65f73083ea56744c995f5e5fe5de7763" name="a65f73083ea56744c995f5e5fe5de7763"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65f73083ea56744c995f5e5fe5de7763">&#9670;&#160;</a></span>remove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void org.zerock.service.DailyReviewServiceImpl.remove </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>reviewId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>작성자 또는 관리자가 학식 리뷰를 삭제한다.</p>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: authenticatedUser, lock, owned, reviews.delete, review.getUserid, failure. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reviewId</td><td>당일 끼니별 학식 리뷰 식별번호. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>예외</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ResponseStatusException</td><td>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html#a16b2fa67785cce08727ac7067421840a">org.zerock.service.DailyReviewService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00210">210</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  210</span>                                      {</div>
+<div class="line"><span class="lineno">  211</span>        String userid = authenticatedUser();</div>
+<div class="line"><span class="lineno">  212</span>        lock(userid);</div>
+<div class="line"><span class="lineno">  213</span>        DailyReviewVO review = owned(reviewId, userid, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  214</span>        <span class="keywordflow">if</span> (reviews.delete(reviewId, review.getUserid()) != 1)</div>
+<div class="line"><span class="lineno">  215</span>            <span class="keywordflow">throw</span> failure(HttpStatus.CONFLICT, <span class="stringliteral">&quot;리뷰가 이미 변경되었습니다.&quot;</span>);</div>
+<div class="line"><span class="lineno">  216</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00060">authenticatedUser()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#ab42b26bb796d3a9e131b0beeebc78433">org.zerock.mapper.DailyReviewMapper.delete()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00226">failure()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00092">lock()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00108">owned()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00030">reviews</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a65f73083ea56744c995f5e5fe5de7763_cgraph.svg" width="740" height="312"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a3d729e5bd9cd5767ab7b4fcd60a59169" name="a3d729e5bd9cd5767ab7b4fcd60a59169"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d729e5bd9cd5767ab7b4fcd60a59169">&#9670;&#160;</a></span>validate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">String org.zerock.service.DailyReviewServiceImpl.validate </td>
+          <td>(</td>
+          <td class="paramtype">Integer</td>          <td class="paramname"><span class="paramname"><em>score</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>text</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>당일 끼니별 학식 리뷰: 별점과 리뷰 본문을 검증하고 앞뒤 공백을 제거한다.</p>
+<p>본문에서 호출하는 주요 처리: failure, text.codePoints().allMatch, text.codePoints, Character.isWhitespace, Character.isSpaceChar, text.codePointCount, text.length, text.trim. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">score</td><td>요청 별점(리뷰 서비스에서 1~5 검증). </td></tr>
+    <tr><td class="paramname">text</td><td>입력 리뷰 본문. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>앞뒤 공백을 제거한 리뷰 본문. 유효하지 않은 입력은 정상 반환하지 않고 예외를 발생시킨다. </dd></dl>
+<dl class="exception"><dt>예외</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ResponseStatusException</td><td>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00075">75</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   75</span>                                                        {</div>
+<div class="line"><span class="lineno">   76</span>        <span class="keywordflow">if</span> (score == <span class="keyword">null</span> || score &lt; 1 || score &gt; 5)</div>
+<div class="line"><span class="lineno">   77</span>            <span class="keywordflow">throw</span> failure(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;별점은 1~5점 중 선택해 주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">   78</span>        <span class="keywordflow">if</span> (text == <span class="keyword">null</span> || text.codePoints().allMatch(c -&gt; Character.isWhitespace(c) || Character.isSpaceChar(c)))</div>
+<div class="line"><span class="lineno">   79</span>            <span class="keywordflow">throw</span> failure(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;리뷰 내용을 입력해 주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">   80</span>        <span class="keywordflow">if</span> (text.codePointCount(0, text.length()) &gt; 1000)</div>
+<div class="line"><span class="lineno">   81</span>            <span class="keywordflow">throw</span> failure(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;리뷰는 1,000자 이내로 입력해 주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">return</span> text.trim();</div>
+<div class="line"><span class="lineno">   83</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00226">failure()</a>.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00189">modify()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00154">register()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a3d729e5bd9cd5767ab7b4fcd60a59169_cgraph.svg" width="416" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_a3d729e5bd9cd5767ab7b4fcd60a59169_icgraph.svg" width="424" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">멤버 데이터 문서화</h2>
+<a id="a805ff2c4c3b71ad8fc0be1b791449844" name="a805ff2c4c3b71ad8fc0be1b791449844"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a805ff2c4c3b71ad8fc0be1b791449844">&#9670;&#160;</a></span>reviews</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">final <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html">DailyReviewMapper</a> org.zerock.service.DailyReviewServiceImpl.reviews</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>reviews: 리뷰 목록 또는 리뷰 데이터 접근 객체.</p>
+<p>초기화 후 참조를 다시 대입하지 않는 멤버이다. </p>
+
+<p class="definition"><a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a> 파일의 <a class="el" href="_daily_review_service_impl_8java_source.html#l00030">30</a> 번째 라인에서 정의되었습니다.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_daily_review_service_impl_8java_source.html#l00039">DailyReviewServiceImpl()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00127">getPage()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00092">lock()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00189">modify()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00108">owned()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00154">register()</a>, <a class="el" href="_daily_review_service_impl_8java_source.html#l00210">remove()</a>.</p>
+
+</div>
+</div>
+<hr/>이 클래스에 대한 문서화 페이지는 다음의 파일로부터 생성되었습니다.:<ul>
+<li>src/main/java/org/zerock/service/<a class="el" href="_daily_review_service_impl_8java_source.html">DailyReviewServiceImpl.java</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>org</b></li><li class="navelem"><b>zerock</b></li><li class="navelem"><a href="namespaceorg_1_1zerock_1_1service.html">service</a></li><li class="navelem"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html">DailyReviewServiceImpl</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

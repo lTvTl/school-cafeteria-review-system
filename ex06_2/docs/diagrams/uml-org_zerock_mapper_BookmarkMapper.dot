@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_BookmarkMapper" [label="org.zerock.mapper\n«interface» BookmarkMapper\n+ lockMenu(menuId: Long): Long\n+ exists(menuId: Long, userid: String): int\n+ insert(bookmark: BookmarkVO): int\n+ delete(menuId: Long, userid: String): int\n+ countByMenu(menuId: Long): int\n+ getListByUser(userid: String): List<BookmarkVO>\n+ refreshCount(menuId: Long): int"];
+"org_zerock_service_BookmarkServiceImpl" [label="org.zerock.service.BookmarkServiceImpl"];
+"org_zerock_service_BookmarkOracleIT" [label="org.zerock.service.BookmarkOracleIT"];
+"org_zerock_service_BookmarkServiceImpl" -> "org_zerock_mapper_BookmarkMapper" [label="생성자 전달"];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_mapper_BookmarkMapper" [label="멤버 연관"];
+}

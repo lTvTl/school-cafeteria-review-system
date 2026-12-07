@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_stub_menu_mapper_8java" kind="file" language="Java">
+    <compoundname>StubMenuMapper.java</compoundname>
+    <includes local="no">java.util.ArrayList</includes>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">java.util.stream.Collectors</includes>
+    <includes local="no">org.zerock.domain.MenuVO</includes>
+    <includes local="no">org.zerock.mapper.MenuMapper</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/test/java/org/zerock/menu/StubMenuMapper.java</label>
+        <link refid="_stub_menu_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.ArrayList</label>
+      </node>
+      <node id="3">
+        <label>java.util.List</label>
+      </node>
+      <node id="4">
+        <label>java.util.stream.Collectors</label>
+      </node>
+      <node id="5">
+        <label>org.zerock.domain.MenuVO</label>
+      </node>
+      <node id="6">
+        <label>org.zerock.mapper.MenuMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" prot="public">org::zerock::menu::StubMenuMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1menu">org::zerock::menu</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="namespaceorg_1_1zerock_1_1menu" refkind="compound"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.menu;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.ArrayList;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.stream.Collectors;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuVO;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.MenuMapper;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kindref="compound">StubMenuMapper</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="21" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" kindref="member">rows</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ArrayList&lt;&gt;();</highlight></codeline>
+<codeline lineno="26" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" kindref="member">calls</ref>;</highlight></codeline>
+<codeline lineno="31" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" kindref="member">lastCategory</ref>;</highlight></codeline>
+<codeline lineno="36" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" kindref="member">lastUserid</ref>;</highlight></codeline>
+<codeline lineno="41" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>RuntimeException<sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" kindref="member">failure</ref>;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="50" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa48f07fabad87c02ecc0b57546062ccf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa48f07fabad87c02ecc0b57546062ccf" kindref="member">getList</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" kindref="member">calls</ref>++;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" kindref="member">rows</ref>;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="64" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" kindref="member">getListByCategory</ref>(String<sp/>category,<sp/>String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" kindref="member">calls</ref>++;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" kindref="member">lastCategory</ref><sp/>=<sp/>category;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" kindref="member">lastUserid</ref><sp/>=<sp/>userid;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" kindref="member">failure</ref><sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" kindref="member">failure</ref>;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" kindref="member">rows</ref>.stream().filter(row<sp/>-&gt;<sp/>category.equals(row.getCategory())).collect(Collectors.toList());</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="82" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1acd2b63e93c9e4e41ce0f466325ede4dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1acd2b63e93c9e4e41ce0f466325ede4dc" kindref="member">read</ref>(Long<sp/>menuId)<sp/>{</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" kindref="member">calls</ref>++;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" kindref="member">rows</ref>.stream().filter(row<sp/>-&gt;<sp/>menuId.equals(row.getMenuId())).findFirst().orElse(</highlight><highlight class="keyword">null</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="95" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aaaf3a44649b093b6da3e4b8d5437507b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aaaf3a44649b093b6da3e4b8d5437507b" kindref="member">getCountByCategory</ref>(String<sp/>category)<sp/>{</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" kindref="member">getListByCategory</ref>(category,<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">).size();</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="107" refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" kindref="member">getBookmarkedListByUserid</ref>(String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" kindref="member">calls</ref>++;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" kindref="member">lastUserid</ref><sp/>=<sp/>userid;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" kindref="member">failure</ref><sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" kindref="member">failure</ref>;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" kindref="member">rows</ref>.stream().filter(MenuVO::isBookmarked).collect(Collectors.toList());</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="115"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/test/java/org/zerock/menu/StubMenuMapper.java"/>
+  </compounddef>
+</doxygen>

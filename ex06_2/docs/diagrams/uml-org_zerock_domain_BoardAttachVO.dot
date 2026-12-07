@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_BoardAttachVO" [label="org.zerock.domain\nBoardAttachVO\n- uuid: String\n- uploadPath: String\n- fileName: String\n- fileType: boolean\n- bno: Long"];
+"org_zerock_domain_BoardVO" [label="org.zerock.domain.BoardVO"];
+"org_zerock_domain_BoardVO" -> "org_zerock_domain_BoardAttachVO" [label="멤버 연관"];
+}

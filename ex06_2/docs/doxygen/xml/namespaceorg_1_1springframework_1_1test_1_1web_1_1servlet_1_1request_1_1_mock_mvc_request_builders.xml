@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="namespaceorg_1_1springframework_1_1test_1_1web_1_1servlet_1_1request_1_1_mock_mvc_request_builders" kind="namespace" language="Java">
+    <compoundname>org::springframework::test::web::servlet::request::MockMvcRequestBuilders</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/test/java/org/zerock/controller/BookmarkControllerTest.java" line="1" column="1"/>
+  </compounddef>
+</doxygen>

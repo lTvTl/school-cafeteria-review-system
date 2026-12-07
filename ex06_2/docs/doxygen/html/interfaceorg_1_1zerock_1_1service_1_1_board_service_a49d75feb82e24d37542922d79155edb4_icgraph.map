@@ -1,0 +1,8 @@
+<map id="org.zerock.service.BoardService.getAttachList" name="org.zerock.service.BoardService.getAttachList">
+<area shape="rect" id="Node000001" title="특정 게시글의 첨부파일 목록 조회" alt="" coords="231,51,397,93"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#a52059a1e9affc92e9d71dd54f2df9ae1" title="특정 게시글의 첨부파일 목록을 JSON으로 반환한다." alt="" coords="5,5,183,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,52,183,48,183,42,218,51"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#a0281f3a65e3d090ec2c2d53fec3d4505" title="게시글과 첨부파일을 삭제한다." alt="" coords="5,96,183,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,93,184,102,182,96,218,92"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="128,81,116,77,94,75,73,77,61,81,56,87,57,96,52,95,50,86,58,77,72,71,94,69,118,72,133,80"/>
+</map>

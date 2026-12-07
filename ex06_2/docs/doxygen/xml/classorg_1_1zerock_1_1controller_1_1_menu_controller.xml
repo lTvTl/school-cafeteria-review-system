@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_menu_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::MenuController</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a6ff64d837ed4f0856f1a0f1dda99ad73" prot="private" static="no" mutable="no">
+        <type>final <ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref></type>
+        <definition>final MenuReviewService org.zerock.controller.MenuController.service</definition>
+        <argsstring></argsstring>
+        <name>service</name>
+        <qualifiedname>org.zerock.controller.MenuController.service</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>service: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref> 처리 의존 객체.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuController.java" line="26" column="37" bodyfile="src/main/java/org/zerock/controller/MenuController.java" bodystart="26" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a8aa19e5aa0094e5fb87098b66bb59784" compoundref="_menu_controller_8java" startline="35" endline="35">org.zerock.controller.MenuController.MenuController</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a7628976df10e397c8302f9cf916e96cb" compoundref="_menu_controller_8java" startline="63" endline="73">org.zerock.controller.MenuController.popup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a3d12867591a62c500027a57aeaf278e7" compoundref="_menu_controller_8java" startline="85" endline="88">org.zerock.controller.MenuController.summary</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a49ee4fc45caebbeb5b6b4e908c60acfd" compoundref="_menu_controller_8java" startline="47" endline="50">org.zerock.controller.MenuController.write</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a8aa19e5aa0094e5fb87098b66bb59784" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.controller.MenuController.MenuController</definition>
+        <argsstring>(MenuReviewService service)</argsstring>
+        <name>MenuController</name>
+        <qualifiedname>org.zerock.controller.MenuController.MenuController</qualifiedname>
+        <param>
+          <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref></type>
+          <declname>service</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 메뉴 조회 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>service</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref> 처리 의존 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuController.java" line="35" column="12" bodyfile="src/main/java/org/zerock/controller/MenuController.java" bodystart="35" bodyend="35"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a6ff64d837ed4f0856f1a0f1dda99ad73" compoundref="_menu_controller_8java" startline="26">org.zerock.controller.MenuController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ad5b686cac63d604adae8d6cfc58129fe" compoundref="_menu_controller_test_8java" startline="42" endline="105">org.zerock.controller.MenuControllerTest.setUp</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a49ee4fc45caebbeb5b6b4e908c60acfd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MenuController.write</definition>
+        <argsstring>(@PathVariable(&quot;menuId&quot;) Long menuId)</argsstring>
+        <name>write</name>
+        <qualifiedname>org.zerock.controller.MenuController.write</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 메뉴 조회: 메뉴 리뷰 쓰기 경로를 팝업으로 연결한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/{menuId}/write&quot;) . 메서드 인가 조건: &quot;isAuthenticated()&quot;. 본문에서 호출하는 주요 처리: service.getSummary. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuController.java" line="47" column="19" bodyfile="src/main/java/org/zerock/controller/MenuController.java" bodystart="47" bodyend="50"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572">org.zerock.service.MenuReviewService.getSummary</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a6ff64d837ed4f0856f1a0f1dda99ad73" compoundref="_menu_controller_8java" startline="26">org.zerock.controller.MenuController.service</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a49ee4fc45caebbeb5b6b4e908c60acfd" compoundref="_menu_controller_8java" startline="47" endline="50">org.zerock.controller.MenuController.write</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a49ee4fc45caebbeb5b6b4e908c60acfd" compoundref="_menu_controller_8java" startline="47" endline="50">org.zerock.controller.MenuController.write</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a7628976df10e397c8302f9cf916e96cb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MenuController.popup</definition>
+        <argsstring>(@PathVariable(&quot;menuId&quot;) Long menuId, @RequestParam(value=&quot;page&quot;, defaultValue=&quot;1&quot;) int page, Model model, HttpServletResponse response)</argsstring>
+        <name>popup</name>
+        <qualifiedname>org.zerock.controller.MenuController.popup</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;page&quot;, defaultValue=&quot;1&quot;) int</type>
+          <declname>page</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <param>
+          <type>HttpServletResponse</type>
+          <declname>response</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 메뉴 조회: 메뉴 팝업에 메뉴·리뷰·통계를 전달한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/{menuId}&quot;) . 본문에서 호출하는 주요 처리: response.setHeader, service.getPage, model.addAttribute, result.getMenu, result.getSummary, <ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" kindref="member">MenuCategory.fromCode</ref>(result.getMenu().getCategory()).getLabel, <ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" kindref="member">MenuCategory.fromCode</ref>, result.getMenu().getCategory. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>page</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 또는 응답 페이지 번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>response</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 응답. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuController.java" line="63" column="19" bodyfile="src/main/java/org/zerock/controller/MenuController.java" bodystart="63" bodyend="73"/>
+        <references refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" compoundref="_menu_category_8java" startline="96" endline="105">org.zerock.domain.MenuCategory.fromCode</references>
+        <references refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a4bc3aba8bb64a6ba3e9a276cca7439c1" compoundref="_menu_category_8java" startline="62" endline="64">org.zerock.domain.MenuCategory.getLabel</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af46c6088de05776fdd7e3861da7e9991">org.zerock.service.MenuReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a7628976df10e397c8302f9cf916e96cb" compoundref="_menu_controller_8java" startline="63" endline="73">org.zerock.controller.MenuController.popup</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a6ff64d837ed4f0856f1a0f1dda99ad73" compoundref="_menu_controller_8java" startline="26">org.zerock.controller.MenuController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a7628976df10e397c8302f9cf916e96cb" compoundref="_menu_controller_8java" startline="63" endline="73">org.zerock.controller.MenuController.popup</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a3d12867591a62c500027a57aeaf278e7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary" kindref="compound">MenuReviewSummary</ref></type>
+        <definition>MenuReviewSummary org.zerock.controller.MenuController.summary</definition>
+        <argsstring>(@PathVariable(&quot;menuId&quot;) Long menuId, HttpServletResponse response)</argsstring>
+        <name>summary</name>
+        <qualifiedname>org.zerock.controller.MenuController.summary</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>HttpServletResponse</type>
+          <declname>response</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식 메뉴 조회: 메뉴 리뷰 요약 응답을 생성한다.</para>
+<para>Spring 요청 매핑: @GetMapping(value = &quot;/{menuId}/summary&quot;, produces = &quot;application/json&quot;) . 본문에서 호출하는 주요 처리: response.setHeader, service.getSummary. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>response</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 응답. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>별점 집계 결과 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuController.java" line="85" column="30" bodyfile="src/main/java/org/zerock/controller/MenuController.java" bodystart="85" bodyend="88"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572">org.zerock.service.MenuReviewService.getSummary</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a6ff64d837ed4f0856f1a0f1dda99ad73" compoundref="_menu_controller_8java" startline="26">org.zerock.controller.MenuController.service</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>음식 메뉴 조회 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">org.zerock.service.MenuReviewService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.MenuController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_menu_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-service</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.MenuReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/MenuController.java" line="20" column="7" bodyfile="src/main/java/org/zerock/controller/MenuController.java" bodystart="20" bodyend="89"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a8aa19e5aa0094e5fb87098b66bb59784" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuController</scope><name>MenuController</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a7628976df10e397c8302f9cf916e96cb" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuController</scope><name>popup</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a6ff64d837ed4f0856f1a0f1dda99ad73" prot="private" virt="non-virtual"><scope>org::zerock::controller::MenuController</scope><name>service</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a3d12867591a62c500027a57aeaf278e7" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuController</scope><name>summary</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a49ee4fc45caebbeb5b6b4e908c60acfd" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuController</scope><name>write</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

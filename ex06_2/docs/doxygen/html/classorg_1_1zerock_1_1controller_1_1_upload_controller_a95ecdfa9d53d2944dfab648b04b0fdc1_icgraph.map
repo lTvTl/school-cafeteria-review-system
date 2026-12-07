@@ -1,0 +1,5 @@
+<map id="org.zerock.controller.UploadController.checkImageType" name="org.zerock.controller.UploadController.checkImageType">
+<area shape="rect" id="Node000001" title="대상 파일이 이미지 파일인지 MIME 타입을 검사한다." alt="" coords="238,5,422,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_upload_controller.html#a2f8b71757a6b2d7e24eea1a15b906182" title="Ajax를 통한 다중 파일 업로드 및 이미지 썸네일 생성을 처리한다." alt="" coords="5,5,190,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,27,190,29,190,24,224,26"/>
+</map>

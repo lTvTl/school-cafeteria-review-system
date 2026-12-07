@@ -1,0 +1,304 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: src/main/java/org/zerock/service/DailyReviewServiceImpl.java 소스 파일</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_daily_review_service_impl_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">DailyReviewServiceImpl.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_daily_review_service_impl_8java.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>org.zerock.service;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> java.util.Date;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> org.springframework.beans.factory.annotation.Autowired;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> org.springframework.dao.DuplicateKeyException;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> org.springframework.http.HttpStatus;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> org.springframework.security.authentication.AnonymousAuthenticationToken;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> org.springframework.security.core.Authentication;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> org.springframework.security.core.context.SecurityContextHolder;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">import</span> org.springframework.stereotype.Service;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">import</span> org.springframework.transaction.annotation.Transactional;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">import</span> org.springframework.web.server.ResponseStatusException;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">import</span> org.zerock.domain.DailyReviewPage;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">import</span> org.zerock.domain.DailyReviewVO;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">import</span> org.zerock.mapper.DailyReviewMapper;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>@Service</div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="};">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html">   24</a></span><span class="keyword">public</span> <span class="keyword">class </span><a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ad733513cba189720ce8e3eed2f1fabab">DailyReviewServiceImpl</a> <span class="keyword">implements</span> <a class="code hl_interface" href="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html">DailyReviewService</a> {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">   30</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <a class="code hl_interface" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html">DailyReviewMapper</a> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    @Autowired</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ad733513cba189720ce8e3eed2f1fabab">   39</a></span>    <span class="keyword">public</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ad733513cba189720ce8e3eed2f1fabab">DailyReviewServiceImpl</a>(<a class="code hl_interface" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html">DailyReviewMapper</a> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>) { this.reviews = <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>; }</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span></div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ab98e410b030edd780d42cae839089a08">   47</a></span>    <span class="keyword">private</span> String <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ab98e410b030edd780d42cae839089a08">currentUser</a>() {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        Authentication auth = SecurityContextHolder.getContext().getAuthentication();</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordflow">return</span> auth == <span class="keyword">null</span> || !auth.isAuthenticated() || auth instanceof AnonymousAuthenticationToken</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>                ? null : auth.getName();</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    }</div>
+</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="}">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#aacf11b6fdaf9fb704797438215bda087">   60</a></span>    <span class="keyword">private</span> String <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#aacf11b6fdaf9fb704797438215bda087">authenticatedUser</a>() {</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        String user = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ab98e410b030edd780d42cae839089a08">currentUser</a>();</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordflow">if</span> (user == <span class="keyword">null</span>) <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.UNAUTHORIZED, <span class="stringliteral">&quot;로그인 후 리뷰를 작성해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <span class="keywordflow">return</span> user;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    }</div>
+</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="foldopen" id="foldopen00075" data-start="{" data-end="}">
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3d729e5bd9cd5767ab7b4fcd60a59169">   75</a></span>    <span class="keyword">private</span> String <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3d729e5bd9cd5767ab7b4fcd60a59169">validate</a>(Integer score, String text) {</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keywordflow">if</span> (score == <span class="keyword">null</span> || score &lt; 1 || score &gt; 5)</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;별점은 1~5점 중 선택해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        <span class="keywordflow">if</span> (text == <span class="keyword">null</span> || text.codePoints().allMatch(c -&gt; Character.isWhitespace(c) || Character.isSpaceChar(c)))</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;리뷰 내용을 입력해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        <span class="keywordflow">if</span> (text.codePointCount(0, text.length()) &gt; 1000)</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;리뷰는 1,000자 이내로 입력해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        <span class="keywordflow">return</span> text.trim();</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    }</div>
+</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
+<div class="foldopen" id="foldopen00092" data-start="{" data-end="}">
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a2763d63905f09819479f0f17adc6ea0a">   92</a></span>    <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a2763d63905f09819479f0f17adc6ea0a">lock</a>(String userid) {</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>        <span class="comment">// A stable parent row serializes register/modify/delete even when no review exists yet.</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#ad514af341fed1256a57e8324dfb6fdfb">lockUser</a>(userid) == <span class="keyword">null</span>)</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.UNAUTHORIZED, <span class="stringliteral">&quot;회원 정보를 확인할 수 없습니다. 다시 로그인해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    }</div>
+</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span></div>
+<div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a5dcaf32c0ed7b59b5517a96f39bce426">  108</a></span>    <span class="keyword">private</span> <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a5dcaf32c0ed7b59b5517a96f39bce426">owned</a>(Long reviewId, String userid, <span class="keywordtype">boolean</span> allowAdmin) {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> review = reviewId == <span class="keyword">null</span> || reviewId &lt;= 0 ? null : <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a0f3298726942ca01a083dc5b925f96ea">read</a>(reviewId);</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        <span class="keywordflow">if</span> (review == <span class="keyword">null</span>) <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.NOT_FOUND, <span class="stringliteral">&quot;리뷰를 찾을 수 없습니다.&quot;</span>);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        <span class="keywordflow">if</span> (!userid.equals(review.getUserid()) &amp;&amp; !(allowAdmin &amp;&amp; SecurityContextHolder.getContext().getAuthentication().getAuthorities()</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>                .stream().anyMatch(role -&gt; <span class="stringliteral">&quot;ROLE_ADMIN&quot;</span>.equals(role.getAuthority()))))</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.FORBIDDEN, <span class="stringliteral">&quot;본인이 작성한 리뷰만 변경할 수 있습니다.&quot;</span>);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        <span class="keywordflow">return</span> review;</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    }</div>
+</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    @Override</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    @Transactional(readOnly = <span class="keyword">true</span>)</div>
+<div class="foldopen" id="foldopen00127" data-start="{" data-end="}">
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#afb0d61fd0202f7e2be29aa04a7527ff4">  127</a></span>    public <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_page.html">DailyReviewPage</a> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#afb0d61fd0202f7e2be29aa04a7527ff4">getPage</a>(<span class="keywordtype">int</span> requestedPage, String mealTime) {</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        <span class="comment">// Capture one database day for the entire response, even across midnight.</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        Date today = <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a4b88e45a2e548a9646653a2c8b459da8">today</a>();</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_page.html">DailyReviewPage</a> result = <span class="keyword">new</span> <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_page.html">DailyReviewPage</a>();</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>        result.setServeDate(today);</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        result.setSummary(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#aff6056d6cdd67fb8d485b6ad7a3fa5d6">getSummary</a>(today, mealTime));</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>        <span class="keywordtype">int</span> totalPages = (int) Math.max(1L, (result.getSummary().getReviewCount() + 9L) / 10L);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>        <span class="keywordtype">int</span> page = Math.max(1, Math.min(requestedPage, totalPages));</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        result.setPage(page);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>        result.setTotalPages(totalPages);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        result.setReviews(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a84e6fb911e46d92bb9cf0461f66f52b5">getList</a>(today, (page - 1L) * 10L + 1, page * 10L, mealTime));</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>        String userid = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ab98e410b030edd780d42cae839089a08">currentUser</a>();</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        <span class="keywordflow">if</span> (userid != <span class="keyword">null</span>) result.setOwnReview(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a8b492540a9d7f7d03faac78fe5e09f14">findOwn</a>(today, userid, mealTime));</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    }</div>
+</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    @Override</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    @Transactional</div>
+<div class="foldopen" id="foldopen00154" data-start="{" data-end="}">
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3f4f52a044324dbaa67cdb3bae536df1">  154</a></span>    <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3f4f52a044324dbaa67cdb3bae536df1">register</a>(Integer score, String text, String mealTime) {</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>        String userid = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#aacf11b6fdaf9fb704797438215bda087">authenticatedUser</a>();</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>        <span class="keywordflow">if</span> (!<span class="stringliteral">&quot;BREAKFAST&quot;</span>.equals(mealTime) &amp;&amp; !<span class="stringliteral">&quot;LUNCH&quot;</span>.equals(mealTime))</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;조식 또는 중식을 선택해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>        String content = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3d729e5bd9cd5767ab7b4fcd60a59169">validate</a>(score, text);</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>        <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a2763d63905f09819479f0f17adc6ea0a">lock</a>(userid);</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        Date today = <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a4b88e45a2e548a9646653a2c8b459da8">today</a>();</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a8b492540a9d7f7d03faac78fe5e09f14">findOwn</a>(today, userid, mealTime) != <span class="keyword">null</span>)</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.CONFLICT, <span class="stringliteral">&quot;해당 끼니의 리뷰를 이미 작성했습니다. 내 리뷰를 수정해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> review = <span class="keyword">new</span> <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a>();</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>        review.setServeDate(today);</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>        review.setMealTime(mealTime);</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        review.setUserid(userid);</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>        review.setStarScore(score);</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>        review.setReviewText(content);</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a7379e34cb9993f563bf0e7685b92067b">insert</a>(review) != 1)</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>                <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.CONFLICT, <span class="stringliteral">&quot;오늘 해당 끼니에 등록된 식단이 없습니다.&quot;</span>);</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>        } <span class="keywordflow">catch</span> (DuplicateKeyException e) {</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.CONFLICT, <span class="stringliteral">&quot;해당 끼니의 리뷰를 이미 작성했습니다. 내 리뷰를 수정해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>        }</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>        <span class="comment">// Daily averages are aggregated from this table on GET, never cached on tbl_menu.</span></div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    }</div>
+</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span></div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    @Override</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    @Transactional</div>
+<div class="foldopen" id="foldopen00189" data-start="{" data-end="}">
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a43564e5adda30ae6ef429ac403befa18">  189</a></span>    <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a43564e5adda30ae6ef429ac403befa18">modify</a>(Long reviewId, Integer score, String text) {</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>        String userid = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#aacf11b6fdaf9fb704797438215bda087">authenticatedUser</a>();</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>        String content = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3d729e5bd9cd5767ab7b4fcd60a59169">validate</a>(score, text);</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>        <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a2763d63905f09819479f0f17adc6ea0a">lock</a>(userid);</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> review = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a5dcaf32c0ed7b59b5517a96f39bce426">owned</a>(reviewId, userid, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>        <span class="keywordflow">if</span> (!review.isEditable()) <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.FORBIDDEN, <span class="stringliteral">&quot;리뷰는 작성한 당일에만 수정할 수 있습니다.&quot;</span>);</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>        review.setStarScore(score);</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>        review.setReviewText(content);</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a5f7633777c4132a2e0e0ec7a678cd965">update</a>(review) != 1)</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.FORBIDDEN, <span class="stringliteral">&quot;리뷰 수정 가능 시간이 지났습니다.&quot;</span>);</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>    }</div>
+</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span></div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    @Override</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    @Transactional</div>
+<div class="foldopen" id="foldopen00210" data-start="{" data-end="}">
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a65f73083ea56744c995f5e5fe5de7763">  210</a></span>    <span class="keyword">public</span> <span class="keywordtype">void</span> <span class="keyword">remove</span>(Long reviewId) {</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>        String userid = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#aacf11b6fdaf9fb704797438215bda087">authenticatedUser</a>();</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>        <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a2763d63905f09819479f0f17adc6ea0a">lock</a>(userid);</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> review = <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a5dcaf32c0ed7b59b5517a96f39bce426">owned</a>(reviewId, userid, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">reviews</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#ab42b26bb796d3a9e131b0beeebc78433">delete</a>(reviewId, review.getUserid()) != 1)</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>            <span class="keywordflow">throw</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus.CONFLICT, <span class="stringliteral">&quot;리뷰가 이미 변경되었습니다.&quot;</span>);</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>    }</div>
+</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span></div>
+<div class="foldopen" id="foldopen00226" data-start="{" data-end="}">
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">  226</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> ResponseStatusException <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">failure</a>(HttpStatus status, String message) {</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>        <span class="keywordflow">return</span> <span class="keyword">new</span> ResponseStatusException(status, message);</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>    }</div>
+</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>}</div>
+</div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_daily_review_page_html"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_daily_review_page.html">org.zerock.domain.DailyReviewPage</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_daily_review_page_8java_source.html#l00015">DailyReviewPage.java:15</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_daily_review_v_o_html"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">org.zerock.domain.DailyReviewVO</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_daily_review_v_o_8java_source.html#l00012">DailyReviewVO.java:12</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_a2763d63905f09819479f0f17adc6ea0a"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a2763d63905f09819479f0f17adc6ea0a">org.zerock.service.DailyReviewServiceImpl.lock</a></div><div class="ttdeci">void lock(String userid)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00092">DailyReviewServiceImpl.java:92</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_a3d729e5bd9cd5767ab7b4fcd60a59169"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3d729e5bd9cd5767ab7b4fcd60a59169">org.zerock.service.DailyReviewServiceImpl.validate</a></div><div class="ttdeci">String validate(Integer score, String text)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00075">DailyReviewServiceImpl.java:75</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_a3f4f52a044324dbaa67cdb3bae536df1"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a3f4f52a044324dbaa67cdb3bae536df1">org.zerock.service.DailyReviewServiceImpl.register</a></div><div class="ttdeci">void register(Integer score, String text, String mealTime)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00154">DailyReviewServiceImpl.java:154</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_a43564e5adda30ae6ef429ac403befa18"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a43564e5adda30ae6ef429ac403befa18">org.zerock.service.DailyReviewServiceImpl.modify</a></div><div class="ttdeci">void modify(Long reviewId, Integer score, String text)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00189">DailyReviewServiceImpl.java:189</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_a5dcaf32c0ed7b59b5517a96f39bce426"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a5dcaf32c0ed7b59b5517a96f39bce426">org.zerock.service.DailyReviewServiceImpl.owned</a></div><div class="ttdeci">DailyReviewVO owned(Long reviewId, String userid, boolean allowAdmin)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00108">DailyReviewServiceImpl.java:108</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_a7d94839261ef391ff3331db637717a1d"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a7d94839261ef391ff3331db637717a1d">org.zerock.service.DailyReviewServiceImpl.failure</a></div><div class="ttdeci">static ResponseStatusException failure(HttpStatus status, String message)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00226">DailyReviewServiceImpl.java:226</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_a805ff2c4c3b71ad8fc0be1b791449844"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a805ff2c4c3b71ad8fc0be1b791449844">org.zerock.service.DailyReviewServiceImpl.reviews</a></div><div class="ttdeci">final DailyReviewMapper reviews</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00030">DailyReviewServiceImpl.java:30</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_aacf11b6fdaf9fb704797438215bda087"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#aacf11b6fdaf9fb704797438215bda087">org.zerock.service.DailyReviewServiceImpl.authenticatedUser</a></div><div class="ttdeci">String authenticatedUser()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00060">DailyReviewServiceImpl.java:60</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_ab98e410b030edd780d42cae839089a08"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ab98e410b030edd780d42cae839089a08">org.zerock.service.DailyReviewServiceImpl.currentUser</a></div><div class="ttdeci">String currentUser()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00047">DailyReviewServiceImpl.java:47</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_ad733513cba189720ce8e3eed2f1fabab"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#ad733513cba189720ce8e3eed2f1fabab">org.zerock.service.DailyReviewServiceImpl.DailyReviewServiceImpl</a></div><div class="ttdeci">DailyReviewServiceImpl(DailyReviewMapper reviews)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00039">DailyReviewServiceImpl.java:39</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_daily_review_service_impl_html_afb0d61fd0202f7e2be29aa04a7527ff4"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#afb0d61fd0202f7e2be29aa04a7527ff4">org.zerock.service.DailyReviewServiceImpl.getPage</a></div><div class="ttdeci">DailyReviewPage getPage(int requestedPage, String mealTime)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00127">DailyReviewServiceImpl.java:127</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html">org.zerock.mapper.DailyReviewMapper</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_daily_review_mapper_8java_source.html#l00014">DailyReviewMapper.java:14</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_a0f3298726942ca01a083dc5b925f96ea"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a0f3298726942ca01a083dc5b925f96ea">org.zerock.mapper.DailyReviewMapper.read</a></div><div class="ttdeci">DailyReviewVO read(@Param(&quot;reviewId&quot;) Long reviewId)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_a4b88e45a2e548a9646653a2c8b459da8"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a4b88e45a2e548a9646653a2c8b459da8">org.zerock.mapper.DailyReviewMapper.today</a></div><div class="ttdeci">Date today()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_a5f7633777c4132a2e0e0ec7a678cd965"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a5f7633777c4132a2e0e0ec7a678cd965">org.zerock.mapper.DailyReviewMapper.update</a></div><div class="ttdeci">int update(DailyReviewVO review)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_a7379e34cb9993f563bf0e7685b92067b"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a7379e34cb9993f563bf0e7685b92067b">org.zerock.mapper.DailyReviewMapper.insert</a></div><div class="ttdeci">int insert(DailyReviewVO review)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_a84e6fb911e46d92bb9cf0461f66f52b5"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a84e6fb911e46d92bb9cf0461f66f52b5">org.zerock.mapper.DailyReviewMapper.getList</a></div><div class="ttdeci">List&lt; DailyReviewVO &gt; getList(@Param(&quot;serveDate&quot;) Date serveDate, @Param(&quot;start&quot;) long start, @Param(&quot;end&quot;) long end, @Param(&quot;mealTime&quot;) String mealTime)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_a8b492540a9d7f7d03faac78fe5e09f14"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a8b492540a9d7f7d03faac78fe5e09f14">org.zerock.mapper.DailyReviewMapper.findOwn</a></div><div class="ttdeci">DailyReviewVO findOwn(@Param(&quot;serveDate&quot;) Date serveDate, @Param(&quot;userid&quot;) String userid, @Param(&quot;mealTime&quot;) String mealTime)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_ab42b26bb796d3a9e131b0beeebc78433"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#ab42b26bb796d3a9e131b0beeebc78433">org.zerock.mapper.DailyReviewMapper.delete</a></div><div class="ttdeci">int delete(@Param(&quot;reviewId&quot;) Long reviewId, @Param(&quot;userid&quot;) String userid)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_ad514af341fed1256a57e8324dfb6fdfb"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#ad514af341fed1256a57e8324dfb6fdfb">org.zerock.mapper.DailyReviewMapper.lockUser</a></div><div class="ttdeci">String lockUser(@Param(&quot;userid&quot;) String userid)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_html_aff6056d6cdd67fb8d485b6ad7a3fa5d6"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#aff6056d6cdd67fb8d485b6ad7a3fa5d6">org.zerock.mapper.DailyReviewMapper.getSummary</a></div><div class="ttdeci">DailyReviewSummary getSummary(@Param(&quot;serveDate&quot;) Date serveDate, @Param(&quot;mealTime&quot;) String mealTime)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1service_1_1_daily_review_service_html"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html">org.zerock.service.DailyReviewService</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_daily_review_service_8java_source.html#l00010">DailyReviewService.java:10</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_5eb159725f84c66aafd839904a4acdd0.html">main</a></li><li class="navelem"><a href="dir_fd3f6763802dee1ad875f6c80eac0bda.html">java</a></li><li class="navelem"><a href="dir_daf7592b8ade76cad5a1e82d805df54b.html">org</a></li><li class="navelem"><a href="dir_c5810a85b6f22c3f1e9346166b9756db.html">zerock</a></li><li class="navelem"><a href="dir_a8dac44f00bdc78785df90abdf5a9bdb.html">service</a></li><li class="navelem"><a href="_daily_review_service_impl_8java.html">DailyReviewServiceImpl.java</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

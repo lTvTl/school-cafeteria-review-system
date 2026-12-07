@@ -1,0 +1,11 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_BookmarkService" [label="org.zerock.service\n«interface» BookmarkService\n+ add(menuId: Long): BookmarkStatus\n+ remove(menuId: Long): BookmarkStatus\n+ getStatus(menuId: Long): BookmarkStatus\n+ getMyBookmarks(): List<BookmarkVO>"];
+"org_zerock_controller_BookmarkController" [label="org.zerock.controller.BookmarkController"];
+"org_zerock_service_BookmarkServiceImpl" [label="org.zerock.service.BookmarkServiceImpl"];
+"org_zerock_service_BookmarkOracleIT" [label="org.zerock.service.BookmarkOracleIT"];
+"org_zerock_service_BookmarkServiceTest" [label="org.zerock.service.BookmarkServiceTest"];
+"org_zerock_controller_BookmarkController" -> "org_zerock_service_BookmarkService" [label="생성자 전달"];
+"org_zerock_service_BookmarkServiceImpl" -> "org_zerock_service_BookmarkService" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_service_BookmarkService" [label="멤버 연관"];
+"org_zerock_service_BookmarkServiceTest" -> "org_zerock_service_BookmarkService" [label="멤버 연관"];
+}

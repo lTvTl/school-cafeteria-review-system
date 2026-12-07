@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1security_1_1_member_tests" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::security::MemberTests</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1security_1_1_member_tests_1ac7ea4ca048799c169f230e9f75245488" prot="private" static="no" mutable="no">
+        <type>PasswordEncoder</type>
+        <definition>PasswordEncoder org.zerock.security.MemberTests.pwencoder</definition>
+        <argsstring></argsstring>
+        <name>pwencoder</name>
+        <qualifiedname>org.zerock.security.MemberTests.pwencoder</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>pwencoder: pwencoder 테스트 상태 또는 검증 입력(PasswordEncoder). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/security/MemberTests.java" line="36" column="27" bodyfile="src/test/java/org/zerock/security/MemberTests.java" bodystart="36" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_member_tests_1afe35e29410cd7e436b930a98bf300302" compoundref="_member_tests_8java" startline="51" endline="93">org.zerock.security.MemberTests.testInsertMember</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1security_1_1_member_tests_1a3ab49866b5762fdd855d018f73860283" prot="private" static="no" mutable="no">
+        <type>DataSource</type>
+        <definition>DataSource org.zerock.security.MemberTests.ds</definition>
+        <argsstring></argsstring>
+        <name>ds</name>
+        <qualifiedname>org.zerock.security.MemberTests.ds</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>ds: ds 테스트 상태 또는 검증 입력(DataSource). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/security/MemberTests.java" line="43" column="22" bodyfile="src/test/java/org/zerock/security/MemberTests.java" bodystart="43" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_member_tests_1aaafba88cbbb0893efe8b0d17b7dbbd43" compoundref="_member_tests_8java" startline="101" endline="143">org.zerock.security.MemberTests.testInsertAuth</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_member_tests_1afe35e29410cd7e436b930a98bf300302" compoundref="_member_tests_8java" startline="51" endline="93">org.zerock.security.MemberTests.testInsertMember</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1security_1_1_member_tests_1afe35e29410cd7e436b930a98bf300302" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.security.MemberTests.testInsertMember</definition>
+        <argsstring>()</argsstring>
+        <name>testInsertMember</name>
+        <qualifiedname>org.zerock.security.MemberTests.testInsertMember</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>testInsertMember 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: ds.getConnection, con.prepareStatement, pstmt.setString, pwencoder.encode, pstmt.executeUpdate, e.printStackTrace, pstmt.close, con.close. 조건 분기 4개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/security/MemberTests.java" line="51" column="15" bodyfile="src/test/java/org/zerock/security/MemberTests.java" bodystart="51" bodyend="93"/>
+        <references refid="classorg_1_1zerock_1_1security_1_1_member_tests_1a3ab49866b5762fdd855d018f73860283" compoundref="_member_tests_8java" startline="43">org.zerock.security.MemberTests.ds</references>
+        <references refid="classorg_1_1zerock_1_1security_1_1_member_tests_1ac7ea4ca048799c169f230e9f75245488" compoundref="_member_tests_8java" startline="36">org.zerock.security.MemberTests.pwencoder</references>
+        <references refid="classorg_1_1zerock_1_1security_1_1_member_tests_1afe35e29410cd7e436b930a98bf300302" compoundref="_member_tests_8java" startline="51" endline="93">org.zerock.security.MemberTests.testInsertMember</references>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_member_tests_1afe35e29410cd7e436b930a98bf300302" compoundref="_member_tests_8java" startline="51" endline="93">org.zerock.security.MemberTests.testInsertMember</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1security_1_1_member_tests_1aaafba88cbbb0893efe8b0d17b7dbbd43" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.security.MemberTests.testInsertAuth</definition>
+        <argsstring>()</argsstring>
+        <name>testInsertAuth</name>
+        <qualifiedname>org.zerock.security.MemberTests.testInsertAuth</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>testInsertAuth 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: ds.getConnection, con.prepareStatement, pstmt.setString, pstmt.executeUpdate, e.printStackTrace, pstmt.close, con.close. 조건 분기 4개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/security/MemberTests.java" line="101" column="15" bodyfile="src/test/java/org/zerock/security/MemberTests.java" bodystart="101" bodyend="143"/>
+        <references refid="classorg_1_1zerock_1_1security_1_1_member_tests_1a3ab49866b5762fdd855d018f73860283" compoundref="_member_tests_8java" startline="43">org.zerock.security.MemberTests.ds</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Member 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1security" kindref="compound">org.zerock.security</ref>. 테스트 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.security.MemberTests</label>
+        <link refid="classorg_1_1zerock_1_1security_1_1_member_tests"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/security/MemberTests.java" line="29" column="7" bodyfile="src/test/java/org/zerock/security/MemberTests.java" bodystart="29" bodyend="146"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1security_1_1_member_tests_1a3ab49866b5762fdd855d018f73860283" prot="private" virt="non-virtual"><scope>org::zerock::security::MemberTests</scope><name>ds</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1_member_tests_1ac7ea4ca048799c169f230e9f75245488" prot="private" virt="non-virtual"><scope>org::zerock::security::MemberTests</scope><name>pwencoder</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1_member_tests_1aaafba88cbbb0893efe8b0d17b7dbbd43" prot="public" virt="non-virtual"><scope>org::zerock::security::MemberTests</scope><name>testInsertAuth</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1_member_tests_1afe35e29410cd7e436b930a98bf300302" prot="public" virt="non-virtual"><scope>org::zerock::security::MemberTests</scope><name>testInsertMember</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

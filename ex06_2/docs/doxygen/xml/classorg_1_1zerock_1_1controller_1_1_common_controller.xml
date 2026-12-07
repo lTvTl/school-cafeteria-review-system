@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_common_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::CommonController</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_common_controller_1aedeb6fc34d29c2e534ec2d3f132e1713" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CommonController.accessDenied</definition>
+        <argsstring>(Authentication auth, Model model)</argsstring>
+        <name>accessDenied</name>
+        <qualifiedname>org.zerock.controller.CommonController.accessDenied</qualifiedname>
+        <param>
+          <type>Authentication</type>
+          <declname>auth</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>로그인·로그아웃 및 접근 거부 화면: 접근 거부 정보를 오류 모델에 전달한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/accessError&quot;) . 본문에서 호출하는 주요 처리: model.addAttribute. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>auth</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 권한 코드. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/CommonController.java" line="28" column="13" bodyfile="src/main/java/org/zerock/controller/CommonController.java" bodystart="28" bodyend="33"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aedeb6fc34d29c2e534ec2d3f132e1713" compoundref="_common_controller_8java" startline="28" endline="33">org.zerock.controller.CommonController.accessDenied</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aedeb6fc34d29c2e534ec2d3f132e1713" compoundref="_common_controller_8java" startline="28" endline="33">org.zerock.controller.CommonController.accessDenied</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_common_controller_1aa669c7954d0f79629eb92ccf241746d1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CommonController.loginInput</definition>
+        <argsstring>(String error, String logout, Model model)</argsstring>
+        <name>loginInput</name>
+        <qualifiedname>org.zerock.controller.CommonController.loginInput</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>error</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>logout</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>로그인·로그아웃 및 접근 거부 화면: 로그인 실패·로그아웃 안내 메시지를 구성한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/customLogin&quot;) . 본문에서 호출하는 주요 처리: model.addAttribute. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>error 처리 데이터(String). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>logout</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>logout 처리 데이터(String). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/CommonController.java" line="44" column="13" bodyfile="src/main/java/org/zerock/controller/CommonController.java" bodystart="44" bodyend="56"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aa669c7954d0f79629eb92ccf241746d1" compoundref="_common_controller_8java" startline="44" endline="56">org.zerock.controller.CommonController.loginInput</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aa669c7954d0f79629eb92ccf241746d1" compoundref="_common_controller_8java" startline="44" endline="56">org.zerock.controller.CommonController.loginInput</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_common_controller_1a986c2441b6a40551e6316cfd7c050d53" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CommonController.logoutGET</definition>
+        <argsstring>()</argsstring>
+        <name>logoutGET</name>
+        <qualifiedname>org.zerock.controller.CommonController.logoutGET</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>로그인·로그아웃 및 접근 거부 화면: 로그아웃 확인 화면을 연결한다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/customLogout&quot;) . </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/CommonController.java" line="64" column="13" bodyfile="src/main/java/org/zerock/controller/CommonController.java" bodystart="64" bodyend="67"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a986c2441b6a40551e6316cfd7c050d53" compoundref="_common_controller_8java" startline="64" endline="67">org.zerock.controller.CommonController.logoutGET</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a986c2441b6a40551e6316cfd7c050d53" compoundref="_common_controller_8java" startline="64" endline="67">org.zerock.controller.CommonController.logoutGET</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_common_controller_1a0a7319db7b5ed331d01933fad8b6a4e2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.CommonController.logoutPost</definition>
+        <argsstring>()</argsstring>
+        <name>logoutPost</name>
+        <qualifiedname>org.zerock.controller.CommonController.logoutPost</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>로그인·로그아웃 및 접근 거부 화면: 로그아웃 POST 처리 지점을 제공한다.</para>
+<para>Spring 요청 매핑: @PostMapping(&quot;/customLogout&quot;) . </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/CommonController.java" line="75" column="13" bodyfile="src/main/java/org/zerock/controller/CommonController.java" bodystart="75" bodyend="78"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a0a7319db7b5ed331d01933fad8b6a4e2" compoundref="_common_controller_8java" startline="75" endline="78">org.zerock.controller.CommonController.logoutPost</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a0a7319db7b5ed331d01933fad8b6a4e2" compoundref="_common_controller_8java" startline="75" endline="78">org.zerock.controller.CommonController.logoutPost</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>로그인·로그아웃 및 접근 거부 화면 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.CommonController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_common_controller"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/CommonController.java" line="18" column="7" bodyfile="src/main/java/org/zerock/controller/CommonController.java" bodystart="18" bodyend="80"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aedeb6fc34d29c2e534ec2d3f132e1713" prot="public" virt="non-virtual"><scope>org::zerock::controller::CommonController</scope><name>accessDenied</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aa669c7954d0f79629eb92ccf241746d1" prot="public" virt="non-virtual"><scope>org::zerock::controller::CommonController</scope><name>loginInput</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a986c2441b6a40551e6316cfd7c050d53" prot="public" virt="non-virtual"><scope>org::zerock::controller::CommonController</scope><name>logoutGET</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a0a7319db7b5ed331d01933fad8b6a4e2" prot="public" virt="non-virtual"><scope>org::zerock::controller::CommonController</scope><name>logoutPost</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

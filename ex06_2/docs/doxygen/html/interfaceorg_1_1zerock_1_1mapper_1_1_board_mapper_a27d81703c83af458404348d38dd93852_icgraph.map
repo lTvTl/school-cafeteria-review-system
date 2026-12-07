@@ -1,0 +1,5 @@
+<map id="org.zerock.mapper.BoardMapper.getDailyReviewSummary" name="org.zerock.mapper.BoardMapper.getDailyReviewSummary">
+<area shape="rect" id="Node000001" title="오늘 작성된 학식 리뷰의 평균 별점 및 별점별(1~5점) 개수 요약 조회 (끼니 필터 선택 가능)" alt="" coords="296,5,528,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#aa253d936651ea2af41c06e7dcd230348" title="오늘 작성된 학식 리뷰의 평균 별점 및 별점별 개수를 조회한다." alt="" coords="5,5,248,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="277,27,248,29,248,24,283,27"/>
+</map>

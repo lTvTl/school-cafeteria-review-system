@@ -1,0 +1,6 @@
+<map id="org.zerock.service.BoardService.getDailyReviewTotal" name="org.zerock.service.BoardService.getDailyReviewTotal">
+<area shape="rect" id="Node000001" title="오늘 작성된 학식 리뷰 개수 조회 (끼니 필터 선택 가능)" alt="" coords="231,29,420,72"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#ac2a0cba9b0d4b4844f1cf600cb7ac6e8" title="게시판 내 학식 리뷰 확인 목록 화면을 조회한다." alt="" coords="5,29,183,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,51,183,53,183,48,218,50"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="130,14,117,10,94,8,72,10,59,15,54,21,55,29,50,28,48,19,56,10,71,5,94,3,119,5,135,13"/>
+</map>

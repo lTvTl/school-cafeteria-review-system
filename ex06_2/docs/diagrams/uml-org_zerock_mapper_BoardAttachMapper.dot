@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_BoardAttachMapper" [label="org.zerock.mapper\n«interface» BoardAttachMapper\n+ insert(vo: BoardAttachVO): void\n+ delete(uuid: String): void\n+ findByBno(bno: Long): List<BoardAttachVO>\n+ deleteAll(bno: Long): void\n+ getOldFiles(): List<BoardAttachVO>"];
+"org_zerock_service_BoardServiceImpl" [label="org.zerock.service.BoardServiceImpl"];
+"org_zerock_service_BoardServiceImpl" -> "org_zerock_mapper_BoardAttachMapper" [label="의존성 주입"];
+}

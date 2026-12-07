@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_SchoolMenuWeek" [label="org.zerock.service\nSchoolMenuWeek\n- log: Logger {static}\n- URL: String {static}\n- importer: SchoolMenuImport\n- refreshedDate: LocalDate\n- nextFetch: long\n+ refresh(today: LocalDate): void\n+ targetMonday(today: LocalDate): LocalDate {static}\n~ fetchWeek(today: LocalDate): Map<LocalDate, List<DailyDietVO>> {static}\n~ parse(doc: Document): Map<LocalDate, List<DailyDietVO>> {static}"];
+"org_zerock_controller_AdminMenuCategoryController" [label="org.zerock.controller.AdminMenuCategoryController"];
+"org_zerock_controller_HomeController" [label="org.zerock.controller.HomeController"];
+"org_zerock_service_SchoolMenuImport" [label="org.zerock.service.SchoolMenuImport"];
+"org_zerock_controller_AdminMenuCategoryController" -> "org_zerock_service_SchoolMenuWeek" [label="생성자 전달"];
+"org_zerock_controller_HomeController" -> "org_zerock_service_SchoolMenuWeek" [label="의존성 주입"];
+"org_zerock_service_SchoolMenuWeek" -> "org_zerock_service_SchoolMenuImport" [label="의존성 주입"];
+}

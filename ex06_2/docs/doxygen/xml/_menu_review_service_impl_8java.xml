@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_review_service_impl_8java" kind="file" language="Java">
+    <compoundname>MenuReviewServiceImpl.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.dao.DuplicateKeyException</includes>
+    <includes local="no">org.springframework.http.HttpStatus</includes>
+    <includes local="no">org.springframework.security.authentication.AnonymousAuthenticationToken</includes>
+    <includes local="no">org.springframework.security.core.Authentication</includes>
+    <includes local="no">org.springframework.security.core.context.SecurityContextHolder</includes>
+    <includes local="no">org.springframework.stereotype.Service</includes>
+    <includes local="no">org.springframework.transaction.annotation.Transactional</includes>
+    <includes local="no">org.springframework.web.server.ResponseStatusException</includes>
+    <includes local="no">org.zerock.domain.*</includes>
+    <includes local="no">org.zerock.mapper.MenuMapper</includes>
+    <includes local="no">org.zerock.mapper.MenuReviewMapper</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/MenuReviewServiceImpl.java</label>
+        <link refid="_menu_review_service_impl_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.dao.DuplicateKeyException</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.http.HttpStatus</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.authentication.AnonymousAuthenticationToken</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.security.core.Authentication</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.security.core.context.SecurityContextHolder</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.stereotype.Service</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.transaction.annotation.Transactional</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.web.server.ResponseStatusException</label>
+      </node>
+      <node id="12">
+        <label>org.zerock.domain.*</label>
+      </node>
+      <node id="13">
+        <label>org.zerock.mapper.MenuMapper</label>
+      </node>
+      <node id="14">
+        <label>org.zerock.mapper.MenuReviewMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl" prot="public">org::zerock::service::MenuReviewServiceImpl</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.dao.DuplicateKeyException;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.HttpStatus;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.authentication.AnonymousAuthenticationToken;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.Authentication;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.context.SecurityContextHolder;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Service;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.transaction.annotation.Transactional;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.server.ResponseStatusException;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.*;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.MenuMapper;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.MenuReviewMapper;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal">@Service</highlight></codeline>
+<codeline lineno="27" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a4fcfb836b43bb9808062014a1b094006" kindref="member">MenuReviewServiceImpl</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref><sp/>{</highlight></codeline>
+<codeline lineno="33" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa0dc96a85c47bc8e7d789160abc5a66e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa0dc96a85c47bc8e7d789160abc5a66e" kindref="member">menus</ref>;</highlight></codeline>
+<codeline lineno="39" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" kindref="compound">MenuReviewMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>;</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>@Autowired</highlight></codeline>
+<codeline lineno="49" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a4fcfb836b43bb9808062014a1b094006" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a4fcfb836b43bb9808062014a1b094006" kindref="member">MenuReviewServiceImpl</ref>(<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa0dc96a85c47bc8e7d789160abc5a66e" kindref="member">menus</ref>,<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" kindref="compound">MenuReviewMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.menus<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa0dc96a85c47bc8e7d789160abc5a66e" kindref="member">menus</ref>;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.reviews<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aef379bd650d50ffdf2e3b217b9f7199b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aef379bd650d50ffdf2e3b217b9f7199b" kindref="member">requireMenu</ref>(Long<sp/>menuId)<sp/>{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(menuId<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>menuId<sp/>&lt;=<sp/>0)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.NOT_FOUND,<sp/></highlight><highlight class="stringliteral">&quot;음식을<sp/>찾을<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/><ref refid="namespaceorg_1_1zerock_1_1menu" kindref="compound">menu</ref><sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa0dc96a85c47bc8e7d789160abc5a66e" kindref="member">menus</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" kindref="member">read</ref>(menuId);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="namespaceorg_1_1zerock_1_1menu" kindref="compound">menu</ref><sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.NOT_FOUND,<sp/></highlight><highlight class="stringliteral">&quot;음식을<sp/>찾을<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="namespaceorg_1_1zerock_1_1menu" kindref="compound">menu</ref>;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a12df64050a0bbd2be91e8538bae119a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a12df64050a0bbd2be91e8538bae119a7" kindref="member">lock</ref>(Long<sp/>menuId)<sp/>{</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(menuId<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>menuId<sp/>&lt;=<sp/>0<sp/>||<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a9db2267fb623c649a8d6b6099ff11c85" kindref="member">lockMenu</ref>(menuId)<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.NOT_FOUND,<sp/></highlight><highlight class="stringliteral">&quot;음식을<sp/>찾을<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1afba7a09258bac8f272ad8f136bc127c0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1afba7a09258bac8f272ad8f136bc127c0" kindref="member">authenticatedUser</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Authentication<sp/>auth<sp/>=<sp/>SecurityContextHolder.getContext().getAuthentication();</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(auth<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>!auth.isAuthenticated()<sp/>||<sp/>auth<sp/>instanceof<sp/>AnonymousAuthenticationToken)</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.UNAUTHORIZED,<sp/></highlight><highlight class="stringliteral">&quot;로그인<sp/>후<sp/>리뷰를<sp/>작성해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>auth.getName();</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a35aa76648d77f65d0a5e19d2474bf137" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a35aa76648d77f65d0a5e19d2474bf137" kindref="member">validate</ref>(Integer<sp/>score,<sp/>String<sp/>text)<sp/>{</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(score<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>score<sp/>&lt;<sp/>1<sp/>||<sp/>score<sp/>&gt;<sp/>5)</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;별점은<sp/>1~5점<sp/>중<sp/>선택해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(text<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>text.codePoints().allMatch(c<sp/>-&gt;<sp/>Character.isWhitespace(c)<sp/>||<sp/>Character.isSpaceChar(c)))</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;리뷰<sp/>내용을<sp/>입력해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(text.codePointCount(0,<sp/>text.length())<sp/>&gt;<sp/>1000)</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;리뷰는<sp/>1,000자<sp/>이내로<sp/>입력해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>text.trim();</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af631c2ef2ff50d1dda324f06965cde69" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af631c2ef2ff50d1dda324f06965cde69" kindref="member">owned</ref>(Long<sp/>menuId,<sp/>Long<sp/>reviewId,<sp/>String<sp/>userid,<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>allowAdmin)<sp/>{</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref><sp/>review<sp/>=<sp/>reviewId<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>reviewId<sp/>&lt;=<sp/>0<sp/>?<sp/>null<sp/>:<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a8e2348c467215db6a965730066b7ab0a" kindref="member">read</ref>(reviewId);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(review<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>!menuId.equals(review.getMenuId()))</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.NOT_FOUND,<sp/></highlight><highlight class="stringliteral">&quot;이<sp/>음식의<sp/>리뷰를<sp/>찾을<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!userid.equals(review.getUserid())<sp/>&amp;&amp;<sp/>!(allowAdmin<sp/>&amp;&amp;<sp/>SecurityContextHolder.getContext().getAuthentication().getAuthorities()</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.stream().anyMatch(role<sp/>-&gt;<sp/></highlight><highlight class="stringliteral">&quot;ROLE_ADMIN&quot;</highlight><highlight class="normal">.equals(role.getAuthority()))))</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.FORBIDDEN,<sp/></highlight><highlight class="stringliteral">&quot;본인이<sp/>작성한<sp/>리뷰만<sp/>변경할<sp/>수<sp/>있습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>review;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional(readOnly<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="146" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a4f472ff702a2e51295a1b45254859737" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page" kindref="compound">MenuReviewPage</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a4f472ff702a2e51295a1b45254859737" kindref="member">getPage</ref>(Long<sp/>menuId,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>requestedPage)<sp/>{</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page" kindref="compound">MenuReviewPage</ref><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page" kindref="compound">MenuReviewPage</ref>();</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setMenu(<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aef379bd650d50ffdf2e3b217b9f7199b" kindref="member">requireMenu</ref>(menuId));</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary" kindref="compound">MenuReviewSummary</ref><sp/>summary<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1af491af6989c0a5bdeb2785a896f9da37" kindref="member">getSummary</ref>(menuId);</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setSummary(summary);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>totalPages<sp/>=<sp/>(int)<sp/>Math.max(1L,<sp/>(summary.getReviewCount()<sp/>+<sp/>9L)<sp/>/<sp/>10L);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>page<sp/>=<sp/>Math.max(1,<sp/>Math.min(requestedPage,<sp/>totalPages));</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setPage(page);</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setTotalPages(totalPages);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setReviews(<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1ab2973e52264f103cc147c1df48b1850b" kindref="member">getList</ref>(menuId,<sp/>(page<sp/>-<sp/>1L)<sp/>*<sp/>10L<sp/>+<sp/>1,<sp/>page<sp/>*<sp/>10L));</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>result;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional(readOnly<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="169" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1abd0d063576e1b23185db886c550885c4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary" kindref="compound">MenuReviewSummary</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1abd0d063576e1b23185db886c550885c4" kindref="member">getSummary</ref>(Long<sp/>menuId)<sp/>{</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aef379bd650d50ffdf2e3b217b9f7199b" kindref="member">requireMenu</ref>(menuId);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1af491af6989c0a5bdeb2785a896f9da37" kindref="member">getSummary</ref>(menuId);</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional(readOnly<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="183" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa7e5a77f371f4963de69c194387a6a3c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>List&lt;<ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref>&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa7e5a77f371f4963de69c194387a6a3c" kindref="member">getListByUserid</ref>(String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a358d9194cd14a30736cf82d3102f5966" kindref="member">getListByUserid</ref>(userid);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="199" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af6d004d5e28927c5827fcd80ad45c310" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af6d004d5e28927c5827fcd80ad45c310" kindref="member">register</ref>(Long<sp/>menuId,<sp/>Integer<sp/>score,<sp/>String<sp/>text)<sp/>{</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1afba7a09258bac8f272ad8f136bc127c0" kindref="member">authenticatedUser</ref>();</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>content<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a35aa76648d77f65d0a5e19d2474bf137" kindref="member">validate</ref>(score,<sp/>text);</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a12df64050a0bbd2be91e8538bae119a7" kindref="member">lock</ref>(menuId);<sp/></highlight><highlight class="comment">//<sp/>Serialize<sp/>all<sp/>mutations<sp/>before<sp/>checking<sp/>daily<sp/>duplicates<sp/>or<sp/>recalculating<sp/>AVG.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a65dc984e1aab0c8ef3e8ebbc9e1cdedb" kindref="member">countToday</ref>(menuId,<sp/>userid)<sp/>&gt;<sp/>0)</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.CONFLICT,<sp/></highlight><highlight class="stringliteral">&quot;같은<sp/>음식의<sp/>리뷰는<sp/>하루에<sp/>한<sp/>번만<sp/>작성할<sp/>수<sp/>있습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref><sp/>review<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref>();</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setMenuId(menuId);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setUserid(userid);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setStarScore(score);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setReviewText(content);</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a02041d44e73c29b78e0e06e89dca937c" kindref="member">insert</ref>(review)<sp/>!=<sp/>1)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>IllegalStateException(</highlight><highlight class="stringliteral">&quot;Review<sp/>insert<sp/>failed&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(DuplicateKeyException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.CONFLICT,<sp/></highlight><highlight class="stringliteral">&quot;같은<sp/>음식의<sp/>리뷰는<sp/>하루에<sp/>한<sp/>번만<sp/>작성할<sp/>수<sp/>있습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aaf21b832d41eb7bf95649f16e0c942a8" kindref="member">refresh</ref>(menuId);</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="231" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a5e131f3e7e06f25bc5726d2b83e97406" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a5e131f3e7e06f25bc5726d2b83e97406" kindref="member">modify</ref>(Long<sp/>menuId,<sp/>Long<sp/>reviewId,<sp/>Integer<sp/>score,<sp/>String<sp/>text)<sp/>{</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1afba7a09258bac8f272ad8f136bc127c0" kindref="member">authenticatedUser</ref>();</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>content<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a35aa76648d77f65d0a5e19d2474bf137" kindref="member">validate</ref>(score,<sp/>text);</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a12df64050a0bbd2be91e8538bae119a7" kindref="member">lock</ref>(menuId);</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref><sp/>review<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af631c2ef2ff50d1dda324f06965cde69" kindref="member">owned</ref>(menuId,<sp/>reviewId,<sp/>userid,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!review.isEditable())<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.FORBIDDEN,<sp/></highlight><highlight class="stringliteral">&quot;리뷰는<sp/>작성한<sp/>당일에만<sp/>수정할<sp/>수<sp/>있습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setStarScore(score);</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setReviewText(content);</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Repeat<sp/>date/owner/menu<sp/>predicates<sp/>in<sp/>SQL,<sp/>including<sp/>a<sp/>midnight<sp/>boundary<sp/>during<sp/>the<sp/>request.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a4081678f2ad1c03e9d73d41c07913cfb" kindref="member">update</ref>(review)<sp/>!=<sp/>1)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.FORBIDDEN,<sp/></highlight><highlight class="stringliteral">&quot;리뷰<sp/>수정<sp/>가능<sp/>시간이<sp/>지났습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aaf21b832d41eb7bf95649f16e0c942a8" kindref="member">refresh</ref>(menuId);</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="255" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1ac51782e374fd42e9f779018b2b3c2832" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">remove</highlight><highlight class="normal">(Long<sp/>menuId,<sp/>Long<sp/>reviewId)<sp/>{</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1afba7a09258bac8f272ad8f136bc127c0" kindref="member">authenticatedUser</ref>();</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a12df64050a0bbd2be91e8538bae119a7" kindref="member">lock</ref>(menuId);</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref><sp/>review<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af631c2ef2ff50d1dda324f06965cde69" kindref="member">owned</ref>(menuId,<sp/>reviewId,<sp/>userid,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a54a822e2f9f02ad454689942348d9a95" kindref="member">delete</ref>(menuId,<sp/>reviewId,<sp/>review.getUserid())<sp/>!=<sp/>1)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus.CONFLICT,<sp/></highlight><highlight class="stringliteral">&quot;리뷰가<sp/>이미<sp/>변경되었습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aaf21b832d41eb7bf95649f16e0c942a8" kindref="member">refresh</ref>(menuId);</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight></codeline>
+<codeline lineno="270" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aaf21b832d41eb7bf95649f16e0c942a8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aaf21b832d41eb7bf95649f16e0c942a8" kindref="member">refresh</ref>(Long<sp/>menuId)<sp/>{</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a7ae9b7aa34424bb9fcf9cbfb4c358312" kindref="member">refreshAverage</ref>(menuId)<sp/>!=<sp/>1)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>IllegalStateException(</highlight><highlight class="stringliteral">&quot;Menu<sp/>average<sp/>update<sp/>failed&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282" refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>ResponseStatusException<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kindref="member">failure</ref>(HttpStatus<sp/>status,<sp/>String<sp/>message)<sp/>{</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(status,<sp/>message);</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight></codeline>
+<codeline lineno="286"><highlight class="normal"></highlight></codeline>
+<codeline lineno="287"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/MenuReviewServiceImpl.java"/>
+  </compounddef>
+</doxygen>

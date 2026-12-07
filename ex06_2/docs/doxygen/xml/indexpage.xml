@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="indexpage" kind="page">
+    <compoundname>index</compoundname>
+    <title>학교식당 리뷰 시스템</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Spring MVC·Spring Security·MyBatis·Oracle 기반 학교식당 리뷰 웹 애플리케이션이다.</para>
+<para>이 페이지와 클래스/소스 탐색은 실제 Doxygen 생성 결과이다.</para>
+<para><ulink url="analysis/index.html">전체 기술 문서와 정적 분석 보충 화면 열기</ulink></para>
+<para><ulink url="analysis/features.html">주요 기능 및 요청 흐름</ulink> | <ulink url="analysis/routes.html">요청·화면 연결</ulink> | <ulink url="analysis/database.html">DB 매핑</ulink> | <ulink url="analysis/report.html">검증 보고서</ulink></para>
+<sect1 id="index_1stack">
+<title>기술 스택</title><para>Java 8 대상 Maven WAR, Spring 5.2.7.RELEASE, MyBatis 3.4.6, JSP/JSTL, Oracle, Lombok, Jsoup, JUnit 4.13.2.</para>
+</sect1>
+<sect1 id="index_1scope">
+<title>분석 범위</title><para>운영·테스트 Java 및 자체 JSP/JavaScript/CSS, Mapper XML, SQL, 비민감 설정을 분석했다. Java 자동 문서와 나머지 파일의 보충 HTML을 연결한다. 민감 설정·외부 라이브러리·기존 자동 생성 문서는 제외했다. 테스트 값과 비밀값은 소스 보기에서도 필터링한다.</para>
+</sect1>
+<sect1 id="index_1structure">
+<title>전체 구조</title><para>Controller에서 Service/Mapper/JdbcTemplate으로 처리한 뒤 JSP 또는 JSON 응답을 만든다. 학교 식단 수집은 SchoolMenuWeek와 SchoolMenuImport가 담당한다. <image type="html" name="analysis/system.svg" alt="전체 시스템 구조" inline="yes"></image>
+</para>
+</sect1>
+<sect1 id="index_1functions">
+<title>주요 기능</title><para><itemizedlist>
+<listitem><para>로그인·로그아웃: 구현</para>
+</listitem><listitem><para>회원가입·학생 인증: 구현</para>
+</listitem><listitem><para>회원 권한 관리: 구현</para>
+</listitem><listitem><para>음식 메뉴 관리·카테고리: 구현(조회·수집·분류 확정·실제 메뉴 보정)</para>
+</listitem><listitem><para>당일·익일 식단 조회: 구현</para>
+</listitem><listitem><para>공지 메뉴와 실제 제공 메뉴 비교: 구현</para>
+</listitem><listitem><para>메뉴 별점·리뷰: 구현</para>
+</listitem><listitem><para>당일 끼니별 학식 리뷰: 구현</para>
+</listitem><listitem><para>선호 메뉴·북마크: 구현</para>
+</listitem><listitem><para>게시판: 구현</para>
+</listitem><listitem><para>댓글: 구현</para>
+</listitem><listitem><para>파일 첨부·업로드: 구현</para>
+</listitem><listitem><para>마이페이지: 구현</para>
+</listitem><listitem><para>관리자 페이지·서버 상태·접속자 수: 구현</para>
+</listitem><listitem><para>인기 메뉴 조회: 부분 구현</para>
+</listitem><listitem><para>콘텐츠 신고: 구현</para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+<sect1 id="index_1packages">
+<title>주요 패키지</title><para><itemizedlist>
+<listitem><para><ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref></para>
+</listitem><listitem><para><ref refid="namespaceorg_1_1zerock_1_1domain" kindref="compound">org.zerock.domain</ref></para>
+</listitem><listitem><para><ref refid="namespaceorg_1_1zerock_1_1listener" kindref="compound">org.zerock.listener</ref></para>
+</listitem><listitem><para><ref refid="namespaceorg_1_1zerock_1_1mapper" kindref="compound">org.zerock.mapper</ref></para>
+</listitem><listitem><para><ref refid="namespaceorg_1_1zerock_1_1menu" kindref="compound">org.zerock.menu</ref></para>
+</listitem><listitem><para><ref refid="namespaceorg_1_1zerock_1_1security" kindref="compound">org.zerock.security</ref></para>
+</listitem><listitem><para><ref refid="namespaceorg_1_1zerock_1_1security_1_1domain" kindref="compound">org.zerock.security.domain</ref></para>
+</listitem><listitem><para><ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref></para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+<sect1 id="index_1limitations">
+<title>관계 분석 한계</title><para>DI·프록시·리플렉션 호출의 실행 대상은 확정하지 않는다. 보충 문서에는 선언 타입 기준 호출과 확인 불가 호출을 구분한다. 집합·합성 관계는 단정하지 않는다.</para>
+<para><xrefsect id="bug_1_bug000001"><xreftitle>버그</xreftitle><xrefdescription><para>게시글 수정 인가가 저장된 작성자 대신 요청 writer를 비교함 — @PreAuthorize는 #board.writer를 비교하고 BoardMapper.update는 bno 조건만 사용한다. 요청 writer를 인증 이름으로 지정하면 다른 bno의 수정이 차단되지 않는 구조다. 실행 검증은 수행하지 않았으며 코드는 수정하지 않았다.</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="bug_1_bug000002"><xreftitle>버그</xreftitle><xrefdescription><para>메일 인증번호와 수신 주소를 로그에 기록함 — 실제 구현이 생성한 인증번호와 이메일 주소를 info 로그에 출력한다. 문서에는 런타임 값이 없으며 로그를 수집하지 않았다. 코드는 수정하지 않았다.</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="bug_1_bug000003"><xreftitle>버그</xreftitle><xrefdescription><para>존재하지 않는 댓글 삭제 시 null 역참조 — mapper.read(rno)의 null 여부 확인 없이 vo.getBno()를 호출한다. 존재하지 않는 댓글 번호이면 NullPointerException이 발생할 수 있는 분기가 확인된다. 코드는 수정하지 않았다.</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000011"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_board_controller_8java" kindref="compound">src/main/java/org/zerock/controller/BoardController.java</ref> — [통합] 회원 모듈의 로그인 세션 사용자 정보와 작성자 일치 검증 유지</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000012"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_board_controller_8java" kindref="compound">src/main/java/org/zerock/controller/BoardController.java</ref> — [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000013"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_reply_controller_8java" kindref="compound">src/main/java/org/zerock/controller/ReplyController.java</ref> — [통합] 세션 사용자 아이디와 댓글 작성자 일치 검증 유지</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000014"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_reply_controller_8java" kindref="compound">src/main/java/org/zerock/controller/ReplyController.java</ref> — [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000015"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_upload_controller_8java" kindref="compound">src/main/java/org/zerock/controller/UploadController.java</ref> — Auto-generated catch block</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000016"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_upload_controller_8java" kindref="compound">src/main/java/org/zerock/controller/UploadController.java</ref> — Auto-generated catch block</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000017"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_board_v_o_8java" kindref="compound">src/main/java/org/zerock/domain/BoardVO.java</ref> — [통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 &quot;[기본 계정값 비공개]&quot;)</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000018"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_board_v_o_8java" kindref="compound">src/main/java/org/zerock/domain/BoardVO.java</ref> — [통합] 세션 유저 정보로 변경</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000019"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_reply_v_o_8java" kindref="compound">src/main/java/org/zerock/domain/ReplyVO.java</ref> — [통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 &quot;[기본 계정값 비공개]&quot;)</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000020"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_reply_v_o_8java" kindref="compound">src/main/java/org/zerock/domain/ReplyVO.java</ref> — [통합] 세션 유저 정보로 변경</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000021"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_board_mapper_8java" kindref="compound">src/main/java/org/zerock/mapper/BoardMapper.java</ref> — [통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리)</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000022"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_board_mapper_8java" kindref="compound">src/main/java/org/zerock/mapper/BoardMapper.java</ref> — [통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리)</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000023"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_board_mapper_8java" kindref="compound">src/main/java/org/zerock/mapper/BoardMapper.java</ref> — [통합] 작성자 본인 검증은 세션 유저 정보로 처리</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000024"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_reply_mapper_8java" kindref="compound">src/main/java/org/zerock/mapper/ReplyMapper.java</ref> — [통합] replyer 는 세션 유저 정보로 변경 (XML 에서 임시값 &quot;[기본 계정값 비공개]&quot; 처리)</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000025"><xreftitle>할일</xreftitle><xrefdescription><para><ref refid="_member_service_impl_8java" kindref="compound">src/main/java/org/zerock/service/MemberServiceImpl.java</ref> — [추후 확장] 특정 조건이나 관리자 승인 등에 따라 추가 권한을 부여하려면 아래에 작성</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000026"><xreftitle>할일</xreftitle><xrefdescription><para>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000027"><xreftitle>할일</xreftitle><xrefdescription><para>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000028"><xreftitle>할일</xreftitle><xrefdescription><para>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (작성자 본인 검증 필요) --&gt;</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000029"><xreftitle>할일</xreftitle><xrefdescription><para>src/main/resources/org/zerock/mapper/ReplyMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</para>
+</xrefdescription></xrefsect></para>
+<para><xrefsect id="todo_1_todo000030"><xreftitle>할일</xreftitle><xrefdescription><para>src/main/webapp/WEB-INF/views/board/get.jsp — [통합] 세션 유저 정보 및 관리자 권한(ROLE_ADMIN) 예외 처리 점검 <ndash/>%&gt; </para>
+</xrefdescription></xrefsect></para>
+</sect1>
+    </detaileddescription>
+    <location file="docs/mainpage.dox"/>
+  </compounddef>
+</doxygen>

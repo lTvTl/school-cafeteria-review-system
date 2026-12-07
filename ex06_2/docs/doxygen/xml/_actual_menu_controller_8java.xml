@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_actual_menu_controller_8java" kind="file" language="Java">
+    <compoundname>ActualMenuController.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">java.util.Map</includes>
+    <includes local="no">org.springframework.http.HttpStatus</includes>
+    <includes local="no">org.springframework.web.bind.annotation.*</includes>
+    <includes local="no">org.zerock.service.ActualMenuService</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/controller/ActualMenuController.java</label>
+        <link refid="_actual_menu_controller_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>java.util.Map</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.http.HttpStatus</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.web.bind.annotation.*</label>
+      </node>
+      <node id="6">
+        <label>org.zerock.service.ActualMenuService</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller" prot="public">org::zerock::controller::ActualMenuController</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <innernamespace refid="namespacejava_1_1lang">java::lang</innernamespace>
+    <innernamespace refid="namespaceorg_1_1springframework_1_1web_1_1bind_1_1annotation">org::springframework::web::bind::annotation</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="namespaceorg_1_1zerock_1_1controller" refkind="compound"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Map;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.HttpStatus;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.*;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.ActualMenuService;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal">@RestController</highlight></codeline>
+<codeline lineno="16"><highlight class="normal">@RequestMapping(</highlight><highlight class="stringliteral">&quot;/admin/actual-menu&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="17" refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller" refkind="compound"><highlight class="normal">public<sp/>class<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a5fb0f9410b45d9cff8091fec7bbe3552" kindref="member">ActualMenuController</ref><sp/>{</highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a84160fa20359b5acf30f1f64c391db23" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service" kindref="compound">ActualMenuService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a84160fa20359b5acf30f1f64c391db23" kindref="member">menus</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a5fb0f9410b45d9cff8091fec7bbe3552" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a5fb0f9410b45d9cff8091fec7bbe3552" kindref="member">ActualMenuController</ref>(<ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service" kindref="compound">ActualMenuService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a84160fa20359b5acf30f1f64c391db23" kindref="member">menus</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.menus<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a84160fa20359b5acf30f1f64c391db23" kindref="member">menus</ref>;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>@GetMapping(value=</highlight><highlight class="stringliteral">&quot;/search&quot;</highlight><highlight class="normal">,<sp/>produces=</highlight><highlight class="stringliteral">&quot;application/json&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="43" refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a0c5141d1f8cfd8b159d18943f829f6c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>List&lt;Map&lt;String,Object&gt;&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a0c5141d1f8cfd8b159d18943f829f6c7" kindref="member">search</ref>(@RequestParam(</highlight><highlight class="stringliteral">&quot;q&quot;</highlight><highlight class="normal">)<sp/>String<sp/>query)<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a84160fa20359b5acf30f1f64c391db23" kindref="member">menus</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1af4af2146017540716072735970896dfe" kindref="member">search</ref>(query);</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping(</highlight><highlight class="stringliteral">&quot;/{dietId}&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>@ResponseStatus(HttpStatus.NO_CONTENT)</highlight></codeline>
+<codeline lineno="58" refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1ae0edcd260e3e6ee2a2a2a64e879ed82a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1ae0edcd260e3e6ee2a2a2a64e879ed82a" kindref="member">update</ref>(@PathVariable(</highlight><highlight class="stringliteral">&quot;dietId&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>dietId,<sp/>@RequestParam(</highlight><highlight class="stringliteral">&quot;expected&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>expected,</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(</highlight><highlight class="stringliteral">&quot;name&quot;</highlight><highlight class="normal">)<sp/>String<sp/>name,<sp/>@RequestParam(value=</highlight><highlight class="stringliteral">&quot;selected&quot;</highlight><highlight class="normal">,<sp/>required=false)<sp/>Long<sp/>selected)<sp/>{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a84160fa20359b5acf30f1f64c391db23" kindref="member">menus</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1acc049e0395d808b15526522a46a92a1f" kindref="member">replace</ref>(dietId,<sp/>expected,<sp/>name,<sp/>selected);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="62"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/controller/ActualMenuController.java"/>
+  </compounddef>
+</doxygen>

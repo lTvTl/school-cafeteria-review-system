@@ -1,0 +1,261 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::MenuControllerTest</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" prot="private" static="no" mutable="no">
+        <type>MockMvc</type>
+        <definition>MockMvc org.zerock.controller.MenuControllerTest.mvc</definition>
+        <argsstring></argsstring>
+        <name>mvc</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.mvc</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mvc: mvc 테스트 상태 또는 검증 입력(MockMvc). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="26" column="21" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="26" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ab06356b0fd1463b29c6764e15f944253" compoundref="_menu_controller_test_8java" startline="133" endline="140">org.zerock.controller.MenuControllerTest.allMutationsUsePrgAndSuccessFlash</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a64974f77fa920fddb3feceb545085599" compoundref="_menu_controller_test_8java" startline="112" endline="115">org.zerock.controller.MenuControllerTest.anonymousDetailIsIndependentPopupView</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a1eb6edf491e35ca6d83ac6f2bd00d838" compoundref="_menu_controller_test_8java" startline="161" endline="164">org.zerock.controller.MenuControllerTest.forbiddenMutationsRemainForbidden</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1afad636745e1875eeda76d3b0380837a9" compoundref="_menu_controller_test_8java" startline="122" endline="126">org.zerock.controller.MenuControllerTest.missingAndMalformedMenuIdsDoNotOpenWrongFood</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ad5b686cac63d604adae8d6cfc58129fe" compoundref="_menu_controller_test_8java" startline="42" endline="105">org.zerock.controller.MenuControllerTest.setUp</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ac9523c0d2037d31f706ba7e2efea0d01" compoundref="_menu_controller_test_8java" startline="147" endline="154">org.zerock.controller.MenuControllerTest.validationErrorsNeverEmitSuccessFlag</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a6af5ff623ff02023de5abe5d2f6cb869" prot="private" static="no" mutable="no">
+        <type>ResponseStatusException</type>
+        <definition>ResponseStatusException org.zerock.controller.MenuControllerTest.failure</definition>
+        <argsstring></argsstring>
+        <name>failure</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.failure</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>failure: failure 테스트 상태 또는 검증 입력(ResponseStatusException). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="31" column="37" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="31" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a1eb6edf491e35ca6d83ac6f2bd00d838" compoundref="_menu_controller_test_8java" startline="161" endline="164">org.zerock.controller.MenuControllerTest.forbiddenMutationsRemainForbidden</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ad5b686cac63d604adae8d6cfc58129fe" compoundref="_menu_controller_test_8java" startline="42" endline="105">org.zerock.controller.MenuControllerTest.setUp</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ac9523c0d2037d31f706ba7e2efea0d01" compoundref="_menu_controller_test_8java" startline="147" endline="154">org.zerock.controller.MenuControllerTest.validationErrorsNeverEmitSuccessFlag</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1aca7a654d9abda2d821da185375e54dd7" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.controller.MenuControllerTest.mutations</definition>
+        <argsstring></argsstring>
+        <name>mutations</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.mutations</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mutations: mutations 테스트 상태 또는 검증 입력(int). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="36" column="17" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="36" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ab06356b0fd1463b29c6764e15f944253" compoundref="_menu_controller_test_8java" startline="133" endline="140">org.zerock.controller.MenuControllerTest.allMutationsUsePrgAndSuccessFlash</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ad5b686cac63d604adae8d6cfc58129fe" compoundref="_menu_controller_test_8java" startline="42" endline="105">org.zerock.controller.MenuControllerTest.setUp</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ac9523c0d2037d31f706ba7e2efea0d01" compoundref="_menu_controller_test_8java" startline="147" endline="154">org.zerock.controller.MenuControllerTest.validationErrorsNeverEmitSuccessFlag</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ad5b686cac63d604adae8d6cfc58129fe" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.MenuControllerTest.setUp</definition>
+        <argsstring>()</argsstring>
+        <name>setUp</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.setUp</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test" kindref="compound">MenuControllerTest</ref>: setUp에서 테스트 실행에 필요한 상태와 의존 객체를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: MockMvcBuilders.standaloneSetup(new HomeController(), new MenuController(service), new MenuPopupReviewController(service)).setViewResolvers(new InternalResourceViewResolver(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).build, MockMvcBuilders.standaloneSetup(new HomeController(), new MenuController(service), new MenuPopupReviewController(service)).setViewResolvers, MockMvcBuilders.standaloneSetup. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="42" column="18" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="42" bodyend="105"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a6af5ff623ff02023de5abe5d2f6cb869" compoundref="_menu_controller_test_8java" startline="31">org.zerock.controller.MenuControllerTest.failure</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a8aa19e5aa0094e5fb87098b66bb59784" compoundref="_menu_controller_8java" startline="35" endline="35">org.zerock.controller.MenuController.MenuController</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" compoundref="_menu_popup_review_controller_8java" startline="44" endline="44">org.zerock.controller.MenuPopupReviewController.MenuPopupReviewController</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1aca7a654d9abda2d821da185375e54dd7" compoundref="_menu_controller_test_8java" startline="36">org.zerock.controller.MenuControllerTest.mutations</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" compoundref="_menu_controller_test_8java" startline="26">org.zerock.controller.MenuControllerTest.mvc</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a64974f77fa920fddb3feceb545085599" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.MenuControllerTest.anonymousDetailIsIndependentPopupView</definition>
+        <argsstring>()</argsstring>
+        <name>anonymousDetailIsIndependentPopupView</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.anonymousDetailIsIndependentPopupView</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>anonymousDetailIsIndependentPopupView 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isOk()).andExpect(view().name(&quot;[비공개 테스트 값]&quot;)).andExpect(header().string(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isOk()).andExpect(view().name(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect(status().isOk()).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, get, status().isOk, status 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="112" column="18" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="112" bodyend="115"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" compoundref="_menu_controller_test_8java" startline="26">org.zerock.controller.MenuControllerTest.mvc</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1afad636745e1875eeda76d3b0380837a9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.MenuControllerTest.missingAndMalformedMenuIdsDoNotOpenWrongFood</definition>
+        <argsstring>()</argsstring>
+        <name>missingAndMalformedMenuIdsDoNotOpenWrongFood</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.missingAndMalformedMenuIdsDoNotOpenWrongFood</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>missingAndMalformedMenuIdsDoNotOpenWrongFood 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, get, status().isNotFound, status, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform(get(&quot;[비공개 테스트 값]&quot;)).andExpect, status().isBadRequest. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="122" column="18" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="122" bodyend="126"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" compoundref="_menu_controller_test_8java" startline="26">org.zerock.controller.MenuControllerTest.mvc</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ab06356b0fd1463b29c6764e15f944253" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.MenuControllerTest.allMutationsUsePrgAndSuccessFlash</definition>
+        <argsstring>()</argsstring>
+        <name>allMutationsUsePrgAndSuccessFlash</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.allMutationsUsePrgAndSuccessFlash</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>allMutationsUsePrgAndSuccessFlash 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: Arrays.asList, mvc.perform(post(path).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect(status().is3xxRedirection()).andExpect(redirectedUrl(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform(post(path).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect(status().is3xxRedirection()).andExpect, mvc.perform(post(path).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, post(path).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).param, post(path).param, post 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="133" column="18" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="133" bodyend="140"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1aca7a654d9abda2d821da185375e54dd7" compoundref="_menu_controller_test_8java" startline="36">org.zerock.controller.MenuControllerTest.mutations</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" compoundref="_menu_controller_test_8java" startline="26">org.zerock.controller.MenuControllerTest.mvc</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ac9523c0d2037d31f706ba7e2efea0d01" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.MenuControllerTest.validationErrorsNeverEmitSuccessFlag</definition>
+        <argsstring>()</argsstring>
+        <name>validationErrorsNeverEmitSuccessFlag</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.validationErrorsNeverEmitSuccessFlag</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>validationErrorsNeverEmitSuccessFlag 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mvc.perform(post(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect(redirectedUrl(&quot;[비공개 테스트 값]&quot;)).andReturn, mvc.perform(post(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, post(&quot;[비공개 테스트 값]&quot;).param(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).param, post(&quot;[비공개 테스트 값]&quot;).param, post, redirectedUrl, assertFalse 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="147" column="18" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="147" bodyend="154"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a6af5ff623ff02023de5abe5d2f6cb869" compoundref="_menu_controller_test_8java" startline="31">org.zerock.controller.MenuControllerTest.failure</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1aca7a654d9abda2d821da185375e54dd7" compoundref="_menu_controller_test_8java" startline="36">org.zerock.controller.MenuControllerTest.mutations</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" compoundref="_menu_controller_test_8java" startline="26">org.zerock.controller.MenuControllerTest.mvc</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a1eb6edf491e35ca6d83ac6f2bd00d838" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.MenuControllerTest.forbiddenMutationsRemainForbidden</definition>
+        <argsstring>()</argsstring>
+        <name>forbiddenMutationsRemainForbidden</name>
+        <qualifiedname>org.zerock.controller.MenuControllerTest.forbiddenMutationsRemainForbidden</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>forbiddenMutationsRemainForbidden 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: mvc.perform(post(&quot;[비공개 테스트 값]&quot;)).andExpect, mvc.perform, post, status().isForbidden, status. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="161" column="18" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="161" bodyend="164"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a6af5ff623ff02023de5abe5d2f6cb869" compoundref="_menu_controller_test_8java" startline="31">org.zerock.controller.MenuControllerTest.failure</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" compoundref="_menu_controller_test_8java" startline="26">org.zerock.controller.MenuControllerTest.mvc</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_controller" kindref="compound">MenuController</ref> 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 테스트 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.MenuControllerTest</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/controller/MenuControllerTest.java" line="21" column="7" bodyfile="src/test/java/org/zerock/controller/MenuControllerTest.java" bodystart="21" bodyend="165"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ab06356b0fd1463b29c6764e15f944253" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>allMutationsUsePrgAndSuccessFlash</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a64974f77fa920fddb3feceb545085599" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>anonymousDetailIsIndependentPopupView</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a6af5ff623ff02023de5abe5d2f6cb869" prot="private" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>failure</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a1eb6edf491e35ca6d83ac6f2bd00d838" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>forbiddenMutationsRemainForbidden</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1afad636745e1875eeda76d3b0380837a9" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>missingAndMalformedMenuIdsDoNotOpenWrongFood</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1aca7a654d9abda2d821da185375e54dd7" prot="private" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>mutations</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" prot="private" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>mvc</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ad5b686cac63d604adae8d6cfc58129fe" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>setUp</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ac9523c0d2037d31f706ba7e2efea0d01" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuControllerTest</scope><name>validationErrorsNeverEmitSuccessFlag</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,569 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: org.zerock.service.MemberServiceImpl 클래스 참조</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classorg_1_1zerock_1_1service_1_1_member_service_impl.html','','classorg_1_1zerock_1_1service_1_1_member_service_impl-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">org.zerock.service.MemberServiceImpl 클래스 참조</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성.  
+ <a href="#details">더 자세히 ...</a></p>
+<div class="dynheader">
+org.zerock.service.MemberServiceImpl에 대한 상속 다이어그램 : </div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_member_service_impl__inherit__graph.svg" width="180" height="486"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+org.zerock.service.MemberServiceImpl에 대한 협력 다이어그램:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_member_service_impl__coll__graph.svg" width="374" height="488"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 멤버 함수</h2></td></tr>
+<tr class="memitem:ab8441d97541feb99bfee7ce014b98feb" id="r_ab8441d97541feb99bfee7ce014b98feb"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#ab8441d97541feb99bfee7ce014b98feb">isIdDuplicate</a> (String userid)</td></tr>
+<tr class="memdesc:ab8441d97541feb99bfee7ce014b98feb"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a3bdd7f6f7fd254019bb44ff8999b0f1c" id="r_a3bdd7f6f7fd254019bb44ff8999b0f1c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3bdd7f6f7fd254019bb44ff8999b0f1c">register</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a> member)</td></tr>
+<tr class="memdesc:a3bdd7f6f7fd254019bb44ff8999b0f1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:ae5ceebc8a761236eeb30ed3d19a7d7a1" id="r_ae5ceebc8a761236eeb30ed3d19a7d7a1"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="#ae5ceebc8a761236eeb30ed3d19a7d7a1">sendSchoolEmailCode</a> (String schoolEmail)</td></tr>
+<tr class="memdesc:ae5ceebc8a761236eeb30ed3d19a7d7a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a1c1772ef0172586043a053a3384dd69d" id="r_a1c1772ef0172586043a053a3384dd69d"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a1c1772ef0172586043a053a3384dd69d">verifySchoolEmailCode</a> (String inputCode, String savedCode)</td></tr>
+<tr class="memdesc:a1c1772ef0172586043a053a3384dd69d"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a59df4e0871200a3ac7b68daa51b82892" id="r_a59df4e0871200a3ac7b68daa51b82892"><td class="memItemLeft"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a>&#160;</td><td class="memItemRight"><a class="el" href="#a59df4e0871200a3ac7b68daa51b82892">get</a> (String userid)</td></tr>
+<tr class="memdesc:a59df4e0871200a3ac7b68daa51b82892"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:aed01f4d155495030173e8146ba52b7cf" id="r_aed01f4d155495030173e8146ba52b7cf"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#aed01f4d155495030173e8146ba52b7cf">modify</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a> member)</td></tr>
+<tr class="memdesc:aed01f4d155495030173e8146ba52b7cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private 속성</h2></td></tr>
+<tr class="memitem:a47f6f92cf2c37b38e455be5fb03bf2d6" id="r_a47f6f92cf2c37b38e455be5fb03bf2d6"><td class="memItemLeft"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html">MemberMapper</a>&#160;</td><td class="memItemRight"><a class="el" href="#a47f6f92cf2c37b38e455be5fb03bf2d6">memberMapper</a></td></tr>
+<tr class="memdesc:a47f6f92cf2c37b38e455be5fb03bf2d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a7d637f4827f15fbfd64dd61c19740431" id="r_a7d637f4827f15fbfd64dd61c19740431"><td class="memItemLeft">PasswordEncoder&#160;</td><td class="memItemRight"><a class="el" href="#a7d637f4827f15fbfd64dd61c19740431">pwencoder</a> = new BCryptPasswordEncoder()</td></tr>
+<tr class="memdesc:a7d637f4827f15fbfd64dd61c19740431"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:abfaed3b8a0b37414fca34ee74d583fc7" id="r_abfaed3b8a0b37414fca34ee74d583fc7"><td class="memItemLeft">JavaMailSender&#160;</td><td class="memItemRight"><a class="el" href="#abfaed3b8a0b37414fca34ee74d583fc7">mailSender</a></td></tr>
+<tr class="memdesc:abfaed3b8a0b37414fca34ee74d583fc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">상세한 설명</h2>
+<div class="textblock"><p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>회원가입·학생 메일 인증·회원 정보 처리를 담당하는 서비스</p>
+<p>패키지 <a class="el" href="namespaceorg_1_1zerock_1_1service.html">org.zerock.service</a>. 운영 소스에 선언되어 있다. 구현 인터페이스: <a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html" title="회원 가입 및 회원 관련 비즈니스 로직 인터페이스">MemberService</a>. </p><dl class="section see"><dt>참고</dt><dd><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성.">org.zerock.mapper.MemberMapper</a> </dd></dl>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00026">26</a> 번째 라인에서 정의되었습니다.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">멤버 함수 문서화</h2>
+<a id="a59df4e0871200a3ac7b68daa51b82892" name="a59df4e0871200a3ac7b68daa51b82892"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59df4e0871200a3ac7b68daa51b82892">&#9670;&#160;</a></span>get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a> org.zerock.service.MemberServiceImpl.get </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>userid</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>회원가입·학생 메일 인증·회원 정보: 단건 정보를 조회한다.</p>
+<p>본문에서 호출하는 주요 처리: memberMapper.read. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">userid</td><td>회원 식별 아이디. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>조회된 대상 데이터. 단건 Mapper 조회에서 대상 행이 없으면 null일 수 있다. </dd></dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html#ad7edaf7405923e0f7963bff33731d47f">org.zerock.service.MemberService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00151">151</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  151</span>                                       {</div>
+<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">return</span> memberMapper.read(userid);</div>
+<div class="line"><span class="lineno">  153</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_member_service_impl_8java_source.html#l00033">memberMapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a7640ea1d4b43bf70770c4fa881945f24">org.zerock.mapper.MemberMapper.read()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_member_service_impl_a59df4e0871200a3ac7b68daa51b82892_cgraph.svg" width="419" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab8441d97541feb99bfee7ce014b98feb" name="ab8441d97541feb99bfee7ce014b98feb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8441d97541feb99bfee7ce014b98feb">&#9670;&#160;</a></span>isIdDuplicate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean org.zerock.service.MemberServiceImpl.isIdDuplicate </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>userid</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>회원가입·학생 메일 인증·회원 정보: 회원 아이디 중복 여부를 조회한다.</p>
+<p>본문에서 호출하는 주요 처리: memberMapper.checkId. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">userid</td><td>회원 식별 아이디. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>해당 아이디의 DB 건수가 양수이면 true, 아니면 false. </dd></dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html#a38450a266bfee872fd51d19940b4ba8f">org.zerock.service.MemberService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00057">57</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   57</span>                                                {</div>
+<div class="line"><span class="lineno">   58</span>        <span class="keywordflow">return</span> memberMapper.checkId(userid) &gt; 0;</div>
+<div class="line"><span class="lineno">   59</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a78070c44230727c389bd0037a398781d">org.zerock.mapper.MemberMapper.checkId()</a>, <a class="el" href="_member_service_impl_8java_source.html#l00057">isIdDuplicate()</a>, <a class="el" href="_member_service_impl_8java_source.html#l00033">memberMapper</a>.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_member_service_impl_8java_source.html#l00057">isIdDuplicate()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_member_service_impl_ab8441d97541feb99bfee7ce014b98feb_cgraph.svg" width="419" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_member_service_impl_ab8441d97541feb99bfee7ce014b98feb_icgraph.svg" width="191" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aed01f4d155495030173e8146ba52b7cf" name="aed01f4d155495030173e8146ba52b7cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed01f4d155495030173e8146ba52b7cf">&#9670;&#160;</a></span>modify()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean org.zerock.service.MemberServiceImpl.modify </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a></td>          <td class="paramname"><span class="paramname"><em>member</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>회원가입·학생 메일 인증·회원 정보: 데이터를 수정한다.</p>
+<p>본문에서 호출하는 주요 처리: member.getUserpw, member.getUserpw().trim().isEmpty, member.getUserpw().trim, member.setUserpw, pwencoder.encode, memberMapper.updateMember. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">member</td><td>member 처리 데이터(MemberVO). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>데이터 변경 성공 여부. 구현의 영향받은 행 수 또는 성공 조건이 충족되면 true, 아니면 false. </dd></dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html#aab854ee9f4d9c772546de679eaeb07f1">org.zerock.service.MemberService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00163">163</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  163</span>                                           {</div>
+<div class="line"><span class="lineno">  164</span>        <span class="keywordflow">if</span> (member.getUserpw() != <span class="keyword">null</span> &amp;&amp; !member.getUserpw().trim().isEmpty()) {</div>
+<div class="line"><span class="lineno">  165</span>            member.setUserpw(pwencoder.encode(member.getUserpw().trim()));</div>
+<div class="line"><span class="lineno">  166</span>        } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  167</span>            member.setUserpw(<span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno">  168</span>        }</div>
+<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">return</span> memberMapper.updateMember(member) == 1;</div>
+<div class="line"><span class="lineno">  170</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_member_service_impl_8java_source.html#l00033">memberMapper</a>, <a class="el" href="_member_service_impl_8java_source.html#l00040">pwencoder</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a2cb61bab65c0b1d937eec8dadf296302">org.zerock.mapper.MemberMapper.updateMember()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_member_service_impl_aed01f4d155495030173e8146ba52b7cf_cgraph.svg" width="419" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a3bdd7f6f7fd254019bb44ff8999b0f1c" name="a3bdd7f6f7fd254019bb44ff8999b0f1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bdd7f6f7fd254019bb44ff8999b0f1c">&#9670;&#160;</a></span>register()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void org.zerock.service.MemberServiceImpl.register </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a></td>          <td class="paramname"><span class="paramname"><em>member</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>비밀번호를 인코딩하고 회원과 ROLE_USER 권한을 한 트랜잭션으로 등록한다.</p>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: member.getUserid, pwencoder.encode, member.getUserpw, member.setUserpw, memberMapper.insertMember, auth.setUserid, auth.setAuth, memberMapper.insertAuth. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">member</td><td>member 처리 데이터(MemberVO). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html#aad974c73d91d89d446c0ccf8c4bd7dfd">org.zerock.service.MemberService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00069">69</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   69</span>                                          {</div>
+<div class="line"><span class="lineno">   70</span>        log.info(<span class="stringliteral">&quot;회원가입 요청 처리: &quot;</span> + member.getUserid());</div>
+<div class="line"><span class="lineno">   71</span> </div>
+<div class="line"><span class="lineno">   72</span>        <span class="comment">// 1. 비밀번호 BCrypt 암호화</span></div>
+<div class="line"><span class="lineno">   73</span>        String encodedPw = pwencoder.encode(member.getUserpw());</div>
+<div class="line"><span class="lineno">   74</span>        member.setUserpw(encodedPw);</div>
+<div class="line"><span class="lineno">   75</span> </div>
+<div class="line"><span class="lineno">   76</span>        <span class="comment">// 2. tbl_member 테이블에 회원 저장 (userid, userpw, userName)</span></div>
+<div class="line"><span class="lineno">   77</span>        memberMapper.insertMember(member);</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>        <span class="comment">// 3. tbl_member_auth 테이블에 기본 권한(ROLE_USER) 부여</span></div>
+<div class="line"><span class="lineno">   80</span>        AuthVO auth = <span class="keyword">new</span> AuthVO();</div>
+<div class="line"><span class="lineno">   81</span>        auth.setUserid(member.getUserid());</div>
+<div class="line"><span class="lineno">   82</span>        auth.setAuth(<span class="stringliteral">&quot;ROLE_USER&quot;</span>);</div>
+<div class="line"><span class="lineno">   83</span>        memberMapper.insertAuth(auth);</div>
+<div class="line"><span class="lineno">   84</span> </div>
+<div class="line"><span class="lineno">   85</span>        <span class="comment">// TODO: [추후 확장] 특정 조건이나 관리자 승인 등에 따라 추가 권한을 부여하려면 아래에 작성</span></div>
+<div class="line"><span class="lineno">   86</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a9790efe8ccbd2343b829c69e084056cf">org.zerock.mapper.MemberMapper.insertAuth()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#acccf431ad5c09d2dc5d0f5cee5c170b7">org.zerock.mapper.MemberMapper.insertMember()</a>, <a class="el" href="_member_service_impl_8java_source.html#l00033">memberMapper</a>, <a class="el" href="_member_service_impl_8java_source.html#l00040">pwencoder</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_member_service_impl_a3bdd7f6f7fd254019bb44ff8999b0f1c_cgraph.svg" width="419" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae5ceebc8a761236eeb30ed3d19a7d7a1" name="ae5ceebc8a761236eeb30ed3d19a7d7a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5ceebc8a761236eeb30ed3d19a7d7a1">&#9670;&#160;</a></span>sendSchoolEmailCode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">String org.zerock.service.MemberServiceImpl.sendSchoolEmailCode </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>schoolEmail</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>회원가입·학생 메일 인증·회원 정보: 6자리 인증번호를 생성하여 학교 메일로 전송한다.</p>
+<p>본문에서 호출하는 주요 처리: String.valueOf, ((JavaMailSenderImpl)mailSender).getUsername, fromUser.isEmpty, message.setFrom, message.setTo, message.setSubject, message.setText, mailSender.send. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">schoolEmail</td><td>학생 인증 메일 수신 주소. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>메일로 발송한 6자리 인증번호 문자열. 컨트롤러가 세션에 저장한다. </dd></dl>
+<dl class="exception"><dt>예외</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">IllegalStateException</td><td>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html#a6101625c7027385c3bfa566a1d76d7f7">org.zerock.service.MemberService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00097">97</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   97</span>                                                          {</div>
+<div class="line"><span class="lineno">   98</span>        <span class="comment">// 1. 6자리 난수 인증코드 생성 (100000 ~ 999999)</span></div>
+<div class="line"><span class="lineno">   99</span>        <span class="keywordtype">int</span> randomNum = <span class="keyword">new</span> java.util.Random().nextInt(900000) + 100000;</div>
+<div class="line"><span class="lineno">  100</span>        String code = String.valueOf(randomNum);</div>
+<div class="line"><span class="lineno">  101</span> </div>
+<div class="line"><span class="lineno">  102</span>        log.info(<span class="stringliteral">&quot;==================================================&quot;</span>);</div>
+<div class="line"><span class="lineno">  103</span>        log.info(<span class="stringliteral">&quot;[학교 웹메일 인증] 수신 이메일: &quot;</span> + schoolEmail);</div>
+<div class="line"><span class="lineno">  104</span>        log.info(<span class="stringliteral">&quot;[학교 웹메일 인증] 발급된 인증번호: &quot;</span> + code);</div>
+<div class="line"><span class="lineno">  105</span>        log.info(<span class="stringliteral">&quot;==================================================&quot;</span>);</div>
+<div class="line"><span class="lineno">  106</span> </div>
+<div class="line"><span class="lineno">  107</span>        <span class="comment">// 2. JavaMailSender를 통해 실제 이메일 발송</span></div>
+<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">if</span> (mailSender == <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  109</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IllegalStateException(<span class="stringliteral">&quot;root-context.xml에 mailSender가 설정되지 않았습니다.&quot;</span>);</div>
+<div class="line"><span class="lineno">  110</span>        }</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>        SimpleMailMessage message = <span class="keyword">new</span> SimpleMailMessage();</div>
+<div class="line"><span class="lineno">  113</span>        <span class="keywordflow">if</span> (mailSender instanceof JavaMailSenderImpl) {</div>
+<div class="line"><span class="lineno">  114</span>            String fromUser = ((JavaMailSenderImpl) mailSender).getUsername();</div>
+<div class="line"><span class="lineno">  115</span>            <span class="keywordflow">if</span> (fromUser != <span class="keyword">null</span> &amp;&amp; !fromUser.isEmpty()) {</div>
+<div class="line"><span class="lineno">  116</span>                message.setFrom(fromUser);</div>
+<div class="line"><span class="lineno">  117</span>            }</div>
+<div class="line"><span class="lineno">  118</span>        }</div>
+<div class="line"><span class="lineno">  119</span>        message.setTo(schoolEmail);</div>
+<div class="line"><span class="lineno">  120</span>        message.setSubject(<span class="stringliteral">&quot;[학식 리뷰 시스템] 학교 웹메일 회원가입 인증번호 안내&quot;</span>);</div>
+<div class="line"><span class="lineno">  121</span>        message.setText(<span class="stringliteral">&quot;안녕하세요.\n\n요청하신 학교 웹메일 회원가입 인증번호는 [&quot;</span> + code + <span class="stringliteral">&quot;] 입니다.\n회원가입 화면에 6자리 인증번호를 입력해주세요.&quot;</span>);</div>
+<div class="line"><span class="lineno">  122</span>        mailSender.send(message);</div>
+<div class="line"><span class="lineno">  123</span> </div>
+<div class="line"><span class="lineno">  124</span>        <span class="keywordflow">return</span> code;</div>
+<div class="line"><span class="lineno">  125</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_member_service_impl_8java_source.html#l00047">mailSender</a>.</p>
+
+</div>
+</div>
+<a id="a1c1772ef0172586043a053a3384dd69d" name="a1c1772ef0172586043a053a3384dd69d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c1772ef0172586043a053a3384dd69d">&#9670;&#160;</a></span>verifySchoolEmailCode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean org.zerock.service.MemberServiceImpl.verifySchoolEmailCode </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>inputCode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>savedCode</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>회원가입·학생 메일 인증·회원 정보: 입력 인증번호와 저장된 인증번호를 비교한다.</p>
+<p>본문에서 호출하는 주요 처리: savedCode.equals, inputCode.trim. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">inputCode</td><td>사용자가 입력한 인증번호. </td></tr>
+    <tr><td class="paramname">savedCode</td><td>세션에 보관한 인증번호. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>두 값이 null이 아니고 입력 앞뒤 공백을 제거한 값이 저장 코드와 같으면 true, 아니면 false. </dd></dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html#a4bbc2b08ff5ec97d868aeb065472a74e">org.zerock.service.MemberService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00136">136</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  136</span>                                                                             {</div>
+<div class="line"><span class="lineno">  137</span>        <span class="keywordflow">if</span> (inputCode == <span class="keyword">null</span> || savedCode == <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  138</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  139</span>        }</div>
+<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">return</span> savedCode.equals(inputCode.trim());</div>
+<div class="line"><span class="lineno">  141</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">멤버 데이터 문서화</h2>
+<a id="abfaed3b8a0b37414fca34ee74d583fc7" name="abfaed3b8a0b37414fca34ee74d583fc7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfaed3b8a0b37414fca34ee74d583fc7">&#9670;&#160;</a></span>mailSender</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">JavaMailSender org.zerock.service.MemberServiceImpl.mailSender</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>mailSender: mailSender 처리 데이터(JavaMailSender). </p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00047">47</a> 번째 라인에서 정의되었습니다.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_member_service_impl_8java_source.html#l00097">sendSchoolEmailCode()</a>.</p>
+
+</div>
+</div>
+<a id="a47f6f92cf2c37b38e455be5fb03bf2d6" name="a47f6f92cf2c37b38e455be5fb03bf2d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47f6f92cf2c37b38e455be5fb03bf2d6">&#9670;&#160;</a></span>memberMapper</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html">MemberMapper</a> org.zerock.service.MemberServiceImpl.memberMapper</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>memberMapper: <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성.">MemberMapper</a> 처리 의존 객체. </p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00033">33</a> 번째 라인에서 정의되었습니다.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_member_service_impl_8java_source.html#l00151">get()</a>, <a class="el" href="_member_service_impl_8java_source.html#l00057">isIdDuplicate()</a>, <a class="el" href="_member_service_impl_8java_source.html#l00163">modify()</a>, <a class="el" href="_member_service_impl_8java_source.html#l00069">register()</a>.</p>
+
+</div>
+</div>
+<a id="a7d637f4827f15fbfd64dd61c19740431" name="a7d637f4827f15fbfd64dd61c19740431"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d637f4827f15fbfd64dd61c19740431">&#9670;&#160;</a></span>pwencoder</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">PasswordEncoder org.zerock.service.MemberServiceImpl.pwencoder = new BCryptPasswordEncoder()</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>pwencoder: pwencoder 처리 데이터(PasswordEncoder). </p>
+
+<p class="definition"><a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a> 파일의 <a class="el" href="_member_service_impl_8java_source.html#l00040">40</a> 번째 라인에서 정의되었습니다.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_member_service_impl_8java_source.html#l00163">modify()</a>, <a class="el" href="_member_service_impl_8java_source.html#l00069">register()</a>.</p>
+
+</div>
+</div>
+<hr/>이 클래스에 대한 문서화 페이지는 다음의 파일로부터 생성되었습니다.:<ul>
+<li>src/main/java/org/zerock/service/<a class="el" href="_member_service_impl_8java_source.html">MemberServiceImpl.java</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>org</b></li><li class="navelem"><b>zerock</b></li><li class="navelem"><a href="namespaceorg_1_1zerock_1_1service.html">service</a></li><li class="navelem"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html">MemberServiceImpl</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

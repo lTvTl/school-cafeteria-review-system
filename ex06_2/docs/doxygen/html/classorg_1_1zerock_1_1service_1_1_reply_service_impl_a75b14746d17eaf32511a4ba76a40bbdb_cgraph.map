@@ -1,0 +1,5 @@
+<map id="org.zerock.service.ReplyServiceImpl.getList" name="org.zerock.service.ReplyServiceImpl.getList">
+<area shape="rect" id="Node000001" title="특정 게시글의 페이징된 댓글 목록을 조회한다." alt="" coords="5,5,172,48"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html#ad4195aea81469efc6e27c06a87c00edf" title="특정 게시글의 댓글 목록 조회 (페이징)" alt="" coords="220,5,452,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,24,207,26,201,27,172,29"/>
+</map>

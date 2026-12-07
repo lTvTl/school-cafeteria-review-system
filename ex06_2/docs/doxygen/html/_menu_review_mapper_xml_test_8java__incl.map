@@ -1,0 +1,13 @@
+<map id="src/test/java/org/zerock/mapper/MenuReviewMapperXmlTest.java" name="src/test/java/org/zerock/mapper/MenuReviewMapperXmlTest.java">
+<area shape="rect" id="Node000001" title=" " alt="" coords="203,5,470,48"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,104,124,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,51,119,101,117,96,272,46"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="148,104,224,131"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="304,48,222,98,219,93,299,49"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="248,96,425,139"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="338,46,339,82,334,79,335,50"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="450,96,623,139"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="384,46,478,89,473,89,383,51"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="647,104,743,131"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="439,46,636,93,648,99,642,99,634,99,438,51"/>
+</map>

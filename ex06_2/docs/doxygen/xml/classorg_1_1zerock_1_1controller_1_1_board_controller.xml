@@ -1,0 +1,740 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_board_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::BoardController</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" kindref="compound">BoardService</ref></type>
+        <definition>BoardService org.zerock.controller.BoardController.service</definition>
+        <argsstring></argsstring>
+        <name>service</name>
+        <qualifiedname>org.zerock.controller.BoardController.service</qualifiedname>
+        <briefdescription>
+<para>게시판 비즈니스 로직 Service 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="48" column="22" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="48" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa2c974fbf6fac3db6d0330391fbb841b" compoundref="_board_controller_8java" startline="124" endline="128">org.zerock.controller.BoardController.get</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52059a1e9affc92e9d71dd54f2df9ae1" compoundref="_board_controller_8java" startline="228" endline="234">org.zerock.controller.BoardController.getAttachList</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a8ef0b19021637837ce86e60749aca525" compoundref="_board_controller_8java" startline="58" endline="70">org.zerock.controller.BoardController.list</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52dfaebc17c8fcd683bc2d6769e5e381" compoundref="_board_controller_8java" startline="144" endline="152">org.zerock.controller.BoardController.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a697213d9f94bf43f764dd8db8315c2b8" compoundref="_board_controller_8java" startline="309" endline="338">org.zerock.controller.BoardController.modifyDailyReview</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ab86c93657829552df9166fbecdfbf6c6" compoundref="_board_controller_8java" startline="93" endline="112">org.zerock.controller.BoardController.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a0281f3a65e3d090ec2c2d53fec3d4505" compoundref="_board_controller_8java" startline="167" endline="181">org.zerock.controller.BoardController.remove</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a40a942ee33c5c94c634d926b87b2e1d1" compoundref="_board_controller_8java" startline="353" endline="368">org.zerock.controller.BoardController.removeDailyReview</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ac2a0cba9b0d4b4844f1cf600cb7ac6e8" compoundref="_board_controller_8java" startline="276" endline="295">org.zerock.controller.BoardController.reviews</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a8ef0b19021637837ce86e60749aca525" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.BoardController.list</definition>
+        <argsstring>(Criteria cri, Model model)</argsstring>
+        <name>list</name>
+        <qualifiedname>org.zerock.controller.BoardController.list</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref></type>
+          <declname>cri</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>게시글 목록 화면 및 페이징 정보를 조회한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>cri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이징 및 검색 조건 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>뷰에 전달할 데이터 모델 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Spring 요청 매핑: @GetMapping(&quot;/list&quot;) . 본문에서 호출하는 주요 처리: model.addAttribute, service.getList, service.getTotal. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="58" column="13" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="58" bodyend="70"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1acb512979ee8ae31ce4bd50843d9c38a7">org.zerock.service.BoardService.getList</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1af73c008d2782477fb2441eb008143d76">org.zerock.service.BoardService.getTotal</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a8ef0b19021637837ce86e60749aca525" compoundref="_board_controller_8java" startline="58" endline="70">org.zerock.controller.BoardController.list</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a8ef0b19021637837ce86e60749aca525" compoundref="_board_controller_8java" startline="58" endline="70">org.zerock.controller.BoardController.list</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a63e444bb17620974891c5e894ee0b6c6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.BoardController.register</definition>
+        <argsstring>()</argsstring>
+        <name>register</name>
+        <qualifiedname>org.zerock.controller.BoardController.register</qualifiedname>
+        <briefdescription>
+<para>게시글 작성 화면으로 이동한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>(로그인 사용자 전용) 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/register&quot;) . 메서드 인가 조건: &quot;isAuthenticated()&quot;. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="79" column="13" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="79" bodyend="81"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a63e444bb17620974891c5e894ee0b6c6" compoundref="_board_controller_8java" startline="79" endline="81">org.zerock.controller.BoardController.register</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a63e444bb17620974891c5e894ee0b6c6" compoundref="_board_controller_8java" startline="79" endline="81">org.zerock.controller.BoardController.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ab86c93657829552df9166fbecdfbf6c6" compoundref="_board_controller_8java" startline="93" endline="112">org.zerock.controller.BoardController.register</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1ab86c93657829552df9166fbecdfbf6c6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.BoardController.register</definition>
+        <argsstring>(BoardVO board, RedirectAttributes rttr)</argsstring>
+        <name>register</name>
+        <qualifiedname>org.zerock.controller.BoardController.register</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref></type>
+          <declname>board</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>rttr</declname>
+        </param>
+        <briefdescription>
+<para>신규 게시글 및 첨부파일을 등록한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>board</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>등록할 게시글 정보 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rttr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 시 일회성 알림 메시지 전달 객체 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>게시글 목록 리다이렉트 경로 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</simplesect>
+Spring 요청 매핑: @PostMapping(&quot;/register&quot;) . 메서드 인가 조건: &quot;isAuthenticated() and @userManagementService.canWrite(authentication.name, \&apos;BOARD\&apos;)&quot;. 본문에서 호출하는 주요 처리: board.getAttachList, board.getAttachList().forEach, service.register, rttr.addFlashAttribute, board.getBno. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="93" column="15" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="93" bodyend="112"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a63e444bb17620974891c5e894ee0b6c6" compoundref="_board_controller_8java" startline="79" endline="81">org.zerock.controller.BoardController.register</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1ab6a8c8670b5dcd8d7175d2520c1ecfdc">org.zerock.service.BoardService.register</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa2c974fbf6fac3db6d0330391fbb841b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.BoardController.get</definition>
+        <argsstring>(@RequestParam(&quot;bno&quot;) Long bno, @ModelAttribute(&quot;cri&quot;) Criteria cri, Model model)</argsstring>
+        <name>get</name>
+        <qualifiedname>org.zerock.controller.BoardController.get</qualifiedname>
+        <param>
+          <type>@RequestParam(&quot;bno&quot;) Long</type>
+          <declname>bno</declname>
+        </param>
+        <param>
+          <type>@ModelAttribute(&quot;cri&quot;) <ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref></type>
+          <declname>cri</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>게시글 상세 화면 또는 수정 화면 데이터를 조회한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>bno</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>조회할 게시글 번호 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>기존 페이징 및 검색 조건 유지용 객체 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>뷰에 전달할 데이터 모델 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Spring 요청 매핑: @GetMapping({&quot;/get&quot;, &quot;/modify&quot;}) . 본문에서 호출하는 주요 처리: model.addAttribute, service.get. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="124" column="13" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="124" bodyend="128"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a6f737dbfd2d81843344e1afdf6fd4b8e">org.zerock.service.BoardService.get</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52dfaebc17c8fcd683bc2d6769e5e381" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.BoardController.modify</definition>
+        <argsstring>(BoardVO board, Criteria cri, RedirectAttributes rttr)</argsstring>
+        <name>modify</name>
+        <qualifiedname>org.zerock.controller.BoardController.modify</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref></type>
+          <declname>board</declname>
+        </param>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref></type>
+          <declname>cri</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>rttr</declname>
+        </param>
+        <briefdescription>
+<para>요청 작성자 필드와 인증 이름을 비교한 뒤 지정 게시글을 수정한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>인가식은 요청의 writer를 비교하며 저장된 게시글 작성자를 조회하지 않는다. 이 조건의 한계는 문서화 결과 보고서의 게시글 수정 인가 결함을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>board</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>수정할 게시글 정보 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이징 및 검색 조건 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rttr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 알림 메시지 전달 객체 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>게시글 목록 리다이렉트 경로</para>
+</simplesect>
+<xrefsect id="todo_1_todo000001"><xreftitle>할일</xreftitle><xrefdescription><para>[통합] 회원 모듈의 로그인 세션 사용자 정보와 작성자 일치 검증 유지 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+</xrefdescription></xrefsect></para>
+<para>Spring 요청 매핑: @PostMapping(&quot;/modify&quot;) . 메서드 인가 조건: &quot;principal.username == \#board.writer&quot;. 본문에서 호출하는 주요 처리: service.modify, rttr.addFlashAttribute, cri.getListLink. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="144" column="15" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="144" bodyend="152"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52dfaebc17c8fcd683bc2d6769e5e381" compoundref="_board_controller_8java" startline="144" endline="152">org.zerock.controller.BoardController.modify</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a705cb6d11ab5dc186ce0127c5c389998">org.zerock.service.BoardService.modify</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52dfaebc17c8fcd683bc2d6769e5e381" compoundref="_board_controller_8java" startline="144" endline="152">org.zerock.controller.BoardController.modify</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a0281f3a65e3d090ec2c2d53fec3d4505" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.BoardController.remove</definition>
+        <argsstring>(@RequestParam(&quot;bno&quot;) Long bno, Criteria cri, RedirectAttributes rttr, String writer)</argsstring>
+        <name>remove</name>
+        <qualifiedname>org.zerock.controller.BoardController.remove</qualifiedname>
+        <param>
+          <type>@RequestParam(&quot;bno&quot;) Long</type>
+          <declname>bno</declname>
+        </param>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref></type>
+          <declname>cri</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>rttr</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>writer</declname>
+        </param>
+        <briefdescription>
+<para>게시글과 첨부파일을 삭제한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>(작성자 본인 또는 관리자 ROLE_ADMIN 가능) <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>bno</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>삭제할 게시글 번호 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이징 및 검색 조건 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rttr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 알림 메시지 전달 객체 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>writer</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>게시글 작성자 아이디 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>게시글 목록 리다이렉트 경로</para>
+</simplesect>
+<xrefsect id="todo_1_todo000002"><xreftitle>할일</xreftitle><xrefdescription><para>[통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동 문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+</xrefdescription></xrefsect></para>
+<para>Spring 요청 매핑: @PostMapping(&quot;/remove&quot;) . 메서드 인가 조건: &quot;isAuthenticated() and (hasRole(\&apos;ROLE_ADMIN\&apos;) or authentication.name == @boardServiceImpl.get(\#bno)?.writer)&quot;. 본문에서 호출하는 주요 처리: service.getAttachList, service.remove, deleteFiles, rttr.addFlashAttribute, cri.getListLink. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="167" column="15" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="167" bodyend="181"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a49d75feb82e24d37542922d79155edb4">org.zerock.service.BoardService.getAttachList</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a0281f3a65e3d090ec2c2d53fec3d4505" compoundref="_board_controller_8java" startline="167" endline="181">org.zerock.controller.BoardController.remove</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a014b3556b038b38c11c31c228e3f1a9d">org.zerock.service.BoardService.remove</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a0281f3a65e3d090ec2c2d53fec3d4505" compoundref="_board_controller_8java" startline="167" endline="181">org.zerock.controller.BoardController.remove</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52059a1e9affc92e9d71dd54f2df9ae1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>ResponseEntity&lt; List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o" kindref="compound">BoardAttachVO</ref> &gt; &gt;</type>
+        <definition>ResponseEntity&lt; List&lt; BoardAttachVO &gt; &gt; org.zerock.controller.BoardController.getAttachList</definition>
+        <argsstring>(Long bno)</argsstring>
+        <name>getAttachList</name>
+        <qualifiedname>org.zerock.controller.BoardController.getAttachList</qualifiedname>
+        <param>
+          <type>Long</type>
+          <declname>bno</declname>
+        </param>
+        <briefdescription>
+<para>특정 게시글의 첨부파일 목록을 JSON으로 반환한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>bno</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>게시글 번호 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>첨부파일 목록 ResponseEntity 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</simplesect>
+Spring 요청 매핑: @GetMapping(value = &quot;/getAttachList&quot;, produces = MediaType.APPLICATION_JSON_UTF8_VALUE) . 본문에서 호출하는 주요 처리: service.getAttachList. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="228" column="23" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="228" bodyend="234"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a49d75feb82e24d37542922d79155edb4">org.zerock.service.BoardService.getAttachList</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1ac2a0cba9b0d4b4844f1cf600cb7ac6e8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.BoardController.reviews</definition>
+        <argsstring>(Criteria cri, @RequestParam(value=&quot;mealTime&quot;, required=false) String mealTime, Model model)</argsstring>
+        <name>reviews</name>
+        <qualifiedname>org.zerock.controller.BoardController.reviews</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref></type>
+          <declname>cri</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;mealTime&quot;, required=false) String</type>
+          <declname>mealTime</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>게시판 내 학식 리뷰 확인 목록 화면을 조회한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>(전체/조식/중식 필터 및 끼니별 통계 연동) <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>cri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이징 조건 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>끼니 필터 (BREAKFAST, LUNCH 또는 미지정 시 전체) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>뷰 데이터 모델 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Spring 요청 매핑: @GetMapping(&quot;/reviews&quot;) . 본문에서 호출하는 주요 처리: normalizeMealTime, model.addAttribute, service.getDailyReviewList, service.getDailyReviewSummary, service.getDailyReviewTotal, &quot;BREAKFAST&quot;.equals, &quot;LUNCH&quot;.equals. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="276" column="13" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="276" bodyend="295"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a43586e423be57f0d53f78bf0a7e1d2a2">org.zerock.service.BoardService.getDailyReviewList</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1aec2c9a37f8419df771d23ea85a80bf9c">org.zerock.service.BoardService.getDailyReviewSummary</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a9898f4afa2fd14a41dc884177555d80a">org.zerock.service.BoardService.getDailyReviewTotal</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a99a1a327f17a0879158c8f8ee46c336e" compoundref="_board_controller_8java" startline="243" endline="252">org.zerock.controller.BoardController.normalizeMealTime</references>
+        <references refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a2685587b081799bf49178fcbd3ac457e" compoundref="_page_d_t_o_8java" startline="49" endline="67">org.zerock.domain.PageDTO.PageDTO</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ac2a0cba9b0d4b4844f1cf600cb7ac6e8" compoundref="_board_controller_8java" startline="276" endline="295">org.zerock.controller.BoardController.reviews</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ac2a0cba9b0d4b4844f1cf600cb7ac6e8" compoundref="_board_controller_8java" startline="276" endline="295">org.zerock.controller.BoardController.reviews</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a697213d9f94bf43f764dd8db8315c2b8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.BoardController.modifyDailyReview</definition>
+        <argsstring>(DailyReviewVO review, @RequestParam(value=&quot;mealTime&quot;, required=false) String mealTime, Criteria cri, RedirectAttributes rttr)</argsstring>
+        <name>modifyDailyReview</name>
+        <qualifiedname>org.zerock.controller.BoardController.modifyDailyReview</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+          <declname>review</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;mealTime&quot;, required=false) String</type>
+          <declname>mealTime</declname>
+        </param>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref></type>
+          <declname>cri</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>rttr</declname>
+        </param>
+        <briefdescription>
+<para>당일 작성한 본인의 학식 리뷰를 수정한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>(작성일이 오늘 SYSDATE 와 같고 본인일 때만 가능) <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>review</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>수정할 학식 리뷰 정보 (dailyReviewId, userid, starScore, reviewText) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 선택된 끼니 필터 (리다이렉트 유지용) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이징 조건 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rttr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 알림 메시지 전달 객체 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>학식 리뷰 확인 목록 리다이렉트 경로 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</simplesect>
+Spring 요청 매핑: @PostMapping(&quot;/reviews/modify&quot;) . 메서드 인가 조건: &quot;isAuthenticated() and principal.username == \#review.userid&quot;. 본문에서 호출하는 주요 처리: normalizeMealTime, review.getReviewText, review.getReviewText().trim, review.getStarScore, text.isEmpty, text.length, rttr.addFlashAttribute, buildReviewsRedirect 등. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="309" column="15" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="309" bodyend="338"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a5fd9193f779cdcfd59add5f047c477dc" compoundref="_board_controller_8java" startline="262" endline="265">org.zerock.controller.BoardController.buildReviewsRedirect</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a3b741801e1a159014e64826611836c2f">org.zerock.service.BoardService.getDailyReview</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a697213d9f94bf43f764dd8db8315c2b8" compoundref="_board_controller_8java" startline="309" endline="338">org.zerock.controller.BoardController.modifyDailyReview</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a89e1a7438010ff82769c9d4776e15123">org.zerock.service.BoardService.modifyDailyReview</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a99a1a327f17a0879158c8f8ee46c336e" compoundref="_board_controller_8java" startline="243" endline="252">org.zerock.controller.BoardController.normalizeMealTime</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a697213d9f94bf43f764dd8db8315c2b8" compoundref="_board_controller_8java" startline="309" endline="338">org.zerock.controller.BoardController.modifyDailyReview</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a40a942ee33c5c94c634d926b87b2e1d1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.BoardController.removeDailyReview</definition>
+        <argsstring>(@RequestParam(&quot;dailyReviewId&quot;) Long dailyReviewId, @RequestParam(&quot;userid&quot;) String userid, @RequestParam(value=&quot;mealTime&quot;, required=false) String mealTime, Criteria cri, RedirectAttributes rttr)</argsstring>
+        <name>removeDailyReview</name>
+        <qualifiedname>org.zerock.controller.BoardController.removeDailyReview</qualifiedname>
+        <param>
+          <type>@RequestParam(&quot;dailyReviewId&quot;) Long</type>
+          <declname>dailyReviewId</declname>
+        </param>
+        <param>
+          <type>@RequestParam(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;mealTime&quot;, required=false) String</type>
+          <declname>mealTime</declname>
+        </param>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref></type>
+          <declname>cri</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>rttr</declname>
+        </param>
+        <briefdescription>
+<para>학식 리뷰를 삭제한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>(이전 날짜 리뷰도 본인이거나 관리자 ROLE_ADMIN 이면 삭제 가능) <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dailyReviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>삭제할 학식 리뷰 번호 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리뷰 작성자 아이디 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 선택된 끼니 필터 (리다이렉트 유지용) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이징 조건 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rttr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 알림 메시지 전달 객체 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>학식 리뷰 확인 목록 리다이렉트 경로 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</simplesect>
+Spring 요청 매핑: @PostMapping(&quot;/reviews/remove&quot;) . 메서드 인가 조건: &quot;isAuthenticated() and (hasRole(\&apos;ROLE_ADMIN\&apos;) or authentication.name == @boardServiceImpl.getDailyReview(\#dailyReviewId)?.userid)&quot;. 본문에서 호출하는 주요 처리: normalizeMealTime, service.removeDailyReview, rttr.addFlashAttribute, buildReviewsRedirect. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="353" column="15" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="353" bodyend="368"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a5fd9193f779cdcfd59add5f047c477dc" compoundref="_board_controller_8java" startline="262" endline="265">org.zerock.controller.BoardController.buildReviewsRedirect</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a99a1a327f17a0879158c8f8ee46c336e" compoundref="_board_controller_8java" startline="243" endline="252">org.zerock.controller.BoardController.normalizeMealTime</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a40a942ee33c5c94c634d926b87b2e1d1" compoundref="_board_controller_8java" startline="353" endline="368">org.zerock.controller.BoardController.removeDailyReview</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1af2cc28ce177e1d751a309acab68cbea4">org.zerock.service.BoardService.removeDailyReview</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" compoundref="_board_controller_8java" startline="48">org.zerock.controller.BoardController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a40a942ee33c5c94c634d926b87b2e1d1" compoundref="_board_controller_8java" startline="353" endline="368">org.zerock.controller.BoardController.removeDailyReview</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a39680870fd68e8907b4dcbc51e004873" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.controller.BoardController.deleteFiles</definition>
+        <argsstring>(List&lt; BoardAttachVO &gt; attachList)</argsstring>
+        <name>deleteFiles</name>
+        <qualifiedname>org.zerock.controller.BoardController.deleteFiles</qualifiedname>
+        <param>
+          <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o" kindref="compound">BoardAttachVO</ref> &gt;</type>
+          <declname>attachList</declname>
+        </param>
+        <briefdescription>
+<para>서버 디스크(C:/upload)에 저장된 실제 첨부파일 및 썸네일을 삭제한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>attachList</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>삭제할 첨부파일 목록 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+본문에서 호출하는 주요 처리: attachList.size, attachList.forEach, Paths.get, attach.getUploadPath, attach.getUuid, attach.getFileName, Files.deleteIfExists, Files.probeContentType(file).startsWith 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="189" column="14" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="189" bodyend="217"/>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a99a1a327f17a0879158c8f8ee46c336e" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.BoardController.normalizeMealTime</definition>
+        <argsstring>(String mealTime)</argsstring>
+        <name>normalizeMealTime</name>
+        <qualifiedname>org.zerock.controller.BoardController.normalizeMealTime</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>학식 리뷰 끼니 필터 파라미터를 정규화한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>(BREAKFAST, LUNCH 외의 값은 전체 조회용 null 반환) <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청으로 전달된 끼니 필터 값 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>정규화된 끼니 코드(BREAKFAST 또는 LUNCH) 또는 null 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</simplesect>
+본문에서 호출하는 주요 처리: mealTime.trim().toUpperCase, mealTime.trim, &quot;BREAKFAST&quot;.equals, &quot;LUNCH&quot;.equals. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="243" column="16" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="243" bodyend="252"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a697213d9f94bf43f764dd8db8315c2b8" compoundref="_board_controller_8java" startline="309" endline="338">org.zerock.controller.BoardController.modifyDailyReview</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a40a942ee33c5c94c634d926b87b2e1d1" compoundref="_board_controller_8java" startline="353" endline="368">org.zerock.controller.BoardController.removeDailyReview</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ac2a0cba9b0d4b4844f1cf600cb7ac6e8" compoundref="_board_controller_8java" startline="276" endline="295">org.zerock.controller.BoardController.reviews</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_board_controller_1a5fd9193f779cdcfd59add5f047c477dc" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.BoardController.buildReviewsRedirect</definition>
+        <argsstring>(Criteria cri, String mealTime)</argsstring>
+        <name>buildReviewsRedirect</name>
+        <qualifiedname>org.zerock.controller.BoardController.buildReviewsRedirect</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref></type>
+          <declname>cri</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>학식 리뷰 확인 리다이렉트 URL을 생성한다. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>(페이징 및 끼니 필터 유지) <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>cri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>페이징 조건 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>정규화된 끼니 필터 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>리다이렉트 경로 문자열 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+</simplesect>
+본문에서 호출하는 주요 처리: cri.getListLink. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/BoardController.java" line="262" column="16" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="262" bodyend="265"/>
+        <references refid="classorg_1_1zerock_1_1domain_1_1_criteria_1abd0c785ad8da2f5e5e324a0439434e95" compoundref="_criteria_8java" startline="78" endline="88">org.zerock.domain.Criteria.getListLink</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a697213d9f94bf43f764dd8db8315c2b8" compoundref="_board_controller_8java" startline="309" endline="338">org.zerock.controller.BoardController.modifyDailyReview</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a40a942ee33c5c94c634d926b87b2e1d1" compoundref="_board_controller_8java" startline="353" endline="368">org.zerock.controller.BoardController.removeDailyReview</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>소스 파일: <ref refid="_board_controller_8java" kindref="compound">BoardController.java</ref> </para>
+    </briefdescription>
+    <detaileddescription>
+<para>커뮤니티 게시판 웹 요청을 처리하는 Spring MVC Controller 클래스</para>
+<para>게시글 목록, 등록, 상세 조회, 수정, 삭제 및 첨부파일 목록 조회를 담당한다. 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" kindref="compound">org.zerock.service.BoardService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.BoardController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_board_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-service</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.BoardService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_board_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/BoardController.java" line="43" column="7" bodyfile="src/main/java/org/zerock/controller/BoardController.java" bodystart="43" bodyend="370"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a5fd9193f779cdcfd59add5f047c477dc" prot="private" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>buildReviewsRedirect</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a39680870fd68e8907b4dcbc51e004873" prot="private" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>deleteFiles</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa2c974fbf6fac3db6d0330391fbb841b" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>get</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52059a1e9affc92e9d71dd54f2df9ae1" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>getAttachList</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a8ef0b19021637837ce86e60749aca525" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>list</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52dfaebc17c8fcd683bc2d6769e5e381" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>modify</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a697213d9f94bf43f764dd8db8315c2b8" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>modifyDailyReview</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a99a1a327f17a0879158c8f8ee46c336e" prot="private" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>normalizeMealTime</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a63e444bb17620974891c5e894ee0b6c6" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>register</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ab86c93657829552df9166fbecdfbf6c6" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>register</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a0281f3a65e3d090ec2c2d53fec3d4505" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>remove</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a40a942ee33c5c94c634d926b87b2e1d1" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>removeDailyReview</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ac2a0cba9b0d4b4844f1cf600cb7ac6e8" prot="public" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>reviews</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" prot="private" virt="non-virtual"><scope>org::zerock::controller::BoardController</scope><name>service</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

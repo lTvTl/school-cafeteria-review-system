@@ -1,0 +1,1300 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.18.0" xml:lang="ko">
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller" kind="class"><name>org::zerock::controller::ActualMenuController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a84160fa20359b5acf30f1f64c391db23" kind="variable"><name>menus</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a5fb0f9410b45d9cff8091fec7bbe3552" kind="function"><name>ActualMenuController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1a0c5141d1f8cfd8b159d18943f829f6c7" kind="function"><name>search</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_actual_menu_controller_1ae0edcd260e3e6ee2a2a2a64e879ed82a" kind="function"><name>update</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service" kind="class"><name>org::zerock::service::ActualMenuService</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kind="variable"><name>jdbc</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1aff1fa48b75a2bc6007e8034fca91a4d1" kind="function"><name>ActualMenuService</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1af4af2146017540716072735970896dfe" kind="function"><name>search</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1acc049e0395d808b15526522a46a92a1f" kind="function"><name>replace</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_admin_controller" kind="class"><name>org::zerock::controller::AdminController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1a057b3244fde07df00fc613f141e8033c" kind="function"><name>admin</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1ad68dcff14f660463e59dbb68f7578e5f" kind="function"><name>status</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_tests" kind="class"><name>org::zerock::controller::AdminControllerTests</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_tests_1ad9b31d24050ff7ebe297040758078d1d" kind="function"><name>pageAndStatusUseCurrentSessionCountAndRealMemoryUsage</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller" kind="class"><name>org::zerock::controller::AdminMenuCategoryController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a68043a9f2dee517b8796968feb54426a" kind="variable"><name>OPTIONS</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1aa281e3f6190e2d6cab9c21d0a89a1e4e" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7ae5589db55a680657d5aa30d0d4614a" kind="variable"><name>schoolMenuWeek</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1abf2d4582d1fb537748226a43121d25ce" kind="function"><name>AdminMenuCategoryController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1ae83e3516adf05e41fc8ff70eb10759f1" kind="function"><name>list</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7d527bae6850ef8d01fa4c6d2b456a3d" kind="function"><name>confirm</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper" kind="interface"><name>org::zerock::mapper::AdminMenuCategoryMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_1ac914e96a28854246c753973fb879c358" kind="function"><name>pending</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_1af2d1f9aca9bb0709e95c1931c18cc5e8" kind="function"><name>confirm</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter" kind="class"><name>org::zerock::security::AdminRoleRefreshFilter</name>
+    <member refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" kind="variable"><name>users</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a91191f915c13652e4f144a15cc89cd0e" kind="function"><name>AdminRoleRefreshFilter</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a1a366c9521f5893b7c96debb6014997b" kind="function"><name>shouldNotFilter</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a73e86e8a788c0c1d0c7f69822c4d3579" kind="function"><name>doFilterInternal</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_attach_file_d_t_o" kind="class"><name>org::zerock::domain::AttachFileDTO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_attach_file_d_t_o_1ae339c78c8d599611a4367fc3d25cb6fa" kind="variable"><name>fileName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_attach_file_d_t_o_1aeaba5eefcca4ef6d05549bbc0582cf47" kind="variable"><name>uploadPath</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_attach_file_d_t_o_1a15adc08220b2b1d3b95b52f3a48d8bd1" kind="variable"><name>uuid</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_attach_file_d_t_o_1a229e3a7f26998cc9ce2540c46336a46e" kind="variable"><name>image</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o" kind="class"><name>org::zerock::domain::AuthVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o_1af71c026faee1ebfa6a1f8114d26c1db6" kind="variable"><name>userid</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o_1a040949aa7be9809afe3baaabf2120f6d" kind="variable"><name>auth</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper" kind="interface"><name>org::zerock::mapper::BoardAttachMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a62f2d6aa2eaa189dd44c32836c534d14" kind="function"><name>insert</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a3fd43df8e271f76d7bffc37811049c36" kind="function"><name>delete</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a02a290778eb3329f1c0385e862f2fb2a" kind="function"><name>findByBno</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1ad7f906059bb18c3173df2dd2084aa80a" kind="function"><name>deleteAll</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1aab8941fe56b59d490440547223a39177" kind="function"><name>getOldFiles</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o" kind="class"><name>org::zerock::domain::BoardAttachVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o_1a70e1fbbfb790f116952a8c4df4063df4" kind="variable"><name>uuid</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o_1aaa578bd0dc03a8eba7dacf42f485f318" kind="variable"><name>uploadPath</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o_1a54357beee665de7240d96ed7ab4fc6b8" kind="variable"><name>fileName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o_1aa4cf0bfba4af1f02490ecf194115a3be" kind="variable"><name>fileType</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o_1a035852a5941a7ebf55ca49a57602ac62" kind="variable"><name>bno</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_board_controller" kind="class"><name>org::zerock::controller::BoardController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa8cad0842e6cc13140c70bb9ddf895b0" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a8ef0b19021637837ce86e60749aca525" kind="function"><name>list</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a63e444bb17620974891c5e894ee0b6c6" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ab86c93657829552df9166fbecdfbf6c6" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1aa2c974fbf6fac3db6d0330391fbb841b" kind="function"><name>get</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52dfaebc17c8fcd683bc2d6769e5e381" kind="function"><name>modify</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a0281f3a65e3d090ec2c2d53fec3d4505" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a52059a1e9affc92e9d71dd54f2df9ae1" kind="function"><name>getAttachList</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1ac2a0cba9b0d4b4844f1cf600cb7ac6e8" kind="function"><name>reviews</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a697213d9f94bf43f764dd8db8315c2b8" kind="function"><name>modifyDailyReview</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a40a942ee33c5c94c634d926b87b2e1d1" kind="function"><name>removeDailyReview</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a39680870fd68e8907b4dcbc51e004873" kind="function"><name>deleteFiles</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a99a1a327f17a0879158c8f8ee46c336e" kind="function"><name>normalizeMealTime</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_board_controller_1a5fd9193f779cdcfd59add5f047c477dc" kind="function"><name>buildReviewsRedirect</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper" kind="interface"><name>org::zerock::mapper::BoardMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a5c22633ec28d6e16759d02fad18f74b0" kind="function"><name>getList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a29ffa393d1b2063fd993454ba6f5c7ae" kind="function"><name>getListWithPaging</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a5b914c33c609ade08ce5c5ce85893e0f" kind="function"><name>insert</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a0344e4d29b641d21992676eff2a300ff" kind="function"><name>insertSelectKey</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a045dcfc141e09d1d97a852cd9c2e1218" kind="function"><name>read</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a59f689f53f57eb63ccb3d4fcfea3c63b" kind="function"><name>delete</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a0b99482ab9b9b4ed7763a5e87b45b493" kind="function"><name>update</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a45034695cd0d4b764224261cb94d436e" kind="function"><name>getTotalCount</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a9863d5d67dba1d9b641d0731b935f680" kind="function"><name>updateReplyCnt</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a2574e0fc771db901681bda4f24b5d572" kind="function"><name>findByBno</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a6897f84220763dd965a2d70ff868eba5" kind="function"><name>getListByWriter</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1ab54904f2a80213a5dab5564939950f7d" kind="function"><name>getDailyReviewListWithPaging</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a5ad487e9cbe003b1b6445e764e41b79a" kind="function"><name>getDailyReviewTotalCount</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a27d81703c83af458404348d38dd93852" kind="function"><name>getDailyReviewSummary</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a8ad58100398e7a0a76b4e681422ba1a8" kind="function"><name>readDailyReview</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a37b6341f2bd9814cb1936efaf99b76ff" kind="function"><name>updateDailyReview</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper_1a7a293520b57031d4832ec922ae1fd243" kind="function"><name>deleteDailyReview</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" kind="interface"><name>org::zerock::service::BoardService</name>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1ab6a8c8670b5dcd8d7175d2520c1ecfdc" kind="function"><name>register</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a6f737dbfd2d81843344e1afdf6fd4b8e" kind="function"><name>get</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a705cb6d11ab5dc186ce0127c5c389998" kind="function"><name>modify</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a014b3556b038b38c11c31c228e3f1a9d" kind="function"><name>remove</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1acb512979ee8ae31ce4bd50843d9c38a7" kind="function"><name>getList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1af73c008d2782477fb2441eb008143d76" kind="function"><name>getTotal</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a49d75feb82e24d37542922d79155edb4" kind="function"><name>getAttachList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a79621aa4d531205e560bd8a2d91ca3b6" kind="function"><name>removeAttach</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1ab3f684a02cf1a5179130cb2e152ad7ee" kind="function"><name>getListByWriter</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a43586e423be57f0d53f78bf0a7e1d2a2" kind="function"><name>getDailyReviewList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a9898f4afa2fd14a41dc884177555d80a" kind="function"><name>getDailyReviewTotal</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1aec2c9a37f8419df771d23ea85a80bf9c" kind="function"><name>getDailyReviewSummary</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a3b741801e1a159014e64826611836c2f" kind="function"><name>getDailyReview</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a89e1a7438010ff82769c9d4776e15123" kind="function"><name>modifyDailyReview</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1af2cc28ce177e1d751a309acab68cbea4" kind="function"><name>removeDailyReview</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_board_service_impl" kind="class"><name>org::zerock::service::BoardServiceImpl</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1aedb7b7038a8e29ac54e845b266041fb2" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1ae97a9bf59e734df312450e3258b2258f" kind="variable"><name>attachMapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a6468c6b694a7194b7742c5f910d52e03" kind="variable"><name>replyMapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1aa041f10d8d15b4f4b75e22c21ef35fb7" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a2ab5017e344205b31966040672ffa1e3" kind="function"><name>get</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1ad7995107a6b1c58f51aaf23fa98eaab7" kind="function"><name>modify</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a15b44ece45b93f5ae3cd908bdd22a466" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1ae83cd136e7f8927a1955bdc4981cc6c2" kind="function"><name>getList</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a048d9a8361db595c43f90517e3385420" kind="function"><name>getTotal</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a2ccedc6958ab3f11a9f23b8479712819" kind="function"><name>getAttachList</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a2308cb7f6de2ed1cd7204918973e6006" kind="function"><name>removeAttach</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1aee8a039cb372da82a9ac885dc2ff562a" kind="function"><name>getListByWriter</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a9c73fb196863d7b1d7bc191ce6d246a7" kind="function"><name>getDailyReviewList</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1aae56693ef4577b3331c228f3baf5f693" kind="function"><name>getDailyReviewTotal</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1aa253d936651ea2af41c06e7dcd230348" kind="function"><name>getDailyReviewSummary</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a33b38ac12e81534ea214fc70f300b514" kind="function"><name>getDailyReview</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1ab77feb3347f0c6599e03411a12ece995" kind="function"><name>modifyDailyReview</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_board_service_impl_1a723f5c8cb1232717ca478209814a7e15" kind="function"><name>removeDailyReview</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kind="class"><name>org::zerock::domain::BoardVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a9fb028fa034044b2070ee8ff31ff8f38" kind="variable"><name>bno</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a059f5bc6758ad99f35b9c285f92cb64d" kind="variable"><name>title</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a150468b78e1418701f4d1b2cf008ba3f" kind="variable"><name>content</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a83a05a735107aad81f81f357a6975d5c" kind="variable"><name>writer</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1acd06876b4a6b2720694f91fe4d9c5d70" kind="variable"><name>writerName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a21ea51ce3639ef93fdcc03c6e8a7cfc2" kind="variable"><name>regdate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a2193f589cda6fabcb65135a68d2dd9e9" kind="variable"><name>updateDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a86a6d6bef091a486735a0130244b0146" kind="variable"><name>replyCnt</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_board_v_o_1a5760f8ad595200743ec4f0c68c023879" kind="variable"><name>attachList</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t" kind="class"><name>org::zerock::service::BookmarkBrowserIT</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t_1a8e9e9ccbc20f47ae4f7970ac3973658b" kind="function"><name>categoryHeartsAndReadOnlyHomeStateWorkInRealBrowser</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller" kind="class"><name>org::zerock::controller::BookmarkController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac812491d6a45887f96c93868c67e4c1b" kind="variable"><name>log</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a3e7f15c1b6142f606700026531a18861" kind="function"><name>BookmarkController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" kind="function"><name>add</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac11eb5893dffa19568d71447b4efd395" kind="function"><name>rejected</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a5aeef916376ff60d0258fa929c53ff7e" kind="function"><name>failed</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test" kind="class"><name>org::zerock::controller::BookmarkControllerTest</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test_1ac549cdb9d4026ff01291abfeda28a307" kind="variable"><name>mvc</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test_1a913a6285e6bd62d548d9f3c4931f68e3" kind="variable"><name>rejected</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test_1a57fba7fa0072d6fccb8cd6694d574473" kind="variable"><name>passed</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test_1abcef6b007b31f965751b40ffe121acfb" kind="function"><name>setup</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test_1a756fa9f362b0f174efbe2bf460ea9f1a" kind="function"><name>writesReturnCommittedJsonAndIgnoreSuppliedUserid</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test_1a2ca7443c47a1b2df01c9eff88dabc0e2" kind="function"><name>getNeverChangesBookmarks</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test_1ad3b204a43ec84037e5725f5987da8fd0" kind="function"><name>missingMenuReturns404AndUnauthenticatedServiceReturns401</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" kind="interface"><name>org::zerock::mapper::BookmarkMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1ac73ce839902c93ccb57b5e33e14a797f" kind="function"><name>lockMenu</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a8374dc1d5a2a6f682d398dd04dcb614b" kind="function"><name>exists</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a49bca131e86a88c04fad99a9179140f4" kind="function"><name>insert</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a7bfc04ed8be9a0c9d546bd54b7c4d43f" kind="function"><name>delete</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a80fe22128bb045980b586364b32bb89e" kind="function"><name>countByMenu</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1acae8889e3befed82fc869e8e1c0726c4" kind="function"><name>getListByUser</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a52d7b9aafa5372a3262b4cf087fd300d" kind="function"><name>refreshCount</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test" kind="class"><name>org::zerock::mapper::BookmarkMapperXmlTest</name>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test_1a1e8c56572513d3378027018339552e61" kind="function"><name>allOperationsBindUserAndMenuAndDoNotAlterReviews</name></member>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test_1a61e1ea19eecdf4057787b10ffd51e7eb" kind="function"><name>categoryQueryIncludesUserStateAndActualTotalTogether</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t" kind="class"><name>org::zerock::service::BookmarkOracleIT</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a6a70122021cf44d8895168ae02b59212" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a1f2ae324bad43cb7a734086b4baeed89" kind="variable"><name>diets</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1af6c1459aa80ed4d7e420bb93bbe6cfbb" kind="variable"><name>fixture</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1af67fdae6c70745c60ac798c01bbf446f" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1aa943329b5dc8ec91cda5181a3021c078" kind="variable"><name>dietId</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a16280e4f2930568317c19835e9ca6a8c" kind="function"><name>connect</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a8b7bc2e591d443719fbc17acc9685ebc" kind="function"><name>setup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a9ce6817a120455a4143a2e89c489193a" kind="function"><name>cleanup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1adbd036417519990b9bf4e15f7ca7c06b" kind="function"><name>addRemoveAndRepeatedRequestsKeepAuthoritativeCount</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1ad1bdfa900ec7ca8918ecd1405fd3cb09" kind="function"><name>usersAreIndependentAndCategoryLoadsBothStateAndCount</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1abedea62d8dfccd90416c811d71d7e1be" kind="function"><name>missingMenuAndAnonymousWritesAreBlocked</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1aa32c4ae69b3db42a83b5a8147986a73a" kind="function"><name>uniqueConstraintStopsOutOfServiceDuplicate</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a2ed580019183fb1c43ae0624e2bff490" kind="function"><name>countFailureRollsBackInsertAndDelete</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a9f82df278f1564863abd95216065ff31" kind="function"><name>bookmarkDoesNotChangeFoodReviewsAndDietReadsTheSameState</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1ab39efc9c3db2eb2ecccfc55972d84406" kind="function"><name>concurrentDuplicateHasExactlyOneRow</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a364a2f668abe652ab71e60493eee0222" kind="function"><name>concurrentDifferentUsersAndMixedMutationsKeepCount</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a58de73ced171bda37554e334847525ef" kind="function"><name>transactional</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a54efd8cea89af27fd8e4e53aa44d2b7b" kind="function"><name>storedCount</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a169609bb55f587650f0a7bd95c1d037b" kind="function"><name>simultaneous</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kind="interface"><name>org::zerock::service::BookmarkService</name>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1aa9645e5dd8ffdcfd062852a9b768e751" kind="function"><name>add</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1af1b9924f701e2e6ebca4aa4efe9b4a10" kind="function"><name>remove</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1acc1e0a1d0df31a7952525565eab72689" kind="function"><name>getStatus</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1a9f880a90da33d7d118952d0c258aa6fb" kind="function"><name>getMyBookmarks</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl" kind="class"><name>org::zerock::service::BookmarkServiceImpl</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1adb260c0296ab12685a7605caed255573" kind="variable"><name>menus</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a524c5060e6192c38c1f46f77d4066b76" kind="variable"><name>bookmarks</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1af0146ce33e692aa199ae08eec3ccb232" kind="function"><name>BookmarkServiceImpl</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9f88fa4c7fdd590b28f21e8ca74c79da" kind="function"><name>add</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ae5b02abe420ceb69b45bc26cf4080a22" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a0d58ec54c2212ab8048426370e9f9d39" kind="function"><name>getStatus</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a61dbf3a705e9159f7b7675054b87905b" kind="function"><name>getMyBookmarks</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ab4ecb9a472a3b33faf5ffb606f4b796d" kind="function"><name>currentUser</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9ae94ed0e8d05256818b9ff9b63aed66" kind="function"><name>authenticatedUser</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a1026e19abdaa310cc3b9f4db59e2699a" kind="function"><name>validateId</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" kind="function"><name>change</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ac36ad450ff1a0aa61669913c651ad4ef" kind="function"><name>status</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test" kind="class"><name>org::zerock::service::BookmarkServiceTest</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a34ea68a37c24f9f0ffd6c849bbad2086" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a427b29af1d6b463a2f665f6c091ff4d3" kind="variable"><name>calls</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a894b43116b340dd5f05ee0b55f84c6ac" kind="variable"><name>inserted</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a1a26033c2acac29817b232cef2db3921" kind="variable"><name>exists</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1ac40c8c18de11f9d4cad6fc3750547c8d" kind="variable"><name>count</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a4fdf09863a0946ecd14b11ee3a07107b" kind="variable"><name>missing</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1ad085edd507acddbd68ff13efb578cdb4" kind="variable"><name>deletedUser</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1aecb204046fc5cd439c926b47337553e3" kind="function"><name>setup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a59e565c40f55ab7d78094449364f1d82" kind="function"><name>clear</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a6d32d5b0e4ed8c29c47e997547696faa" kind="function"><name>writesAndPrivateListRequireAuthentication</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a6beb13e8a004a1856b9c37af9316982d" kind="function"><name>repeatedAddIsIdempotentAndUsesAuthenticatedUser</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a2344dee15a650e19e0e43fb7be9b5cee" kind="function"><name>removalCannotDeleteAnotherUserAndNeverMakesCountNegative</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1ae3b03db97523fdc4a05b134e208ea44c" kind="function"><name>invalidAndMissingMenusReturn404BeforeWriting</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a07ec61a886a6d4b92ad0a36867b216cc" kind="function"><name>readsReturnActualCountAndUserList</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test_1a7d9e395e3fd51284bb6806a803b270f4" kind="function"><name>expect</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kind="class"><name>org::zerock::domain::BookmarkStatus</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status_1acf601651fd998333298323c96063eaac" kind="variable"><name>menuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status_1ac7a15adaa1b0ebb18bca37586ddbeaef" kind="variable"><name>bookmarked</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status_1a82dbd114d563b8b1479119eadca5ba0e" kind="variable"><name>bookmarkCnt</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kind="class"><name>org::zerock::domain::BookmarkVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1ac6350dff4bafa67a281057503dfb3cb4" kind="variable"><name>bookmarkId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1a456b2059f776bab4ceb9ea8cae49dd6f" kind="variable"><name>userid</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1a5862e5dcc7b1d452235009c5c21e27b8" kind="variable"><name>menuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o_1ac2dedb2f653056981122ac3b6d1cff5a" kind="variable"><name>regDate</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_category_controller" kind="class"><name>org::zerock::controller::CategoryController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_1a7e8248e3e1651c4f53f47376b6eec077" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_1a53e20b737f5b1706df56acfe361aeac6" kind="function"><name>category</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test" kind="class"><name>org::zerock::controller::CategoryControllerTest</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1af6ab592b58d637448d72ff4c875105a2" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaf306b7c06a52a612c27a33c2c51beee" kind="variable"><name>mvc</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aaebf06ba97210b3b44785525a0b9bac1" kind="function"><name>setUp</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a27d01116d1f0166360a54b153c5b295e" kind="function"><name>defaultCategoryIsMain</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a753fa1bfcb8f501704f44cbffb5fbd4b" kind="function"><name>allFiveCategoriesRetainRatingsAndBookmarks</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a084e016b63eb41bbd08d9f3384f3ffdd" kind="function"><name>emptyCategoryIsSuccessfulEmptyList</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1aa9f570c01541673c5eba321cf97a326e" kind="function"><name>invalidCategoriesNeverReachMapper</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a5fabff0883ab1885a39e79cb136a7d86" kind="function"><name>databaseFailureReturnsGenericError</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a08fb5c8638210463fb0dfa1f102fd5dd" kind="function"><name>existingHomeMappingsStillResolve</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_category_controller_test_1a7191c92faf05d77eeaaf8b403bfba4e6" kind="function"><name>homeWithDietService</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client" kind="class"><name>org::zerock::service::MenuReviewHttpIT::Client</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a8b4e7903342d7bdd06cbe3d9b2e92eaa" kind="variable"><name>cookies</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a471914afb2ab7444bb2b320511157c73" kind="function"><name>get</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1abdc3318105340e4eb8c1032e97f3aa70" kind="function"><name>post</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_client_1a827e015b2fff9c0048b86a11e8a4c160" kind="function"><name>request</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_common_controller" kind="class"><name>org::zerock::controller::CommonController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aedeb6fc34d29c2e534ec2d3f132e1713" kind="function"><name>accessDenied</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1aa669c7954d0f79629eb92ccf241746d1" kind="function"><name>loginInput</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a986c2441b6a40551e6316cfd7c050d53" kind="function"><name>logoutGET</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_common_controller_1a0a7319db7b5ed331d01933fad8b6a4e2" kind="function"><name>logoutPost</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller" kind="class"><name>org::zerock::controller::ContentReportController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a3288be724aeec8368ad90106929c90fa" kind="variable"><name>REASONS</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ac6c3e65d2902e424f8101c128450807e" kind="variable"><name>db</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ad530bbffeb573322b7446b185a25d310" kind="function"><name>ContentReportController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a17a9a27646970ec5186c7b0c972e257f" kind="function"><name>form</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1ae3fecd2a202bb1bd5b974e51ec6f667e" kind="function"><name>submit</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1a16f20fdf71a7693edf93c150eef6e9e8" kind="function"><name>list</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_content_report_controller_1af63fd7c5dac991164b13fb6ee8a9abf8" kind="function"><name>original</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_criteria" kind="class"><name>org::zerock::domain::Criteria</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ab72709582f73231284cf03fae8288a30" kind="variable"><name>pageNum</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1ac5f15e3845bb7e3cfb5c4ba40dbf4126" kind="variable"><name>amount</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1aa83b73c4a6dd5023f934339a1edae081" kind="variable"><name>type</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9e16373ab433f73262a395f28ffebf1a" kind="variable"><name>keyword</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a38811b499095e9be643a4045d07ef277" kind="function"><name>Criteria</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1afbbfe421498e6d333df5941389e97822" kind="function"><name>Criteria</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1a9cbac5a2deec88671f8c30f295b43215" kind="function"><name>getTypeArr</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_criteria_1abd0c785ad8da2f5e5e324a0439434e95" kind="function"><name>getListLink</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler" kind="class"><name>org::zerock::security::CustomAccessDeniedHandler</name>
+    <member refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler_1a586edcec413417f73212e515834c290b" kind="function"><name>handle</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1security_1_1_custom_login_success_handler" kind="class"><name>org::zerock::security::CustomLoginSuccessHandler</name>
+    <member refid="classorg_1_1zerock_1_1security_1_1_custom_login_success_handler_1a43702827b6b3b03955a53d080723dae5" kind="function"><name>onAuthenticationSuccess</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1security_1_1_custom_no_op_password_encoder" kind="class"><name>org::zerock::security::CustomNoOpPasswordEncoder</name>
+    <member refid="classorg_1_1zerock_1_1security_1_1_custom_no_op_password_encoder_1aaafc91fa7a22a6075801bcd6ce94f8da" kind="function"><name>encode</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_custom_no_op_password_encoder_1ab6d5006edc21783aa880aee02c9aa34f" kind="function"><name>matches</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user" kind="class"><name>org::zerock::security::domain::CustomUser</name>
+    <member refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a3d0dcc3a76e3cd2f35b8a232cb8de133" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a4e18f477157d126f14970fb3228a7220" kind="variable"><name>member</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1aa2605cecc995d956c56c0ef366a40c93" kind="function"><name>CustomUser</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a104ce9853ed75defcb9c5431fa51a58a" kind="function"><name>CustomUser</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service" kind="class"><name>org::zerock::security::CustomUserDetailsService</name>
+    <member refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1aae80e2482c9aea75fa0dfb07548519fa" kind="variable"><name>memberMapper</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1ad9337489caec2a2b05a60881765a366b" kind="function"><name>loadUserByUsername</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper" kind="interface"><name>org::zerock::mapper::DailyDietMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper_1aabe4096169084883e2ab2107a3bf0e52" kind="function"><name>getDietList</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper_tests" kind="class"><name>org::zerock::mapper::DailyDietMapperTests</name>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper_tests_1ae1fd49b45440b71cfa7e6d6a758176ee" kind="function"><name>homeQueryBindsUserAndDateWithoutReviewDependency</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" kind="interface"><name>org::zerock::service::DailyDietService</name>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service_1aad2a742952cca14518ebf5f3b5198424" kind="function"><name>getDietList</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl" kind="class"><name>org::zerock::service::DailyDietServiceImpl</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl_1a4c5e768ee4f502876326e48855703f17" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl_1afb93577c33184756a3579d0f2c5f0239" kind="function"><name>getDietList</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" kind="class"><name>org::zerock::domain::DailyDietVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a0b989d03c0dc27211a40ffdf8a057eff" kind="variable"><name>dietId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ab26e7ed8fbbde22516c2589236cfb1cb" kind="variable"><name>serveDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a1ed8c14da060ac81c17fc51f046ee8d4" kind="variable"><name>mealTime</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aae5c3a3699e2ae241ed527d6c1054541" kind="variable"><name>plannedMenuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aa552fe0ac727202c19e1364af7daa1a7" kind="variable"><name>actualMenuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1af9e47692a8d1acc8e79a2cd3a7b5af7e" kind="variable"><name>isMatched</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ad45d47f80f44b4e52aa07cebabe34917" kind="variable"><name>menuName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a90a261a0a211f0fb144ccc5f3d776c87" kind="variable"><name>category</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a890085036ebde50c2adbef3a75994e35" kind="variable"><name>plannedMenuName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a4fc7f0e3eb31acc756fb6a1dce53f698" kind="variable"><name>bookmarked</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t" kind="class"><name>org::zerock::service::DailyReviewBrowserIT</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t_1a682112e45ecb07e3de831749177bd6f5" kind="function"><name>realBrowserCrudHoverKeyboardTouchAndIsolation</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller" kind="class"><name>org::zerock::controller::DailyReviewController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1ae2429060df13118787d9ceb60ec55085" kind="variable"><name>log</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1a7adfdb4cc6657547d02c69045d3f0a78" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1a3813b29aabff519774e12d95d45bfc68" kind="function"><name>DailyReviewController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1a14a6d88f2ee63871eba8bd0d260ddee3" kind="function"><name>list</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1a30798a3d075a23691d0d4a748a2c4055" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1aa84435a3e9d80956a335aaf037c2b050" kind="function"><name>modify</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1ae43eda58c40c943118c4c767b06cd3a3" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1a5ed728902989bb5c86aac09549e4c818" kind="function"><name>change</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1ad6ba1342069e6354ed61a947c3656320" kind="function"><name>score</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test" kind="class"><name>org::zerock::controller::DailyReviewControllerTest</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test_1aa88491d21d4017f1413a073b95b9b53f" kind="variable"><name>mvc</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test_1a107a017f93f709a2929a58da641be7d2" kind="variable"><name>arguments</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test_1abf9806c90a79529f8586ddf386bb5bd2" kind="variable"><name>failure</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test_1a6addfe03343c8638304ca792e276c538" kind="function"><name>setup</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test_1aea838f204cc87bba10f99f2496bcc8cb" kind="function"><name>registrationUsesPrgAndIgnoresForgedUserDateAndMenu</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test_1a6c7f4511c787e647c786214923bc12bf" kind="function"><name>invalidScoreAndDuplicateReturnErrorFlash</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test_1a246f1957a4ff454325982a9532ceff04" kind="function"><name>ownershipFailuresAreNotReportedAsSuccess</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test_1a58a6b6b37a300c63c7812391ef4c4da4" kind="function"><name>writesRedirectAndListingIsPublicGet</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kind="interface"><name>org::zerock::mapper::DailyReviewMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8" kind="function"><name>today</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ad514af341fed1256a57e8324dfb6fdfb" kind="function"><name>lockUser</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1aff6056d6cdd67fb8d485b6ad7a3fa5d6" kind="function"><name>getSummary</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a84e6fb911e46d92bb9cf0461f66f52b5" kind="function"><name>getList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14" kind="function"><name>findOwn</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea" kind="function"><name>read</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a7379e34cb9993f563bf0e7685b92067b" kind="function"><name>insert</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a5f7633777c4132a2e0e0ec7a678cd965" kind="function"><name>update</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ab42b26bb796d3a9e131b0beeebc78433" kind="function"><name>delete</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_xml_test" kind="class"><name>org::zerock::mapper::DailyReviewMapperXmlTest</name>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_xml_test_1a3853f53df29163508017745ffd312b9f" kind="function"><name>statementsBindValuesAndNeverTouchMenuOrDietData</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" kind="class"><name>org::zerock::service::DailyReviewOracleIT</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" kind="variable"><name>fixture</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a481814b64ec6e6cce01c5c62a3bd27fc" kind="variable"><name>baselineCount</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a566baa88575c7648dbd13010a0310553" kind="variable"><name>extraUsers</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1afaaaa736e15601df6c3efe434cae5dee" kind="function"><name>connect</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" kind="function"><name>setup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad3557a0a90da73c15905bb271048f409" kind="function"><name>cleanup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a49252d5bd9b642c4d7f6ae4b6bc16aaa" kind="function"><name>breakfastAndLunchHaveIndependentDailyLimits</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" kind="function"><name>wholeMealAndFoodReviewsNeverAffectEachOther</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" kind="function"><name>ownershipOldDatesAndTodayFilteringAreEnforced</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" kind="function"><name>databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" kind="function"><name>unicodeContentAndThousandCharactersRoundTrip</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a69b474099a9bf6e91f1d1f2a7b8f9ffe" kind="function"><name>midnightGuardRejectsStaleServerDateAtInsert</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a54884b041fc13503c21f3b5ca40a4c1f" kind="function"><name>transactionRollbackDoesNotLeaveReview</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" kind="function"><name>pagingReturnsTenNewestAndOwnReviewOnLaterPages</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1abc3320d3d13dc9e3d760f62d579cb405" kind="function"><name>simultaneousRegistrationsHaveOneWinner</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" kind="function"><name>ownId</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad12895fdcd9448cea3d2a5275103c6a7" kind="function"><name>expect</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page" kind="class"><name>org::zerock::domain::DailyReviewPage</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ac766229c9e9e47457e37656bdc79eb61" kind="variable"><name>serveDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1aceab210a20e926cf8445974638fc60ac" kind="variable"><name>summary</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ab83b0fcaf3d140b2bbbf0a9465cbc2ec" kind="variable"><name>reviews</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ae4c0b34401a9f318c3e0096f55e2cd76" kind="variable"><name>ownReview</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1afb3697d351d7d5072597f958435f35d6" kind="variable"><name>page</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1a154f0cd9e17717e5d0e9c17188417e0a" kind="variable"><name>totalPages</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kind="interface"><name>org::zerock::service::DailyReviewService</name>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104" kind="function"><name>getPage</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c" kind="function"><name>register</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f" kind="function"><name>modify</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a" kind="function"><name>remove</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl" kind="class"><name>org::zerock::service::DailyReviewServiceImpl</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kind="variable"><name>reviews</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" kind="function"><name>DailyReviewServiceImpl</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" kind="function"><name>getPage</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" kind="function"><name>modify</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" kind="function"><name>currentUser</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" kind="function"><name>authenticatedUser</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" kind="function"><name>validate</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" kind="function"><name>lock</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" kind="function"><name>owned</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kind="function"><name>failure</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test" kind="class"><name>org::zerock::service::DailyReviewServiceTest</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" kind="variable"><name>existing</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1adb60b0bd68e0b4207eca5791ad15ab2c" kind="variable"><name>inserted</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1abeaa9125495d000a99389fe912bc3678" kind="variable"><name>own</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" kind="variable"><name>calls</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a8b45b545c903b9950201e4f8adfacc67" kind="variable"><name>today</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a79068e6eb31b0afbd67d22a96f80b5b0" kind="variable"><name>writeCount</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae04bdb09667e9e7e1923777e21ef199e" kind="variable"><name>total</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1afedc8aaf689fdae6192a766795f5b87d" kind="variable"><name>duplicate</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aec7eef49c0d96c8835d2ba24a606e012" kind="variable"><name>start</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a370edc5dc9e6ee2922aa5298a0ff5e88" kind="variable"><name>end</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" kind="function"><name>setup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" kind="function"><name>administratorCanRemoveAnotherUsersReviewButCannotEditIt</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a7748ab2f957dee6a6da31aa26404367a" kind="function"><name>clear</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a856a67f725edcfd7b47019de6aeb25cf" kind="function"><name>recordsSelectedMealAndRejectsUnknownMeal</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" kind="function"><name>anonymousCanReadButCannotWrite</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ac3a386b9159c3c9757f62481129c8cb9" kind="function"><name>validatesScoreAndUnicodeTextBeforeDatabaseAccess</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a4ad9cb9e10d600b9474c7c4c9c228127" kind="function"><name>identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" kind="function"><name>serviceAndDatabaseBothRejectDuplicate</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" kind="function"><name>foreignAndMissingReviewsAreProtected</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" kind="function"><name>oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" kind="function"><name>pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a978c7726745868bbb5da7c5fc35f518e" kind="function"><name>login</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" kind="function"><name>expect</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" kind="class"><name>org::zerock::domain::DailyReviewSummary</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a2bda02c7cce133835c9cc8aefb684089" kind="variable"><name>avgRating</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a9f2607646c963dd042b9eeef86dffad3" kind="variable"><name>reviewCount</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a794aab887401895aaffbb3a5a6d5a177" kind="variable"><name>star1</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a6b62cd3a8a279a3c84373f3ef964d043" kind="variable"><name>star2</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1ad1d0f2d04ad5a7c8be7f96a2d88592d0" kind="variable"><name>star3</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1aa86c5337cfdadc2fa0931471bfdd6269" kind="variable"><name>star4</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary_1a43379c8f87e2b2fa65c89414c263219a" kind="variable"><name>star5</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kind="class"><name>org::zerock::domain::DailyReviewVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1a2da4bcfdfcb14f025a77959bc5b084af" kind="variable"><name>dailyReviewId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1a6f3be677c26ca7fbc73013d953d5d3e7" kind="variable"><name>serveDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1af4bf66bc885ff708ef1af81fbfa0c44f" kind="variable"><name>mealTime</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1a89a87db206d9a48270885cf7e77f9e29" kind="variable"><name>userid</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1a04f021d987be91e733399048fcf92dd4" kind="variable"><name>userName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1a86e150640c83b71247e75acf0b1d1632" kind="variable"><name>starScore</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1a0dba97a8e720dfbd66ae01bd35d36b3a" kind="variable"><name>reviewText</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1ada5a556d5e5c7db6dfc4606972df3aa2" kind="variable"><name>regDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1a8c5cefef1eac3a1dd858e03b6149a981" kind="variable"><name>updateDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o_1aa13067524145fc86c2d99dfe25f3963c" kind="variable"><name>editable</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_home_controller" kind="class"><name>org::zerock::controller::HomeController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1abe3339afe217b7d068094007aa1b0cec" kind="variable"><name>dailyDietService</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a07817432b7e4ba32e910e2cf8f4c0c61" kind="variable"><name>dailyReviewService</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a2eb883caccc1318ea71e38dbf1802d59" kind="variable"><name>schoolMenuWeek</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" kind="variable"><name>logger</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ad0bd0ff5facfcbaa593c838a834adc68" kind="function"><name>home</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" kind="function"><name>main</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1af072c01624a875c0d35c11f992a63b5f" kind="function"><name>signup</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_home_controller_tests" kind="class"><name>org::zerock::controller::HomeControllerTests</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_tests_1ac63f774f275c0d5fa0becc1e2cc46205" kind="function"><name>mvc</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_tests_1acd24028751af90b818e8bf22ff9eb45a" kind="function"><name>homeOnlyLoadsTodayAndTomorrowForCurrentUser</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_tests_1aefdd670b7b3738899072deccb0626e1d" kind="function"><name>anonymousHomeKeepsMenuAccess</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_tests_1aeee20c08be6833910b3e2eac42eac145" kind="function"><name>removedDietReviewRoutesHaveNoHandler</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_member_controller" kind="class"><name>org::zerock::controller::MemberController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a56327e4c1b1aeafb15a70b13971fb559" kind="variable"><name>UNIV_EMAIL_REGEX</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a463fcf3e22cc95f7a4c6b835272454a5" kind="variable"><name>memberService</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1af8ca89b3ee208f9acdc7b4b2518b2b23" kind="variable"><name>menuReviewService</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a1cbcacb7d7948c8d0945426b1d5ccff7" kind="variable"><name>menuService</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6b8adbffbda68927f5726cf3bfad4414" kind="variable"><name>boardService</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1ae9087f87481e48b2131863add2084643" kind="variable"><name>replyService</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a55452dd38dc9882919c119f11e719198" kind="function"><name>signupPost</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a41452c00df7d4bae6b8057105d8dc30a" kind="function"><name>checkId</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a6183d4a1e5d7cbbc1858475e9dfe5e3a" kind="function"><name>sendAuthMail</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1a813b3f2402efcac6e9b9f11bc1a38a4b" kind="function"><name>verifyAuthMail</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" kind="function"><name>mypage</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1af9e09c74ecba9d99bde1dafda1f4df64" kind="function"><name>editMemberForm</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1ac6a5cc2ba2ea6b7320b4dcc3c10f5aeb" kind="function"><name>updateMember</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kind="interface"><name>org::zerock::mapper::MemberMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a7640ea1d4b43bf70770c4fa881945f24" kind="function"><name>read</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a78070c44230727c389bd0037a398781d" kind="function"><name>checkId</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1acccf431ad5c09d2dc5d0f5cee5c170b7" kind="function"><name>insertMember</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a9790efe8ccbd2343b829c69e084056cf" kind="function"><name>insertAuth</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a2cb61bab65c0b1d937eec8dadf296302" kind="function"><name>updateMember</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" kind="interface"><name>org::zerock::service::MemberService</name>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a38450a266bfee872fd51d19940b4ba8f" kind="function"><name>isIdDuplicate</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1aad974c73d91d89d446c0ccf8c4bd7dfd" kind="function"><name>register</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a6101625c7027385c3bfa566a1d76d7f7" kind="function"><name>sendSchoolEmailCode</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a4bbc2b08ff5ec97d868aeb065472a74e" kind="function"><name>verifySchoolEmailCode</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1ad7edaf7405923e0f7963bff33731d47f" kind="function"><name>get</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1aab854ee9f4d9c772546de679eaeb07f1" kind="function"><name>modify</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_member_service_impl" kind="class"><name>org::zerock::service::MemberServiceImpl</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" kind="variable"><name>memberMapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" kind="variable"><name>pwencoder</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" kind="variable"><name>mailSender</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" kind="function"><name>isIdDuplicate</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ae5ceebc8a761236eeb30ed3d19a7d7a1" kind="function"><name>sendSchoolEmailCode</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a1c1772ef0172586043a053a3384dd69d" kind="function"><name>verifySchoolEmailCode</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a59df4e0871200a3ac7b68daa51b82892" kind="function"><name>get</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1aed01f4d155495030173e8146ba52b7cf" kind="function"><name>modify</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1security_1_1_member_tests" kind="class"><name>org::zerock::security::MemberTests</name>
+    <member refid="classorg_1_1zerock_1_1security_1_1_member_tests_1ac7ea4ca048799c169f230e9f75245488" kind="variable"><name>pwencoder</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_member_tests_1a3ab49866b5762fdd855d018f73860283" kind="variable"><name>ds</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_member_tests_1afe35e29410cd7e436b930a98bf300302" kind="function"><name>testInsertMember</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_member_tests_1aaafba88cbbb0893efe8b0d17b7dbbd43" kind="function"><name>testInsertAuth</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kind="class"><name>org::zerock::domain::MemberVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_member_v_o_1af2a208f7cf204ef3cc029e7cdd6c9b24" kind="variable"><name>userid</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_member_v_o_1af6e275579226d2bea0fd9c4aba376ef7" kind="variable"><name>userpw</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_member_v_o_1a1fca319a7fd3b8ae82d44f09dfe5f138" kind="variable"><name>userName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_member_v_o_1a18335d720cd2fe62d4ee21f1c85d8f7a" kind="variable"><name>enabled</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_member_v_o_1af9f5e5aad80e629a9fa9fff6d3cf3d86" kind="variable"><name>regDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_member_v_o_1a396cbdd7e95d451d54716b5979991de1" kind="variable"><name>updateDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_member_v_o_1a51a84ee0cd1b55c7cfbcb29e5d77e1e9" kind="variable"><name>authList</name></member>
+  </compound>
+  <compound refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kind="enum"><name>org::zerock::domain::MenuCategory</name>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5b7f2e1375149b84b44e73629eac5a3f" kind="variable"><name>MAIN</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1ad26da7789e44ddbc8a964a155d4309af" kind="variable"><name>SIDE</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a18447ada2a3436543ace88c8f43e0e3e" kind="variable"><name>DESSERT</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1abe49014601fd7748e33ea0683fa9bf68" kind="variable"><name>DRINK</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1ac49d5d26084fa04f308aac8b4e0d0a90" kind="variable"><name>ETC</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a759eaccc991ac755e6e6ff26bebc34c7" kind="variable"><name>label</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a06be66d35772dbeb28ee774b249d6956" kind="function"><name>MenuCategory</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a4bc3aba8bb64a6ba3e9a276cca7439c1" kind="function"><name>getLabel</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5ea77f1ebae4177af43dfcf27a252da6" kind="function"><name>getType</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a5a44d8ea93af858f2048c5cd60e7ad91" kind="function"><name>fromType</name></member>
+    <member refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" kind="function"><name>fromCode</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_menu_controller" kind="class"><name>org::zerock::controller::MenuController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a6ff64d837ed4f0856f1a0f1dda99ad73" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a8aa19e5aa0094e5fb87098b66bb59784" kind="function"><name>MenuController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a49ee4fc45caebbeb5b6b4e908c60acfd" kind="function"><name>write</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a7628976df10e397c8302f9cf916e96cb" kind="function"><name>popup</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a3d12867591a62c500027a57aeaf278e7" kind="function"><name>summary</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test" kind="class"><name>org::zerock::controller::MenuControllerTest</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a3adf0fb7e044ad04f6310ad0910f5995" kind="variable"><name>mvc</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a6af5ff623ff02023de5abe5d2f6cb869" kind="variable"><name>failure</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1aca7a654d9abda2d821da185375e54dd7" kind="variable"><name>mutations</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ad5b686cac63d604adae8d6cfc58129fe" kind="function"><name>setUp</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a64974f77fa920fddb3feceb545085599" kind="function"><name>anonymousDetailIsIndependentPopupView</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1afad636745e1875eeda76d3b0380837a9" kind="function"><name>missingAndMalformedMenuIdsDoNotOpenWrongFood</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ab06356b0fd1463b29c6764e15f944253" kind="function"><name>allMutationsUsePrgAndSuccessFlash</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ac9523c0d2037d31f706ba7e2efea0d01" kind="function"><name>validationErrorsNeverEmitSuccessFlag</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1a1eb6edf491e35ca6d83ac6f2bd00d838" kind="function"><name>forbiddenMutationsRemainForbidden</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kind="interface"><name>org::zerock::mapper::MenuMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a85c9f9fb2d591cb08225c60b3f8efb19" kind="function"><name>getList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a0e420717652f6fefd687dd9f0da71be5" kind="function"><name>getListByCategory</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" kind="function"><name>read</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1af76e949d5f1fb6a4c9efafdb50cc29e3" kind="function"><name>getCountByCategory</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1ae2cbcb17bf75dd292f03e0d61a81808b" kind="function"><name>getBookmarkedListByUserid</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test" kind="class"><name>org::zerock::mapper::MenuMapperXmlTest</name>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" kind="variable"><name>configuration</name></member>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" kind="variable"><name>PREFIX</name></member>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a63f4cefdec6af15107b34d719aaa6612" kind="function"><name>loadMapperFromClasspath</name></member>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20514396915b8de5a0efff90c59a1ed2" kind="function"><name>explicitResultMapIncludesEveryColumn</name></member>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4c450dc24fc11e4fb0210ff8dfda153f" kind="function"><name>categoryQueriesBindValuesRatherThanInterpolateSql</name></member>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20f4e5be30b4ec9f372da495c5cda661" kind="function"><name>listOrderingAndDetailParameterAreRegistered</name></member>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1ad48cf2708b9a2c0b0a35bd94c6e9074c" kind="function"><name>bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller" kind="class"><name>org::zerock::controller::MenuPopupReviewController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a4f407580d2a1118d13e451f3fa1826bd" kind="variable"><name>log</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" kind="function"><name>MenuPopupReviewController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" kind="function"><name>modify</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" kind="function"><name>change</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" kind="function"><name>score</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" kind="class"><name>org::zerock::service::MenuReviewHttpIT</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ae4461f4a163641a1c1e244c15645ad60" kind="variable"><name>fixture</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a334062f6b4a9aa9c31ce32cb3d009cf4" kind="variable"><name>password</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a0fbd89c61814c07269543b5ff6c88bd1" kind="variable"><name>path</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a7929d329b1501245748945ee5b32b44d" kind="variable"><name>alice</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a8f95504a55d4c65f7fcaa4593f38c2e3" kind="variable"><name>bob</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1aabb661ccf835d726296675e473b99281" kind="variable"><name>BASE</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1aa7a814f880aa3021e511c7805ca1ac0d" kind="function"><name>connect</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1af5f77171430a35a8cf2b3ac2820baa3f" kind="function"><name>setup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1acf48a9ce78398d06b17145110acd76dd" kind="function"><name>cleanup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" kind="function"><name>anonymousReadAndSecurityFiltersPreserveExistingPages</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4ab117e4813daf202ec589e79c9fc8eb" kind="function"><name>loginCrudPrgXssAndParentSummaryUseCommittedValues</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" kind="function"><name>authenticatedTamperingDuplicatesAndPastDateAreBlocked</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a1c4ccb8baa114d55093f6d593872e4ed" kind="function"><name>login</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a60f6678a2b932659b928d4d3082cbd85" kind="function"><name>params</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a684f037eaf84a54cc2cb1e2b60511ab8" kind="function"><name>token</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9342684a4633ead87cf0e91a9036e02e" kind="function"><name>post</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a9f02d65d2950d8fca74f82de7d1ad544" kind="function"><name>redirected</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" kind="interface"><name>org::zerock::mapper::MenuReviewMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a9db2267fb623c649a8d6b6099ff11c85" kind="function"><name>lockMenu</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1ab2973e52264f103cc147c1df48b1850b" kind="function"><name>getList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a358d9194cd14a30736cf82d3102f5966" kind="function"><name>getListByUserid</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a8e2348c467215db6a965730066b7ab0a" kind="function"><name>read</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a65dc984e1aab0c8ef3e8ebbc9e1cdedb" kind="function"><name>countToday</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1af491af6989c0a5bdeb2785a896f9da37" kind="function"><name>getSummary</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a02041d44e73c29b78e0e06e89dca937c" kind="function"><name>insert</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a4081678f2ad1c03e9d73d41c07913cfb" kind="function"><name>update</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a54a822e2f9f02ad454689942348d9a95" kind="function"><name>delete</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_1a7ae9b7aa34424bb9fcf9cbfb4c358312" kind="function"><name>refreshAverage</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests" kind="class"><name>org::zerock::mapper::MenuReviewMapperTests</name>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests_1a1f13fdfbdb25c4d8a0e0922a7f0da82a" kind="function"><name>mapperParsesAndBindsAnonymousListingAndWrites</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_xml_test" kind="class"><name>org::zerock::mapper::MenuReviewMapperXmlTest</name>
+    <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_xml_test_1a7a679f5dd10664c209e7595a72425e71" kind="function"><name>allStatementsLoadAndBindUntrustedValues</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kind="class"><name>org::zerock::service::MenuReviewOracleIT</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a00179d00e1e55bd3f7f5e8a4867ac899" kind="variable"><name>dataSource</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" kind="variable"><name>jdbc</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a788b457eecc955f4a86a68fe328a8c1f" kind="variable"><name>menus</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1aeb08d88d607b7f88203854db637f2012" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a97650386a7a5d4d04c4cf36606f55dad" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab0995fc3237bdd1695b27e01f8774dd4" kind="variable"><name>menuId</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a1f622c0274e3978bebf2d6ef2122f924" kind="variable"><name>otherMenuId</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" kind="variable"><name>alice</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" kind="variable"><name>bob</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1acfc25c50e8d39df5b4c5f9a257b7e207" kind="function"><name>connect</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab1bdd360a8a1fcd54e794b1240ce5d48" kind="function"><name>transactional</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a30d7c9ef03ff73d8044ade1e76c996b0" kind="function"><name>newMenu</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ad132104666a4bda7460d17cfe6d82172" kind="function"><name>login</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ae9bd9bc0623dde3167149634609b56da" kind="function"><name>expect</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a361f6f2e70ac8e3cd321bad1d44d5829" kind="function"><name>reviewId</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a07c0d25d714aca04a78264eebbd24997" kind="function"><name>storedAverage</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1aca0f6c2b3faeef9652ee6c845df63db9" kind="function"><name>fixture</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a6d7e7d176293ba9693a172aded651a71" kind="function"><name>cleanup</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac4b97a1a0d407788e71cc15231d3a843" kind="function"><name>persistsCrudAndAverageWithRealMapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1affe77c3408d453d7ad0b5294bd7b2a01" kind="function"><name>enforcesDayAndOwnershipInDatabaseBackedService</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a4a7f6b180a343d89697d2542c6a5e348" kind="function"><name>databaseUniqueIndexRejectsBypassedDuplicateInsert</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac0995fb7e15c7b4aee4df497a98b68cf" kind="function"><name>storesThousandKoreanCharactersAndEscapableTextUnmodified</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac5065a83748bd526a0ebdac9413d45b6" kind="function"><name>paginationIsStableAndMenuScoped</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ad84dee51bdc6279d78f50224f6ff9c9c" kind="function"><name>averageFailureRollsBackReviewInsertion</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a36d8e29ddf7000ed0a6945c6eebf6c17" kind="function"><name>concurrentSameUserHasExactlyOneSuccess</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a77e815594a2b78bca7d479f6a3415fae" kind="function"><name>concurrentDifferentUsersKeepAverageConsistent</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac8db8008d6437c3867af1625a773ca8d" kind="function"><name>concurrent</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page" kind="class"><name>org::zerock::domain::MenuReviewPage</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page_1a68ea67bd674877589378c4da37a00844" kind="variable"><name>menu</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page_1aa4ebb1ead53f55642cda41c3eab8670f" kind="variable"><name>summary</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page_1aafe31479946c3b5ea66c6bd093bebcc0" kind="variable"><name>reviews</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page_1a6083299589ae98f4b0b7e5abfd10da1d" kind="variable"><name>page</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page_1a2b6838e5ba2496f4c19f99ea425fac1b" kind="variable"><name>totalPages</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests" kind="class"><name>org::zerock::security::MenuReviewSecurityTests</name>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kind="variable"><name>context</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kind="variable"><name>filter</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a0352ebae626bdb7bfa6b2f349258eb39" kind="function"><name>setUp</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aaac95e2ebd626e98cf3ab0e2ef1a61ba" kind="function"><name>close</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a280ef0ced2015a5df7e6cfc0cbfe51df" kind="function"><name>anonymousCannotReachAnyWriteEndpoint</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa55a269459db960d01c68797f94f54fa" kind="function"><name>authenticatedWriteRequiresCsrf</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1ad3ca1e5b3058190a9ec2ecf45fff0eec" kind="function"><name>adminRoutesRejectAnonymousAndRegularMembers</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a1c7096580333512095ee9c59d31fc934" kind="function"><name>anonymousCanReadBothReviewSystems</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a4c702b138dd85d7dd8186a43f80530b5" kind="function"><name>adminRoutesAllowAdminAndStillRequireCsrfForWrites</name></member>
+    <member refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kind="function"><name>request</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kind="interface"><name>org::zerock::service::MenuReviewService</name>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af46c6088de05776fdd7e3861da7e9991" kind="function"><name>getPage</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572" kind="function"><name>getSummary</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af9c0aefa7cd95df25fd55f9fa2785eb6" kind="function"><name>getListByUserid</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a2d4ae335092d5da9d8c598091b0ce8ad" kind="function"><name>register</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1aaa57efdf0719b5eb97066a4a7f8e2acb" kind="function"><name>modify</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a017e5f21a871823e1196a3ab0ce0d81b" kind="function"><name>remove</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl" kind="class"><name>org::zerock::service::MenuReviewServiceImpl</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa0dc96a85c47bc8e7d789160abc5a66e" kind="variable"><name>menus</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a3a6727fc02e4cca849610a580ba12a4b" kind="variable"><name>reviews</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a4fcfb836b43bb9808062014a1b094006" kind="function"><name>MenuReviewServiceImpl</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a4f472ff702a2e51295a1b45254859737" kind="function"><name>getPage</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1abd0d063576e1b23185db886c550885c4" kind="function"><name>getSummary</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa7e5a77f371f4963de69c194387a6a3c" kind="function"><name>getListByUserid</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af6d004d5e28927c5827fcd80ad45c310" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a5e131f3e7e06f25bc5726d2b83e97406" kind="function"><name>modify</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1ac51782e374fd42e9f779018b2b3c2832" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aef379bd650d50ffdf2e3b217b9f7199b" kind="function"><name>requireMenu</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a12df64050a0bbd2be91e8538bae119a7" kind="function"><name>lock</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1afba7a09258bac8f272ad8f136bc127c0" kind="function"><name>authenticatedUser</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a35aa76648d77f65d0a5e19d2474bf137" kind="function"><name>validate</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af631c2ef2ff50d1dda324f06965cde69" kind="function"><name>owned</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aaf21b832d41eb7bf95649f16e0c942a8" kind="function"><name>refresh</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a93c0c0e3598dc3ded3e8c820507ee8ea" kind="function"><name>failure</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test" kind="class"><name>org::zerock::service::MenuReviewServiceTest</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a946d0aa0e9239a5a9a5e753ffce01499" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a9dc093e7ebae5a436e3c2ed3dfc31398" kind="variable"><name>existing</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a9f566bad14def688e2ec7712b4354dc2" kind="variable"><name>calls</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a77de835bb3da88e888970a0b5046cffd" kind="variable"><name>duplicates</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a65986051d32bf1cddc3f9885134b6f4a" kind="variable"><name>menuExists</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a33b08f6d09c7d04e8d3eff68f8f5df32" kind="variable"><name>updateCount</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1ad5646503d6db0b5d3725ec733a35ab65" kind="variable"><name>total</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a6f7ee19de0deeed7866f686e67d32d0a" kind="variable"><name>start</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a59bb4c4d27b24965aadf7003b2def444" kind="variable"><name>end</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1ace9451ece3d6f9908abeda6faa1b961f" kind="variable"><name>inserted</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a3ce9315b8166319a60ef6ff9f5172322" kind="function"><name>setUp</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1ad8a8178dd28e0d3d888a7443040e9843" kind="function"><name>administratorCanRemoveAnotherUsersReviewButCannotEditIt</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1ad0b9fe2d893b8ed8bac41209417f0709" kind="function"><name>clearSecurity</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1abcdca116dbf17195502311e32ad5a2ef" kind="function"><name>unauthenticatedMutationIsRejected</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1ab775856b3dc076b6b39376236517b270" kind="function"><name>validatesStarsAndUnicodeWhitespaceBeforeWriting</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1ae3dea4748b88a5e0be228173e4938c84" kind="function"><name>acceptsThousandKoreanCharactersAndUsesAuthenticatedIdentity</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a6643491d65033be4018459e20f70770e" kind="function"><name>duplicatesDoNotWriteOrRefresh</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1ad50eb931dbce3170df092a87d788349e" kind="function"><name>missingMenuAndInvalidIdAreNotFound</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a152d68e9283c1e9e2da423a5337638e2" kind="function"><name>otherUsersCannotModifyOrDelete</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a98524821fefbf185e3f7020c83e0df69" kind="function"><name>reviewMustBelongToRequestedMenu</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1aecbc10d199c37fecd353a2472287003a" kind="function"><name>oldReviewCannotBeModifiedButCanBeDeleted</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1adef928398f365f6c6811d369b543f243" kind="function"><name>midnightBoundaryBlocksUpdateAndAverageRefresh</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a7349a764df059db489b591f659ee6e2e" kind="function"><name>modificationsLockBeforeReadingAndRefreshAfterWriting</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a730df23feda29e26bfa3ca8b9cbf9889" kind="function"><name>pagingClampsBoundsWithoutIntegerOverflow</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a9023b708286c6d39f0e0d768a2c756d6" kind="function"><name>login</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test_1a2aec9a9618e83c6931f9693a7e9e91bb" kind="function"><name>expect</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary" kind="class"><name>org::zerock::domain::MenuReviewSummary</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a69f0c1cfa43faf8040eca240a07f6be9" kind="variable"><name>menuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1aab2f665fa60fdf0471dfd53481088092" kind="variable"><name>avgRating</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a55da3a15dd8a7f81e9a293672fcda5c8" kind="variable"><name>reviewCount</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a9c9fe33568377016d9c883bf2a668bb9" kind="variable"><name>star1</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a5f58d1b5ef541b1240c505b3619f7a6d" kind="variable"><name>star2</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a52f9192ea4e451f081af81648cb78e77" kind="variable"><name>star3</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a7dd7ea91436a8b29b940f10405998c31" kind="variable"><name>star4</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary_1a42d1d36be639687cf88ac285460d2b33" kind="variable"><name>star5</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kind="class"><name>org::zerock::domain::MenuReviewVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4af71e51a42ef008ae1e3d809befbb3a" kind="variable"><name>reviewId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a6b990537947c31cf71214cea729398d6" kind="variable"><name>menuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a43d9dcd6638a2028bb0b7358e3bddab6" kind="variable"><name>menuName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a5728509e4f09c5c7d77c246565da4a69" kind="variable"><name>dietId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a2b39c55bf101abf9b24d277605b9b0fe" kind="variable"><name>userid</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a950492c15bc55fdbe1e9c04f7aabf4a9" kind="variable"><name>userName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a425d493d9d1a8ecf3cce552e280b4b24" kind="variable"><name>starScore</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a197ceebddde992bec8cd63d22d015f16" kind="variable"><name>reviewText</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4393a4e5f9977e32d6346956be2d3696" kind="variable"><name>regDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a2bd2400188b919158deaedfc75a03a3b" kind="variable"><name>updateDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o_1a4e797c9d801457e7f9b0ebad9d0a98fe" kind="variable"><name>editable</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kind="interface"><name>org::zerock::service::MenuService</name>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1ae03ce75a97ae5b8f8068b6e78080dc2c" kind="function"><name>getList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a97f49eff68ed1c45bbd2a16c38277826" kind="function"><name>getListByCategory</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a9477e5d024d35ba1fa13b751530bd6b5" kind="function"><name>get</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a63184d9d9e102b89f271a660f8fc72c9" kind="function"><name>getCountByCategory</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service_1a6bc66464532869dd3f554e14d5d8b341" kind="function"><name>getBookmarkedListByUserid</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" kind="class"><name>org::zerock::service::MenuServiceImpl</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ad2710ff502896a875479567b20f39b72" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a97c7afac803d83cdefa66951b78e1fe8" kind="function"><name>getList</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a4211a6136afa4557b2340902fe70a72a" kind="function"><name>getListByCategory</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ab681920214a502a948b8d8417ef2bb67" kind="function"><name>get</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a0720c522b459ee5a273cf083ac5084d0" kind="function"><name>getCountByCategory</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1aa4678c40c5a9c99ec5afd024f5b35ec7" kind="function"><name>getBookmarkedListByUserid</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_menu_service_test" kind="class"><name>org::zerock::service::MenuServiceTest</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aa13d9eb8d91fb2322b79e64e4534dea5" kind="function"><name>clearSecurity</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a3433f509c5e5f2f2b5dfb2f23318a80b" kind="function"><name>setUp</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a014da80e03a590d53713e661b2ba268d" kind="function"><name>rejectsInvalidCodesBeforeBothQueries</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a140f278e9df5c3dc2528c7bf74690747" kind="function"><name>listDetailAndCountUseSameMenuIdentifier</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ac393b93cf6fba724b34da2e34c2fe4a7" kind="function"><name>rejectsInvalidMenuIdsWithoutQuery</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1adbc0cf9f2c5566fc5e70c2d78286fd73" kind="function"><name>categoryReadsAuthenticatedBookmarkStateInOneQuery</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a54253be030126841740ac16cf72ee554" kind="function"><name>bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kind="class"><name>org::zerock::domain::MenuVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1af5316565ab1c37c007f8f11143ac008d" kind="variable"><name>menuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a612c042681eb1c43290c533881ff9870" kind="variable"><name>menuName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1aea662729c1078cd4cc9a72d2166bac85" kind="variable"><name>category</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1aaa83021176ca69fd3c358c7ec9a6d2ab" kind="variable"><name>avgRating</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a7d60864c9bd655215ffca5c33bf3881b" kind="variable"><name>bookmarkCnt</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a7d5fc97211d68aa60e9e6d72a7b672b9" kind="variable"><name>bookmarked</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a1f0fd77d541bd96e5c4667e327bf0013" kind="variable"><name>regDate</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o" kind="class"><name>org::zerock::domain::PageDTO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a051bbb8b63bd291c6d34c80aef0a0757" kind="variable"><name>startPage</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1aac6435aadb08f666467f6aab63b3a6d7" kind="variable"><name>endPage</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1ae5c3e1de378511f1978ea9d4de8f2414" kind="variable"><name>prev</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a53380cf2a1afd91ab5b98e9944211975" kind="variable"><name>next</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1afdf478f87a4c2eb0d56ac0767afe68d7" kind="variable"><name>total</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1af330bed928a6220c5d57f560e958f9b9" kind="variable"><name>cri</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o_1a2685587b081799bf49178fcbd3ac457e" kind="function"><name>PageDTO</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o" kind="class"><name>org::zerock::domain::PendingMenuVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o_1a8e25dde9e3e324a8a382bd6a8757c412" kind="variable"><name>firstDay</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o_1a12d48d257b458c3b49c7c5d0844536d1" kind="variable"><name>servings</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1af5316565ab1c37c007f8f11143ac008d" kind="variable"><name>menuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a612c042681eb1c43290c533881ff9870" kind="variable"><name>menuName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1aea662729c1078cd4cc9a72d2166bac85" kind="variable"><name>category</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1aaa83021176ca69fd3c358c7ec9a6d2ab" kind="variable"><name>avgRating</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a7d60864c9bd655215ffca5c33bf3881b" kind="variable"><name>bookmarkCnt</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a7d5fc97211d68aa60e9e6d72a7b672b9" kind="variable"><name>bookmarked</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a1f0fd77d541bd96e5c4667e327bf0013" kind="variable"><name>regDate</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller" kind="class"><name>org::zerock::controller::PreferredMenuController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a85e3732eebde372fac81fe4ab737ec65" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1a060f97b770e274f4045fdd3376d355c6" kind="function"><name>PreferredMenuController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller_1ae96fd1839c4e11f63f3d52bbe9a87952" kind="function"><name>list</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" kind="interface"><name>org::zerock::mapper::PreferredMenuMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper_1a6f20d19afe4231a770ddcbe6e97b0790" kind="function"><name>list</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o" kind="class"><name>org::zerock::domain::PreferredMenuVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o_1ab68da014170c5adc565ec62668d3796b" kind="variable"><name>lastServed</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1af5316565ab1c37c007f8f11143ac008d" kind="variable"><name>menuId</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a612c042681eb1c43290c533881ff9870" kind="variable"><name>menuName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1aea662729c1078cd4cc9a72d2166bac85" kind="variable"><name>category</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1aaa83021176ca69fd3c358c7ec9a6d2ab" kind="variable"><name>avgRating</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a7d60864c9bd655215ffca5c33bf3881b" kind="variable"><name>bookmarkCnt</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a7d5fc97211d68aa60e9e6d72a7b672b9" kind="variable"><name>bookmarked</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o_1a1f0fd77d541bd96e5c4667e327bf0013" kind="variable"><name>regDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o_1a01661c877b3861824aad8fa1f0f8aa97" kind="function"><name>getCategoryLabel</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_reply_controller" kind="class"><name>org::zerock::controller::ReplyController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa0365c3754928eccc4acb4e4a7ab7f01" kind="variable"><name>service</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a98922715a5a6b4751c733aa6728d7e97" kind="function"><name>create</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1aa27cada1553ce11922f50aa0c2a7f66a" kind="function"><name>get</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a1f03b05715b01e5d135c8d1fdea54cc6" kind="function"><name>modify</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a25b0b15ab50742a2b85b1982044c4577" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_reply_controller_1a299beafec653392ee4b88d96777742c7" kind="function"><name>getList</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper" kind="interface"><name>org::zerock::mapper::ReplyMapper</name>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1af5a42b39dead7176d454924c8da9d828" kind="function"><name>insert</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a0317cfd1ffe1cee575c130aa51d86d4a" kind="function"><name>read</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1af739c69de27fbd90196a03269388fa76" kind="function"><name>delete</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ae8e0730305c8adc97a2b5734b4fe5029" kind="function"><name>update</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a2913093a29cb9ff8a2ed6fab70e12651" kind="function"><name>getList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ad4195aea81469efc6e27c06a87c00edf" kind="function"><name>getListWithPaging</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1aa54b50349e2445a77f8916e2a687a050" kind="function"><name>getCountByBno</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a82e3873d62669768f94026399ac0812f" kind="function"><name>deleteAll</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a3627371a0292c401b2dd325e353d4f8f" kind="function"><name>getListByReplyer</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o" kind="class"><name>org::zerock::domain::ReplyPageDTO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o_1a61b8e8a17be9f32231a5325aef8ea6e9" kind="variable"><name>replyCnt</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o_1a90eadbd69ebcf8d52f384f5474dd43c8" kind="variable"><name>list</name></member>
+  </compound>
+  <compound refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service" kind="interface"><name>org::zerock::service::ReplyService</name>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1a959154b56583576354bc2115436b0310" kind="function"><name>register</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1acf525e1b3fd61a5b0ff54166b32b8bfe" kind="function"><name>get</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1a89700f6b6d8103551c4966a948784fa7" kind="function"><name>modify</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1ad9837fc1feae8fa315df3ec44c264289" kind="function"><name>remove</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1a7298fc8438b92a4cdf1e363b91c02d71" kind="function"><name>getList</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1afd6500272b7465c24742a4be76423d68" kind="function"><name>getListPage</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service_1a95f9d04256f40204602a8bb12140021d" kind="function"><name>getListByReplyer</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl" kind="class"><name>org::zerock::service::ReplyServiceImpl</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a81bc823c2a6312cf3692a83c5a32c2b7" kind="variable"><name>mapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1aed83f4f5f99324188d9494afc423e3b5" kind="variable"><name>boardMapper</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a224d3c72ff663263fdeefc9285823494" kind="function"><name>register</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a104c238d7ebe8b3e8db95a6a176f28d9" kind="function"><name>get</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1af4ef39d2dd5f6038d03a172fb610e138" kind="function"><name>modify</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a09de5685a496d53837e93902cd449a2b" kind="function"><name>remove</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a75b14746d17eaf32511a4ba76a40bbdb" kind="function"><name>getList</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1a52bfc62660c0fb6cd260fe66d80d508d" kind="function"><name>getListPage</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl_1afa1444006e9ef8063bb64172cd7b333f" kind="function"><name>getListByReplyer</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kind="class"><name>org::zerock::domain::ReplyVO</name>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1aee9ab005ae62d6a769f8ec9a039fede1" kind="variable"><name>rno</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1a6497d93af2bd7b0ab18e8d27208dd5d1" kind="variable"><name>bno</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab869cf24dc3345f935f6a863e8bd5ef5" kind="variable"><name>reply</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1a1e17bcca1d9fbbb74c150a4663f003e3" kind="variable"><name>replyer</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ad7be327127f08aa76799441617b1d6a9" kind="variable"><name>replyerName</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab853399f8ad2f4337388345828c70d47" kind="variable"><name>replyDate</name></member>
+    <member refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab75b9c088df62efd41d5bb341fdb1790" kind="variable"><name>updateDate</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response" kind="class"><name>org::zerock::service::MenuReviewHttpIT::Response</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a85b6913770f60d847a75b4fbc05e5a20" kind="variable"><name>code</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a01d2dc1a34e0bfffd9471913ad59dd1f" kind="variable"><name>body</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1_1_response_1a83db3e30e940abb5b6e12dedfb7dbfbe" kind="variable"><name>location</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_school_menu_import" kind="class"><name>org::zerock::service::SchoolMenuImport</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1abed2fd4e5df9669b7ed9a6e2223828d6" kind="variable"><name>jdbc</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1a676a3dbb11e819cf2a92e48dd5acf2d2" kind="function"><name>SchoolMenuImport</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1a79809e82056ddb6d321c6eb88ac48507" kind="function"><name>save</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" kind="class"><name>org::zerock::service::SchoolMenuWeek</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1ab82efb1669cc95caec2620cb1fbf203b" kind="variable"><name>log</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1ae70b4d40a33ba2f955c0f32961548a77" kind="variable"><name>URL</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1acaef7434ca99bcdc4a7c12c560d2ccfe" kind="variable"><name>importer</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1af4a488fe7c1784344583f3bc87968b39" kind="variable"><name>refreshedDate</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a4a2b5b19ffb06c11301fbe5f71a3edba" kind="variable"><name>nextFetch</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" kind="function"><name>refresh</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a23024482a26c39c03797b0ae8d8ab71e" kind="function"><name>targetMonday</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a1df5f34a3596da1accc66b3ddc7f1962" kind="function"><name>fetchWeek</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a2a35f7bab0675156d585b8d9e37b27e6" kind="function"><name>parse</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1listener_1_1_session_listener" kind="class"><name>org::zerock::listener::SessionListener</name>
+    <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1af93cd7dd01fe92d2037de2e86d4d2417" kind="function"><name>contextInitialized</name></member>
+    <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a8c3a8d06ced0ac118bea8fd49cc2e460" kind="function"><name>sessionCreated</name></member>
+    <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a3435d257a7a41b93fa5216b64db07ae1" kind="function"><name>sessionDestroyed</name></member>
+    <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1af50c4ced19cdaf21897e7e2088d185c6" kind="function"><name>contextDestroyed</name></member>
+    <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" kind="function"><name>getActiveUserCnt</name></member>
+    <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" kind="function"><name>counter</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1listener_1_1_session_listener_tests" kind="class"><name>org::zerock::listener::SessionListenerTests</name>
+    <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_tests_1af5f9e152533b231800ae7ffb2b28a224" kind="function"><name>countsLiveSessionsWithoutCountingIdChangesAsNewVisitors</name></member>
+    <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_tests_1a6e1bafca0efa77fb9fe3211f79d19ed1" kind="function"><name>concurrentSessionsRemainAccurateAndContextsAreIsolated</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kind="class"><name>org::zerock::menu::StubMenuMapper</name>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" kind="variable"><name>rows</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" kind="variable"><name>calls</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a4b4555fb246e62aa9bb0c98a25ee89d0" kind="variable"><name>lastCategory</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" kind="variable"><name>lastUserid</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa968b8491ff1452adf2b388575f020c4" kind="variable"><name>failure</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa48f07fabad87c02ecc0b57546062ccf" kind="function"><name>getList</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a42854d678a0cba04e31f3c4969c1813a" kind="function"><name>getListByCategory</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1acd2b63e93c9e4e41ce0f466325ede4dc" kind="function"><name>read</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aaaf3a44649b093b6da3e4b8d5437507b" kind="function"><name>getCountByCategory</name></member>
+    <member refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1a7a48c2b3efb3d39a6d511cfd42e0fc20" kind="function"><name>getBookmarkedListByUserid</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a0e420717652f6fefd687dd9f0da71be5" kind="function"><name>getListByCategory</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" kind="function"><name>read</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1af76e949d5f1fb6a4c9efafdb50cc29e3" kind="function"><name>getCountByCategory</name></member>
+    <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1ae2cbcb17bf75dd292f03e0d61a81808b" kind="function"><name>getBookmarkedListByUserid</name></member>
+  </compound>
+  <compound refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target" kind="enum"><name>org::zerock::controller::ContentReportController::Target</name>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1ab057528807b236f56a280f87467d073c" kind="variable"><name>REPLY</name></member>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1a24ab2e9e22408d03186ad1db3c81876a" kind="variable"><name>BOARD</name></member>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1a0982cdce81673dcab004725b4ed5169c" kind="variable"><name>MENU</name></member>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1a3f020db76d124c0b600e539f3a7a8bb7" kind="variable"><name>DAILY</name></member>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1a944cf0a642e2464ac37759b851e3d9f8" kind="variable"><name>label</name></member>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1a040ba0ed7b42d880ddef1c10de2fd26f" kind="variable"><name>source</name></member>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1af5353bb5d5e656ad680607a8b78e33b0" kind="variable"><name>reportableSource</name></member>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1addb6378b24800cab2f16e622c93d8fb0" kind="function"><name>Target</name></member>
+    <member refid="enumorg_1_1zerock_1_1controller_1_1_content_report_controller_1_1_target_1a29ff76466a586d6629b4c648f37f7d31" kind="function"><name>getLabel</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_upload_controller" kind="class"><name>org::zerock::controller::UploadController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1a78ae0dd36f7c1dba8fe99ed87b16a018" kind="function"><name>uploadForm</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1a506a4f2d8f6c2e745dabaa1086d870b4" kind="function"><name>uploadFormPost</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1a4f20cc54b8d93c49a034b8114ba3edda" kind="function"><name>uploadAjax</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1a2f8b71757a6b2d7e24eea1a15b906182" kind="function"><name>uploadAjaxPost</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1aeaa9af6c5398e1ff2e82638b32eb4141" kind="function"><name>getFile</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1a603d1222c2d504f1f4134e332af75c74" kind="function"><name>downloadFile</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1addeea71caa922c6920af4cb29c5f94e2" kind="function"><name>deleteFile</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1ad656fa49337a4741343de89a243f8068" kind="function"><name>getFolder</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_upload_controller_1a95ecdfa9d53d2944dfab648b04b0fdc1" kind="function"><name>checkImageType</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller" kind="class"><name>org::zerock::controller::UserManagementController</name>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" kind="variable"><name>users</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1adf91d556ffaa5f3766290033c145e18c" kind="function"><name>UserManagementController</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a749619b1bed5b6b1cd21b1fcb8c3ea47" kind="function"><name>list</name></member>
+    <member refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a78f62832cdd5663b8f070cf393ded824" kind="function"><name>update</name></member>
+  </compound>
+  <compound refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kind="class"><name>org::zerock::service::UserManagementService</name>
+    <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a64ca0fcc73d0847eb60809b51e9661e4" kind="variable"><name>db</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a0c21b90326b9a958646cb01b0b2ec920" kind="function"><name>UserManagementService</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a538b7cca41fc5980911052ee8012a5e0" kind="function"><name>canWrite</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a9302054059ae1246c95e85d7b57632c2" kind="function"><name>isAdmin</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a131b4550904dc44a6f34665892182601" kind="function"><name>list</name></member>
+    <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1adefb7e1e55cdad5f7f2c056d7a046365" kind="function"><name>update</name></member>
+  </compound>
+  <compound refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing" kind="enum"><name>org::zerock::service::UserManagementService::Writing</name>
+    <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a3b8b78ab0c16b1f0850b431560a0498a" kind="variable"><name>BOARD</name></member>
+    <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a8a133547cf17195d063aac36c0b76063" kind="variable"><name>REPLY</name></member>
+    <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a97016c3859bdda1f9ce0a2546e4acbb9" kind="variable"><name>REVIEW</name></member>
+    <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1ab6a458507a6c512ec23b2ab015b70aba" kind="variable"><name>column</name></member>
+    <member refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1a5ff43e62ea6eb368d00c4172972d5f0b" kind="function"><name>Writing</name></member>
+  </compound>
+  <compound refid="namespacejava_1_1io" kind="namespace"><name>java::io</name>
+  </compound>
+  <compound refid="namespacejava_1_1lang" kind="namespace"><name>java::lang</name>
+  </compound>
+  <compound refid="namespacejava_1_1lang_1_1reflect" kind="namespace"><name>java::lang::reflect</name>
+  </compound>
+  <compound refid="namespacejava_1_1net" kind="namespace"><name>java::net</name>
+  </compound>
+  <compound refid="namespacejava_1_1util" kind="namespace"><name>java::util</name>
+  </compound>
+  <compound refid="namespacejava_1_1util_1_1concurrent" kind="namespace"><name>java::util::concurrent</name>
+  </compound>
+  <compound refid="namespacejava_1_1util_1_1regex" kind="namespace"><name>java::util::regex</name>
+  </compound>
+  <compound refid="namespacejavax_1_1servlet" kind="namespace"><name>javax::servlet</name>
+  </compound>
+  <compound refid="namespacejavax_1_1servlet_1_1http" kind="namespace"><name>javax::servlet::http</name>
+  </compound>
+  <compound refid="namespaceorg" kind="namespace"><name>org</name>
+  </compound>
+  <compound refid="namespaceorg_1_1junit" kind="namespace"><name>org::junit</name>
+  </compound>
+  <compound refid="namespaceorg_1_1junit_1_1_assert" kind="namespace"><name>org::junit::Assert</name>
+  </compound>
+  <compound refid="namespaceorg_1_1springframework_1_1jdbc_1_1datasource" kind="namespace"><name>org::springframework::jdbc::datasource</name>
+  </compound>
+  <compound refid="namespaceorg_1_1springframework_1_1mock_1_1web" kind="namespace"><name>org::springframework::mock::web</name>
+  </compound>
+  <compound refid="namespaceorg_1_1springframework_1_1test_1_1web_1_1servlet" kind="namespace"><name>org::springframework::test::web::servlet</name>
+  </compound>
+  <compound refid="namespaceorg_1_1springframework_1_1test_1_1web_1_1servlet_1_1request_1_1_mock_mvc_request_builders" kind="namespace"><name>org::springframework::test::web::servlet::request::MockMvcRequestBuilders</name>
+  </compound>
+  <compound refid="namespaceorg_1_1springframework_1_1test_1_1web_1_1servlet_1_1result_1_1_mock_mvc_result_matchers" kind="namespace"><name>org::springframework::test::web::servlet::result::MockMvcResultMatchers</name>
+  </compound>
+  <compound refid="namespaceorg_1_1springframework_1_1web_1_1bind_1_1annotation" kind="namespace"><name>org::springframework::web::bind::annotation</name>
+  </compound>
+  <compound refid="namespaceorg_1_1w3c_1_1dom" kind="namespace"><name>org::w3c::dom</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock" kind="namespace"><name>org::zerock</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock_1_1controller" kind="namespace"><name>org::zerock::controller</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock_1_1domain" kind="namespace"><name>org::zerock::domain</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock_1_1listener" kind="namespace"><name>org::zerock::listener</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock_1_1mapper" kind="namespace"><name>org::zerock::mapper</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock_1_1menu" kind="namespace"><name>org::zerock::menu</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock_1_1security" kind="namespace"><name>org::zerock::security</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock_1_1security_1_1domain" kind="namespace"><name>org::zerock::security::domain</name>
+  </compound>
+  <compound refid="namespaceorg_1_1zerock_1_1service" kind="namespace"><name>org::zerock::service</name>
+  </compound>
+  <compound refid="mainpage_8dox" kind="file"><name>mainpage.dox</name>
+  </compound>
+  <compound refid="_actual_menu_controller_8java" kind="file"><name>ActualMenuController.java</name>
+  </compound>
+  <compound refid="_admin_controller_8java" kind="file"><name>AdminController.java</name>
+  </compound>
+  <compound refid="_admin_menu_category_controller_8java" kind="file"><name>AdminMenuCategoryController.java</name>
+  </compound>
+  <compound refid="_board_controller_8java" kind="file"><name>BoardController.java</name>
+  </compound>
+  <compound refid="_bookmark_controller_8java" kind="file"><name>BookmarkController.java</name>
+  </compound>
+  <compound refid="_category_controller_8java" kind="file"><name>CategoryController.java</name>
+  </compound>
+  <compound refid="_common_controller_8java" kind="file"><name>CommonController.java</name>
+  </compound>
+  <compound refid="_content_report_controller_8java" kind="file"><name>ContentReportController.java</name>
+  </compound>
+  <compound refid="_daily_review_controller_8java" kind="file"><name>DailyReviewController.java</name>
+  </compound>
+  <compound refid="_home_controller_8java" kind="file"><name>HomeController.java</name>
+  </compound>
+  <compound refid="_member_controller_8java" kind="file"><name>MemberController.java</name>
+  </compound>
+  <compound refid="_menu_controller_8java" kind="file"><name>MenuController.java</name>
+  </compound>
+  <compound refid="_menu_popup_review_controller_8java" kind="file"><name>MenuPopupReviewController.java</name>
+  </compound>
+  <compound refid="_preferred_menu_controller_8java" kind="file"><name>PreferredMenuController.java</name>
+  </compound>
+  <compound refid="_reply_controller_8java" kind="file"><name>ReplyController.java</name>
+  </compound>
+  <compound refid="_upload_controller_8java" kind="file"><name>UploadController.java</name>
+  </compound>
+  <compound refid="_user_management_controller_8java" kind="file"><name>UserManagementController.java</name>
+  </compound>
+  <compound refid="_attach_file_d_t_o_8java" kind="file"><name>AttachFileDTO.java</name>
+  </compound>
+  <compound refid="_auth_v_o_8java" kind="file"><name>AuthVO.java</name>
+  </compound>
+  <compound refid="_board_attach_v_o_8java" kind="file"><name>BoardAttachVO.java</name>
+  </compound>
+  <compound refid="_board_v_o_8java" kind="file"><name>BoardVO.java</name>
+  </compound>
+  <compound refid="_bookmark_status_8java" kind="file"><name>BookmarkStatus.java</name>
+  </compound>
+  <compound refid="_bookmark_v_o_8java" kind="file"><name>BookmarkVO.java</name>
+  </compound>
+  <compound refid="_criteria_8java" kind="file"><name>Criteria.java</name>
+  </compound>
+  <compound refid="_daily_diet_v_o_8java" kind="file"><name>DailyDietVO.java</name>
+  </compound>
+  <compound refid="_daily_review_page_8java" kind="file"><name>DailyReviewPage.java</name>
+  </compound>
+  <compound refid="_daily_review_summary_8java" kind="file"><name>DailyReviewSummary.java</name>
+  </compound>
+  <compound refid="_daily_review_v_o_8java" kind="file"><name>DailyReviewVO.java</name>
+  </compound>
+  <compound refid="_member_v_o_8java" kind="file"><name>MemberVO.java</name>
+  </compound>
+  <compound refid="_menu_category_8java" kind="file"><name>MenuCategory.java</name>
+  </compound>
+  <compound refid="_menu_review_page_8java" kind="file"><name>MenuReviewPage.java</name>
+  </compound>
+  <compound refid="_menu_review_summary_8java" kind="file"><name>MenuReviewSummary.java</name>
+  </compound>
+  <compound refid="_menu_review_v_o_8java" kind="file"><name>MenuReviewVO.java</name>
+  </compound>
+  <compound refid="_menu_v_o_8java" kind="file"><name>MenuVO.java</name>
+  </compound>
+  <compound refid="_page_d_t_o_8java" kind="file"><name>PageDTO.java</name>
+  </compound>
+  <compound refid="_pending_menu_v_o_8java" kind="file"><name>PendingMenuVO.java</name>
+  </compound>
+  <compound refid="_preferred_menu_v_o_8java" kind="file"><name>PreferredMenuVO.java</name>
+  </compound>
+  <compound refid="_reply_page_d_t_o_8java" kind="file"><name>ReplyPageDTO.java</name>
+  </compound>
+  <compound refid="_reply_v_o_8java" kind="file"><name>ReplyVO.java</name>
+  </compound>
+  <compound refid="_session_listener_8java" kind="file"><name>SessionListener.java</name>
+  </compound>
+  <compound refid="_admin_menu_category_mapper_8java" kind="file"><name>AdminMenuCategoryMapper.java</name>
+  </compound>
+  <compound refid="_board_attach_mapper_8java" kind="file"><name>BoardAttachMapper.java</name>
+  </compound>
+  <compound refid="_board_mapper_8java" kind="file"><name>BoardMapper.java</name>
+  </compound>
+  <compound refid="_bookmark_mapper_8java" kind="file"><name>BookmarkMapper.java</name>
+  </compound>
+  <compound refid="_daily_diet_mapper_8java" kind="file"><name>DailyDietMapper.java</name>
+  </compound>
+  <compound refid="_daily_review_mapper_8java" kind="file"><name>DailyReviewMapper.java</name>
+  </compound>
+  <compound refid="_member_mapper_8java" kind="file"><name>MemberMapper.java</name>
+  </compound>
+  <compound refid="_menu_mapper_8java" kind="file"><name>MenuMapper.java</name>
+  </compound>
+  <compound refid="_menu_review_mapper_8java" kind="file"><name>MenuReviewMapper.java</name>
+  </compound>
+  <compound refid="_preferred_menu_mapper_8java" kind="file"><name>PreferredMenuMapper.java</name>
+  </compound>
+  <compound refid="_reply_mapper_8java" kind="file"><name>ReplyMapper.java</name>
+  </compound>
+  <compound refid="_admin_role_refresh_filter_8java" kind="file"><name>AdminRoleRefreshFilter.java</name>
+  </compound>
+  <compound refid="_custom_access_denied_handler_8java" kind="file"><name>CustomAccessDeniedHandler.java</name>
+  </compound>
+  <compound refid="_custom_login_success_handler_8java" kind="file"><name>CustomLoginSuccessHandler.java</name>
+  </compound>
+  <compound refid="_custom_no_op_password_encoder_8java" kind="file"><name>CustomNoOpPasswordEncoder.java</name>
+  </compound>
+  <compound refid="_custom_user_details_service_8java" kind="file"><name>CustomUserDetailsService.java</name>
+  </compound>
+  <compound refid="_custom_user_8java" kind="file"><name>CustomUser.java</name>
+  </compound>
+  <compound refid="_actual_menu_service_8java" kind="file"><name>ActualMenuService.java</name>
+  </compound>
+  <compound refid="_board_service_8java" kind="file"><name>BoardService.java</name>
+  </compound>
+  <compound refid="_board_service_impl_8java" kind="file"><name>BoardServiceImpl.java</name>
+  </compound>
+  <compound refid="_bookmark_service_8java" kind="file"><name>BookmarkService.java</name>
+  </compound>
+  <compound refid="_bookmark_service_impl_8java" kind="file"><name>BookmarkServiceImpl.java</name>
+  </compound>
+  <compound refid="_daily_diet_service_8java" kind="file"><name>DailyDietService.java</name>
+  </compound>
+  <compound refid="_daily_diet_service_impl_8java" kind="file"><name>DailyDietServiceImpl.java</name>
+  </compound>
+  <compound refid="_daily_review_service_8java" kind="file"><name>DailyReviewService.java</name>
+  </compound>
+  <compound refid="_daily_review_service_impl_8java" kind="file"><name>DailyReviewServiceImpl.java</name>
+  </compound>
+  <compound refid="_member_service_8java" kind="file"><name>MemberService.java</name>
+  </compound>
+  <compound refid="_member_service_impl_8java" kind="file"><name>MemberServiceImpl.java</name>
+  </compound>
+  <compound refid="_menu_review_service_8java" kind="file"><name>MenuReviewService.java</name>
+  </compound>
+  <compound refid="_menu_review_service_impl_8java" kind="file"><name>MenuReviewServiceImpl.java</name>
+  </compound>
+  <compound refid="_menu_service_8java" kind="file"><name>MenuService.java</name>
+  </compound>
+  <compound refid="_menu_service_impl_8java" kind="file"><name>MenuServiceImpl.java</name>
+  </compound>
+  <compound refid="_reply_service_8java" kind="file"><name>ReplyService.java</name>
+  </compound>
+  <compound refid="_reply_service_impl_8java" kind="file"><name>ReplyServiceImpl.java</name>
+  </compound>
+  <compound refid="_school_menu_import_8java" kind="file"><name>SchoolMenuImport.java</name>
+  </compound>
+  <compound refid="_school_menu_week_8java" kind="file"><name>SchoolMenuWeek.java</name>
+  </compound>
+  <compound refid="_user_management_service_8java" kind="file"><name>UserManagementService.java</name>
+  </compound>
+  <compound refid="_admin_controller_tests_8java" kind="file"><name>AdminControllerTests.java</name>
+  </compound>
+  <compound refid="_bookmark_controller_test_8java" kind="file"><name>BookmarkControllerTest.java</name>
+  </compound>
+  <compound refid="_category_controller_test_8java" kind="file"><name>CategoryControllerTest.java</name>
+  </compound>
+  <compound refid="_daily_review_controller_test_8java" kind="file"><name>DailyReviewControllerTest.java</name>
+  </compound>
+  <compound refid="_home_controller_tests_8java" kind="file"><name>HomeControllerTests.java</name>
+  </compound>
+  <compound refid="_menu_controller_test_8java" kind="file"><name>MenuControllerTest.java</name>
+  </compound>
+  <compound refid="_session_listener_tests_8java" kind="file"><name>SessionListenerTests.java</name>
+  </compound>
+  <compound refid="_bookmark_mapper_xml_test_8java" kind="file"><name>BookmarkMapperXmlTest.java</name>
+  </compound>
+  <compound refid="_daily_diet_mapper_tests_8java" kind="file"><name>DailyDietMapperTests.java</name>
+  </compound>
+  <compound refid="_daily_review_mapper_xml_test_8java" kind="file"><name>DailyReviewMapperXmlTest.java</name>
+  </compound>
+  <compound refid="_menu_mapper_xml_test_8java" kind="file"><name>MenuMapperXmlTest.java</name>
+  </compound>
+  <compound refid="_menu_review_mapper_tests_8java" kind="file"><name>MenuReviewMapperTests.java</name>
+  </compound>
+  <compound refid="_menu_review_mapper_xml_test_8java" kind="file"><name>MenuReviewMapperXmlTest.java</name>
+  </compound>
+  <compound refid="_stub_menu_mapper_8java" kind="file"><name>StubMenuMapper.java</name>
+  </compound>
+  <compound refid="_member_tests_8java" kind="file"><name>MemberTests.java</name>
+  </compound>
+  <compound refid="_menu_review_security_tests_8java" kind="file"><name>MenuReviewSecurityTests.java</name>
+  </compound>
+  <compound refid="_bookmark_browser_i_t_8java" kind="file"><name>BookmarkBrowserIT.java</name>
+  </compound>
+  <compound refid="_bookmark_oracle_i_t_8java" kind="file"><name>BookmarkOracleIT.java</name>
+  </compound>
+  <compound refid="_bookmark_service_test_8java" kind="file"><name>BookmarkServiceTest.java</name>
+  </compound>
+  <compound refid="_daily_review_browser_i_t_8java" kind="file"><name>DailyReviewBrowserIT.java</name>
+  </compound>
+  <compound refid="_daily_review_oracle_i_t_8java" kind="file"><name>DailyReviewOracleIT.java</name>
+  </compound>
+  <compound refid="_daily_review_service_test_8java" kind="file"><name>DailyReviewServiceTest.java</name>
+  </compound>
+  <compound refid="_menu_review_http_i_t_8java" kind="file"><name>MenuReviewHttpIT.java</name>
+  </compound>
+  <compound refid="_menu_review_oracle_i_t_8java" kind="file"><name>MenuReviewOracleIT.java</name>
+  </compound>
+  <compound refid="_menu_review_service_test_8java" kind="file"><name>MenuReviewServiceTest.java</name>
+  </compound>
+  <compound refid="_menu_service_test_8java" kind="file"><name>MenuServiceTest.java</name>
+  </compound>
+  <compound refid="todo" kind="page"><name>todo</name>
+  </compound>
+  <compound refid="bug" kind="page"><name>bug</name>
+  </compound>
+  <compound refid="dir_2862c4e2e82b0e2693faa637ccf5becb" kind="dir"><name>src/main/java/org/zerock/controller</name>
+  </compound>
+  <compound refid="dir_0b5abd36964fdf31d17257d2244a4326" kind="dir"><name>src/test/java/org/zerock/controller</name>
+  </compound>
+  <compound refid="dir_49e56c817e5e54854c35e136979f97ca" kind="dir"><name>docs</name>
+  </compound>
+  <compound refid="dir_ac79e669b1eff14c28a57ae6b076d22c" kind="dir"><name>src/main/java/org/zerock/domain</name>
+  </compound>
+  <compound refid="dir_43f2cfa39b9bd5bb42d3d5a0d0325dbb" kind="dir"><name>src/main/java/org/zerock/security/domain</name>
+  </compound>
+  <compound refid="dir_fd3f6763802dee1ad875f6c80eac0bda" kind="dir"><name>src/main/java</name>
+  </compound>
+  <compound refid="dir_97debbc39e3b917fca663601bb2b0709" kind="dir"><name>src/test/java</name>
+  </compound>
+  <compound refid="dir_2d327ead04913eadf8e4d8a44962de93" kind="dir"><name>src/main/java/org/zerock/listener</name>
+  </compound>
+  <compound refid="dir_ebd73f8d494d6e984a02984c5f3490cb" kind="dir"><name>src/test/java/org/zerock/listener</name>
+  </compound>
+  <compound refid="dir_5eb159725f84c66aafd839904a4acdd0" kind="dir"><name>src/main</name>
+  </compound>
+  <compound refid="dir_4f5c4690bf14315809d2c6124239f786" kind="dir"><name>src/main/java/org/zerock/mapper</name>
+  </compound>
+  <compound refid="dir_b4858b8d5110c9ec18b5ae22812cabc3" kind="dir"><name>src/test/java/org/zerock/mapper</name>
+  </compound>
+  <compound refid="dir_2e61ec86bd0b0ea42a99c827ad588c1e" kind="dir"><name>src/test/java/org/zerock/menu</name>
+  </compound>
+  <compound refid="dir_daf7592b8ade76cad5a1e82d805df54b" kind="dir"><name>src/main/java/org</name>
+  </compound>
+  <compound refid="dir_96589a7c16c3e343f1421d4211dea239" kind="dir"><name>src/test/java/org</name>
+  </compound>
+  <compound refid="dir_c9677c7a305763e7cca7c22c5a68cb3d" kind="dir"><name>src/main/java/org/zerock/security</name>
+  </compound>
+  <compound refid="dir_68d61b4618c4acb30d7b78818f4805c0" kind="dir"><name>src/test/java/org/zerock/security</name>
+  </compound>
+  <compound refid="dir_a8dac44f00bdc78785df90abdf5a9bdb" kind="dir"><name>src/main/java/org/zerock/service</name>
+  </compound>
+  <compound refid="dir_e7f80afafa1d46737a9340a6edf89a64" kind="dir"><name>src/test/java/org/zerock/service</name>
+  </compound>
+  <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>src</name>
+  </compound>
+  <compound refid="dir_120ed4da3e3217b1e7fc0b4f48568e79" kind="dir"><name>src/test</name>
+  </compound>
+  <compound refid="dir_c5810a85b6f22c3f1e9346166b9756db" kind="dir"><name>src/main/java/org/zerock</name>
+  </compound>
+  <compound refid="dir_927797a40f68b75e5b2981f64c26aa75" kind="dir"><name>src/test/java/org/zerock</name>
+  </compound>
+  <compound refid="indexpage" kind="page"><name>index</name>
+  </compound>
+</doxygenindex>

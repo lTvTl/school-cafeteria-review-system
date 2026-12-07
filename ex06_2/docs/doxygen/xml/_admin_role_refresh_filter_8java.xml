@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_admin_role_refresh_filter_8java" kind="file" language="Java">
+    <compoundname>AdminRoleRefreshFilter.java</compoundname>
+    <includes local="no">java.io.IOException</includes>
+    <includes local="no">javax.servlet.*</includes>
+    <includes local="no">javax.servlet.http.*</includes>
+    <includes local="no">org.springframework.security.core.Authentication</includes>
+    <includes local="no">org.springframework.security.core.context.SecurityContextHolder</includes>
+    <includes local="no">org.springframework.web.filter.OncePerRequestFilter</includes>
+    <includes local="no">org.zerock.service.UserManagementService</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/security/AdminRoleRefreshFilter.java</label>
+        <link refid="_admin_role_refresh_filter_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.io.IOException</label>
+      </node>
+      <node id="3">
+        <label>javax.servlet.*</label>
+      </node>
+      <node id="4">
+        <label>javax.servlet.http.*</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.security.core.Authentication</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.core.context.SecurityContextHolder</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.web.filter.OncePerRequestFilter</label>
+      </node>
+      <node id="8">
+        <label>org.zerock.service.UserManagementService</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter" prot="public">org::zerock::security::AdminRoleRefreshFilter</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1security">org::zerock::security</innernamespace>
+    <innernamespace refid="namespacejavax_1_1servlet">javax::servlet</innernamespace>
+    <innernamespace refid="namespacejavax_1_1servlet_1_1http">javax::servlet::http</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="namespaceorg_1_1zerock_1_1security" refkind="compound"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.security;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.io.IOException;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.*;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.http.*;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.Authentication;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.context.SecurityContextHolder;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.filter.OncePerRequestFilter;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.UserManagementService;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a91191f915c13652e4f144a15cc89cd0e" kindref="member">AdminRoleRefreshFilter</ref><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/>OncePerRequestFilter<sp/>{</highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">UserManagementService</ref><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" kindref="member">users</ref>;</highlight></codeline>
+<codeline lineno="30" refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a91191f915c13652e4f144a15cc89cd0e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a91191f915c13652e4f144a15cc89cd0e" kindref="member">AdminRoleRefreshFilter</ref>(<ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">UserManagementService</ref><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" kindref="member">users</ref>)<sp/>{<sp/>this.users<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" kindref="member">users</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="40" refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a1a366c9521f5893b7c96debb6014997b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">protected</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a1a366c9521f5893b7c96debb6014997b" kindref="member">shouldNotFilter</ref>(HttpServletRequest<sp/>request)<sp/>{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>request.getServletPath().startsWith(</highlight><highlight class="stringliteral">&quot;/resources/&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="55" refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a73e86e8a788c0c1d0c7f69822c4d3579" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">protected</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a73e86e8a788c0c1d0c7f69822c4d3579" kindref="member">doFilterInternal</ref>(HttpServletRequest<sp/>request,<sp/>HttpServletResponse<sp/>response,<sp/>FilterChain<sp/>chain)</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throws</highlight><highlight class="normal"><sp/>ServletException,<sp/>IOException<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Authentication<sp/>auth<sp/>=<sp/>SecurityContextHolder.getContext().getAuthentication();</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(auth<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>&amp;&amp;<sp/>auth.getAuthorities().stream().anyMatch(a<sp/>-&gt;<sp/></highlight><highlight class="stringliteral">&quot;ROLE_ADMIN&quot;</highlight><highlight class="normal">.equals(a.getAuthority()))</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;&amp;<sp/>!<ref refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" kindref="member">users</ref>.<ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a9302054059ae1246c95e85d7b57632c2" kindref="member">isAdmin</ref>(auth.getName()))<sp/>{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>SecurityContextHolder.clearContext();</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HttpSession<sp/>session<sp/>=<sp/>request.getSession(</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(session<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>session.invalidate();</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>response.sendRedirect(request.getContextPath()<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;/customLogin&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>chain.doFilter(request,<sp/>response);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java"/>
+  </compounddef>
+</doxygen>

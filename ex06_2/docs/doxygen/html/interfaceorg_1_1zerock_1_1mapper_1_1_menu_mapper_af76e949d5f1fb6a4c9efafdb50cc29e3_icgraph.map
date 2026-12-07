@@ -1,0 +1,9 @@
+<map id="org.zerock.mapper.MenuMapper.getCountByCategory" name="org.zerock.mapper.MenuMapper.getCountByCategory">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="559,55,789,97"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_menu_service_impl.html#a0720c522b459ee5a273cf083ac5084d0" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="303,55,511,97"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="541,76,512,79,511,73,546,76"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_menu_service_test.html#a140f278e9df5c3dc2528c7bf74690747" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,5,255,64"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="285,59,255,56,255,51,290,58"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1service_1_1_menu_service_test.html#a014da80e03a590d53713e661b2ba268d" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="15,88,245,147"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="285,94,246,103,245,97,290,93"/>
+</map>

@@ -1,0 +1,216 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: src/main/java/org/zerock/service/UserManagementService.java 소스 파일</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_user_management_service_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">UserManagementService.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_user_management_service_8java.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>org.zerock.service;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> java.util.List;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> java.util.Map;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> javax.sql.DataSource;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> org.springframework.http.HttpStatus;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> org.springframework.jdbc.core.JdbcTemplate;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> org.springframework.stereotype.Service;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> org.springframework.transaction.annotation.Transactional;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">import</span> org.springframework.web.server.ResponseStatusException;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>@Service</div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html">   18</a></span><span class="keyword">public</span> <span class="keyword">class </span><a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a0c21b90326b9a958646cb01b0b2ec920">UserManagementService</a> {</div>
+<div class="foldopen" id="foldopen00025" data-start="{" data-end="};">
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html">   25</a></span>    <span class="keyword">public</span> <span class="keyword">enum</span> <a class="code hl_function" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a5ff43e62ea6eb368d00c4172972d5f0b">Writing</a> {</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a3b8b78ab0c16b1f0850b431560a0498a">   31</a></span>        <a class="code hl_variable" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a3b8b78ab0c16b1f0850b431560a0498a">BOARD</a>(<span class="stringliteral">&quot;board_write_blocked&quot;</span>), </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a8a133547cf17195d063aac36c0b76063">   36</a></span>        <a class="code hl_variable" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a8a133547cf17195d063aac36c0b76063">REPLY</a>(<span class="stringliteral">&quot;reply_write_blocked&quot;</span>), </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a97016c3859bdda1f9ce0a2546e4acbb9">   41</a></span>        <a class="code hl_variable" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a97016c3859bdda1f9ce0a2546e4acbb9">REVIEW</a>(<span class="stringliteral">&quot;review_write_blocked&quot;</span>);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#ab6a458507a6c512ec23b2ab015b70aba">   47</a></span>        <span class="keyword">final</span> String <a class="code hl_variable" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#ab6a458507a6c512ec23b2ab015b70aba">column</a>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a5ff43e62ea6eb368d00c4172972d5f0b">   54</a></span>        <a class="code hl_function" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a5ff43e62ea6eb368d00c4172972d5f0b">Writing</a>(String <a class="code hl_variable" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#ab6a458507a6c512ec23b2ab015b70aba">column</a>) { this.column = <a class="code hl_variable" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#ab6a458507a6c512ec23b2ab015b70aba">column</a>; }</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    }</div>
+</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">   62</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> JdbcTemplate <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span></div>
+<div class="foldopen" id="foldopen00070" data-start="{" data-end="}">
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a0c21b90326b9a958646cb01b0b2ec920">   70</a></span>    <span class="keyword">public</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a0c21b90326b9a958646cb01b0b2ec920">UserManagementService</a>(DataSource source) {</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a> = <span class="keyword">new</span> JdbcTemplate(source);</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    }</div>
+</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span></div>
+<div class="foldopen" id="foldopen00082" data-start="{" data-end="}">
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a538b7cca41fc5980911052ee8012a5e0">   82</a></span>    <span class="keyword">public</span> <span class="keywordtype">boolean</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a538b7cca41fc5980911052ee8012a5e0">canWrite</a>(String userid, String kind) {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>.queryForObject(<span class="stringliteral">&quot;SELECT COUNT(*) FROM tbl_member WHERE userid=? AND &quot;</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>                + <a class="code hl_class" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html">Writing</a>.valueOf(kind).<a class="code hl_variable" href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#ab6a458507a6c512ec23b2ab015b70aba">column</a> + <span class="stringliteral">&quot;=&#39;N&#39;&quot;</span>, Integer.class, userid) == 1;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    }</div>
+</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span></div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="}">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a9302054059ae1246c95e85d7b57632c2">   94</a></span>    <span class="keyword">public</span> <span class="keywordtype">boolean</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a9302054059ae1246c95e85d7b57632c2">isAdmin</a>(String userid) {</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>.queryForObject(<span class="stringliteral">&quot;SELECT COUNT(*) FROM tbl_member_auth WHERE userid=? AND auth=&#39;ROLE_ADMIN&#39;&quot;</span>,</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>                Integer.class, userid) &gt; 0;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    }</div>
+</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="foldopen" id="foldopen00107" data-start="{" data-end="}">
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a131b4550904dc44a6f34665892182601">  107</a></span>    <span class="keyword">public</span> List&lt;Map&lt;String,Object&gt;&gt; <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a131b4550904dc44a6f34665892182601">list</a>(String search, <span class="keywordtype">int</span> page) {</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <span class="keywordtype">long</span> start = (page - 1L) * 20 + 1;</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>.queryForList(<span class="stringliteral">&quot;SELECT * FROM (SELECT m.userid,m.username,m.board_write_blocked,m.reply_write_blocked,&quot;</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>                + <span class="stringliteral">&quot;m.review_write_blocked, CASE WHEN EXISTS (SELECT 1 FROM tbl_member_auth a WHERE a.userid=m.userid&quot;</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>                + <span class="stringliteral">&quot; AND a.auth=&#39;ROLE_ADMIN&#39;) THEN &#39;Y&#39; ELSE &#39;N&#39; END admin_role, ROW_NUMBER() OVER (ORDER BY m.userid) rn&quot;</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>                + <span class="stringliteral">&quot; FROM tbl_member m WHERE ? IS NULL OR INSTR(LOWER(m.userid),LOWER(?))&gt;0 OR INSTR(LOWER(m.username),LOWER(?))&gt;0)&quot;</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>                + <span class="stringliteral">&quot; WHERE rn BETWEEN ? AND ? ORDER BY rn&quot;</span>, search, search, search, start, start + 20);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    }</div>
+</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    @Transactional</div>
+<div class="foldopen" id="foldopen00129" data-start="{" data-end="}">
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#adefb7e1e55cdad5f7f2c056d7a046365">  129</a></span>    <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#adefb7e1e55cdad5f7f2c056d7a046365">update</a>(String actor, String userid, <span class="keywordtype">boolean</span> admin, <span class="keywordtype">boolean</span> board, <span class="keywordtype">boolean</span> reply, <span class="keywordtype">boolean</span> review) {</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>.execute(<span class="stringliteral">&quot;LOCK TABLE tbl_member_auth IN SHARE ROW EXCLUSIVE MODE&quot;</span>);</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a9302054059ae1246c95e85d7b57632c2">isAdmin</a>(actor)) <span class="keywordflow">throw</span> <span class="keyword">new</span> ResponseStatusException(HttpStatus.FORBIDDEN);</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        <span class="keywordflow">if</span> (actor.equals(userid) &amp;&amp; !admin)</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> ResponseStatusException(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;본인의 관리자 권한은 해제할 수 없습니다.&quot;</span>);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>        <span class="keywordtype">int</span> changed = <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>.update(<span class="stringliteral">&quot;UPDATE tbl_member SET board_write_blocked=?, reply_write_blocked=?, review_write_blocked=? WHERE userid=?&quot;</span>,</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>                board ? <span class="stringliteral">&quot;Y&quot;</span> : <span class="stringliteral">&quot;N&quot;</span>, reply ? <span class="stringliteral">&quot;Y&quot;</span> : <span class="stringliteral">&quot;N&quot;</span>, review ? <span class="stringliteral">&quot;Y&quot;</span> : <span class="stringliteral">&quot;N&quot;</span>, userid);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>        <span class="keywordflow">if</span> (changed == 0) <span class="keywordflow">throw</span> <span class="keyword">new</span> ResponseStatusException(HttpStatus.NOT_FOUND);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        <span class="keywordflow">if</span> (admin &amp;&amp; !<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a9302054059ae1246c95e85d7b57632c2">isAdmin</a>(userid)) {</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>            <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>.update(<span class="stringliteral">&quot;INSERT INTO tbl_member_auth(userid,auth) VALUES (?,&#39;ROLE_ADMIN&#39;)&quot;</span>, userid);</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!admin) {</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>            <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>.update(<span class="stringliteral">&quot;DELETE FROM tbl_member_auth WHERE userid=? AND auth=&#39;ROLE_ADMIN&#39;&quot;</span>, userid);</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>            <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">db</a>.update(<span class="stringliteral">&quot;INSERT INTO tbl_member_auth(userid, auth) SELECT ?, &#39;ROLE_USER&#39; FROM dual&quot;</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>                    + <span class="stringliteral">&quot; WHERE NOT EXISTS (SELECT 1 FROM tbl_member_auth WHERE userid=?)&quot;</span>, userid, userid);</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>        }</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    }</div>
+</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>}</div>
+</div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_user_management_service_html_a0c21b90326b9a958646cb01b0b2ec920"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a0c21b90326b9a958646cb01b0b2ec920">org.zerock.service.UserManagementService.UserManagementService</a></div><div class="ttdeci">UserManagementService(DataSource source)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00070">UserManagementService.java:70</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_user_management_service_html_a131b4550904dc44a6f34665892182601"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a131b4550904dc44a6f34665892182601">org.zerock.service.UserManagementService.list</a></div><div class="ttdeci">List&lt; Map&lt; String, Object &gt; &gt; list(String search, int page)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00107">UserManagementService.java:107</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_user_management_service_html_a538b7cca41fc5980911052ee8012a5e0"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a538b7cca41fc5980911052ee8012a5e0">org.zerock.service.UserManagementService.canWrite</a></div><div class="ttdeci">boolean canWrite(String userid, String kind)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00082">UserManagementService.java:82</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_user_management_service_html_a64ca0fcc73d0847eb60809b51e9661e4"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a64ca0fcc73d0847eb60809b51e9661e4">org.zerock.service.UserManagementService.db</a></div><div class="ttdeci">final JdbcTemplate db</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00062">UserManagementService.java:62</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_user_management_service_html_a9302054059ae1246c95e85d7b57632c2"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#a9302054059ae1246c95e85d7b57632c2">org.zerock.service.UserManagementService.isAdmin</a></div><div class="ttdeci">boolean isAdmin(String userid)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00094">UserManagementService.java:94</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_user_management_service_html_adefb7e1e55cdad5f7f2c056d7a046365"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_user_management_service.html#adefb7e1e55cdad5f7f2c056d7a046365">org.zerock.service.UserManagementService.update</a></div><div class="ttdeci">void update(String actor, String userid, boolean admin, boolean board, boolean reply, boolean review)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00129">UserManagementService.java:129</a></div></div>
+<div class="ttc" id="aenumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_html"><div class="ttname"><a href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html">org.zerock.service.UserManagementService.Writing</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00025">UserManagementService.java:25</a></div></div>
+<div class="ttc" id="aenumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_html_a3b8b78ab0c16b1f0850b431560a0498a"><div class="ttname"><a href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a3b8b78ab0c16b1f0850b431560a0498a">org.zerock.service.UserManagementService.Writing.BOARD</a></div><div class="ttdeci">BOARD</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00031">UserManagementService.java:31</a></div></div>
+<div class="ttc" id="aenumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_html_a5ff43e62ea6eb368d00c4172972d5f0b"><div class="ttname"><a href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a5ff43e62ea6eb368d00c4172972d5f0b">org.zerock.service.UserManagementService.Writing.Writing</a></div><div class="ttdeci">Writing(String column)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00054">UserManagementService.java:54</a></div></div>
+<div class="ttc" id="aenumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_html_a8a133547cf17195d063aac36c0b76063"><div class="ttname"><a href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a8a133547cf17195d063aac36c0b76063">org.zerock.service.UserManagementService.Writing.REPLY</a></div><div class="ttdeci">REPLY</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00036">UserManagementService.java:36</a></div></div>
+<div class="ttc" id="aenumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_html_a97016c3859bdda1f9ce0a2546e4acbb9"><div class="ttname"><a href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#a97016c3859bdda1f9ce0a2546e4acbb9">org.zerock.service.UserManagementService.Writing.REVIEW</a></div><div class="ttdeci">REVIEW</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00041">UserManagementService.java:41</a></div></div>
+<div class="ttc" id="aenumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_html_ab6a458507a6c512ec23b2ab015b70aba"><div class="ttname"><a href="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing.html#ab6a458507a6c512ec23b2ab015b70aba">org.zerock.service.UserManagementService.Writing.column</a></div><div class="ttdeci">final String column</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00047">UserManagementService.java:47</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_5eb159725f84c66aafd839904a4acdd0.html">main</a></li><li class="navelem"><a href="dir_fd3f6763802dee1ad875f6c80eac0bda.html">java</a></li><li class="navelem"><a href="dir_daf7592b8ade76cad5a1e82d805df54b.html">org</a></li><li class="navelem"><a href="dir_c5810a85b6f22c3f1e9346166b9756db.html">zerock</a></li><li class="navelem"><a href="dir_a8dac44f00bdc78785df90abdf5a9bdb.html">service</a></li><li class="navelem"><a href="_user_management_service_8java.html">UserManagementService.java</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

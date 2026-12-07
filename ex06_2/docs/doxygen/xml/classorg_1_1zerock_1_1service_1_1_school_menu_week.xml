@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_school_menu_week" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::SchoolMenuWeek</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1ab82efb1669cc95caec2620cb1fbf203b" prot="private" static="yes" mutable="no">
+        <type>final Logger</type>
+        <definition>final Logger org.zerock.service.SchoolMenuWeek.log</definition>
+        <argsstring></argsstring>
+        <name>log</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.log</qualifiedname>
+        <initializer>= LoggerFactory.getLogger(SchoolMenuWeek.class)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>log: 처리 로그 기록기.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="33" column="29" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="33" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" compoundref="_school_menu_week_8java" startline="63" endline="75">org.zerock.service.SchoolMenuWeek.refresh</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1ae70b4d40a33ba2f955c0f32961548a77" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String org.zerock.service.SchoolMenuWeek.URL</definition>
+        <argsstring></argsstring>
+        <name>URL</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.URL</qualifiedname>
+        <initializer>= &quot;https://www.mokpo.ac.kr/www/2086/subview.do&quot;</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>URL: 주간 식단 수집 대상 주소.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="39" column="29" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="39" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a1df5f34a3596da1accc66b3ddc7f1962" compoundref="_school_menu_week_8java" startline="96" endline="110">org.zerock.service.SchoolMenuWeek.fetchWeek</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1acaef7434ca99bcdc4a7c12c560d2ccfe" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_import" kindref="compound">SchoolMenuImport</ref></type>
+        <definition>SchoolMenuImport org.zerock.service.SchoolMenuWeek.importer</definition>
+        <argsstring></argsstring>
+        <name>importer</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.importer</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>importer: 수집 식단 저장 서비스. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="45" column="26" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="45" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" compoundref="_school_menu_week_8java" startline="63" endline="75">org.zerock.service.SchoolMenuWeek.refresh</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1af4a488fe7c1784344583f3bc87968b39" prot="private" static="no" mutable="no">
+        <type>LocalDate</type>
+        <definition>LocalDate org.zerock.service.SchoolMenuWeek.refreshedDate</definition>
+        <argsstring></argsstring>
+        <name>refreshedDate</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.refreshedDate</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>refreshedDate: 마지막 갱신 시도 기준 날짜. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="50" column="19" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="50" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" compoundref="_school_menu_week_8java" startline="63" endline="75">org.zerock.service.SchoolMenuWeek.refresh</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a4a2b5b19ffb06c11301fbe5f71a3edba" prot="private" static="no" mutable="no">
+        <type>long</type>
+        <definition>long org.zerock.service.SchoolMenuWeek.nextFetch</definition>
+        <argsstring></argsstring>
+        <name>nextFetch</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.nextFetch</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>nextFetch: 다음 수집을 허용하는 밀리초 시각. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="55" column="14" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="55" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" compoundref="_school_menu_week_8java" startline="63" endline="75">org.zerock.service.SchoolMenuWeek.refresh</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>synchronized void</type>
+        <definition>synchronized void org.zerock.service.SchoolMenuWeek.refresh</definition>
+        <argsstring>(LocalDate today)</argsstring>
+        <name>refresh</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.refresh</qualifiedname>
+        <param>
+          <type>LocalDate</type>
+          <declname>today</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>수집 성공 시 15분, 실패 시 1분 뒤 재시도하도록 식단 갱신을 제어한다.</para>
+<para>본문에서 호출하는 주요 처리: System.currentTimeMillis, today.equals, importer.save, fetchWeek. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>today</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>주간 식단 계산 기준 날짜. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="63" column="26" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="63" bodyend="75"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a1df5f34a3596da1accc66b3ddc7f1962" compoundref="_school_menu_week_8java" startline="96" endline="110">org.zerock.service.SchoolMenuWeek.fetchWeek</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1acaef7434ca99bcdc4a7c12c560d2ccfe" compoundref="_school_menu_week_8java" startline="45">org.zerock.service.SchoolMenuWeek.importer</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1ab82efb1669cc95caec2620cb1fbf203b" compoundref="_school_menu_week_8java" startline="33">org.zerock.service.SchoolMenuWeek.log</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a4a2b5b19ffb06c11301fbe5f71a3edba" compoundref="_school_menu_week_8java" startline="55">org.zerock.service.SchoolMenuWeek.nextFetch</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1af4a488fe7c1784344583f3bc87968b39" compoundref="_school_menu_week_8java" startline="50">org.zerock.service.SchoolMenuWeek.refreshedDate</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_import_1a79809e82056ddb6d321c6eb88ac48507" compoundref="_school_menu_import_8java" startline="46" endline="78">org.zerock.service.SchoolMenuImport.save</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1ae83e3516adf05e41fc8ff70eb10759f1" compoundref="_admin_menu_category_controller_8java" startline="72" endline="82">org.zerock.controller.AdminMenuCategoryController.list</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" compoundref="_home_controller_8java" startline="96" endline="121">org.zerock.controller.HomeController.main</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a23024482a26c39c03797b0ae8d8ab71e" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>LocalDate</type>
+        <definition>static LocalDate org.zerock.service.SchoolMenuWeek.targetMonday</definition>
+        <argsstring>(LocalDate today)</argsstring>
+        <name>targetMonday</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.targetMonday</qualifiedname>
+        <param>
+          <type>LocalDate</type>
+          <declname>today</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>학교 홈페이지 주간 식단 수집: 기준일에 이틀을 더한 날짜가 속하는 주의 월요일을 구한다.</para>
+<para>본문에서 호출하는 주요 처리: today.plusDays(2).with, today.plusDays. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>today</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>주간 식단 계산 기준 날짜. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>기준일에 이틀을 더한 날짜가 속한 주의 월요일. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="84" column="25" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="84" bodyend="86"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1a7d527bae6850ef8d01fa4c6d2b456a3d" compoundref="_admin_menu_category_controller_8java" startline="94" endline="106">org.zerock.controller.AdminMenuCategoryController.confirm</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a1df5f34a3596da1accc66b3ddc7f1962" compoundref="_school_menu_week_8java" startline="96" endline="110">org.zerock.service.SchoolMenuWeek.fetchWeek</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller_1ae83e3516adf05e41fc8ff70eb10759f1" compoundref="_admin_menu_category_controller_8java" startline="72" endline="82">org.zerock.controller.AdminMenuCategoryController.list</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="package-static-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a1df5f34a3596da1accc66b3ddc7f1962" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Map&lt; LocalDate, List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" kindref="compound">DailyDietVO</ref> &gt; &gt;</type>
+        <definition>static Map&lt; LocalDate, List&lt; DailyDietVO &gt; &gt; org.zerock.service.SchoolMenuWeek.fetchWeek</definition>
+        <argsstring>(LocalDate today)</argsstring>
+        <name>fetchWeek</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.fetchWeek</qualifiedname>
+        <param>
+          <type>LocalDate</type>
+          <declname>today</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>학교 홈페이지 주간 식단 수집: 학교 홈페이지에서 대상 주 식단 HTML을 수집한다.</para>
+<para>본문에서 호출하는 주요 처리: targetMonday, Jsoup.connect(URL).timeout(5000).get, Jsoup.connect(URL).timeout, Jsoup.connect, parse, week.containsKey, target.isAfter, page.selectFirst 등. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>today</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>주간 식단 계산 기준 날짜. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>날짜를 키로 하고 해당 날짜의 조식·중식 메뉴 목록을 값으로 하는 주간 식단 맵. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="96" column="12" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="96" bodyend="110"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a2a35f7bab0675156d585b8d9e37b27e6" compoundref="_school_menu_week_8java" startline="120" endline="154">org.zerock.service.SchoolMenuWeek.parse</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a23024482a26c39c03797b0ae8d8ab71e" compoundref="_school_menu_week_8java" startline="84" endline="86">org.zerock.service.SchoolMenuWeek.targetMonday</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1ae70b4d40a33ba2f955c0f32961548a77" compoundref="_school_menu_week_8java" startline="39">org.zerock.service.SchoolMenuWeek.URL</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" compoundref="_school_menu_week_8java" startline="63" endline="75">org.zerock.service.SchoolMenuWeek.refresh</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a2a35f7bab0675156d585b8d9e37b27e6" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Map&lt; LocalDate, List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" kindref="compound">DailyDietVO</ref> &gt; &gt;</type>
+        <definition>static Map&lt; LocalDate, List&lt; DailyDietVO &gt; &gt; org.zerock.service.SchoolMenuWeek.parse</definition>
+        <argsstring>(Document doc)</argsstring>
+        <name>parse</name>
+        <qualifiedname>org.zerock.service.SchoolMenuWeek.parse</qualifiedname>
+        <param>
+          <type>Document</type>
+          <declname>doc</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>학교 홈페이지 주간 식단 수집: 주간 식단 HTML의 날짜와 두 끼니를 검증하여 변환한다.</para>
+<para>본문에서 호출하는 주요 처리: doc.selectFirst, widget.selectFirst, LocalDate.parse, monday.val, DateTimeFormatter.ofPattern, widget.select, days.size, date.format(DateTimeFormatter.ofPattern(&quot;MM.dd&quot;)).equals 등. 조건 분기 7개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>doc</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>파싱할 학교 식단 HTML 문서. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>날짜를 키로 하고 해당 날짜의 조식·중식 메뉴 목록을 값으로 하는 주간 식단 맵. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="120" column="12" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="120" bodyend="154"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a1df5f34a3596da1accc66b3ddc7f1962" compoundref="_school_menu_week_8java" startline="96" endline="110">org.zerock.service.SchoolMenuWeek.fetchWeek</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>학교 홈페이지 주간 식단 수집 기능을 담당하는 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_import" kindref="compound">org.zerock.service.SchoolMenuImport</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.SchoolMenuWeek</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_school_menu_week"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-importer</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.SchoolMenuImport</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_school_menu_import"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/SchoolMenuWeek.java" line="27" column="7" bodyfile="src/main/java/org/zerock/service/SchoolMenuWeek.java" bodystart="27" bodyend="155"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a1df5f34a3596da1accc66b3ddc7f1962" prot="package" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>fetchWeek</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1acaef7434ca99bcdc4a7c12c560d2ccfe" prot="private" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>importer</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1ab82efb1669cc95caec2620cb1fbf203b" prot="private" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>log</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a4a2b5b19ffb06c11301fbe5f71a3edba" prot="private" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>nextFetch</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a2a35f7bab0675156d585b8d9e37b27e6" prot="package" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>parse</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" prot="public" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>refresh</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1af4a488fe7c1784344583f3bc87968b39" prot="private" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>refreshedDate</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a23024482a26c39c03797b0ae8d8ab71e" prot="public" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>targetMonday</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1ae70b4d40a33ba2f955c0f32961548a77" prot="private" virt="non-virtual"><scope>org::zerock::service::SchoolMenuWeek</scope><name>URL</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

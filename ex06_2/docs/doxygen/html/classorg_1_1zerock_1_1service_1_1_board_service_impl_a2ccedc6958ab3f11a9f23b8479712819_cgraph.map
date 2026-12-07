@@ -1,0 +1,5 @@
+<map id="org.zerock.service.BoardServiceImpl.getAttachList" name="org.zerock.service.BoardServiceImpl.getAttachList">
+<area shape="rect" id="Node000001" title="특정 게시글에 속한 첨부파일 목록을 조회한다." alt="" coords="5,5,177,48"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#a02a290778eb3329f1c0385e862f2fb2a" title="특정 게시글의 첨부파일 전체 조회" alt="" coords="225,5,430,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,24,212,26,206,27,177,29"/>
+</map>

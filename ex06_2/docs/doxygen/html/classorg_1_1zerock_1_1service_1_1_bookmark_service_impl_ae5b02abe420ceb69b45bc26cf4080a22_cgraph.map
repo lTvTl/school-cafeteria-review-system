@@ -1,0 +1,25 @@
+<map id="org.zerock.service.BookmarkServiceImpl.remove" name="org.zerock.service.BookmarkServiceImpl.remove">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,227,197,269"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html#ad3d633faa1a3df1ea7a32d233d0d0b3d" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="245,227,436,269"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,246,231,247,226,249,198,250"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html#a9f88fa4c7fdd590b28f21e8ca74c79da" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="488,5,680,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="355,224,404,149,440,107,482,70,521,52,517,55,486,74,444,111,409,153,359,228"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html#a9ae94ed0e8d05256818b9ff9b63aed66" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="484,72,684,115"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="360,224,413,175,447,148,483,124,496,120,491,123,485,129,450,152,416,179,364,228"/>
+<area shape="rect" id="Node000006" href="$interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html#a7bfc04ed8be9a0c9d546bd54b7c4d43f" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="488,139,680,181"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="401,224,511,186,506,189,403,228"/>
+<area shape="rect" id="Node000007" href="$interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html#a8374dc1d5a2a6f682d398dd04dcb614b" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="732,327,925,369"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="436,228,493,223,557,222,622,227,685,241,717,255,748,274,798,316,793,315,744,278,715,260,684,247,621,232,556,227,494,228,437,233"/>
+<area shape="rect" id="Node000008" href="$interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html#a49bca131e86a88c04fad99a9179140f4" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="488,256,680,299"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="436,257,475,263,470,265,437,262"/>
+<area shape="rect" id="Node000009" href="$interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html#ac73ce839902c93ccb57b5e33e14a797f" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="488,323,680,365"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="389,267,485,308,503,317,498,317,483,313,389,273"/>
+<area shape="rect" id="Node000010" href="$interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html#a52d7b9aafa5372a3262b4cf087fd300d" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="488,389,680,432"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="361,267,415,321,449,350,485,375,496,382,490,382,483,380,445,354,411,325,360,272"/>
+<area shape="rect" id="Node000011" href="$classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html#ac36ad450ff1a0aa61669913c651ad4ef" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="488,456,680,499"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="352,267,374,306,403,352,441,400,486,442,492,448,487,447,482,446,437,404,399,355,369,308,351,272"/>
+<area shape="rect" id="Node000013" href="$classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html#a1026e19abdaa310cc3b9f4db59e2699a" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="488,523,680,565"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="349,267,366,318,394,383,433,450,458,481,486,509,491,515,485,513,482,513,454,485,429,453,389,385,361,320,347,272"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="486,47,486,50,444,88,408,131,379,175,358,214,353,211,374,173,403,128,440,84,482,46,490,43"/>
+<area shape="poly" id="edge11_Node000011_Node000007" title=" " alt="" coords="657,453,683,442,738,410,785,380,790,378,741,415,686,446,658,458"/>
+</map>
