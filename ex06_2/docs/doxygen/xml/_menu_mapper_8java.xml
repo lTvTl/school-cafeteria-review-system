@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_mapper_8java" kind="file" language="Java">
+    <compoundname>MenuMapper.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.apache.ibatis.annotations.Param</includes>
+    <includes local="no">org.zerock.domain.MenuVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/mapper/MenuMapper.java</label>
+        <link refid="_menu_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.apache.ibatis.annotations.Param</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.MenuVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" prot="public">org::zerock::mapper::MenuMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.annotations.Param;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuVO;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a85c9f9fb2d591cb08225c60b3f8efb19" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a85c9f9fb2d591cb08225c60b3f8efb19" kindref="member">getList</ref>();</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a0e420717652f6fefd687dd9f0da71be5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a0e420717652f6fefd687dd9f0da71be5" kindref="member">getListByCategory</ref>(@Param(</highlight><highlight class="stringliteral">&quot;category&quot;</highlight><highlight class="normal">)<sp/>String<sp/>category,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" kindref="member">read</ref>(@Param(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1af76e949d5f1fb6a4c9efafdb50cc29e3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1af76e949d5f1fb6a4c9efafdb50cc29e3" kindref="member">getCountByCategory</ref>(@Param(</highlight><highlight class="stringliteral">&quot;category&quot;</highlight><highlight class="normal">)<sp/>String<sp/>category);</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1ae2cbcb17bf75dd292f03e0d61a81808b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1ae2cbcb17bf75dd292f03e0d61a81808b" kindref="member">getBookmarkedListByUserid</ref>(@Param(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/mapper/MenuMapper.java"/>
+  </compounddef>
+</doxygen>

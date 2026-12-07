@@ -1,0 +1,3 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_AttachFileDTO" [label="org.zerock.domain\nAttachFileDTO\n- fileName: String\n- uploadPath: String\n- uuid: String\n- image: boolean"];
+}

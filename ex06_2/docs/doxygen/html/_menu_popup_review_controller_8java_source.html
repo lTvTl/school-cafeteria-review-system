@@ -1,0 +1,216 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: src/main/java/org/zerock/controller/MenuPopupReviewController.java 소스 파일</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_menu_popup_review_controller_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">MenuPopupReviewController.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_menu_popup_review_controller_8java.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>org.zerock.controller;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> org.apache.log4j.Logger;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> org.springframework.beans.factory.annotation.Autowired;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> org.springframework.dao.DataAccessException;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> org.springframework.http.HttpStatus;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> org.springframework.security.access.prepost.PreAuthorize;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> org.springframework.stereotype.Controller;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> org.springframework.web.bind.annotation.*;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">import</span> org.springframework.web.server.ResponseStatusException;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">import</span> org.springframework.web.servlet.mvc.support.RedirectAttributes;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">import</span> org.zerock.service.MenuReviewService;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>@Controller</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>@RequestMapping(<span class="stringliteral">&quot;/menu/{menuId}/reviews&quot;</span>)</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>@PreAuthorize(<span class="stringliteral">&quot;isAuthenticated()&quot;</span>)</div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html">   23</a></span>public class <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a25b2212412964ed8675007944a878186">MenuPopupReviewController</a> {</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a4f407580d2a1118d13e451f3fa1826bd">   29</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <span class="keyword">final</span> Logger <a class="code hl_variable" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a4f407580d2a1118d13e451f3fa1826bd">log</a> = Logger.getLogger(<a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a25b2212412964ed8675007944a878186">MenuPopupReviewController</a>.class);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac74fa81017f3d05679034c91f908c301">   35</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <a class="code hl_interface" href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html">MenuReviewService</a> <a class="code hl_variable" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac74fa81017f3d05679034c91f908c301">service</a>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    @Autowired</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a25b2212412964ed8675007944a878186">   44</a></span>    <span class="keyword">public</span> <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a25b2212412964ed8675007944a878186">MenuPopupReviewController</a>(<a class="code hl_interface" href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html">MenuReviewService</a> <a class="code hl_variable" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac74fa81017f3d05679034c91f908c301">service</a>) { this.service = <a class="code hl_variable" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac74fa81017f3d05679034c91f908c301">service</a>; }</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    @PreAuthorize(<span class="stringliteral">&quot;isAuthenticated() and @userManagementService.canWrite(authentication.name, &#39;REVIEW&#39;)&quot;</span>)</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    @PostMapping</div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="}">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a13045bdf8495466933f2ac75a8b60d04">   59</a></span>    <span class="keyword">public</span> String <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a13045bdf8495466933f2ac75a8b60d04">register</a>(@PathVariable(<span class="stringliteral">&quot;menuId&quot;</span>) Long menuId,</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            @RequestParam(value = <span class="stringliteral">&quot;starScore&quot;</span>, required = <span class="keyword">false</span>) String <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">score</a>,</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>            @RequestParam(value = <span class="stringliteral">&quot;reviewText&quot;</span>, required = <span class="keyword">false</span>) String text, RedirectAttributes flash) {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a69f8ae148a58306bb71a22acd1ca83f9">change</a>(menuId, flash, () -&gt; <a class="code hl_variable" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac74fa81017f3d05679034c91f908c301">service</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html#a2d4ae335092d5da9d8c598091b0ce8ad">register</a>(menuId, <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">score</a>(<a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">score</a>), text));</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    }</div>
+</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    @PostMapping(<span class="stringliteral">&quot;/{reviewId}/modify&quot;</span>)</div>
+<div class="foldopen" id="foldopen00078" data-start="{" data-end="}">
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a0691dff6aa80e66abc51a01da01d3509">   78</a></span>    public String <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a0691dff6aa80e66abc51a01da01d3509">modify</a>(@PathVariable(<span class="stringliteral">&quot;menuId&quot;</span>) Long menuId, @PathVariable(<span class="stringliteral">&quot;reviewId&quot;</span>) Long reviewId,</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            @RequestParam(value = <span class="stringliteral">&quot;starScore&quot;</span>, required = false) String <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">score</a>,</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>            @RequestParam(value = <span class="stringliteral">&quot;reviewText&quot;</span>, required = false) String text, RedirectAttributes flash) {</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a69f8ae148a58306bb71a22acd1ca83f9">change</a>(menuId, flash, () -&gt; <a class="code hl_variable" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac74fa81017f3d05679034c91f908c301">service</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html#aaa57efdf0719b5eb97066a4a7f8e2acb">modify</a>(menuId, reviewId, <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">score</a>(<a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">score</a>), text));</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    }</div>
+</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    @PostMapping(<span class="stringliteral">&quot;/{reviewId}/remove&quot;</span>)</div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="}">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac527e8f276a692dde650fe517261a88a">   94</a></span>    public String <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac527e8f276a692dde650fe517261a88a">remove</a>(@PathVariable(<span class="stringliteral">&quot;menuId&quot;</span>) Long menuId, @PathVariable(<span class="stringliteral">&quot;reviewId&quot;</span>) Long reviewId,</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>            RedirectAttributes flash) {</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a69f8ae148a58306bb71a22acd1ca83f9">change</a>(menuId, flash, () -&gt; <a class="code hl_variable" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac74fa81017f3d05679034c91f908c301">service</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html#a017e5f21a871823e1196a3ab0ce0d81b">remove</a>(menuId, reviewId));</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    }</div>
+</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a69f8ae148a58306bb71a22acd1ca83f9">  108</a></span>    <span class="keyword">private</span> String <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a69f8ae148a58306bb71a22acd1ca83f9">change</a>(Long menuId, RedirectAttributes flash, Runnable mutation) {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>            mutation.run(); <span class="comment">// Transaction proxy has committed before this returns.</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>            flash.addFlashAttribute(<span class="stringliteral">&quot;reviewSaved&quot;</span>, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>            flash.addFlashAttribute(<span class="stringliteral">&quot;successMessage&quot;</span>, <span class="stringliteral">&quot;리뷰 변경사항이 저장되었습니다.&quot;</span>);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>        } <span class="keywordflow">catch</span> (ResponseStatusException e) {</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>            <span class="keywordflow">if</span> (e.getStatus() != HttpStatus.BAD_REQUEST &amp;&amp; e.getStatus() != HttpStatus.CONFLICT) <span class="keywordflow">throw</span> e;</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>            flash.addFlashAttribute(<span class="stringliteral">&quot;errorMessage&quot;</span>, e.getReason());</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>        } <span class="keywordflow">catch</span> (DataAccessException e) {</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>            <a class="code hl_variable" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a4f407580d2a1118d13e451f3fa1826bd">log</a>.error(<span class="stringliteral">&quot;Menu review persistence failed for menu &quot;</span> + menuId, e);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>            flash.addFlashAttribute(<span class="stringliteral">&quot;errorMessage&quot;</span>, <span class="stringliteral">&quot;리뷰를 저장하지 못했습니다. 잠시 후 다시 시도해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>        }</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        <span class="keywordflow">return</span> <span class="stringliteral">&quot;redirect:/menu/&quot;</span> + menuId;</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    }</div>
+</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span></div>
+<div class="foldopen" id="foldopen00131" data-start="{" data-end="}">
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">  131</a></span>    <span class="keyword">private</span> Integer <a class="code hl_function" href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">score</a>(String value) {</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        <span class="keywordflow">try</span> { <span class="keywordflow">return</span> Integer.valueOf(value); }</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>        <span class="keywordflow">catch</span> (NumberFormatException e) {</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> ResponseStatusException(HttpStatus.BAD_REQUEST, <span class="stringliteral">&quot;별점은 1~5점 중 선택해 주세요.&quot;</span>);</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        }</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    }</div>
+</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>}</div>
+</div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_html_a0691dff6aa80e66abc51a01da01d3509"><div class="ttname"><a href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a0691dff6aa80e66abc51a01da01d3509">org.zerock.controller.MenuPopupReviewController.modify</a></div><div class="ttdeci">String modify(@PathVariable(&quot;menuId&quot;) Long menuId, @PathVariable(&quot;reviewId&quot;) Long reviewId, @RequestParam(value=&quot;starScore&quot;, required=false) String score, @RequestParam(value=&quot;reviewText&quot;, required=false) String text, RedirectAttributes flash)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00078">MenuPopupReviewController.java:78</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_html_a13045bdf8495466933f2ac75a8b60d04"><div class="ttname"><a href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a13045bdf8495466933f2ac75a8b60d04">org.zerock.controller.MenuPopupReviewController.register</a></div><div class="ttdeci">String register(@PathVariable(&quot;menuId&quot;) Long menuId, @RequestParam(value=&quot;starScore&quot;, required=false) String score, @RequestParam(value=&quot;reviewText&quot;, required=false) String text, RedirectAttributes flash)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00059">MenuPopupReviewController.java:59</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_html_a25b2212412964ed8675007944a878186"><div class="ttname"><a href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a25b2212412964ed8675007944a878186">org.zerock.controller.MenuPopupReviewController.MenuPopupReviewController</a></div><div class="ttdeci">MenuPopupReviewController(MenuReviewService service)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00044">MenuPopupReviewController.java:44</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_html_a4f407580d2a1118d13e451f3fa1826bd"><div class="ttname"><a href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a4f407580d2a1118d13e451f3fa1826bd">org.zerock.controller.MenuPopupReviewController.log</a></div><div class="ttdeci">static final Logger log</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00029">MenuPopupReviewController.java:29</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_html_a69f8ae148a58306bb71a22acd1ca83f9"><div class="ttname"><a href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#a69f8ae148a58306bb71a22acd1ca83f9">org.zerock.controller.MenuPopupReviewController.change</a></div><div class="ttdeci">String change(Long menuId, RedirectAttributes flash, Runnable mutation)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00108">MenuPopupReviewController.java:108</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_html_ac527e8f276a692dde650fe517261a88a"><div class="ttname"><a href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac527e8f276a692dde650fe517261a88a">org.zerock.controller.MenuPopupReviewController.remove</a></div><div class="ttdeci">String remove(@PathVariable(&quot;menuId&quot;) Long menuId, @PathVariable(&quot;reviewId&quot;) Long reviewId, RedirectAttributes flash)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00094">MenuPopupReviewController.java:94</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_html_ac74fa81017f3d05679034c91f908c301"><div class="ttname"><a href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#ac74fa81017f3d05679034c91f908c301">org.zerock.controller.MenuPopupReviewController.service</a></div><div class="ttdeci">final MenuReviewService service</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00035">MenuPopupReviewController.java:35</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_html_af7c64bd9983190369ebdc055489f9c27"><div class="ttname"><a href="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html#af7c64bd9983190369ebdc055489f9c27">org.zerock.controller.MenuPopupReviewController.score</a></div><div class="ttdeci">Integer score(String value)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00131">MenuPopupReviewController.java:131</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1service_1_1_menu_review_service_html"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html">org.zerock.service.MenuReviewService</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_review_service_8java_source.html#l00013">MenuReviewService.java:13</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1service_1_1_menu_review_service_html_a017e5f21a871823e1196a3ab0ce0d81b"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html#a017e5f21a871823e1196a3ab0ce0d81b">org.zerock.service.MenuReviewService.remove</a></div><div class="ttdeci">void remove(Long menuId, Long reviewId)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1service_1_1_menu_review_service_html_a2d4ae335092d5da9d8c598091b0ce8ad"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html#a2d4ae335092d5da9d8c598091b0ce8ad">org.zerock.service.MenuReviewService.register</a></div><div class="ttdeci">void register(Long menuId, Integer score, String text)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1service_1_1_menu_review_service_html_aaa57efdf0719b5eb97066a4a7f8e2acb"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html#aaa57efdf0719b5eb97066a4a7f8e2acb">org.zerock.service.MenuReviewService.modify</a></div><div class="ttdeci">void modify(Long menuId, Long reviewId, Integer score, String text)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_5eb159725f84c66aafd839904a4acdd0.html">main</a></li><li class="navelem"><a href="dir_fd3f6763802dee1ad875f6c80eac0bda.html">java</a></li><li class="navelem"><a href="dir_daf7592b8ade76cad5a1e82d805df54b.html">org</a></li><li class="navelem"><a href="dir_c5810a85b6f22c3f1e9346166b9756db.html">zerock</a></li><li class="navelem"><a href="dir_2862c4e2e82b0e2693faa637ccf5becb.html">controller</a></li><li class="navelem"><a href="_menu_popup_review_controller_8java.html">MenuPopupReviewController.java</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

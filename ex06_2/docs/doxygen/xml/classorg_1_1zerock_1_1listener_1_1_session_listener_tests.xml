@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1listener_1_1_session_listener_tests" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::listener::SessionListenerTests</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1listener_1_1_session_listener_tests_1af5f9e152533b231800ae7ffb2b28a224" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.listener.SessionListenerTests.countsLiveSessionsWithoutCountingIdChangesAsNewVisitors</definition>
+        <argsstring>()</argsstring>
+        <name>countsLiveSessionsWithoutCountingIdChangesAsNewVisitors</name>
+        <qualifiedname>org.zerock.listener.SessionListenerTests.countsLiveSessionsWithoutCountingIdChangesAsNewVisitors</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>countsLiveSessionsWithoutCountingIdChangesAsNewVisitors 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: listener.contextInitialized, listener.sessionCreated, session.changeSessionId, assertEquals, <ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" kindref="member">SessionListener.getActiveUserCnt</ref>, listener.sessionDestroyed. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/listener/SessionListenerTests.java" line="26" column="18" bodyfile="src/test/java/org/zerock/listener/SessionListenerTests.java" bodystart="26" bodyend="39"/>
+        <references refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" compoundref="_session_listener_8java" startline="56" endline="59">org.zerock.listener.SessionListener.getActiveUserCnt</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1listener_1_1_session_listener_tests_1a6e1bafca0efa77fb9fe3211f79d19ed1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.listener.SessionListenerTests.concurrentSessionsRemainAccurateAndContextsAreIsolated</definition>
+        <argsstring>()</argsstring>
+        <name>concurrentSessionsRemainAccurateAndContextsAreIsolated</name>
+        <qualifiedname>org.zerock.listener.SessionListenerTests.concurrentSessionsRemainAccurateAndContextsAreIsolated</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>concurrentSessionsRemainAccurateAndContextsAreIsolated 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: listener.contextInitialized, Executors.newFixedThreadPool, events.add, work.add, pool.submit, listener.sessionCreated, future.get, assertEquals 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/listener/SessionListenerTests.java" line="47" column="18" bodyfile="src/test/java/org/zerock/listener/SessionListenerTests.java" bodystart="47" bodyend="72"/>
+        <references refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" compoundref="_session_listener_8java" startline="56" endline="59">org.zerock.listener.SessionListener.getActiveUserCnt</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener" kindref="compound">SessionListener</ref> 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1listener" kindref="compound">org.zerock.listener</ref>. 테스트 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.listener.SessionListenerTests</label>
+        <link refid="classorg_1_1zerock_1_1listener_1_1_session_listener_tests"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/listener/SessionListenerTests.java" line="20" column="7" bodyfile="src/test/java/org/zerock/listener/SessionListenerTests.java" bodystart="20" bodyend="73"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_tests_1a6e1bafca0efa77fb9fe3211f79d19ed1" prot="public" virt="non-virtual"><scope>org::zerock::listener::SessionListenerTests</scope><name>concurrentSessionsRemainAccurateAndContextsAreIsolated</name></member>
+      <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_tests_1af5f9e152533b231800ae7ffb2b28a224" prot="public" virt="non-virtual"><scope>org::zerock::listener::SessionListenerTests</scope><name>countsLiveSessionsWithoutCountingIdChangesAsNewVisitors</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

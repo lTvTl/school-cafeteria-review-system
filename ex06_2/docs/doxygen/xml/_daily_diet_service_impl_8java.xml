@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_daily_diet_service_impl_8java" kind="file" language="Java">
+    <compoundname>DailyDietServiceImpl.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.springframework.stereotype.Service</includes>
+    <includes local="no">org.zerock.domain.DailyDietVO</includes>
+    <includes local="no">org.zerock.mapper.DailyDietMapper</includes>
+    <includes local="no">lombok.AllArgsConstructor</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/DailyDietServiceImpl.java</label>
+        <link refid="_daily_diet_service_impl_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="6">
+        <label>lombok.AllArgsConstructor</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.stereotype.Service</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.DailyDietVO</label>
+      </node>
+      <node id="5">
+        <label>org.zerock.mapper.DailyDietMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl" prot="public">org::zerock::service::DailyDietServiceImpl</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Service;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyDietVO;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.DailyDietMapper;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.AllArgsConstructor;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal">@Service</highlight></codeline>
+<codeline lineno="16"><highlight class="normal">@AllArgsConstructor</highlight></codeline>
+<codeline lineno="17" refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl" kindref="compound">DailyDietServiceImpl</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" kindref="compound">DailyDietService</ref><sp/>{</highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl_1a4c5e768ee4f502876326e48855703f17" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper" kindref="compound">DailyDietMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl_1a4c5e768ee4f502876326e48855703f17" kindref="member">mapper</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="34" refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl_1afb93577c33184756a3579d0f2c5f0239" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;DailyDietVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl_1afb93577c33184756a3579d0f2c5f0239" kindref="member">getDietList</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>dayOffset,<sp/>String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl_1a4c5e768ee4f502876326e48855703f17" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper_1aabe4096169084883e2ab2107a3bf0e52" kindref="member">getDietList</ref>(dayOffset,<sp/>userid);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="37"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/DailyDietServiceImpl.java"/>
+  </compounddef>
+</doxygen>

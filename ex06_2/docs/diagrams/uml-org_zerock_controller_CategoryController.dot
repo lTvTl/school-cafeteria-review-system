@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_CategoryController" [label="org.zerock.controller\nCategoryController\n- service: MenuService\n+ category(type: String, model: Model, response: HttpServletResponse): String"];
+"org_zerock_service_MenuService" [label="org.zerock.service.MenuService"];
+"org_zerock_domain_MenuCategory" [label="org.zerock.domain.MenuCategory"];
+"org_zerock_controller_CategoryController" -> "org_zerock_service_MenuService" [label="멤버 연관"];
+"org_zerock_controller_CategoryController" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+}

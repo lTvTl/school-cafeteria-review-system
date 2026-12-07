@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_MenuPopupReviewController" [label="org.zerock.controller\nMenuPopupReviewController\n- log: Logger {static}\n- service: MenuReviewService\n+ MenuPopupReviewController(service: MenuReviewService): 생성자\n+ register(menuId: Long, score: String, text: String, flash: RedirectAttributes): String\n+ modify(menuId: Long, reviewId: Long, score: String, text: String, flash: RedirectAttributes): String\n+ remove(menuId: Long, reviewId: Long, flash: RedirectAttributes): String\n- change(menuId: Long, flash: RedirectAttributes, mutation: Runnable): String\n- score(value: String): Integer"];
+"org_zerock_service_MenuReviewService" [label="org.zerock.service.MenuReviewService"];
+"org_zerock_controller_MenuControllerTest" [label="org.zerock.controller.MenuControllerTest"];
+"org_zerock_controller_MenuPopupReviewController" -> "org_zerock_service_MenuReviewService" [label="생성자 전달"];
+"org_zerock_controller_MenuControllerTest" -> "org_zerock_controller_MenuPopupReviewController" [label="메서드 호출"];
+}

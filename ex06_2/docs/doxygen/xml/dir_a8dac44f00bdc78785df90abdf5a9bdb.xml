@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_a8dac44f00bdc78785df90abdf5a9bdb" kind="dir">
+    <compoundname>src/main/java/org/zerock/service</compoundname>
+    <innerfile refid="_actual_menu_service_8java">ActualMenuService.java</innerfile>
+    <innerfile refid="_board_service_8java">BoardService.java</innerfile>
+    <innerfile refid="_board_service_impl_8java">BoardServiceImpl.java</innerfile>
+    <innerfile refid="_bookmark_service_8java">BookmarkService.java</innerfile>
+    <innerfile refid="_bookmark_service_impl_8java">BookmarkServiceImpl.java</innerfile>
+    <innerfile refid="_daily_diet_service_8java">DailyDietService.java</innerfile>
+    <innerfile refid="_daily_diet_service_impl_8java">DailyDietServiceImpl.java</innerfile>
+    <innerfile refid="_daily_review_service_8java">DailyReviewService.java</innerfile>
+    <innerfile refid="_daily_review_service_impl_8java">DailyReviewServiceImpl.java</innerfile>
+    <innerfile refid="_member_service_8java">MemberService.java</innerfile>
+    <innerfile refid="_member_service_impl_8java">MemberServiceImpl.java</innerfile>
+    <innerfile refid="_menu_review_service_8java">MenuReviewService.java</innerfile>
+    <innerfile refid="_menu_review_service_impl_8java">MenuReviewServiceImpl.java</innerfile>
+    <innerfile refid="_menu_service_8java">MenuService.java</innerfile>
+    <innerfile refid="_menu_service_impl_8java">MenuServiceImpl.java</innerfile>
+    <innerfile refid="_reply_service_8java">ReplyService.java</innerfile>
+    <innerfile refid="_reply_service_impl_8java">ReplyServiceImpl.java</innerfile>
+    <innerfile refid="_school_menu_import_8java">SchoolMenuImport.java</innerfile>
+    <innerfile refid="_school_menu_week_8java">SchoolMenuWeek.java</innerfile>
+    <innerfile refid="_user_management_service_8java">UserManagementService.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/main/java/org/zerock/service/"/>
+  </compounddef>
+</doxygen>

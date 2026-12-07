@@ -1,0 +1,5 @@
+<map id="org.zerock.menu.StubMenuMapper" name="org.zerock.menu.StubMenuMapper">
+<area shape="rect" id="Node000001" title="Test fixture only: production always uses MyBatis and Oracle." alt="" coords="5,208,203,464"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,5,203,160"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,172,107,208,102,208,104,177"/>
+</map>

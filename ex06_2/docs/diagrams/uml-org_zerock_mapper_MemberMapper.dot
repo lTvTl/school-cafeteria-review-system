@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_MemberMapper" [label="org.zerock.mapper\n«interface» MemberMapper\n+ read(userid: String): MemberVO\n+ checkId(userid: String): int\n+ insertMember(member: MemberVO): int\n+ insertAuth(auth: AuthVO): int\n+ updateMember(member: MemberVO): int"];
+"org_zerock_security_CustomUserDetailsService" [label="org.zerock.security.CustomUserDetailsService"];
+"org_zerock_service_MemberServiceImpl" [label="org.zerock.service.MemberServiceImpl"];
+"org_zerock_security_CustomUserDetailsService" -> "org_zerock_mapper_MemberMapper" [label="의존성 주입"];
+"org_zerock_service_MemberServiceImpl" -> "org_zerock_mapper_MemberMapper" [label="의존성 주입"];
+}

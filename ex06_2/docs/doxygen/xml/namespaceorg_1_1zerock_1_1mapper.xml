@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="namespaceorg_1_1zerock_1_1mapper" kind="namespace" language="Java">
+    <compoundname>org::zerock::mapper</compoundname>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper" prot="public">org::zerock::mapper::AdminMenuCategoryMapper</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper" prot="public">org::zerock::mapper::BoardAttachMapper</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper" prot="public">org::zerock::mapper::BoardMapper</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" prot="public">org::zerock::mapper::BookmarkMapper</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test" prot="public">org::zerock::mapper::BookmarkMapperXmlTest</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper" prot="public">org::zerock::mapper::DailyDietMapper</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper_tests" prot="public">org::zerock::mapper::DailyDietMapperTests</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" prot="public">org::zerock::mapper::DailyReviewMapper</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_xml_test" prot="public">org::zerock::mapper::DailyReviewMapperXmlTest</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" prot="public">org::zerock::mapper::MemberMapper</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" prot="public">org::zerock::mapper::MenuMapper</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test" prot="public">org::zerock::mapper::MenuMapperXmlTest</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" prot="public">org::zerock::mapper::MenuReviewMapper</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests" prot="public">org::zerock::mapper::MenuReviewMapperTests</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_xml_test" prot="public">org::zerock::mapper::MenuReviewMapperXmlTest</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" prot="public">org::zerock::mapper::PreferredMenuMapper</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper" prot="public">org::zerock::mapper::ReplyMapper</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/main/java/org/zerock/mapper/AdminMenuCategoryMapper.java" line="1" column="15"/>
+  </compounddef>
+</doxygen>

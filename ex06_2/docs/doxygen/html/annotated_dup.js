@@ -1,0 +1,126 @@
+var annotated_dup =
+[
+    [ "org", null, [
+      [ "zerock", null, [
+        [ "controller", "namespaceorg_1_1zerock_1_1controller.html", [
+          [ "ActualMenuController", "classorg_1_1zerock_1_1controller_1_1_actual_menu_controller.html", "classorg_1_1zerock_1_1controller_1_1_actual_menu_controller" ],
+          [ "AdminController", "classorg_1_1zerock_1_1controller_1_1_admin_controller.html", "classorg_1_1zerock_1_1controller_1_1_admin_controller" ],
+          [ "AdminControllerTests", "classorg_1_1zerock_1_1controller_1_1_admin_controller_tests.html", "classorg_1_1zerock_1_1controller_1_1_admin_controller_tests" ],
+          [ "AdminMenuCategoryController", "classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller.html", "classorg_1_1zerock_1_1controller_1_1_admin_menu_category_controller" ],
+          [ "BoardController", "classorg_1_1zerock_1_1controller_1_1_board_controller.html", "classorg_1_1zerock_1_1controller_1_1_board_controller" ],
+          [ "BookmarkController", "classorg_1_1zerock_1_1controller_1_1_bookmark_controller.html", "classorg_1_1zerock_1_1controller_1_1_bookmark_controller" ],
+          [ "BookmarkControllerTest", "classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test.html", "classorg_1_1zerock_1_1controller_1_1_bookmark_controller_test" ],
+          [ "CategoryController", "classorg_1_1zerock_1_1controller_1_1_category_controller.html", "classorg_1_1zerock_1_1controller_1_1_category_controller" ],
+          [ "CategoryControllerTest", "classorg_1_1zerock_1_1controller_1_1_category_controller_test.html", "classorg_1_1zerock_1_1controller_1_1_category_controller_test" ],
+          [ "CommonController", "classorg_1_1zerock_1_1controller_1_1_common_controller.html", "classorg_1_1zerock_1_1controller_1_1_common_controller" ],
+          [ "ContentReportController", "classorg_1_1zerock_1_1controller_1_1_content_report_controller.html", "classorg_1_1zerock_1_1controller_1_1_content_report_controller" ],
+          [ "DailyReviewController", "classorg_1_1zerock_1_1controller_1_1_daily_review_controller.html", "classorg_1_1zerock_1_1controller_1_1_daily_review_controller" ],
+          [ "DailyReviewControllerTest", "classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test.html", "classorg_1_1zerock_1_1controller_1_1_daily_review_controller_test" ],
+          [ "HomeController", "classorg_1_1zerock_1_1controller_1_1_home_controller.html", "classorg_1_1zerock_1_1controller_1_1_home_controller" ],
+          [ "HomeControllerTests", "classorg_1_1zerock_1_1controller_1_1_home_controller_tests.html", "classorg_1_1zerock_1_1controller_1_1_home_controller_tests" ],
+          [ "MemberController", "classorg_1_1zerock_1_1controller_1_1_member_controller.html", "classorg_1_1zerock_1_1controller_1_1_member_controller" ],
+          [ "MenuController", "classorg_1_1zerock_1_1controller_1_1_menu_controller.html", "classorg_1_1zerock_1_1controller_1_1_menu_controller" ],
+          [ "MenuControllerTest", "classorg_1_1zerock_1_1controller_1_1_menu_controller_test.html", "classorg_1_1zerock_1_1controller_1_1_menu_controller_test" ],
+          [ "MenuPopupReviewController", "classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller.html", "classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller" ],
+          [ "PreferredMenuController", "classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller.html", "classorg_1_1zerock_1_1controller_1_1_preferred_menu_controller" ],
+          [ "ReplyController", "classorg_1_1zerock_1_1controller_1_1_reply_controller.html", "classorg_1_1zerock_1_1controller_1_1_reply_controller" ],
+          [ "UploadController", "classorg_1_1zerock_1_1controller_1_1_upload_controller.html", "classorg_1_1zerock_1_1controller_1_1_upload_controller" ],
+          [ "UserManagementController", "classorg_1_1zerock_1_1controller_1_1_user_management_controller.html", "classorg_1_1zerock_1_1controller_1_1_user_management_controller" ]
+        ] ],
+        [ "domain", "namespaceorg_1_1zerock_1_1domain.html", [
+          [ "AttachFileDTO", "classorg_1_1zerock_1_1domain_1_1_attach_file_d_t_o.html", "classorg_1_1zerock_1_1domain_1_1_attach_file_d_t_o" ],
+          [ "AuthVO", "classorg_1_1zerock_1_1domain_1_1_auth_v_o.html", "classorg_1_1zerock_1_1domain_1_1_auth_v_o" ],
+          [ "BoardAttachVO", "classorg_1_1zerock_1_1domain_1_1_board_attach_v_o.html", "classorg_1_1zerock_1_1domain_1_1_board_attach_v_o" ],
+          [ "BoardVO", "classorg_1_1zerock_1_1domain_1_1_board_v_o.html", "classorg_1_1zerock_1_1domain_1_1_board_v_o" ],
+          [ "BookmarkStatus", "classorg_1_1zerock_1_1domain_1_1_bookmark_status.html", "classorg_1_1zerock_1_1domain_1_1_bookmark_status" ],
+          [ "BookmarkVO", "classorg_1_1zerock_1_1domain_1_1_bookmark_v_o.html", "classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" ],
+          [ "Criteria", "classorg_1_1zerock_1_1domain_1_1_criteria.html", "classorg_1_1zerock_1_1domain_1_1_criteria" ],
+          [ "DailyDietVO", "classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o.html", "classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" ],
+          [ "DailyReviewPage", "classorg_1_1zerock_1_1domain_1_1_daily_review_page.html", "classorg_1_1zerock_1_1domain_1_1_daily_review_page" ],
+          [ "DailyReviewSummary", "classorg_1_1zerock_1_1domain_1_1_daily_review_summary.html", "classorg_1_1zerock_1_1domain_1_1_daily_review_summary" ],
+          [ "DailyReviewVO", "classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html", "classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" ],
+          [ "MemberVO", "classorg_1_1zerock_1_1domain_1_1_member_v_o.html", "classorg_1_1zerock_1_1domain_1_1_member_v_o" ],
+          [ "MenuCategory", "enumorg_1_1zerock_1_1domain_1_1_menu_category.html", "enumorg_1_1zerock_1_1domain_1_1_menu_category" ],
+          [ "MenuReviewPage", "classorg_1_1zerock_1_1domain_1_1_menu_review_page.html", "classorg_1_1zerock_1_1domain_1_1_menu_review_page" ],
+          [ "MenuReviewSummary", "classorg_1_1zerock_1_1domain_1_1_menu_review_summary.html", "classorg_1_1zerock_1_1domain_1_1_menu_review_summary" ],
+          [ "MenuReviewVO", "classorg_1_1zerock_1_1domain_1_1_menu_review_v_o.html", "classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" ],
+          [ "MenuVO", "classorg_1_1zerock_1_1domain_1_1_menu_v_o.html", "classorg_1_1zerock_1_1domain_1_1_menu_v_o" ],
+          [ "PageDTO", "classorg_1_1zerock_1_1domain_1_1_page_d_t_o.html", "classorg_1_1zerock_1_1domain_1_1_page_d_t_o" ],
+          [ "PendingMenuVO", "classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o.html", "classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o" ],
+          [ "PreferredMenuVO", "classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o.html", "classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o" ],
+          [ "ReplyPageDTO", "classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o.html", "classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o" ],
+          [ "ReplyVO", "classorg_1_1zerock_1_1domain_1_1_reply_v_o.html", "classorg_1_1zerock_1_1domain_1_1_reply_v_o" ]
+        ] ],
+        [ "listener", "namespaceorg_1_1zerock_1_1listener.html", [
+          [ "SessionListener", "classorg_1_1zerock_1_1listener_1_1_session_listener.html", "classorg_1_1zerock_1_1listener_1_1_session_listener" ],
+          [ "SessionListenerTests", "classorg_1_1zerock_1_1listener_1_1_session_listener_tests.html", "classorg_1_1zerock_1_1listener_1_1_session_listener_tests" ]
+        ] ],
+        [ "mapper", "namespaceorg_1_1zerock_1_1mapper.html", [
+          [ "AdminMenuCategoryMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper" ],
+          [ "BoardAttachMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper" ],
+          [ "BoardMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper" ],
+          [ "BookmarkMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" ],
+          [ "BookmarkMapperXmlTest", "classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test.html", "classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test" ],
+          [ "DailyDietMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper" ],
+          [ "DailyDietMapperTests", "classorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper_tests.html", "classorg_1_1zerock_1_1mapper_1_1_daily_diet_mapper_tests" ],
+          [ "DailyReviewMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" ],
+          [ "DailyReviewMapperXmlTest", "classorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_xml_test.html", "classorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_xml_test" ],
+          [ "MemberMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" ],
+          [ "MenuMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" ],
+          [ "MenuMapperXmlTest", "classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test.html", "classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test" ],
+          [ "MenuReviewMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper" ],
+          [ "MenuReviewMapperTests", "classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests.html", "classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_tests" ],
+          [ "MenuReviewMapperXmlTest", "classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_xml_test.html", "classorg_1_1zerock_1_1mapper_1_1_menu_review_mapper_xml_test" ],
+          [ "PreferredMenuMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" ],
+          [ "ReplyMapper", "interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html", "interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper" ]
+        ] ],
+        [ "menu", "namespaceorg_1_1zerock_1_1menu.html", [
+          [ "StubMenuMapper", "classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper.html", "classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" ]
+        ] ],
+        [ "security", "namespaceorg_1_1zerock_1_1security.html", [
+          [ "domain", "namespaceorg_1_1zerock_1_1security_1_1domain.html", [
+            [ "CustomUser", "classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user.html", "classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user" ]
+          ] ],
+          [ "AdminRoleRefreshFilter", "classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter.html", "classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter" ],
+          [ "CustomAccessDeniedHandler", "classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler.html", "classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler" ],
+          [ "CustomLoginSuccessHandler", "classorg_1_1zerock_1_1security_1_1_custom_login_success_handler.html", "classorg_1_1zerock_1_1security_1_1_custom_login_success_handler" ],
+          [ "CustomNoOpPasswordEncoder", "classorg_1_1zerock_1_1security_1_1_custom_no_op_password_encoder.html", "classorg_1_1zerock_1_1security_1_1_custom_no_op_password_encoder" ],
+          [ "CustomUserDetailsService", "classorg_1_1zerock_1_1security_1_1_custom_user_details_service.html", "classorg_1_1zerock_1_1security_1_1_custom_user_details_service" ],
+          [ "MemberTests", "classorg_1_1zerock_1_1security_1_1_member_tests.html", "classorg_1_1zerock_1_1security_1_1_member_tests" ],
+          [ "MenuReviewSecurityTests", "classorg_1_1zerock_1_1security_1_1_menu_review_security_tests.html", "classorg_1_1zerock_1_1security_1_1_menu_review_security_tests" ]
+        ] ],
+        [ "service", "namespaceorg_1_1zerock_1_1service.html", [
+          [ "ActualMenuService", "classorg_1_1zerock_1_1service_1_1_actual_menu_service.html", "classorg_1_1zerock_1_1service_1_1_actual_menu_service" ],
+          [ "BoardService", "interfaceorg_1_1zerock_1_1service_1_1_board_service.html", "interfaceorg_1_1zerock_1_1service_1_1_board_service" ],
+          [ "BoardServiceImpl", "classorg_1_1zerock_1_1service_1_1_board_service_impl.html", "classorg_1_1zerock_1_1service_1_1_board_service_impl" ],
+          [ "BookmarkBrowserIT", "classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t.html", "classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t" ],
+          [ "BookmarkOracleIT", "classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t.html", "classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t" ],
+          [ "BookmarkService", "interfaceorg_1_1zerock_1_1service_1_1_bookmark_service.html", "interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" ],
+          [ "BookmarkServiceImpl", "classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html", "classorg_1_1zerock_1_1service_1_1_bookmark_service_impl" ],
+          [ "BookmarkServiceTest", "classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html", "classorg_1_1zerock_1_1service_1_1_bookmark_service_test" ],
+          [ "DailyDietService", "interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service.html", "interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" ],
+          [ "DailyDietServiceImpl", "classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl.html", "classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl" ],
+          [ "DailyReviewBrowserIT", "classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t.html", "classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t" ],
+          [ "DailyReviewOracleIT", "classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t.html", "classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" ],
+          [ "DailyReviewService", "interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html", "interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" ],
+          [ "DailyReviewServiceImpl", "classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html", "classorg_1_1zerock_1_1service_1_1_daily_review_service_impl" ],
+          [ "DailyReviewServiceTest", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test" ],
+          [ "MemberService", "interfaceorg_1_1zerock_1_1service_1_1_member_service.html", "interfaceorg_1_1zerock_1_1service_1_1_member_service" ],
+          [ "MemberServiceImpl", "classorg_1_1zerock_1_1service_1_1_member_service_impl.html", "classorg_1_1zerock_1_1service_1_1_member_service_impl" ],
+          [ "MenuReviewHttpIT", "classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t.html", "classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" ],
+          [ "MenuReviewOracleIT", "classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html", "classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" ],
+          [ "MenuReviewService", "interfaceorg_1_1zerock_1_1service_1_1_menu_review_service.html", "interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" ],
+          [ "MenuReviewServiceImpl", "classorg_1_1zerock_1_1service_1_1_menu_review_service_impl.html", "classorg_1_1zerock_1_1service_1_1_menu_review_service_impl" ],
+          [ "MenuReviewServiceTest", "classorg_1_1zerock_1_1service_1_1_menu_review_service_test.html", "classorg_1_1zerock_1_1service_1_1_menu_review_service_test" ],
+          [ "MenuService", "interfaceorg_1_1zerock_1_1service_1_1_menu_service.html", "interfaceorg_1_1zerock_1_1service_1_1_menu_service" ],
+          [ "MenuServiceImpl", "classorg_1_1zerock_1_1service_1_1_menu_service_impl.html", "classorg_1_1zerock_1_1service_1_1_menu_service_impl" ],
+          [ "MenuServiceTest", "classorg_1_1zerock_1_1service_1_1_menu_service_test.html", "classorg_1_1zerock_1_1service_1_1_menu_service_test" ],
+          [ "ReplyService", "interfaceorg_1_1zerock_1_1service_1_1_reply_service.html", "interfaceorg_1_1zerock_1_1service_1_1_reply_service" ],
+          [ "ReplyServiceImpl", "classorg_1_1zerock_1_1service_1_1_reply_service_impl.html", "classorg_1_1zerock_1_1service_1_1_reply_service_impl" ],
+          [ "SchoolMenuImport", "classorg_1_1zerock_1_1service_1_1_school_menu_import.html", "classorg_1_1zerock_1_1service_1_1_school_menu_import" ],
+          [ "SchoolMenuWeek", "classorg_1_1zerock_1_1service_1_1_school_menu_week.html", "classorg_1_1zerock_1_1service_1_1_school_menu_week" ],
+          [ "UserManagementService", "classorg_1_1zerock_1_1service_1_1_user_management_service.html", "classorg_1_1zerock_1_1service_1_1_user_management_service" ]
+        ] ]
+      ] ]
+    ] ]
+];

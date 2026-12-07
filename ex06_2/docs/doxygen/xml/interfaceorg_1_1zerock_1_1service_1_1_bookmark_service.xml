@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kind="interface" language="Java" prot="public">
+    <compoundname>org::zerock::service::BookmarkService</compoundname>
+    <derivedcompoundref refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl" prot="public" virt="non-virtual">org.zerock.service.BookmarkServiceImpl</derivedcompoundref>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1aa9645e5dd8ffdcfd062852a9b768e751" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref></type>
+        <definition>BookmarkStatus org.zerock.service.BookmarkService.add</definition>
+        <argsstring>(Long menuId)</argsstring>
+        <name>add</name>
+        <qualifiedname>org.zerock.service.BookmarkService.add</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a9f88fa4c7fdd590b28f21e8ca74c79da">add</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: add에서 데이터를 추가한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>메뉴 번호, 현재 사용자 북마크 여부, DB에서 계산한 북마크 개수. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/BookmarkService.java" line="20" column="20"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" compoundref="_bookmark_controller_8java" startline="55" endline="55">org.zerock.controller.BookmarkController.add</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1adbd036417519990b9bf4e15f7ca7c06b" compoundref="_bookmark_oracle_i_t_8java" startline="107" endline="112">org.zerock.service.BookmarkOracleIT.addRemoveAndRepeatedRequestsKeepAuthoritativeCount</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a9f82df278f1564863abd95216065ff31" compoundref="_bookmark_oracle_i_t_8java" startline="166" endline="174">org.zerock.service.BookmarkOracleIT.bookmarkDoesNotChangeFoodReviewsAndDietReadsTheSameState</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1aa32c4ae69b3db42a83b5a8147986a73a" compoundref="_bookmark_oracle_i_t_8java" startline="142" endline="146">org.zerock.service.BookmarkOracleIT.uniqueConstraintStopsOutOfServiceDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1ad1bdfa900ec7ca8918ecd1405fd3cb09" compoundref="_bookmark_oracle_i_t_8java" startline="118" endline="127">org.zerock.service.BookmarkOracleIT.usersAreIndependentAndCategoryLoadsBothStateAndCount</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1af1b9924f701e2e6ebca4aa4efe9b4a10" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref></type>
+        <definition>BookmarkStatus org.zerock.service.BookmarkService.remove</definition>
+        <argsstring>(Long menuId)</argsstring>
+        <name>remove</name>
+        <qualifiedname>org.zerock.service.BookmarkService.remove</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ae5b02abe420ceb69b45bc26cf4080a22">remove</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: 대상 데이터를 삭제한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>메뉴 번호, 현재 사용자 북마크 여부, DB에서 계산한 북마크 개수. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/BookmarkService.java" line="28" column="20"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1adbd036417519990b9bf4e15f7ca7c06b" compoundref="_bookmark_oracle_i_t_8java" startline="107" endline="112">org.zerock.service.BookmarkOracleIT.addRemoveAndRepeatedRequestsKeepAuthoritativeCount</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a9f82df278f1564863abd95216065ff31" compoundref="_bookmark_oracle_i_t_8java" startline="166" endline="174">org.zerock.service.BookmarkOracleIT.bookmarkDoesNotChangeFoodReviewsAndDietReadsTheSameState</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a364a2f668abe652ab71e60493eee0222" compoundref="_bookmark_oracle_i_t_8java" startline="208" endline="211">org.zerock.service.BookmarkOracleIT.concurrentDifferentUsersAndMixedMutationsKeepCount</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" compoundref="_bookmark_controller_8java" startline="65" endline="65">org.zerock.controller.BookmarkController.remove</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1ad1bdfa900ec7ca8918ecd1405fd3cb09" compoundref="_bookmark_oracle_i_t_8java" startline="118" endline="127">org.zerock.service.BookmarkOracleIT.usersAreIndependentAndCategoryLoadsBothStateAndCount</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1acc1e0a1d0df31a7952525565eab72689" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref></type>
+        <definition>BookmarkStatus org.zerock.service.BookmarkService.getStatus</definition>
+        <argsstring>(Long menuId)</argsstring>
+        <name>getStatus</name>
+        <qualifiedname>org.zerock.service.BookmarkService.getStatus</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a0d58ec54c2212ab8048426370e9f9d39">getStatus</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: 메뉴의 현재 북마크 상태를 조회한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>메뉴 번호, 현재 사용자 북마크 여부, DB에서 계산한 북마크 개수. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/BookmarkService.java" line="36" column="20"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1ad1bdfa900ec7ca8918ecd1405fd3cb09" compoundref="_bookmark_oracle_i_t_8java" startline="118" endline="127">org.zerock.service.BookmarkOracleIT.usersAreIndependentAndCategoryLoadsBothStateAndCount</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1a9f880a90da33d7d118952d0c258aa6fb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kindref="compound">BookmarkVO</ref> &gt;</type>
+        <definition>List&lt; BookmarkVO &gt; org.zerock.service.BookmarkService.getMyBookmarks</definition>
+        <argsstring>()</argsstring>
+        <name>getMyBookmarks</name>
+        <qualifiedname>org.zerock.service.BookmarkService.getMyBookmarks</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a61dbf3a705e9159f7b7675054b87905b">getMyBookmarks</reimplementedby>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: 현재 로그인 사용자의 북마크 목록을 조회한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <simplesect kind="return"><para>조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/BookmarkService.java" line="43" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1adbd036417519990b9bf4e15f7ca7c06b" compoundref="_bookmark_oracle_i_t_8java" startline="107" endline="112">org.zerock.service.BookmarkOracleIT.addRemoveAndRepeatedRequestsKeepAuthoritativeCount</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>메뉴 북마크 계약을 선언하는 인터페이스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>org.zerock.service.BookmarkService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.BookmarkServiceImpl</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.BookmarkService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/BookmarkService.java" line="12" column="18" bodyfile="src/main/java/org/zerock/service/BookmarkService.java" bodystart="12" bodyend="44"/>
+    <listofallmembers>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1aa9645e5dd8ffdcfd062852a9b768e751" prot="public" virt="non-virtual"><scope>org::zerock::service::BookmarkService</scope><name>add</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1a9f880a90da33d7d118952d0c258aa6fb" prot="public" virt="non-virtual"><scope>org::zerock::service::BookmarkService</scope><name>getMyBookmarks</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1acc1e0a1d0df31a7952525565eab72689" prot="public" virt="non-virtual"><scope>org::zerock::service::BookmarkService</scope><name>getStatus</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1af1b9924f701e2e6ebca4aa4efe9b4a10" prot="public" virt="non-virtual"><scope>org::zerock::service::BookmarkService</scope><name>remove</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

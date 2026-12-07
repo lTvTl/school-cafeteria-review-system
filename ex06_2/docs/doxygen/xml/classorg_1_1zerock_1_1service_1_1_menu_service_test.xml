@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_menu_service_test" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::MenuServiceTest</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kindref="compound">StubMenuMapper</ref></type>
+        <definition>StubMenuMapper org.zerock.service.MenuServiceTest.mapper</definition>
+        <argsstring></argsstring>
+        <name>mapper</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.mapper</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mapper: <ref refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper" kindref="compound">StubMenuMapper</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="30" column="24" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="30" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a54253be030126841740ac16cf72ee554" compoundref="_menu_service_test_8java" startline="112" endline="133">org.zerock.service.MenuServiceTest.bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1adbc0cf9f2c5566fc5e70c2d78286fd73" compoundref="_menu_service_test_8java" startline="99" endline="104">org.zerock.service.MenuServiceTest.categoryReadsAuthenticatedBookmarkStateInOneQuery</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a140f278e9df5c3dc2528c7bf74690747" compoundref="_menu_service_test_8java" startline="69" endline="79">org.zerock.service.MenuServiceTest.listDetailAndCountUseSameMenuIdentifier</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a014da80e03a590d53713e661b2ba268d" compoundref="_menu_service_test_8java" startline="55" endline="61">org.zerock.service.MenuServiceTest.rejectsInvalidCodesBeforeBothQueries</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ac393b93cf6fba724b34da2e34c2fe4a7" compoundref="_menu_service_test_8java" startline="87" endline="92">org.zerock.service.MenuServiceTest.rejectsInvalidMenuIdsWithoutQuery</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a3433f509c5e5f2f2b5dfb2f23318a80b" compoundref="_menu_service_test_8java" startline="43" endline="47">org.zerock.service.MenuServiceTest.setUp</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" kindref="compound">MenuServiceImpl</ref></type>
+        <definition>MenuServiceImpl org.zerock.service.MenuServiceTest.service</definition>
+        <argsstring></argsstring>
+        <name>service</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.service</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>service: service 테스트 상태 또는 검증 입력(MenuServiceImpl). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="35" column="25" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="35" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a54253be030126841740ac16cf72ee554" compoundref="_menu_service_test_8java" startline="112" endline="133">org.zerock.service.MenuServiceTest.bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1adbc0cf9f2c5566fc5e70c2d78286fd73" compoundref="_menu_service_test_8java" startline="99" endline="104">org.zerock.service.MenuServiceTest.categoryReadsAuthenticatedBookmarkStateInOneQuery</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a140f278e9df5c3dc2528c7bf74690747" compoundref="_menu_service_test_8java" startline="69" endline="79">org.zerock.service.MenuServiceTest.listDetailAndCountUseSameMenuIdentifier</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a014da80e03a590d53713e661b2ba268d" compoundref="_menu_service_test_8java" startline="55" endline="61">org.zerock.service.MenuServiceTest.rejectsInvalidCodesBeforeBothQueries</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ac393b93cf6fba724b34da2e34c2fe4a7" compoundref="_menu_service_test_8java" startline="87" endline="92">org.zerock.service.MenuServiceTest.rejectsInvalidMenuIdsWithoutQuery</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a3433f509c5e5f2f2b5dfb2f23318a80b" compoundref="_menu_service_test_8java" startline="43" endline="47">org.zerock.service.MenuServiceTest.setUp</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aa13d9eb8d91fb2322b79e64e4534dea5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuServiceTest.clearSecurity</definition>
+        <argsstring>()</argsstring>
+        <name>clearSecurity</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.clearSecurity</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_test" kindref="compound">MenuServiceTest</ref>: clearSecurity에서 테스트 실행 후 상태 또는 자원을 정리한다.</para>
+<para>본문에서 호출하는 주요 처리: SecurityContextHolder.clearContext. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="25" column="14" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="25" bodyend="25"/>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a3433f509c5e5f2f2b5dfb2f23318a80b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuServiceTest.setUp</definition>
+        <argsstring>()</argsstring>
+        <name>setUp</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.setUp</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_test" kindref="compound">MenuServiceTest</ref>: setUp에서 테스트 실행에 필요한 상태와 의존 객체를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: service.setMapper. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="43" column="13" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="43" bodyend="47"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" compoundref="_menu_service_test_8java" startline="30">org.zerock.service.MenuServiceTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" compoundref="_menu_service_test_8java" startline="35">org.zerock.service.MenuServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a014da80e03a590d53713e661b2ba268d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuServiceTest.rejectsInvalidCodesBeforeBothQueries</definition>
+        <argsstring>()</argsstring>
+        <name>rejectsInvalidCodesBeforeBothQueries</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.rejectsInvalidCodesBeforeBothQueries</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>rejectsInvalidCodesBeforeBothQueries 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: assertThrows, service.getListByCategory, service.getCountByCategory, assertEquals. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="55" column="13" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="55" bodyend="61"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a0720c522b459ee5a273cf083ac5084d0" compoundref="_menu_service_impl_8java" startline="83" endline="86">org.zerock.service.MenuServiceImpl.getCountByCategory</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a4211a6136afa4557b2340902fe70a72a" compoundref="_menu_service_impl_8java" startline="52" endline="57">org.zerock.service.MenuServiceImpl.getListByCategory</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" compoundref="_menu_service_test_8java" startline="30">org.zerock.service.MenuServiceTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" compoundref="_menu_service_test_8java" startline="35">org.zerock.service.MenuServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a140f278e9df5c3dc2528c7bf74690747" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuServiceTest.listDetailAndCountUseSameMenuIdentifier</definition>
+        <argsstring>()</argsstring>
+        <name>listDetailAndCountUseSameMenuIdentifier</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.listDetailAndCountUseSameMenuIdentifier</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>listDetailAndCountUseSameMenuIdentifier 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: row.setMenuId, row.setCategory, mapper.rows.add, assertEquals, service.getList().size, service.getList, assertSame, service.get 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="69" column="13" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="69" bodyend="79"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ab681920214a502a948b8d8417ef2bb67" compoundref="_menu_service_impl_8java" startline="68" endline="73">org.zerock.service.MenuServiceImpl.get</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a0720c522b459ee5a273cf083ac5084d0" compoundref="_menu_service_impl_8java" startline="83" endline="86">org.zerock.service.MenuServiceImpl.getCountByCategory</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a97c7afac803d83cdefa66951b78e1fe8" compoundref="_menu_service_impl_8java" startline="40" endline="42">org.zerock.service.MenuServiceImpl.getList</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" compoundref="_menu_service_test_8java" startline="30">org.zerock.service.MenuServiceTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" compoundref="_stub_menu_mapper_8java" startline="21">org.zerock.menu.StubMenuMapper.rows</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" compoundref="_menu_service_test_8java" startline="35">org.zerock.service.MenuServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ac393b93cf6fba724b34da2e34c2fe4a7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuServiceTest.rejectsInvalidMenuIdsWithoutQuery</definition>
+        <argsstring>()</argsstring>
+        <name>rejectsInvalidMenuIdsWithoutQuery</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.rejectsInvalidMenuIdsWithoutQuery</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>rejectsInvalidMenuIdsWithoutQuery 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: assertThrows, service.get, assertEquals. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="87" column="13" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="87" bodyend="92"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ab681920214a502a948b8d8417ef2bb67" compoundref="_menu_service_impl_8java" startline="68" endline="73">org.zerock.service.MenuServiceImpl.get</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" compoundref="_menu_service_test_8java" startline="30">org.zerock.service.MenuServiceTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" compoundref="_menu_service_test_8java" startline="35">org.zerock.service.MenuServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1adbc0cf9f2c5566fc5e70c2d78286fd73" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuServiceTest.categoryReadsAuthenticatedBookmarkStateInOneQuery</definition>
+        <argsstring>()</argsstring>
+        <name>categoryReadsAuthenticatedBookmarkStateInOneQuery</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.categoryReadsAuthenticatedBookmarkStateInOneQuery</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>categoryReadsAuthenticatedBookmarkStateInOneQuery 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: SecurityContextHolder.clearContext, service.getListByCategory, assertNull, assertEquals, SecurityContextHolder.getContext().setAuthentication, SecurityContextHolder.getContext, java.util.Collections.emptyList. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="99" column="14" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="99" bodyend="104"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a4211a6136afa4557b2340902fe70a72a" compoundref="_menu_service_impl_8java" startline="52" endline="57">org.zerock.service.MenuServiceImpl.getListByCategory</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" compoundref="_stub_menu_mapper_8java" startline="36">org.zerock.menu.StubMenuMapper.lastUserid</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" compoundref="_menu_service_test_8java" startline="30">org.zerock.service.MenuServiceTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" compoundref="_menu_service_test_8java" startline="35">org.zerock.service.MenuServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a54253be030126841740ac16cf72ee554" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuServiceTest.bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</definition>
+        <argsstring>()</argsstring>
+        <name>bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</name>
+        <qualifiedname>org.zerock.service.MenuServiceTest.bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: assertTrue, service.getBookmarkedListByUserid(null).isEmpty, service.getBookmarkedListByUserid, service.getBookmarkedListByUserid(&quot;[비공개 테스트 값]&quot;).isEmpty, assertEquals, bookmarked.setMenuId, bookmarked.setMenuName, bookmarked.setBookmarked 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="112" column="13" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="112" bodyend="133"/>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1ae007508b2985cfc9db5a5ddf0cf85017" compoundref="_stub_menu_mapper_8java" startline="26">org.zerock.menu.StubMenuMapper.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1aa4678c40c5a9c99ec5afd024f5b35ec7" compoundref="_menu_service_impl_8java" startline="96" endline="101">org.zerock.service.MenuServiceImpl.getBookmarkedListByUserid</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aee78c929855ef4dade81f8e397c457bd" compoundref="_stub_menu_mapper_8java" startline="36">org.zerock.menu.StubMenuMapper.lastUserid</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" compoundref="_menu_service_test_8java" startline="30">org.zerock.service.MenuServiceTest.mapper</references>
+        <references refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_1aa36dacd3fe76b0b8c4421194ee7cf470" compoundref="_stub_menu_mapper_8java" startline="21">org.zerock.menu.StubMenuMapper.rows</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" compoundref="_menu_service_test_8java" startline="35">org.zerock.service.MenuServiceTest.service</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">MenuService</ref> 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 테스트 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" kindref="compound">org.zerock.service.MenuServiceImpl</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.MenuServiceTest</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_menu_service_test"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-mapper</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>-service</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>org.zerock.mapper.MenuMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.menu.StubMenuMapper</label>
+        <link refid="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>org.zerock.service.MenuService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service"/>
+      </node>
+      <node id="4">
+        <label>org.zerock.service.MenuServiceImpl</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-mapper</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/service/MenuServiceTest.java" line="19" column="7" bodyfile="src/test/java/org/zerock/service/MenuServiceTest.java" bodystart="19" bodyend="134"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a54253be030126841740ac16cf72ee554" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1adbc0cf9f2c5566fc5e70c2d78286fd73" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>categoryReadsAuthenticatedBookmarkStateInOneQuery</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aa13d9eb8d91fb2322b79e64e4534dea5" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>clearSecurity</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a140f278e9df5c3dc2528c7bf74690747" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>listDetailAndCountUseSameMenuIdentifier</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1aafbccc09d848490993de8f48172f0e3c" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>mapper</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a014da80e03a590d53713e661b2ba268d" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>rejectsInvalidCodesBeforeBothQueries</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ac393b93cf6fba724b34da2e34c2fe4a7" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>rejectsInvalidMenuIdsWithoutQuery</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1ab3982091062e32ed76c6855ca60f7b31" prot="private" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>service</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_menu_service_test_1a3433f509c5e5f2f2b5dfb2f23318a80b" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuServiceTest</scope><name>setUp</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

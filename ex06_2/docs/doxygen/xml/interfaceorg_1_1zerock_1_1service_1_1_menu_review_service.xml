@@ -1,0 +1,347 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kind="interface" language="Java" prot="public">
+    <compoundname>org::zerock::service::MenuReviewService</compoundname>
+    <derivedcompoundref refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl" prot="public" virt="non-virtual">org.zerock.service.MenuReviewServiceImpl</derivedcompoundref>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af46c6088de05776fdd7e3861da7e9991" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page" kindref="compound">MenuReviewPage</ref></type>
+        <definition>MenuReviewPage org.zerock.service.MenuReviewService.getPage</definition>
+        <argsstring>(Long menuId, int page)</argsstring>
+        <name>getPage</name>
+        <qualifiedname>org.zerock.service.MenuReviewService.getPage</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a4f472ff702a2e51295a1b45254859737">getPage</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>page</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식별 별점과 리뷰: 리뷰 목록과 통계를 페이지 단위로 조회한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>page</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 또는 응답 페이지 번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조회 대상, 별점 집계, 보정한 페이지 번호 및 해당 페이지 리뷰 목록. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MenuReviewService.java" line="22" column="20"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac5065a83748bd526a0ebdac9413d45b6" compoundref="_menu_review_oracle_i_t_8java" startline="235" endline="242">org.zerock.service.MenuReviewOracleIT.paginationIsStableAndMenuScoped</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac4b97a1a0d407788e71cc15231d3a843" compoundref="_menu_review_oracle_i_t_8java" startline="187" endline="196">org.zerock.service.MenuReviewOracleIT.persistsCrudAndAverageWithRealMapper</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a7628976df10e397c8302f9cf916e96cb" compoundref="_menu_controller_8java" startline="63" endline="73">org.zerock.controller.MenuController.popup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary" kindref="compound">MenuReviewSummary</ref></type>
+        <definition>MenuReviewSummary org.zerock.service.MenuReviewService.getSummary</definition>
+        <argsstring>(Long menuId)</argsstring>
+        <name>getSummary</name>
+        <qualifiedname>org.zerock.service.MenuReviewService.getSummary</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1abd0d063576e1b23185db886c550885c4">getSummary</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식별 별점과 리뷰: 리뷰 별점 통계를 조회한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>평균 별점, 리뷰 개수와 별점별 개수를 포함하는 집계 결과. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MenuReviewService.java" line="30" column="23"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1ac584ff6a54fabbf561aa41ca81b807bf" compoundref="_menu_review_http_i_t_8java" startline="150" endline="162">org.zerock.service.MenuReviewHttpIT.anonymousReadAndSecurityFiltersPreserveExistingPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t_1a4bf2e02e7b70ca7d40cc50132a0fae3d" compoundref="_menu_review_http_i_t_8java" startline="198" endline="212">org.zerock.service.MenuReviewHttpIT.authenticatedTamperingDuplicatesAndPastDateAreBlocked</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a9f82df278f1564863abd95216065ff31" compoundref="_bookmark_oracle_i_t_8java" startline="166" endline="174">org.zerock.service.BookmarkOracleIT.bookmarkDoesNotChangeFoodReviewsAndDietReadsTheSameState</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a77e815594a2b78bca7d479f6a3415fae" compoundref="_menu_review_oracle_i_t_8java" startline="292" endline="294">org.zerock.service.MenuReviewOracleIT.concurrentDifferentUsersKeepAverageConsistent</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a36d8e29ddf7000ed0a6945c6eebf6c17" compoundref="_menu_review_oracle_i_t_8java" startline="282" endline="285">org.zerock.service.MenuReviewOracleIT.concurrentSameUserHasExactlyOneSuccess</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a4a7f6b180a343d89697d2542c6a5e348" compoundref="_menu_review_oracle_i_t_8java" startline="215" endline="220">org.zerock.service.MenuReviewOracleIT.databaseUniqueIndexRejectsBypassedDuplicateInsert</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac4b97a1a0d407788e71cc15231d3a843" compoundref="_menu_review_oracle_i_t_8java" startline="187" endline="196">org.zerock.service.MenuReviewOracleIT.persistsCrudAndAverageWithRealMapper</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a3d12867591a62c500027a57aeaf278e7" compoundref="_menu_controller_8java" startline="85" endline="88">org.zerock.controller.MenuController.summary</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_1a49ee4fc45caebbeb5b6b4e908c60acfd" compoundref="_menu_controller_8java" startline="47" endline="50">org.zerock.controller.MenuController.write</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af9c0aefa7cd95df25fd55f9fa2785eb6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" kindref="compound">MenuReviewVO</ref> &gt;</type>
+        <definition>List&lt; MenuReviewVO &gt; org.zerock.service.MenuReviewService.getListByUserid</definition>
+        <argsstring>(String userid)</argsstring>
+        <name>getListByUserid</name>
+        <qualifiedname>org.zerock.service.MenuReviewService.getListByUserid</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1aa7e5a77f371f4963de69c194387a6a3c">getListByUserid</reimplementedby>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식별 별점과 리뷰: getListByUserid에서 지정 조건에 맞는 목록을 조회한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MenuReviewService.java" line="38" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_member_controller_1abf057078c871a6fb15406b65e8ebaca8" compoundref="_member_controller_8java" startline="232" endline="266">org.zerock.controller.MemberController.mypage</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a2d4ae335092d5da9d8c598091b0ce8ad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewService.register</definition>
+        <argsstring>(Long menuId, Integer score, String text)</argsstring>
+        <name>register</name>
+        <qualifiedname>org.zerock.service.MenuReviewService.register</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1af6d004d5e28927c5827fcd80ad45c310">register</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>Integer</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식별 별점과 리뷰: 데이터를 등록한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MenuReviewService.java" line="47" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a9f82df278f1564863abd95216065ff31" compoundref="_bookmark_oracle_i_t_8java" startline="166" endline="174">org.zerock.service.BookmarkOracleIT.bookmarkDoesNotChangeFoodReviewsAndDietReadsTheSameState</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a4a7f6b180a343d89697d2542c6a5e348" compoundref="_menu_review_oracle_i_t_8java" startline="215" endline="220">org.zerock.service.MenuReviewOracleIT.databaseUniqueIndexRejectsBypassedDuplicateInsert</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1affe77c3408d453d7ad0b5294bd7b2a01" compoundref="_menu_review_oracle_i_t_8java" startline="202" endline="209">org.zerock.service.MenuReviewOracleIT.enforcesDayAndOwnershipInDatabaseBackedService</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac5065a83748bd526a0ebdac9413d45b6" compoundref="_menu_review_oracle_i_t_8java" startline="235" endline="242">org.zerock.service.MenuReviewOracleIT.paginationIsStableAndMenuScoped</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac4b97a1a0d407788e71cc15231d3a843" compoundref="_menu_review_oracle_i_t_8java" startline="187" endline="196">org.zerock.service.MenuReviewOracleIT.persistsCrudAndAverageWithRealMapper</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" compoundref="_menu_popup_review_controller_8java" startline="59" endline="63">org.zerock.controller.MenuPopupReviewController.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac0995fb7e15c7b4aee4df497a98b68cf" compoundref="_menu_review_oracle_i_t_8java" startline="226" endline="229">org.zerock.service.MenuReviewOracleIT.storesThousandKoreanCharactersAndEscapableTextUnmodified</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1aaa57efdf0719b5eb97066a4a7f8e2acb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewService.modify</definition>
+        <argsstring>(Long menuId, Long reviewId, Integer score, String text)</argsstring>
+        <name>modify</name>
+        <qualifiedname>org.zerock.service.MenuReviewService.modify</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1a5e131f3e7e06f25bc5726d2b83e97406">modify</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <param>
+          <type>Integer</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식별 별점과 리뷰: 데이터를 수정한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식별 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MenuReviewService.java" line="57" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" compoundref="_menu_popup_review_controller_8java" startline="78" endline="82">org.zerock.controller.MenuPopupReviewController.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac4b97a1a0d407788e71cc15231d3a843" compoundref="_menu_review_oracle_i_t_8java" startline="187" endline="196">org.zerock.service.MenuReviewOracleIT.persistsCrudAndAverageWithRealMapper</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac0995fb7e15c7b4aee4df497a98b68cf" compoundref="_menu_review_oracle_i_t_8java" startline="226" endline="229">org.zerock.service.MenuReviewOracleIT.storesThousandKoreanCharactersAndEscapableTextUnmodified</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a017e5f21a871823e1196a3ab0ce0d81b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MenuReviewService.remove</definition>
+        <argsstring>(Long menuId, Long reviewId)</argsstring>
+        <name>remove</name>
+        <qualifiedname>org.zerock.service.MenuReviewService.remove</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl_1ac51782e374fd42e9f779018b2b3c2832">remove</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>음식별 별점과 리뷰: 대상 데이터를 삭제한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식별 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MenuReviewService.java" line="65" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1affe77c3408d453d7ad0b5294bd7b2a01" compoundref="_menu_review_oracle_i_t_8java" startline="202" endline="209">org.zerock.service.MenuReviewOracleIT.enforcesDayAndOwnershipInDatabaseBackedService</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ac4b97a1a0d407788e71cc15231d3a843" compoundref="_menu_review_oracle_i_t_8java" startline="187" endline="196">org.zerock.service.MenuReviewOracleIT.persistsCrudAndAverageWithRealMapper</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" compoundref="_menu_popup_review_controller_8java" startline="94" endline="97">org.zerock.controller.MenuPopupReviewController.remove</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>음식별 별점과 리뷰 계약을 선언하는 인터페이스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>org.zerock.service.MenuReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.MenuReviewServiceImpl</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.MenuReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/MenuReviewService.java" line="13" column="18" bodyfile="src/main/java/org/zerock/service/MenuReviewService.java" bodystart="13" bodyend="68"/>
+    <listofallmembers>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af9c0aefa7cd95df25fd55f9fa2785eb6" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewService</scope><name>getListByUserid</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af46c6088de05776fdd7e3861da7e9991" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewService</scope><name>getPage</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1ad5a3d13f803d01c965cf44f624550572" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewService</scope><name>getSummary</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1aaa57efdf0719b5eb97066a4a7f8e2acb" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewService</scope><name>modify</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a2d4ae335092d5da9d8c598091b0ce8ad" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewService</scope><name>register</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a017e5f21a871823e1196a3ab0ce0d81b" prot="public" virt="non-virtual"><scope>org::zerock::service::MenuReviewService</scope><name>remove</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

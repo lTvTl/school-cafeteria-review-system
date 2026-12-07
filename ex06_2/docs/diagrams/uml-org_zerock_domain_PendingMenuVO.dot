@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_PendingMenuVO" [label="org.zerock.domain\nPendingMenuVO\n- firstDay: String\n- servings: String"];
+"org_zerock_domain_MenuVO" [label="org.zerock.domain.MenuVO"];
+"org_zerock_domain_PendingMenuVO" -> "org_zerock_domain_MenuVO" [label="상속",arrowhead=empty];
+}

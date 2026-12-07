@@ -1,0 +1,3 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_ContentReportController_Target" [label="org.zerock.controller\n«enum» Target\n+ REPLY: Target {static}\n+ BOARD: Target {static}\n+ MENU: Target {static}\n+ DAILY: Target {static}\n- label: String\n- source: String\n- reportableSource: String\n~ Target(label: String, source: String, ownerColumn: String): 생성자\n+ getLabel(): String"];
+}

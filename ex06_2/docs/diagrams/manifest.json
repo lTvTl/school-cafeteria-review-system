@@ -1,0 +1,811 @@
+{
+  "kinds": 9,
+  "graphs": [
+    {
+      "name": "system",
+      "title": "전체 시스템 구조",
+      "file": "docs/diagrams/system.svg",
+      "nodes": 10,
+      "edges": 13
+    },
+    {
+      "name": "packages",
+      "title": "패키지 구조",
+      "file": "docs/diagrams/packages.svg",
+      "nodes": 8,
+      "edges": 10
+    },
+    {
+      "name": "uml-org_zerock_controller_ActualMenuController",
+      "title": "ActualMenuController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_ActualMenuController.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_controller_AdminController",
+      "title": "AdminController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_AdminController.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_controller_AdminMenuCategoryController",
+      "title": "AdminMenuCategoryController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_AdminMenuCategoryController.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_controller_BoardController",
+      "title": "BoardController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_BoardController.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_controller_BookmarkController",
+      "title": "BookmarkController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_BookmarkController.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_controller_CategoryController",
+      "title": "CategoryController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_CategoryController.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_controller_CommonController",
+      "title": "CommonController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_CommonController.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_controller_ContentReportController",
+      "title": "ContentReportController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_ContentReportController.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_controller_ContentReportController_Target",
+      "title": "Target UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_ContentReportController_Target.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_controller_DailyReviewController",
+      "title": "DailyReviewController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_DailyReviewController.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_controller_HomeController",
+      "title": "HomeController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_HomeController.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_controller_MemberController",
+      "title": "MemberController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_MemberController.svg",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_controller_MenuController",
+      "title": "MenuController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_MenuController.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_controller_MenuPopupReviewController",
+      "title": "MenuPopupReviewController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_MenuPopupReviewController.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_controller_PreferredMenuController",
+      "title": "PreferredMenuController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_PreferredMenuController.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_controller_ReplyController",
+      "title": "ReplyController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_ReplyController.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_controller_UploadController",
+      "title": "UploadController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_UploadController.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_controller_UserManagementController",
+      "title": "UserManagementController UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_UserManagementController.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_AttachFileDTO",
+      "title": "AttachFileDTO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_AttachFileDTO.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_domain_AuthVO",
+      "title": "AuthVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_AuthVO.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_BoardAttachVO",
+      "title": "BoardAttachVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_BoardAttachVO.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_BoardVO",
+      "title": "BoardVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_BoardVO.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_BookmarkStatus",
+      "title": "BookmarkStatus UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_BookmarkStatus.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_domain_BookmarkVO",
+      "title": "BookmarkVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_BookmarkVO.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_Criteria",
+      "title": "Criteria UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_Criteria.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_domain_DailyDietVO",
+      "title": "DailyDietVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_DailyDietVO.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_domain_DailyReviewPage",
+      "title": "DailyReviewPage UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_DailyReviewPage.svg",
+      "nodes": 3,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_domain_DailyReviewSummary",
+      "title": "DailyReviewSummary UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_DailyReviewSummary.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_DailyReviewVO",
+      "title": "DailyReviewVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_DailyReviewVO.svg",
+      "nodes": 3,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_domain_MemberVO",
+      "title": "MemberVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_MemberVO.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_domain_MenuCategory",
+      "title": "MenuCategory UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_MenuCategory.svg",
+      "nodes": 7,
+      "edges": 6
+    },
+    {
+      "name": "uml-org_zerock_domain_MenuReviewPage",
+      "title": "MenuReviewPage UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_MenuReviewPage.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_domain_MenuReviewSummary",
+      "title": "MenuReviewSummary UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_MenuReviewSummary.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_MenuReviewVO",
+      "title": "MenuReviewVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_MenuReviewVO.svg",
+      "nodes": 3,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_domain_MenuVO",
+      "title": "MenuVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_MenuVO.svg",
+      "nodes": 5,
+      "edges": 4
+    },
+    {
+      "name": "uml-org_zerock_domain_PageDTO",
+      "title": "PageDTO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_PageDTO.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_domain_PendingMenuVO",
+      "title": "PendingMenuVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_PendingMenuVO.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_PreferredMenuVO",
+      "title": "PreferredMenuVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_PreferredMenuVO.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_domain_ReplyPageDTO",
+      "title": "ReplyPageDTO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_ReplyPageDTO.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_domain_ReplyVO",
+      "title": "ReplyVO UML",
+      "file": "docs/diagrams/uml-org_zerock_domain_ReplyVO.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_listener_SessionListener",
+      "title": "SessionListener UML",
+      "file": "docs/diagrams/uml-org_zerock_listener_SessionListener.svg",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_mapper_AdminMenuCategoryMapper",
+      "title": "AdminMenuCategoryMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_AdminMenuCategoryMapper.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_mapper_BoardAttachMapper",
+      "title": "BoardAttachMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_BoardAttachMapper.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_mapper_BoardMapper",
+      "title": "BoardMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_BoardMapper.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_mapper_BookmarkMapper",
+      "title": "BookmarkMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_BookmarkMapper.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_mapper_DailyDietMapper",
+      "title": "DailyDietMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_DailyDietMapper.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_mapper_DailyReviewMapper",
+      "title": "DailyReviewMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_DailyReviewMapper.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_mapper_MemberMapper",
+      "title": "MemberMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_MemberMapper.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_mapper_MenuMapper",
+      "title": "MenuMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_MenuMapper.svg",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_mapper_MenuReviewMapper",
+      "title": "MenuReviewMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_MenuReviewMapper.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_mapper_PreferredMenuMapper",
+      "title": "PreferredMenuMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_PreferredMenuMapper.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_mapper_ReplyMapper",
+      "title": "ReplyMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_ReplyMapper.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_security_AdminRoleRefreshFilter",
+      "title": "AdminRoleRefreshFilter UML",
+      "file": "docs/diagrams/uml-org_zerock_security_AdminRoleRefreshFilter.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_security_CustomAccessDeniedHandler",
+      "title": "CustomAccessDeniedHandler UML",
+      "file": "docs/diagrams/uml-org_zerock_security_CustomAccessDeniedHandler.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_security_CustomLoginSuccessHandler",
+      "title": "CustomLoginSuccessHandler UML",
+      "file": "docs/diagrams/uml-org_zerock_security_CustomLoginSuccessHandler.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_security_CustomNoOpPasswordEncoder",
+      "title": "CustomNoOpPasswordEncoder UML",
+      "file": "docs/diagrams/uml-org_zerock_security_CustomNoOpPasswordEncoder.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_security_CustomUserDetailsService",
+      "title": "CustomUserDetailsService UML",
+      "file": "docs/diagrams/uml-org_zerock_security_CustomUserDetailsService.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_security_domain_CustomUser",
+      "title": "CustomUser UML",
+      "file": "docs/diagrams/uml-org_zerock_security_domain_CustomUser.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_service_ActualMenuService",
+      "title": "ActualMenuService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_ActualMenuService.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_service_BoardService",
+      "title": "BoardService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_BoardService.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_service_BoardServiceImpl",
+      "title": "BoardServiceImpl UML",
+      "file": "docs/diagrams/uml-org_zerock_service_BoardServiceImpl.svg",
+      "nodes": 5,
+      "edges": 4
+    },
+    {
+      "name": "uml-org_zerock_service_BookmarkService",
+      "title": "BookmarkService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_BookmarkService.svg",
+      "nodes": 5,
+      "edges": 4
+    },
+    {
+      "name": "uml-org_zerock_service_BookmarkServiceImpl",
+      "title": "BookmarkServiceImpl UML",
+      "file": "docs/diagrams/uml-org_zerock_service_BookmarkServiceImpl.svg",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_service_DailyDietService",
+      "title": "DailyDietService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_DailyDietService.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_service_DailyDietServiceImpl",
+      "title": "DailyDietServiceImpl UML",
+      "file": "docs/diagrams/uml-org_zerock_service_DailyDietServiceImpl.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_service_DailyReviewService",
+      "title": "DailyReviewService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_DailyReviewService.svg",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_service_DailyReviewServiceImpl",
+      "title": "DailyReviewServiceImpl UML",
+      "file": "docs/diagrams/uml-org_zerock_service_DailyReviewServiceImpl.svg",
+      "nodes": 5,
+      "edges": 4
+    },
+    {
+      "name": "uml-org_zerock_service_MemberService",
+      "title": "MemberService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MemberService.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_service_MemberServiceImpl",
+      "title": "MemberServiceImpl UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MemberServiceImpl.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_service_MenuReviewService",
+      "title": "MenuReviewService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuReviewService.svg",
+      "nodes": 7,
+      "edges": 6
+    },
+    {
+      "name": "uml-org_zerock_service_MenuReviewServiceImpl",
+      "title": "MenuReviewServiceImpl UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuReviewServiceImpl.svg",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_service_MenuService",
+      "title": "MenuService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuService.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_service_MenuServiceImpl",
+      "title": "MenuServiceImpl UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuServiceImpl.svg",
+      "nodes": 5,
+      "edges": 4
+    },
+    {
+      "name": "uml-org_zerock_service_ReplyService",
+      "title": "ReplyService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_ReplyService.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_service_ReplyServiceImpl",
+      "title": "ReplyServiceImpl UML",
+      "file": "docs/diagrams/uml-org_zerock_service_ReplyServiceImpl.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_service_SchoolMenuImport",
+      "title": "SchoolMenuImport UML",
+      "file": "docs/diagrams/uml-org_zerock_service_SchoolMenuImport.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_service_SchoolMenuWeek",
+      "title": "SchoolMenuWeek UML",
+      "file": "docs/diagrams/uml-org_zerock_service_SchoolMenuWeek.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_service_UserManagementService",
+      "title": "UserManagementService UML",
+      "file": "docs/diagrams/uml-org_zerock_service_UserManagementService.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_service_UserManagementService_Writing",
+      "title": "Writing UML",
+      "file": "docs/diagrams/uml-org_zerock_service_UserManagementService_Writing.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_controller_AdminControllerTests",
+      "title": "AdminControllerTests UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_AdminControllerTests.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_controller_BookmarkControllerTest",
+      "title": "BookmarkControllerTest UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_BookmarkControllerTest.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_controller_CategoryControllerTest",
+      "title": "CategoryControllerTest UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_CategoryControllerTest.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_controller_DailyReviewControllerTest",
+      "title": "DailyReviewControllerTest UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_DailyReviewControllerTest.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_controller_HomeControllerTests",
+      "title": "HomeControllerTests UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_HomeControllerTests.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_controller_MenuControllerTest",
+      "title": "MenuControllerTest UML",
+      "file": "docs/diagrams/uml-org_zerock_controller_MenuControllerTest.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_listener_SessionListenerTests",
+      "title": "SessionListenerTests UML",
+      "file": "docs/diagrams/uml-org_zerock_listener_SessionListenerTests.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_mapper_BookmarkMapperXmlTest",
+      "title": "BookmarkMapperXmlTest UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_BookmarkMapperXmlTest.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_mapper_DailyDietMapperTests",
+      "title": "DailyDietMapperTests UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_DailyDietMapperTests.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_mapper_DailyReviewMapperXmlTest",
+      "title": "DailyReviewMapperXmlTest UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_DailyReviewMapperXmlTest.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_mapper_MenuMapperXmlTest",
+      "title": "MenuMapperXmlTest UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_MenuMapperXmlTest.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_mapper_MenuReviewMapperTests",
+      "title": "MenuReviewMapperTests UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_MenuReviewMapperTests.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_mapper_MenuReviewMapperXmlTest",
+      "title": "MenuReviewMapperXmlTest UML",
+      "file": "docs/diagrams/uml-org_zerock_mapper_MenuReviewMapperXmlTest.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_menu_StubMenuMapper",
+      "title": "StubMenuMapper UML",
+      "file": "docs/diagrams/uml-org_zerock_menu_StubMenuMapper.svg",
+      "nodes": 5,
+      "edges": 4
+    },
+    {
+      "name": "uml-org_zerock_security_MemberTests",
+      "title": "MemberTests UML",
+      "file": "docs/diagrams/uml-org_zerock_security_MemberTests.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_security_MenuReviewSecurityTests",
+      "title": "MenuReviewSecurityTests UML",
+      "file": "docs/diagrams/uml-org_zerock_security_MenuReviewSecurityTests.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_service_BookmarkBrowserIT",
+      "title": "BookmarkBrowserIT UML",
+      "file": "docs/diagrams/uml-org_zerock_service_BookmarkBrowserIT.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_service_BookmarkOracleIT",
+      "title": "BookmarkOracleIT UML",
+      "file": "docs/diagrams/uml-org_zerock_service_BookmarkOracleIT.svg",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_service_BookmarkServiceTest",
+      "title": "BookmarkServiceTest UML",
+      "file": "docs/diagrams/uml-org_zerock_service_BookmarkServiceTest.svg",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_service_DailyReviewBrowserIT",
+      "title": "DailyReviewBrowserIT UML",
+      "file": "docs/diagrams/uml-org_zerock_service_DailyReviewBrowserIT.svg",
+      "nodes": 2,
+      "edges": 1
+    },
+    {
+      "name": "uml-org_zerock_service_DailyReviewOracleIT",
+      "title": "DailyReviewOracleIT UML",
+      "file": "docs/diagrams/uml-org_zerock_service_DailyReviewOracleIT.svg",
+      "nodes": 5,
+      "edges": 4
+    },
+    {
+      "name": "uml-org_zerock_service_DailyReviewServiceTest",
+      "title": "DailyReviewServiceTest UML",
+      "file": "docs/diagrams/uml-org_zerock_service_DailyReviewServiceTest.svg",
+      "nodes": 4,
+      "edges": 5
+    },
+    {
+      "name": "uml-org_zerock_service_MenuReviewHttpIT",
+      "title": "MenuReviewHttpIT UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuReviewHttpIT.svg",
+      "nodes": 3,
+      "edges": 3
+    },
+    {
+      "name": "uml-org_zerock_service_MenuReviewHttpIT_Response",
+      "title": "Response UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuReviewHttpIT_Response.svg",
+      "nodes": 1,
+      "edges": 0
+    },
+    {
+      "name": "uml-org_zerock_service_MenuReviewHttpIT_Client",
+      "title": "Client UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuReviewHttpIT_Client.svg",
+      "nodes": 2,
+      "edges": 2
+    },
+    {
+      "name": "uml-org_zerock_service_MenuReviewOracleIT",
+      "title": "MenuReviewOracleIT UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuReviewOracleIT.svg",
+      "nodes": 10,
+      "edges": 9
+    },
+    {
+      "name": "uml-org_zerock_service_MenuReviewServiceTest",
+      "title": "MenuReviewServiceTest UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuReviewServiceTest.svg",
+      "nodes": 4,
+      "edges": 4
+    },
+    {
+      "name": "uml-org_zerock_service_MenuServiceTest",
+      "title": "MenuServiceTest UML",
+      "file": "docs/diagrams/uml-org_zerock_service_MenuServiceTest.svg",
+      "nodes": 3,
+      "edges": 2
+    },
+    {
+      "name": "inheritance",
+      "title": "상속 및 인터페이스 구현",
+      "file": "docs/diagrams/inheritance.svg",
+      "nodes": 36,
+      "edges": 19
+    },
+    {
+      "name": "collaboration",
+      "title": "클래스 협력",
+      "file": "docs/diagrams/collaboration.svg",
+      "nodes": 79,
+      "edges": 67
+    },
+    {
+      "name": "files",
+      "title": "파일 의존",
+      "file": "docs/diagrams/files.svg",
+      "nodes": 90,
+      "edges": 151
+    },
+    {
+      "name": "directories",
+      "title": "디렉터리 의존",
+      "file": "docs/diagrams/directories.svg",
+      "nodes": 10,
+      "edges": 13
+    },
+    {
+      "name": "calls",
+      "title": "함수 호출 관계(리뷰 등록)",
+      "file": "docs/diagrams/calls.svg",
+      "nodes": 8,
+      "edges": 8
+    },
+    {
+      "name": "callers",
+      "title": "함수 피호출 관계(리뷰 등록 인터페이스)",
+      "file": "docs/diagrams/callers.svg",
+      "nodes": 13,
+      "edges": 15
+    }
+  ],
+  "inlineCallGraphs": 966
+}

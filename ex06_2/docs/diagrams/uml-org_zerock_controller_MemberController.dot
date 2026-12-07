@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_MemberController" [label="org.zerock.controller\nMemberController\n- UNIV_EMAIL_REGEX: String {static}\n- memberService: MemberService\n- menuReviewService: MenuReviewService\n- menuService: MenuService\n- boardService: BoardService\n- replyService: ReplyService\n+ signupPost(member: MemberVO, session: HttpSession, rttr: RedirectAttributes, model: Model): String\n+ checkId(userid: String): String\n+ sendAuthMail(schoolEmail: String, session: HttpSession): String\n+ verifyAuthMail(inputCode: String, session: HttpSession): String\n+ mypage(principal: Principal, model: Model): String\n+ editMemberForm(principal: Principal, model: Model): String\n+ updateMember(userName: String, userpw: String, userpwConfirm: String, authentication: Authentication, rttr: RedirectAttributes): String"];
+"org_zerock_service_MemberService" [label="org.zerock.service.MemberService"];
+"org_zerock_service_MenuReviewService" [label="org.zerock.service.MenuReviewService"];
+"org_zerock_service_MenuService" [label="org.zerock.service.MenuService"];
+"org_zerock_service_BoardService" [label="org.zerock.service.BoardService"];
+"org_zerock_service_ReplyService" [label="org.zerock.service.ReplyService"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_MemberService" [label="의존성 주입"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_MenuReviewService" [label="의존성 주입"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_MenuService" [label="의존성 주입"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_BoardService" [label="의존성 주입"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_ReplyService" [label="의존성 주입"];
+}

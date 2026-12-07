@@ -1,0 +1,198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: 학교식당 리뷰 시스템</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">학교식당 리뷰 시스템 </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p>Spring MVC·Spring Security·MyBatis·Oracle 기반 학교식당 리뷰 웹 애플리케이션이다.</p>
+<p>이 페이지와 클래스/소스 탐색은 실제 Doxygen 생성 결과이다.</p>
+<p><a href="analysis/index.html">전체 기술 문서와 정적 분석 보충 화면 열기</a></p>
+<p><a href="analysis/features.html">주요 기능 및 요청 흐름</a> | <a href="analysis/routes.html">요청·화면 연결</a> | <a href="analysis/database.html">DB 매핑</a> | <a href="analysis/report.html">검증 보고서</a></p>
+<h1 class="doxsection"><a class="anchor" id="stack"></a>
+기술 스택</h1>
+<p>Java 8 대상 Maven WAR, Spring 5.2.7.RELEASE, MyBatis 3.4.6, JSP/JSTL, Oracle, Lombok, Jsoup, JUnit 4.13.2.</p>
+<h1 class="doxsection"><a class="anchor" id="scope"></a>
+분석 범위</h1>
+<p>운영·테스트 Java 및 자체 JSP/JavaScript/CSS, Mapper XML, SQL, 비민감 설정을 분석했다. Java 자동 문서와 나머지 파일의 보충 HTML을 연결한다. 민감 설정·외부 라이브러리·기존 자동 생성 문서는 제외했다. 테스트 값과 비밀값은 소스 보기에서도 필터링한다.</p>
+<h1 class="doxsection"><a class="anchor" id="structure"></a>
+전체 구조</h1>
+<p>Controller에서 Service/Mapper/JdbcTemplate으로 처리한 뒤 JSP 또는 JSON 응답을 만든다. 학교 식단 수집은 SchoolMenuWeek와 SchoolMenuImport가 담당한다. <img src="analysis/system.svg" alt="전체 시스템 구조" style="pointer-events: none;" class="inline"/></p>
+<h1 class="doxsection"><a class="anchor" id="functions"></a>
+주요 기능</h1>
+<ul>
+<li>로그인·로그아웃: 구현</li>
+<li>회원가입·학생 인증: 구현</li>
+<li>회원 권한 관리: 구현</li>
+<li>음식 메뉴 관리·카테고리: 구현(조회·수집·분류 확정·실제 메뉴 보정)</li>
+<li>당일·익일 식단 조회: 구현</li>
+<li>공지 메뉴와 실제 제공 메뉴 비교: 구현</li>
+<li>메뉴 별점·리뷰: 구현</li>
+<li>당일 끼니별 학식 리뷰: 구현</li>
+<li>선호 메뉴·북마크: 구현</li>
+<li>게시판: 구현</li>
+<li>댓글: 구현</li>
+<li>파일 첨부·업로드: 구현</li>
+<li>마이페이지: 구현</li>
+<li>관리자 페이지·서버 상태·접속자 수: 구현</li>
+<li>인기 메뉴 조회: 부분 구현</li>
+<li>콘텐츠 신고: 구현</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="packages"></a>
+주요 패키지</h1>
+<ul>
+<li><a class="el" href="namespaceorg_1_1zerock_1_1controller.html">org.zerock.controller</a></li>
+<li><a class="el" href="namespaceorg_1_1zerock_1_1domain.html">org.zerock.domain</a></li>
+<li><a class="el" href="namespaceorg_1_1zerock_1_1listener.html">org.zerock.listener</a></li>
+<li><a class="el" href="namespaceorg_1_1zerock_1_1mapper.html">org.zerock.mapper</a></li>
+<li><a class="el" href="namespaceorg_1_1zerock_1_1menu.html">org.zerock.menu</a></li>
+<li><a class="el" href="namespaceorg_1_1zerock_1_1security.html">org.zerock.security</a></li>
+<li><a class="el" href="namespaceorg_1_1zerock_1_1security_1_1domain.html">org.zerock.security.domain</a></li>
+<li><a class="el" href="namespaceorg_1_1zerock_1_1service.html">org.zerock.service</a></li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="limitations"></a>
+관계 분석 한계</h1>
+<p>DI·프록시·리플렉션 호출의 실행 대상은 확정하지 않는다. 보충 문서에는 선언 타입 기준 호출과 확인 불가 호출을 구분한다. 집합·합성 관계는 단정하지 않는다.</p>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000001">버그</a></b></dt><dd>게시글 수정 인가가 저장된 작성자 대신 요청 writer를 비교함 — @PreAuthorize는 #board.writer를 비교하고 BoardMapper.update는 bno 조건만 사용한다. 요청 writer를 인증 이름으로 지정하면 다른 bno의 수정이 차단되지 않는 구조다. 실행 검증은 수행하지 않았으며 코드는 수정하지 않았다.</dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000002">버그</a></b></dt><dd>메일 인증번호와 수신 주소를 로그에 기록함 — 실제 구현이 생성한 인증번호와 이메일 주소를 info 로그에 출력한다. 문서에는 런타임 값이 없으며 로그를 수집하지 않았다. 코드는 수정하지 않았다.</dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000003">버그</a></b></dt><dd>존재하지 않는 댓글 삭제 시 null 역참조 — mapper.read(rno)의 null 여부 확인 없이 vo.getBno()를 호출한다. 존재하지 않는 댓글 번호이면 NullPointerException이 발생할 수 있는 분기가 확인된다. 코드는 수정하지 않았다.</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000011">할일</a></b></dt><dd><a class="el" href="_board_controller_8java.html">src/main/java/org/zerock/controller/BoardController.java</a> — [통합] 회원 모듈의 로그인 세션 사용자 정보와 작성자 일치 검증 유지</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000012">할일</a></b></dt><dd><a class="el" href="_board_controller_8java.html">src/main/java/org/zerock/controller/BoardController.java</a> — [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000013">할일</a></b></dt><dd><a class="el" href="_reply_controller_8java.html">src/main/java/org/zerock/controller/ReplyController.java</a> — [통합] 세션 사용자 아이디와 댓글 작성자 일치 검증 유지</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000014">할일</a></b></dt><dd><a class="el" href="_reply_controller_8java.html">src/main/java/org/zerock/controller/ReplyController.java</a> — [통합] 회원 모듈의 관리자 권한(ROLE_ADMIN) 및 작성자 검증 연동</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000015">할일</a></b></dt><dd><a class="el" href="_upload_controller_8java.html">src/main/java/org/zerock/controller/UploadController.java</a> — Auto-generated catch block</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000016">할일</a></b></dt><dd><a class="el" href="_upload_controller_8java.html">src/main/java/org/zerock/controller/UploadController.java</a> — Auto-generated catch block</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000017">할일</a></b></dt><dd><a class="el" href="_board_v_o_8java.html">src/main/java/org/zerock/domain/BoardVO.java</a> — [통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 "[기본 계정값 비공개]")</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000018">할일</a></b></dt><dd><a class="el" href="_board_v_o_8java.html">src/main/java/org/zerock/domain/BoardVO.java</a> — [통합] 세션 유저 정보로 변경</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000019">할일</a></b></dt><dd><a class="el" href="_reply_v_o_8java.html">src/main/java/org/zerock/domain/ReplyVO.java</a> — [통합] 로그인 모듈 연동 시 세션 유저 정보로 변경 (현재 임시값 "[기본 계정값 비공개]")</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000020">할일</a></b></dt><dd><a class="el" href="_reply_v_o_8java.html">src/main/java/org/zerock/domain/ReplyVO.java</a> — [통합] 세션 유저 정보로 변경</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000021">할일</a></b></dt><dd><a class="el" href="_board_mapper_8java.html">src/main/java/org/zerock/mapper/BoardMapper.java</a> — [통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 "[기본 계정값 비공개]" 처리)</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000022">할일</a></b></dt><dd><a class="el" href="_board_mapper_8java.html">src/main/java/org/zerock/mapper/BoardMapper.java</a> — [통합] writer 는 세션 유저 정보로 변경 (XML 에서 임시값 "[기본 계정값 비공개]" 처리)</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000023">할일</a></b></dt><dd><a class="el" href="_board_mapper_8java.html">src/main/java/org/zerock/mapper/BoardMapper.java</a> — [통합] 작성자 본인 검증은 세션 유저 정보로 처리</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000024">할일</a></b></dt><dd><a class="el" href="_reply_mapper_8java.html">src/main/java/org/zerock/mapper/ReplyMapper.java</a> — [통합] replyer 는 세션 유저 정보로 변경 (XML 에서 임시값 "[기본 계정값 비공개]" 처리)</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000025">할일</a></b></dt><dd><a class="el" href="_member_service_impl_8java.html">src/main/java/org/zerock/service/MemberServiceImpl.java</a> — [추후 확장] 특정 조건이나 관리자 승인 등에 따라 추가 권한을 부여하려면 아래에 작성</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000026">할일</a></b></dt><dd>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000027">할일</a></b></dt><dd>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000028">할일</a></b></dt><dd>src/main/resources/org/zerock/mapper/BoardMapper.xml — [통합] 세션 유저 정보로 변경 (작성자 본인 검증 필요) --&gt;</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000029">할일</a></b></dt><dd>src/main/resources/org/zerock/mapper/ReplyMapper.xml — [통합] 세션 유저 정보로 변경 (임시 기본값 [기본 계정값 비공개] 제거) --&gt;</dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000030">할일</a></b></dt><dd>src/main/webapp/WEB-INF/views/board/get.jsp — [통합] 세션 유저 정보 및 관리자 권한(ROLE_ADMIN) 예외 처리 점검 &ndash;%&gt; </dd></dl>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_user_management_service" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::UserManagementService</compoundname>
+    <innerclass refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing" prot="public">org::zerock::service::UserManagementService::Writing</innerclass>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_user_management_service_1a64ca0fcc73d0847eb60809b51e9661e4" prot="private" static="no" mutable="no">
+        <type>final JdbcTemplate</type>
+        <definition>final JdbcTemplate org.zerock.service.UserManagementService.db</definition>
+        <argsstring></argsstring>
+        <name>db</name>
+        <qualifiedname>org.zerock.service.UserManagementService.db</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>db: SQL을 실행하는 JDBC 도우미.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="62" column="32" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="62" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a538b7cca41fc5980911052ee8012a5e0" compoundref="_user_management_service_8java" startline="82" endline="85">org.zerock.service.UserManagementService.canWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a9302054059ae1246c95e85d7b57632c2" compoundref="_user_management_service_8java" startline="94" endline="97">org.zerock.service.UserManagementService.isAdmin</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a131b4550904dc44a6f34665892182601" compoundref="_user_management_service_8java" startline="107" endline="114">org.zerock.service.UserManagementService.list</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1adefb7e1e55cdad5f7f2c056d7a046365" compoundref="_user_management_service_8java" startline="129" endline="144">org.zerock.service.UserManagementService.update</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a0c21b90326b9a958646cb01b0b2ec920" compoundref="_user_management_service_8java" startline="70" endline="72">org.zerock.service.UserManagementService.UserManagementService</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_user_management_service_1a0c21b90326b9a958646cb01b0b2ec920" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.service.UserManagementService.UserManagementService</definition>
+        <argsstring>(DataSource source)</argsstring>
+        <name>UserManagementService</name>
+        <qualifiedname>org.zerock.service.UserManagementService.UserManagementService</qualifiedname>
+        <param>
+          <type>DataSource</type>
+          <declname>source</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 권한과 작성 제한 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>source</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>주입받는 데이터 소스 또는 조회 SQL 조각. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="70" column="12" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="70" bodyend="72"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a64ca0fcc73d0847eb60809b51e9661e4" compoundref="_user_management_service_8java" startline="62">org.zerock.service.UserManagementService.db</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_user_management_service_1a538b7cca41fc5980911052ee8012a5e0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean org.zerock.service.UserManagementService.canWrite</definition>
+        <argsstring>(String userid, String kind)</argsstring>
+        <name>canWrite</name>
+        <qualifiedname>org.zerock.service.UserManagementService.canWrite</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>kind</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 권한과 작성 제한: 해당 회원의 작성 제한 여부를 DB에서 확인한다.</para>
+<para>본문에서 호출하는 주요 처리: db.queryForObject, Writing.valueOf. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>kind</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>작성 제한 종류(BOARD, REPLY, REVIEW). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>회원이 존재하고 해당 작성 제한 컬럼이 N이면 true, 아니면 false. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="82" column="20" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="82" bodyend="85"/>
+        <references refid="enumorg_1_1zerock_1_1service_1_1_user_management_service_1_1_writing_1ab6a458507a6c512ec23b2ab015b70aba" compoundref="_user_management_service_8java" startline="47">org.zerock.service.UserManagementService.Writing.column</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a64ca0fcc73d0847eb60809b51e9661e4" compoundref="_user_management_service_8java" startline="62">org.zerock.service.UserManagementService.db</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_user_management_service_1a9302054059ae1246c95e85d7b57632c2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean org.zerock.service.UserManagementService.isAdmin</definition>
+        <argsstring>(String userid)</argsstring>
+        <name>isAdmin</name>
+        <qualifiedname>org.zerock.service.UserManagementService.isAdmin</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 권한과 작성 제한: DB에 관리자 권한이 존재하는지 확인한다.</para>
+<para>본문에서 호출하는 주요 처리: db.queryForObject. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>해당 회원의 ROLE_ADMIN 권한 행이 하나 이상이면 true, 아니면 false. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="94" column="20" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="94" bodyend="97"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a64ca0fcc73d0847eb60809b51e9661e4" compoundref="_user_management_service_8java" startline="62">org.zerock.service.UserManagementService.db</references>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a73e86e8a788c0c1d0c7f69822c4d3579" compoundref="_admin_role_refresh_filter_8java" startline="55" endline="67">org.zerock.security.AdminRoleRefreshFilter.doFilterInternal</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1adefb7e1e55cdad5f7f2c056d7a046365" compoundref="_user_management_service_8java" startline="129" endline="144">org.zerock.service.UserManagementService.update</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_user_management_service_1a131b4550904dc44a6f34665892182601" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; Map&lt; String, Object &gt; &gt;</type>
+        <definition>List&lt; Map&lt; String, Object &gt; &gt; org.zerock.service.UserManagementService.list</definition>
+        <argsstring>(String search, int page)</argsstring>
+        <name>list</name>
+        <qualifiedname>org.zerock.service.UserManagementService.list</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>search</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>page</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 권한과 작성 제한: 조건에 맞는 목록을 조회한다.</para>
+<para>본문에서 호출하는 주요 처리: db.queryForList. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>search</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 아이디 또는 이름 검색어. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>page</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 또는 응답 페이지 번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="107" column="17" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="107" bodyend="114"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a64ca0fcc73d0847eb60809b51e9661e4" compoundref="_user_management_service_8java" startline="62">org.zerock.service.UserManagementService.db</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a749619b1bed5b6b1cd21b1fcb8c3ea47" compoundref="_user_management_controller_8java" startline="48" endline="58">org.zerock.controller.UserManagementController.list</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_user_management_service_1adefb7e1e55cdad5f7f2c056d7a046365" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.UserManagementService.update</definition>
+        <argsstring>(String actor, String userid, boolean admin, boolean board, boolean reply, boolean review)</argsstring>
+        <name>update</name>
+        <qualifiedname>org.zerock.service.UserManagementService.update</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>actor</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <param>
+          <type>boolean</type>
+          <declname>admin</declname>
+        </param>
+        <param>
+          <type>boolean</type>
+          <declname>board</declname>
+        </param>
+        <param>
+          <type>boolean</type>
+          <declname>reply</declname>
+        </param>
+        <param>
+          <type>boolean</type>
+          <declname>review</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>관리자 자격과 자기 권한 해제 금지를 확인하고 회원 권한·작성 제한을 변경한다.</para>
+<para>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: db.execute, isAdmin, actor.equals, db.update. 조건 분기 5개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>actor</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>관리 작업을 수행하는 사용자 아이디. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>admin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>관리자 권한 부여 여부. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>board</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>게시글 작성 제한 여부(true이면 차단). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reply</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>댓글 작성 제한 여부(true이면 차단). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>review</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리뷰 작성 제한 여부(true이면 차단). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/UserManagementService.java" line="129" column="17" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="129" bodyend="144"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a64ca0fcc73d0847eb60809b51e9661e4" compoundref="_user_management_service_8java" startline="62">org.zerock.service.UserManagementService.db</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a9302054059ae1246c95e85d7b57632c2" compoundref="_user_management_service_8java" startline="94" endline="97">org.zerock.service.UserManagementService.isAdmin</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a78f62832cdd5663b8f070cf393ded824" compoundref="_user_management_controller_8java" startline="77" endline="90">org.zerock.controller.UserManagementController.update</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>회원 권한과 작성 제한 처리를 담당하는 서비스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.UserManagementService</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_user_management_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/UserManagementService.java" line="18" column="7" bodyfile="src/main/java/org/zerock/service/UserManagementService.java" bodystart="18" bodyend="145"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a538b7cca41fc5980911052ee8012a5e0" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService</scope><name>canWrite</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a64ca0fcc73d0847eb60809b51e9661e4" prot="private" virt="non-virtual"><scope>org::zerock::service::UserManagementService</scope><name>db</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a9302054059ae1246c95e85d7b57632c2" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService</scope><name>isAdmin</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a131b4550904dc44a6f34665892182601" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService</scope><name>list</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1adefb7e1e55cdad5f7f2c056d7a046365" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService</scope><name>update</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a0c21b90326b9a958646cb01b0b2ec920" prot="public" virt="non-virtual"><scope>org::zerock::service::UserManagementService</scope><name>UserManagementService</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

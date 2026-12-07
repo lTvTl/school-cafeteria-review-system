@@ -1,0 +1,25 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"browser" [label="브라우저\nJSP · JavaScript"];
+"security" [label="Spring Security\n인증 · URL/메서드 인가"];
+"controller" [label="Spring MVC Controller\n요청 바인딩 · 응답"];
+"service" [label="Service\n검증 · 트랜잭션"];
+"mapper" [label="MyBatis Mapper\n인터페이스 + XML"];
+"jdbc" [label="JdbcTemplate\n직접 SQL"];
+"database" [label="Oracle\n프로젝트 SQL의 tbl_* 테이블"];
+"jsp" [label="JSP / JSON\n모델과 처리 결과"];
+"school" [label="학교 홈페이지\nSchoolMenuWeek의 Jsoup 요청"];
+"storage" [label="서버 파일시스템\n첨부파일·썸네일"];
+"browser" -> "security" [label="HTTP 요청"];
+"security" -> "controller" [label="필터 통과"];
+"controller" -> "service" [label="주입 객체 호출"];
+"service" -> "mapper" [label="Mapper 호출"];
+"controller" -> "mapper" [label="관리자 분류·선호 메뉴 직접 호출"];
+"service" -> "jdbc" [label="식단·권한 SQL"];
+"controller" -> "jdbc" [label="신고 SQL"];
+"mapper" -> "database" [label="XML SQL"];
+"jdbc" -> "database" [label="SQL"];
+"controller" -> "jsp" [label="뷰 이름 / 응답 반환"];
+"jsp" -> "browser" [label="화면 / JSON"];
+"service" -> "school" [label="주간 식단 수집"];
+"controller" -> "storage" [label="파일 저장·읽기·삭제"];
+}

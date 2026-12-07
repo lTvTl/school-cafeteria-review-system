@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::mapper::BookmarkMapperXmlTest</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test_1a1e8c56572513d3378027018339552e61" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.mapper.BookmarkMapperXmlTest.allOperationsBindUserAndMenuAndDoNotAlterReviews</definition>
+        <argsstring>()</argsstring>
+        <name>allOperationsBindUserAndMenuAndDoNotAlterReviews</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapperXmlTest.allOperationsBindUserAndMenuAndDoNotAlterReviews</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>allOperationsBindUserAndMenuAndDoNotAlterReviews 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: c.addMapper, p.put, BookmarkMapper.class.getMethods, c.getMappedStatement(BookmarkMapper.class.getName() + &quot;[비공개 테스트 값]&quot; + m.getName()).getBoundSql, c.getMappedStatement, BookmarkMapper.class.getName, m.getName, assertFalse 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/BookmarkMapperXmlTest.java" line="20" column="18" bodyfile="src/test/java/org/zerock/mapper/BookmarkMapperXmlTest.java" bodystart="20" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test_1a61e1ea19eecdf4057787b10ffd51e7eb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.mapper.BookmarkMapperXmlTest.categoryQueryIncludesUserStateAndActualTotalTogether</definition>
+        <argsstring>()</argsstring>
+        <name>categoryQueryIncludesUserStateAndActualTotalTogether</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapperXmlTest.categoryQueryIncludesUserStateAndActualTotalTogether</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>categoryQueryIncludesUserStateAndActualTotalTogether 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: c.addMapper, p.put, c.getMappedStatement(MenuMapper.class.getName() + &quot;[비공개 테스트 값]&quot;).getBoundSql, c.getMappedStatement, MenuMapper.class.getName, assertTrue, sql.getSql().contains, sql.getSql 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/BookmarkMapperXmlTest.java" line="36" column="18" bodyfile="src/test/java/org/zerock/mapper/BookmarkMapperXmlTest.java" bodystart="36" bodyend="41"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>BookmarkMapperXml 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1mapper" kindref="compound">org.zerock.mapper</ref>. 테스트 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.mapper.BookmarkMapperXmlTest</label>
+        <link refid="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/mapper/BookmarkMapperXmlTest.java" line="14" column="7" bodyfile="src/test/java/org/zerock/mapper/BookmarkMapperXmlTest.java" bodystart="14" bodyend="42"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test_1a1e8c56572513d3378027018339552e61" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapperXmlTest</scope><name>allOperationsBindUserAndMenuAndDoNotAlterReviews</name></member>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_xml_test_1a61e1ea19eecdf4057787b10ffd51e7eb" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapperXmlTest</scope><name>categoryQueryIncludesUserStateAndActualTotalTogether</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,11 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_DailyReviewServiceTest" [label="org.zerock.service\nDailyReviewServiceTest\n- service: DailyReviewService\n- existing: DailyReviewVO\n- inserted: DailyReviewVO\n- own: DailyReviewVO\n- calls: List<String>\n- today: Date\n- writeCount: int\n- total: int\n- duplicate: boolean\n- start: long\n- end: long\n+ setup(): void\n+ administratorCanRemoveAnotherUsersReviewButCannotEditIt(): void\n+ clear(): void\n- login(user: String): void\n- expect(status: HttpStatus, action: Runnable): void\n+ recordsSelectedMealAndRejectsUnknownMeal(): void\n+ anonymousCanReadButCannotWrite(): void\n+ validatesScoreAndUnicodeTextBeforeDatabaseAccess(): void\n+ identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed(): void\n+ serviceAndDatabaseBothRejectDuplicate(): void\n+ foreignAndMissingReviewsAreProtected(): void\n+ oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite(): void\n+ pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage(): void"];
+"org_zerock_service_DailyReviewService" [label="org.zerock.service.DailyReviewService"];
+"org_zerock_domain_DailyReviewVO" [label="org.zerock.domain.DailyReviewVO"];
+"org_zerock_service_DailyReviewServiceImpl" [label="org.zerock.service.DailyReviewServiceImpl"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_service_DailyReviewService" [label="멤버 연관"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_domain_DailyReviewVO" [label="멤버 연관"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_domain_DailyReviewVO" [label="멤버 연관"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_domain_DailyReviewVO" [label="멤버 연관"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_service_DailyReviewServiceImpl" [label="메서드 호출"];
+}

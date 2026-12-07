@@ -1,0 +1,3 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_security_MenuReviewSecurityTests" [label="org.zerock.security\nMenuReviewSecurityTests\n- context: GenericWebApplicationContext\n- filter: Filter\n+ setUp(): void\n+ close(): void\n- request(path: String, loggedIn: boolean, csrf: boolean): MockHttpServletRequest\n+ anonymousCannotReachAnyWriteEndpoint(): void\n+ authenticatedWriteRequiresCsrf(): void\n+ adminRoutesRejectAnonymousAndRegularMembers(): void\n+ anonymousCanReadBothReviewSystems(): void\n+ adminRoutesAllowAdminAndStillRequireCsrfForWrites(): void"];
+}

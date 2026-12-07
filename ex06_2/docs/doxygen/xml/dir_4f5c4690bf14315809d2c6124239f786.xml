@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_4f5c4690bf14315809d2c6124239f786" kind="dir">
+    <compoundname>src/main/java/org/zerock/mapper</compoundname>
+    <innerfile refid="_admin_menu_category_mapper_8java">AdminMenuCategoryMapper.java</innerfile>
+    <innerfile refid="_board_attach_mapper_8java">BoardAttachMapper.java</innerfile>
+    <innerfile refid="_board_mapper_8java">BoardMapper.java</innerfile>
+    <innerfile refid="_bookmark_mapper_8java">BookmarkMapper.java</innerfile>
+    <innerfile refid="_daily_diet_mapper_8java">DailyDietMapper.java</innerfile>
+    <innerfile refid="_daily_review_mapper_8java">DailyReviewMapper.java</innerfile>
+    <innerfile refid="_member_mapper_8java">MemberMapper.java</innerfile>
+    <innerfile refid="_menu_mapper_8java">MenuMapper.java</innerfile>
+    <innerfile refid="_menu_review_mapper_8java">MenuReviewMapper.java</innerfile>
+    <innerfile refid="_preferred_menu_mapper_8java">PreferredMenuMapper.java</innerfile>
+    <innerfile refid="_reply_mapper_8java">ReplyMapper.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/main/java/org/zerock/mapper/"/>
+  </compounddef>
+</doxygen>

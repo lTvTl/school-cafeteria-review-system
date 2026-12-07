@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_preferred_menu_v_o_8java" kind="file" language="Java">
+    <compoundname>PreferredMenuVO.java</compoundname>
+    <includes local="no">java.util.Date</includes>
+    <includes local="no">lombok.Getter</includes>
+    <includes local="no">lombok.Setter</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/PreferredMenuVO.java</label>
+        <link refid="_preferred_menu_v_o_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Date</label>
+      </node>
+      <node id="3">
+        <label>lombok.Getter</label>
+      </node>
+      <node id="4">
+        <label>lombok.Setter</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o" prot="public">org::zerock::domain::PreferredMenuVO</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Date;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Getter;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Setter;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal">@Getter</highlight></codeline>
+<codeline lineno="13"><highlight class="normal">@Setter</highlight></codeline>
+<codeline lineno="14" refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o" kindref="compound">PreferredMenuVO</ref><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/>{</highlight></codeline>
+<codeline lineno="19" refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o_1ab68da014170c5adc565ec62668d3796b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Date<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o_1ab68da014170c5adc565ec62668d3796b" kindref="member">lastServed</ref>;</highlight></codeline>
+<codeline lineno="26" refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o_1a01661c877b3861824aad8fa1f0f8aa97" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o_1a01661c877b3861824aad8fa1f0f8aa97" kindref="member">getCategoryLabel</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" kindref="member">fromCode</ref>(getCategory()).<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1a4bc3aba8bb64a6ba3e9a276cca7439c1" kindref="member">getLabel</ref>();<sp/>}</highlight></codeline>
+<codeline lineno="27"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/PreferredMenuVO.java"/>
+  </compounddef>
+</doxygen>

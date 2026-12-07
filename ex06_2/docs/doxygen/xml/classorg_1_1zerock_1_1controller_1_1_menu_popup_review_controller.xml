@@ -1,0 +1,459 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::MenuPopupReviewController</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a4f407580d2a1118d13e451f3fa1826bd" prot="private" static="yes" mutable="no">
+        <type>final Logger</type>
+        <definition>final Logger org.zerock.controller.MenuPopupReviewController.log</definition>
+        <argsstring></argsstring>
+        <name>log</name>
+        <qualifiedname>org.zerock.controller.MenuPopupReviewController.log</qualifiedname>
+        <initializer>= Logger.getLogger(MenuPopupReviewController.class)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>log: 처리 로그 기록기.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="29" column="33" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="29" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" compoundref="_menu_popup_review_controller_8java" startline="108" endline="121">org.zerock.controller.MenuPopupReviewController.change</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" prot="private" static="no" mutable="no">
+        <type>final <ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref></type>
+        <definition>final MenuReviewService org.zerock.controller.MenuPopupReviewController.service</definition>
+        <argsstring></argsstring>
+        <name>service</name>
+        <qualifiedname>org.zerock.controller.MenuPopupReviewController.service</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>service: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref> 처리 의존 객체.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="35" column="37" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="35" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" compoundref="_menu_popup_review_controller_8java" startline="44" endline="44">org.zerock.controller.MenuPopupReviewController.MenuPopupReviewController</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" compoundref="_menu_popup_review_controller_8java" startline="78" endline="82">org.zerock.controller.MenuPopupReviewController.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" compoundref="_menu_popup_review_controller_8java" startline="59" endline="63">org.zerock.controller.MenuPopupReviewController.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" compoundref="_menu_popup_review_controller_8java" startline="94" endline="97">org.zerock.controller.MenuPopupReviewController.remove</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.controller.MenuPopupReviewController.MenuPopupReviewController</definition>
+        <argsstring>(MenuReviewService service)</argsstring>
+        <name>MenuPopupReviewController</name>
+        <qualifiedname>org.zerock.controller.MenuPopupReviewController.MenuPopupReviewController</qualifiedname>
+        <param>
+          <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref></type>
+          <declname>service</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 팝업 리뷰 변경 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>service</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref> 처리 의존 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="44" column="12" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="44" bodyend="44"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" compoundref="_menu_popup_review_controller_8java" startline="35">org.zerock.controller.MenuPopupReviewController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_controller_test_1ad5b686cac63d604adae8d6cfc58129fe" compoundref="_menu_controller_test_8java" startline="42" endline="105">org.zerock.controller.MenuControllerTest.setUp</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MenuPopupReviewController.register</definition>
+        <argsstring>(@PathVariable(&quot;menuId&quot;) Long menuId, @RequestParam(value=&quot;starScore&quot;, required=false) String score, @RequestParam(value=&quot;reviewText&quot;, required=false) String text, RedirectAttributes flash)</argsstring>
+        <name>register</name>
+        <qualifiedname>org.zerock.controller.MenuPopupReviewController.register</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;starScore&quot;, required=false) String</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;reviewText&quot;, required=false) String</type>
+          <declname>text</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>flash</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 팝업 리뷰 변경: 데이터를 등록한다.</para>
+<para>Spring 요청 매핑: @PostMapping . 메서드 인가 조건: &quot;isAuthenticated() and @userManagementService.canWrite(authentication.name, \&apos;REVIEW\&apos;)&quot;. 본문에서 호출하는 주요 처리: change, service.register, score. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>flash</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 일회성 메시지 전달 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="59" column="19" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="59" bodyend="63"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" compoundref="_menu_popup_review_controller_8java" startline="108" endline="121">org.zerock.controller.MenuPopupReviewController.change</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a2d4ae335092d5da9d8c598091b0ce8ad">org.zerock.service.MenuReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" compoundref="_menu_popup_review_controller_8java" startline="131" endline="136">org.zerock.controller.MenuPopupReviewController.score</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" compoundref="_menu_popup_review_controller_8java" startline="35">org.zerock.controller.MenuPopupReviewController.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MenuPopupReviewController.modify</definition>
+        <argsstring>(@PathVariable(&quot;menuId&quot;) Long menuId, @PathVariable(&quot;reviewId&quot;) Long reviewId, @RequestParam(value=&quot;starScore&quot;, required=false) String score, @RequestParam(value=&quot;reviewText&quot;, required=false) String text, RedirectAttributes flash)</argsstring>
+        <name>modify</name>
+        <qualifiedname>org.zerock.controller.MenuPopupReviewController.modify</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>@PathVariable(&quot;reviewId&quot;) Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;starScore&quot;, required=false) String</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;reviewText&quot;, required=false) String</type>
+          <declname>text</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>flash</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 팝업 리뷰 변경: 데이터를 수정한다.</para>
+<para>Spring 요청 매핑: @PostMapping(&quot;/{reviewId}/modify&quot;) . 본문에서 호출하는 주요 처리: change, service.modify, score. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식별 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>flash</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 일회성 메시지 전달 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="78" column="19" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="78" bodyend="82"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" compoundref="_menu_popup_review_controller_8java" startline="108" endline="121">org.zerock.controller.MenuPopupReviewController.change</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" compoundref="_menu_popup_review_controller_8java" startline="78" endline="82">org.zerock.controller.MenuPopupReviewController.modify</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1aaa57efdf0719b5eb97066a4a7f8e2acb">org.zerock.service.MenuReviewService.modify</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" compoundref="_menu_popup_review_controller_8java" startline="131" endline="136">org.zerock.controller.MenuPopupReviewController.score</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" compoundref="_menu_popup_review_controller_8java" startline="35">org.zerock.controller.MenuPopupReviewController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" compoundref="_menu_popup_review_controller_8java" startline="78" endline="82">org.zerock.controller.MenuPopupReviewController.modify</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MenuPopupReviewController.remove</definition>
+        <argsstring>(@PathVariable(&quot;menuId&quot;) Long menuId, @PathVariable(&quot;reviewId&quot;) Long reviewId, RedirectAttributes flash)</argsstring>
+        <name>remove</name>
+        <qualifiedname>org.zerock.controller.MenuPopupReviewController.remove</qualifiedname>
+        <param>
+          <type>@PathVariable(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>@PathVariable(&quot;reviewId&quot;) Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>flash</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 팝업 리뷰 변경: 대상 데이터를 삭제한다.</para>
+<para>Spring 요청 매핑: @PostMapping(&quot;/{reviewId}/remove&quot;) . 본문에서 호출하는 주요 처리: change, service.remove. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식별 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>flash</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 일회성 메시지 전달 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="94" column="19" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="94" bodyend="97"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" compoundref="_menu_popup_review_controller_8java" startline="108" endline="121">org.zerock.controller.MenuPopupReviewController.change</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" compoundref="_menu_popup_review_controller_8java" startline="94" endline="97">org.zerock.controller.MenuPopupReviewController.remove</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a017e5f21a871823e1196a3ab0ce0d81b">org.zerock.service.MenuReviewService.remove</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" compoundref="_menu_popup_review_controller_8java" startline="35">org.zerock.controller.MenuPopupReviewController.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" compoundref="_menu_popup_review_controller_8java" startline="94" endline="97">org.zerock.controller.MenuPopupReviewController.remove</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.MenuPopupReviewController.change</definition>
+        <argsstring>(Long menuId, RedirectAttributes flash, Runnable mutation)</argsstring>
+        <name>change</name>
+        <qualifiedname>org.zerock.controller.MenuPopupReviewController.change</qualifiedname>
+        <param>
+          <type>Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>flash</declname>
+        </param>
+        <param>
+          <type>Runnable</type>
+          <declname>mutation</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 팝업 리뷰 변경: 전달된 변경 요청을 처리한다.</para>
+<para>본문에서 호출하는 주요 처리: mutation.run, flash.addFlashAttribute, e.getStatus, e.getReason. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>flash</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 일회성 메시지 전달 객체. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mutation</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>실행할 변경 작업. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="108" column="20" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="108" bodyend="121"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a4f407580d2a1118d13e451f3fa1826bd" compoundref="_menu_popup_review_controller_8java" startline="29">org.zerock.controller.MenuPopupReviewController.log</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" compoundref="_menu_popup_review_controller_8java" startline="78" endline="82">org.zerock.controller.MenuPopupReviewController.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" compoundref="_menu_popup_review_controller_8java" startline="59" endline="63">org.zerock.controller.MenuPopupReviewController.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" compoundref="_menu_popup_review_controller_8java" startline="94" endline="97">org.zerock.controller.MenuPopupReviewController.remove</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Integer</type>
+        <definition>Integer org.zerock.controller.MenuPopupReviewController.score</definition>
+        <argsstring>(String value)</argsstring>
+        <name>score</name>
+        <qualifiedname>org.zerock.controller.MenuPopupReviewController.score</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 팝업 리뷰 변경: 문자열 별점을 정수로 변환한다.</para>
+<para>본문에서 호출하는 주요 처리: Integer.valueOf. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>value 처리 데이터(String). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>요청 별점(리뷰 서비스에서 1~5 검증) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="131" column="21" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="131" bodyend="136"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" compoundref="_menu_popup_review_controller_8java" startline="78" endline="82">org.zerock.controller.MenuPopupReviewController.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" compoundref="_menu_popup_review_controller_8java" startline="59" endline="63">org.zerock.controller.MenuPopupReviewController.register</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>메뉴 팝업 리뷰 변경 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">org.zerock.service.MenuReviewService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.MenuPopupReviewController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-service</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.MenuReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java" line="23" column="7" bodyfile="src/main/java/org/zerock/controller/MenuPopupReviewController.java" bodystart="23" bodyend="137"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" prot="private" virt="non-virtual"><scope>org::zerock::controller::MenuPopupReviewController</scope><name>change</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a4f407580d2a1118d13e451f3fa1826bd" prot="private" virt="non-virtual"><scope>org::zerock::controller::MenuPopupReviewController</scope><name>log</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuPopupReviewController</scope><name>MenuPopupReviewController</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuPopupReviewController</scope><name>modify</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuPopupReviewController</scope><name>register</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" prot="public" virt="non-virtual"><scope>org::zerock::controller::MenuPopupReviewController</scope><name>remove</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" prot="private" virt="non-virtual"><scope>org::zerock::controller::MenuPopupReviewController</scope><name>score</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" prot="private" virt="non-virtual"><scope>org::zerock::controller::MenuPopupReviewController</scope><name>service</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

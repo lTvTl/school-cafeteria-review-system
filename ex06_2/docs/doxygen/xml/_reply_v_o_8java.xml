@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_reply_v_o_8java" kind="file" language="Java">
+    <compoundname>ReplyVO.java</compoundname>
+    <includes local="no">java.util.Date</includes>
+    <includes local="no">lombok.Data</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/ReplyVO.java</label>
+        <link refid="_reply_v_o_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Date</label>
+      </node>
+      <node id="3">
+        <label>lombok.Data</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" prot="public">org::zerock::domain::ReplyVO</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Date;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Data;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal">@Data</highlight></codeline>
+<codeline lineno="14" refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>{</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1aee9ab005ae62d6a769f8ec9a039fede1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1aee9ab005ae62d6a769f8ec9a039fede1" kindref="member">rno</ref>;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1a6497d93af2bd7b0ab18e8d27208dd5d1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1a6497d93af2bd7b0ab18e8d27208dd5d1" kindref="member">bno</ref>;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab869cf24dc3345f935f6a863e8bd5ef5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab869cf24dc3345f935f6a863e8bd5ef5" kindref="member">reply</ref>;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1a1e17bcca1d9fbbb74c150a4663f003e3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1a1e17bcca1d9fbbb74c150a4663f003e3" kindref="member">replyer</ref>;<sp/></highlight><highlight class="comment">//<sp/>TODO:<sp/>[통합]<sp/>세션<sp/>유저<sp/>정보로<sp/>변경</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ad7be327127f08aa76799441617b1d6a9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ad7be327127f08aa76799441617b1d6a9" kindref="member">replyerName</ref>;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab853399f8ad2f4337388345828c70d47" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Date<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab853399f8ad2f4337388345828c70d47" kindref="member">replyDate</ref>;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab75b9c088df62efd41d5bb341fdb1790" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Date<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o_1ab75b9c088df62efd41d5bb341fdb1790" kindref="member">updateDate</ref>;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/ReplyVO.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_bookmark_controller_8java" kind="file" language="Java">
+    <compoundname>BookmarkController.java</compoundname>
+    <includes local="no">java.util.Collections</includes>
+    <includes local="no">java.util.Map</includes>
+    <includes local="no">org.apache.log4j.Logger</includes>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.dao.DataAccessException</includes>
+    <includes local="no">org.springframework.http.HttpStatus</includes>
+    <includes local="no">org.springframework.http.MediaType</includes>
+    <includes local="no">org.springframework.http.ResponseEntity</includes>
+    <includes local="no">org.springframework.web.bind.annotation.*</includes>
+    <includes local="no">org.springframework.web.server.ResponseStatusException</includes>
+    <includes local="no">org.zerock.domain.BookmarkStatus</includes>
+    <includes local="no">org.zerock.service.BookmarkService</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/controller/BookmarkController.java</label>
+        <link refid="_bookmark_controller_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Collections</label>
+      </node>
+      <node id="3">
+        <label>java.util.Map</label>
+      </node>
+      <node id="4">
+        <label>org.apache.log4j.Logger</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.dao.DataAccessException</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.http.HttpStatus</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.http.MediaType</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.http.ResponseEntity</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.web.bind.annotation.*</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.web.server.ResponseStatusException</label>
+      </node>
+      <node id="12">
+        <label>org.zerock.domain.BookmarkStatus</label>
+      </node>
+      <node id="13">
+        <label>org.zerock.service.BookmarkService</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller" prot="public">org::zerock::controller::BookmarkController</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Collections;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Map;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.log4j.Logger;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.dao.DataAccessException;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.HttpStatus;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.MediaType;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.ResponseEntity;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.*;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.server.ResponseStatusException;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BookmarkStatus;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.BookmarkService;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal">@RestController</highlight></codeline>
+<codeline lineno="23"><highlight class="normal">@RequestMapping(</highlight><highlight class="stringliteral">&quot;/menu/{menuId}/bookmark&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="24" refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller" refkind="compound"><highlight class="normal">public<sp/>class<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a3e7f15c1b6142f606700026531a18861" kindref="member">BookmarkController</ref><sp/>{</highlight></codeline>
+<codeline lineno="30" refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac812491d6a45887f96c93868c67e4c1b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>Logger<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac812491d6a45887f96c93868c67e4c1b" kindref="member">log</ref><sp/>=<sp/>Logger.getLogger(<ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a3e7f15c1b6142f606700026531a18861" kindref="member">BookmarkController</ref>.class);</highlight></codeline>
+<codeline lineno="36" refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">BookmarkService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" kindref="member">service</ref>;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/>@Autowired</highlight></codeline>
+<codeline lineno="45" refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a3e7f15c1b6142f606700026531a18861" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a3e7f15c1b6142f606700026531a18861" kindref="member">BookmarkController</ref>(<ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" kindref="compound">BookmarkService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" kindref="member">service</ref>)<sp/>{<sp/>this.service<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" kindref="member">service</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/add&quot;</highlight><highlight class="normal">,<sp/>produces<sp/>=<sp/>MediaType.APPLICATION_JSON_VALUE)</highlight></codeline>
+<codeline lineno="55" refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ab710abc5ba9b540e6b4e1b2d6691b34a" kindref="member">add</ref>(@PathVariable(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1aa9645e5dd8ffdcfd062852a9b768e751" kindref="member">add</ref>(menuId);<sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/remove&quot;</highlight><highlight class="normal">,<sp/>produces<sp/>=<sp/>MediaType.APPLICATION_JSON_VALUE)</highlight></codeline>
+<codeline lineno="65" refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" kindref="compound">BookmarkStatus</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a6324da3251c49790de5444426d848ce7" kindref="member">remove</ref>(@PathVariable(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a9b62bfc7c54588f2677dc49169027da0" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service_1af1b9924f701e2e6ebca4aa4efe9b4a10" kindref="member">remove</ref>(menuId);<sp/>}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>@ExceptionHandler(ResponseStatusException.class)</highlight></codeline>
+<codeline lineno="75" refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac11eb5893dffa19568d71447b4efd395" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>ResponseEntity&lt;Map&lt;String,<sp/>String&gt;&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac11eb5893dffa19568d71447b4efd395" kindref="member">rejected</ref>(ResponseStatusException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>ResponseEntity.status(e.getStatus()).body(Collections.singletonMap(</highlight><highlight class="stringliteral">&quot;message&quot;</highlight><highlight class="normal">,<sp/>e.getReason()));</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>@ExceptionHandler(DataAccessException.class)</highlight></codeline>
+<codeline lineno="87" refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a5aeef916376ff60d0258fa929c53ff7e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>ResponseEntity&lt;Map&lt;String,<sp/>String&gt;&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1a5aeef916376ff60d0258fa929c53ff7e" kindref="member">failed</ref>(DataAccessException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_bookmark_controller_1ac812491d6a45887f96c93868c67e4c1b" kindref="member">log</ref>.error(</highlight><highlight class="stringliteral">&quot;Bookmark<sp/>persistence<sp/>failed&quot;</highlight><highlight class="normal">,<sp/>e);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.body(Collections.singletonMap(</highlight><highlight class="stringliteral">&quot;message&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;북마크를<sp/>변경하지<sp/>못했습니다.<sp/>잠시<sp/>후<sp/>다시<sp/>시도해<sp/>주세요.&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/controller/BookmarkController.java"/>
+  </compounddef>
+</doxygen>

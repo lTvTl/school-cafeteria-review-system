@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_927797a40f68b75e5b2981f64c26aa75" kind="dir">
+    <compoundname>src/test/java/org/zerock</compoundname>
+    <innerdir refid="dir_0b5abd36964fdf31d17257d2244a4326">src/test/java/org/zerock/controller</innerdir>
+    <innerdir refid="dir_ebd73f8d494d6e984a02984c5f3490cb">src/test/java/org/zerock/listener</innerdir>
+    <innerdir refid="dir_b4858b8d5110c9ec18b5ae22812cabc3">src/test/java/org/zerock/mapper</innerdir>
+    <innerdir refid="dir_2e61ec86bd0b0ea42a99c827ad588c1e">src/test/java/org/zerock/menu</innerdir>
+    <innerdir refid="dir_68d61b4618c4acb30d7b78818f4805c0">src/test/java/org/zerock/security</innerdir>
+    <innerdir refid="dir_e7f80afafa1d46737a9340a6edf89a64">src/test/java/org/zerock/service</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/test/java/org/zerock/"/>
+  </compounddef>
+</doxygen>

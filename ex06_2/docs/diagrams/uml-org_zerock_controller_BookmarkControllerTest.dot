@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_BookmarkControllerTest" [label="org.zerock.controller\nBookmarkControllerTest\n- mvc: MockMvc\n- rejected: HttpStatus\n- passed: Object[]\n+ setup(): void\n+ writesReturnCommittedJsonAndIgnoreSuppliedUserid(): void\n+ getNeverChangesBookmarks(): void\n+ missingMenuReturns404AndUnauthenticatedServiceReturns401(): void"];
+"org_zerock_controller_BookmarkController" [label="org.zerock.controller.BookmarkController"];
+"org_zerock_controller_BookmarkControllerTest" -> "org_zerock_controller_BookmarkController" [label="메서드 호출"];
+}

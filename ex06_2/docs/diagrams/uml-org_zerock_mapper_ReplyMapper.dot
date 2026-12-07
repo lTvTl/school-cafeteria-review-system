@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_ReplyMapper" [label="org.zerock.mapper\n«interface» ReplyMapper\n+ insert(vo: ReplyVO): int\n+ read(rno: Long): ReplyVO\n+ delete(rno: Long): int\n+ update(reply: ReplyVO): int\n+ getList(bno: Long): List<ReplyVO>\n+ getListWithPaging(cri: Criteria, bno: Long): List<ReplyVO>\n+ getCountByBno(bno: Long): int\n+ deleteAll(bno: Long): int\n+ getListByReplyer(replyer: String): List<ReplyVO>"];
+"org_zerock_service_BoardServiceImpl" [label="org.zerock.service.BoardServiceImpl"];
+"org_zerock_service_ReplyServiceImpl" [label="org.zerock.service.ReplyServiceImpl"];
+"org_zerock_service_BoardServiceImpl" -> "org_zerock_mapper_ReplyMapper" [label="의존성 주입"];
+"org_zerock_service_ReplyServiceImpl" -> "org_zerock_mapper_ReplyMapper" [label="의존성 주입"];
+}

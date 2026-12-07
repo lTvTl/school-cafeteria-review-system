@@ -1,0 +1,830 @@
+{
+  "src/main/java/org/zerock/controller/ActualMenuController.java": {
+    "sha256": "8f3fddf7472868cdb485c1540d31684e642bf923b9357cdd6b050cf2b45b7404",
+    "code": "5241876157abd55e8832a09e09fe820042cdc5b0395a6700152e6989d4ff7064"
+  },
+  "src/main/java/org/zerock/controller/AdminController.java": {
+    "sha256": "20ce1e52a1f8aa5ba4a93ba2c4d91268a260504fd677b8d1bb347a1afdbe1976",
+    "code": "3a3a660e2d53732bce33ae5120909ec367a3487c7793762e9ebcc7d616fd76e7"
+  },
+  "src/main/java/org/zerock/controller/AdminMenuCategoryController.java": {
+    "sha256": "ff33bbf4ef8fd84968ba713726e3c6f72905e4cf49e0e183369b8a37db9b34a9",
+    "code": "1564ba6697d1a43bafd37bad7b35cf5f93259af0e49ffce519849fd50a54be91"
+  },
+  "src/main/java/org/zerock/controller/BoardController.java": {
+    "sha256": "9b8e8969148f9842a0fd0512b4185dd9c996d83069812414f9476039393a227d",
+    "code": "0c1bdfdea935bef6202596413b30c759234db4c2e11e15189ba288c2ae71ada4"
+  },
+  "src/main/java/org/zerock/controller/BookmarkController.java": {
+    "sha256": "d9510e422d4364ca6cb51f4fbb322905706835a65ee004cdb3b5ed24917ccd20",
+    "code": "9c635b0c10d8af5ba7fa9a9a5ef9fd1190cc2ad2d5979cc1c0240f35d5dac299"
+  },
+  "src/main/java/org/zerock/controller/CategoryController.java": {
+    "sha256": "0a7674e5fcde8ecb4d3b1fc9b0ccbecb2efcde9149e7066afed0a37bc24dcea1",
+    "code": "7d1266d7c4dc7da11a6323f8dceb629b55696d142e2f1c45e623e56ab11b7c30"
+  },
+  "src/main/java/org/zerock/controller/CommonController.java": {
+    "sha256": "73b686967812a485fb74969eb262936e2cb9267077f0d7251f9a037354232686",
+    "code": "93af20cb0b87ddb054570d5d3c302ec24ba4ffcb3ffad1f45cbc8189ba0ce9a2"
+  },
+  "src/main/java/org/zerock/controller/ContentReportController.java": {
+    "sha256": "3bd65543df6a6ddd41e1d9d4997373edfa84ceb7473dc4501f2d02022bd2f870",
+    "code": "75ae60811b608ad6fbf8f5e36043068d10e39eb3ecaa3d1cbf152b3eba12559f"
+  },
+  "src/main/java/org/zerock/controller/DailyReviewController.java": {
+    "sha256": "dc778937d33e95961c0ce560ab4d4a94e815962e7f3cb2e1e8244e18cdfd8a75",
+    "code": "4758a9e321af9bcb4ad711c3289a2b9430a8e72ea9c9cce9dec4d3f7e054d4ba"
+  },
+  "src/main/java/org/zerock/controller/HomeController.java": {
+    "sha256": "28f63ccc11cc8062f86f6c00435c5a958ac99071cf5fabf9d2f6e0b8162b5eb8",
+    "code": "dafe80b54e6fb755065b63b1b6949a7719568674c98d62be5881060d2deb5c55"
+  },
+  "src/main/java/org/zerock/controller/MemberController.java": {
+    "sha256": "b937a7a8fd8e2aa0a4fc3b852936efea122a97f4f41056c1b4c53ddcc92c06d6",
+    "code": "fb07a36812cae85591f2fdd245bb82a93b199c26cd5927c01e5920291d947f92"
+  },
+  "src/main/java/org/zerock/controller/MenuController.java": {
+    "sha256": "7f77cad181aea0f8f573ee087e3c46ad9ff9b62ffacb9a3485a5592b6a239be6",
+    "code": "9a4490f20d5a0d74a76ad5c7300759f0edbfab8d64421a5f91fa01459c46be78"
+  },
+  "src/main/java/org/zerock/controller/MenuPopupReviewController.java": {
+    "sha256": "acaa5c5c8e81625b1386a4147de4fea4fd1e16af263b00448b2e64ff49af6053",
+    "code": "495180ea5addc295765f44b6f00750dcbefb096d9ea4388113effac736c29e9c"
+  },
+  "src/main/java/org/zerock/controller/PreferredMenuController.java": {
+    "sha256": "aa7e13ebe57057b93a8963deefbf3546d7a50f2f362dcec5430a97704b041383",
+    "code": "fddca6241e1504575bd07fc5f2552a2ef33aadc5d97b90b1b8448448ce54d737"
+  },
+  "src/main/java/org/zerock/controller/ReplyController.java": {
+    "sha256": "4245b289a59e2e3388084ab2fd1645a9d0aacd86b9cfefa89bafdd1373f612cf",
+    "code": "0f183b616f9cbedce7e02fb140ebb7d947f080d26bb16c8beebc8ab21f8a6aed"
+  },
+  "src/main/java/org/zerock/controller/UploadController.java": {
+    "sha256": "74958101389c81fe5a9f92a3076796b8797d4dc713c9d9ba422841d6964fc4c8",
+    "code": "4b80eed0ef66d3687131e08ddd59d1a34c0581cbcdf96d9d8bbecc8a6a8d7a94"
+  },
+  "src/main/java/org/zerock/controller/UserManagementController.java": {
+    "sha256": "f06c58f44b234af50f214a88b8a417b398aa64aa51ae9db48272598c23902310",
+    "code": "6fd7c58159cd2d510750bb757354f83c424f282fe24207f367afa4c00be88bfe"
+  },
+  "src/main/java/org/zerock/domain/AttachFileDTO.java": {
+    "sha256": "1d8d9dd9a9443e1df2e8bf75b472821180ca3a95bc560bef3335e0a2b8f1a29f",
+    "code": "991db92bdc48e518969b58040ee99fa23ed1224db41446206ed4ca42203c6f71"
+  },
+  "src/main/java/org/zerock/domain/AuthVO.java": {
+    "sha256": "317b18bdb0fe19d316224a62aa80281364d1ebcd27c441ecc1ea145aa01ec728",
+    "code": "dcc1cc199c150c06f62303f4ee8baf9dc2555132c303280fda2da6601b2cd6cf"
+  },
+  "src/main/java/org/zerock/domain/BoardAttachVO.java": {
+    "sha256": "0439c92371c372ce7988a58b37c3c5375f34cdff42b62c8d1d865ab36f5c4c23",
+    "code": "1d87134679071efb43004e9ba9338da220f4202903104ef5cfd825bcf92457b9"
+  },
+  "src/main/java/org/zerock/domain/BoardVO.java": {
+    "sha256": "6f25de8768582ed4c7847fcf02471d303b4c26f82323b501abe9f8bc7eadf746",
+    "code": "d637fd61d3c30d3956a4bc514194069163415851c50983a13acab8ba86e0c14a"
+  },
+  "src/main/java/org/zerock/domain/BookmarkStatus.java": {
+    "sha256": "24b18f8b71b4f4ea8f8441bc87f1834830b201293706b013f40230f32245e522",
+    "code": "98865cac6a4d3f3a1d7a0261cba27677fe7c54129c92d7910c8ac8219eb22ccc"
+  },
+  "src/main/java/org/zerock/domain/BookmarkVO.java": {
+    "sha256": "f6413103c678df5f3c527aed19febe1e4ea1b9af43613a0919f9f46b3c054a52",
+    "code": "3e7f15ad690b06f9f8d7013036fe058fad40f4827607ad39faf915f884484e50"
+  },
+  "src/main/java/org/zerock/domain/Criteria.java": {
+    "sha256": "6e1513c020e3212b6340eb281dad8ab34fbabef41b40148f36b5ff312e37c518",
+    "code": "7328ade0a8d1137234326c15241698d52747fbf1269c2360086ce76bffe7ff3e"
+  },
+  "src/main/java/org/zerock/domain/DailyDietVO.java": {
+    "sha256": "ec37dc6d7acefac4e5c143c7a263e445b3d66bb4af82173bae2d570182640ff2",
+    "code": "187df90f206da82ec64ef27aab59f67b2b3a6cce04573d814a8ca6ab2312fc12"
+  },
+  "src/main/java/org/zerock/domain/DailyReviewPage.java": {
+    "sha256": "d43508905694176f3b67e1dbf194b5d026630f2edbf799fd109c2c61f3c869b3",
+    "code": "c92c2124e33b6cd6bdc5b146a75f03472d218ea15030f2b485c497f08895ec42"
+  },
+  "src/main/java/org/zerock/domain/DailyReviewSummary.java": {
+    "sha256": "0700684bbde7302e14844658a6724889917ea8148041275189decca936b2ce52",
+    "code": "72fc43d417370381ac0df08d8b04238eae29fbddca18a12ce551168e197bbbe6"
+  },
+  "src/main/java/org/zerock/domain/DailyReviewVO.java": {
+    "sha256": "5707f157432049522ba91a973f0596310d00ef34aab61af73258030ec164e346",
+    "code": "b55e92b743f919add79b80d8a84babaf22a9849aa76c0796e9faed0129174041"
+  },
+  "src/main/java/org/zerock/domain/MemberVO.java": {
+    "sha256": "036f956dfd9f31994f0ecffdcafb3cd3f7ceb9c93651a09dcdd9eeb091f10a8f",
+    "code": "fbb1c3425d5d31ce315eea07109fc7dd6b1702488cd0617da72cd876956b1f97"
+  },
+  "src/main/java/org/zerock/domain/MenuCategory.java": {
+    "sha256": "186ca147dde58e138a170b5ed28cee2398f286e04eef34b28e2da6932f1862d6",
+    "code": "5b3879738e0c9ee8b2fbf5b8390b518b1f30f0d12c36c4fb9f84013d7975610a"
+  },
+  "src/main/java/org/zerock/domain/MenuReviewPage.java": {
+    "sha256": "3aafa3a8d9b514175abc0c6df2b7699e4bca515741d879baf184f9fe9ea89dab",
+    "code": "ba768944116ecbb8e1fb855d20e0daf61ccfaa270c09bee0527509a8938abe4b"
+  },
+  "src/main/java/org/zerock/domain/MenuReviewSummary.java": {
+    "sha256": "2831d1493540405439bd42a2e726307a410ff66ed8d445ec045889fde1d7af91",
+    "code": "287e70550a45d105923d77732c48635a449c19bcf150723daddef1dba9701fc5"
+  },
+  "src/main/java/org/zerock/domain/MenuReviewVO.java": {
+    "sha256": "b295dc91271f42dce6efe279929e80aecff9c6bc0900abc553f649815497362c",
+    "code": "a6a80e65369a2d4a5af4ab2b2b34d95fb78f9f55ca6d5ed23db06638bd6ac6b4"
+  },
+  "src/main/java/org/zerock/domain/MenuVO.java": {
+    "sha256": "df982f614a1c7411c5257c86e8105fde3e92ff9deab16a15fba3fc1026f4904a",
+    "code": "04524239ef6bd2af3e182947cdb3077065037059f506e5711b4c09927ee963de"
+  },
+  "src/main/java/org/zerock/domain/PageDTO.java": {
+    "sha256": "6f0ff71f61ae396b3093e4b52e7fb073196cc152c6a928162a4d83cbb23a5fc1",
+    "code": "6eafe8ed825321199c66b2e11f98bc096552e87c96fb5f7143441e5b34056ae2"
+  },
+  "src/main/java/org/zerock/domain/PendingMenuVO.java": {
+    "sha256": "ff3478b8201b5590904e604dcf1d08aaafcf10ffa9dedd5dd9fd9a2afb29d8c2",
+    "code": "3aae9711f0ea8ec28cd0d4ec7f6bbaa26a0281bfd32e38b24057ce0cdacff89e"
+  },
+  "src/main/java/org/zerock/domain/PreferredMenuVO.java": {
+    "sha256": "2fe841caab8885f81495f19b73f6ed66eb9dbcfb5118f58df738039a8b4da445",
+    "code": "1bffc6db38b91610be617bc1c34b81198aaf4c6c7ac78fabc74be76a99743f10"
+  },
+  "src/main/java/org/zerock/domain/ReplyPageDTO.java": {
+    "sha256": "d809fee2a3de00d296a07ab1152d5c19bfcdf340ffcb3b54a91a9de705538413",
+    "code": "8b07123d8f20b1c6de3445f942da348606d18d537196215ce2c7bf6a39abd272"
+  },
+  "src/main/java/org/zerock/domain/ReplyVO.java": {
+    "sha256": "79bb2e48cc32e7c6419f4795ddf522eb27327e062a30b9b33d7f46eb1af55bc9",
+    "code": "b6c489c9cac31b58747df8fd6ed975ae5bf8dd27874fe7e8bdff734652437e60"
+  },
+  "src/main/java/org/zerock/listener/SessionListener.java": {
+    "sha256": "7554efcd655457a62bd65ec21a9e750147d1c2f8bdbc0c3b14fcb82f27c00f8a",
+    "code": "21da008e8a9527f1eb29db52a9a73d0bd81e66a00c2e4c5b06c157b45069f809"
+  },
+  "src/main/java/org/zerock/mapper/AdminMenuCategoryMapper.java": {
+    "sha256": "1ae314393f3f7311d1d8ddcdd21a813533ecde73621081e74855f479f53087c8",
+    "code": "bb32956538606527698717e560ef574acd048eb717182e8a9cfd121e5a5ef836"
+  },
+  "src/main/java/org/zerock/mapper/BoardAttachMapper.java": {
+    "sha256": "db7c5d9674b33cf513ce4c2849762b75c6030a269a3f7e4de713a80e99139a82",
+    "code": "14959f67ee4b45e67fa1fc66ae678095ceb0df196ac38d74d47f49b29da11f4a"
+  },
+  "src/main/java/org/zerock/mapper/BoardMapper.java": {
+    "sha256": "f798727343d1e31c60b0652b297179691a01cf3d2a6ff1dad6131dffc6395ef8",
+    "code": "3ca802d5891996043132ff8edabdec72a25f6b5982ab36c3b133c42c2ec076a9"
+  },
+  "src/main/java/org/zerock/mapper/BookmarkMapper.java": {
+    "sha256": "216847f38c05c29604bd2fd47d5afc0e30613c22bfb7e2a7a347c958fa88106c",
+    "code": "9916e2fdf219a265066e0645ffaf521253135fe08def1d1ae19a3c7285cdae13"
+  },
+  "src/main/java/org/zerock/mapper/DailyDietMapper.java": {
+    "sha256": "2cbeb1f84dd483b2feac26b7f6fe8dcbcd757378b11d1859b1d7f140139af426",
+    "code": "a9fab835079fcf918eafe8c9b654f21ccb9bd609fc4bd171f7a90416a4bfd382"
+  },
+  "src/main/java/org/zerock/mapper/DailyReviewMapper.java": {
+    "sha256": "00fdd75a1eedeae59e631510c66de47642d99faefcf8ed1b59bd34450d9ce967",
+    "code": "282c12af450da688564c7ebcf76252f22812cb27b14336c087bb1cf646fed5c9"
+  },
+  "src/main/java/org/zerock/mapper/MemberMapper.java": {
+    "sha256": "e3428b08d3ed972b5648bccfefc4b0c96bae89e54c09c68afe423598e7544b69",
+    "code": "8216975d77eab5794428e4d391254bcc8a3e85773ce4098548616b3b54179c61"
+  },
+  "src/main/java/org/zerock/mapper/MenuMapper.java": {
+    "sha256": "b948466be861d31d2b3065247774a8ee66e1c8423389a55a57db284a17ada74d",
+    "code": "1699f8785277d4c968ef29f93081040d166528ff467aad359e044657f1bc47b8"
+  },
+  "src/main/java/org/zerock/mapper/MenuReviewMapper.java": {
+    "sha256": "f52de6b56409210df104a9a44c40042192dd6e9c246536605dbce40d10dad3ca",
+    "code": "ceaf58bcceda30807281cf6233d1a67a68e86d96953d3acc545c2555ccb45c37"
+  },
+  "src/main/java/org/zerock/mapper/PreferredMenuMapper.java": {
+    "sha256": "05c5047d510fb3d99c9b2de93ef89e8203fe92ef52fa251845d062f7d3b4bcc0",
+    "code": "b7821aa2feb1e0f96d7796e15727d91cabedef69a5fb36cd8d317dcf0d5525b1"
+  },
+  "src/main/java/org/zerock/mapper/ReplyMapper.java": {
+    "sha256": "5e2a18ee9ede571bebeffef9b6bc7742cfb52e9c14506a8bca00b6448208af85",
+    "code": "8e3027a272f30c901fdc3021100997f852a320e9536acbdfb3f1437e486a2d79"
+  },
+  "src/main/java/org/zerock/security/AdminRoleRefreshFilter.java": {
+    "sha256": "d47313f1e51a302d5654b64771b3b5c718dd2323c1611521860bb32fa0dc3f14",
+    "code": "1d80bca3460b106f0649932f0d2a73a7b23525659d29fbce0acf2599b3a9b2b5"
+  },
+  "src/main/java/org/zerock/security/CustomAccessDeniedHandler.java": {
+    "sha256": "3151999d942879a4f2cbb0a1a08158d5a57749416f3a1a7f00acb0ea232f45ed",
+    "code": "069b61f3057f4f488b5fc4f2b4ad15ca5e780ef5870d91c18a569aef610044f3"
+  },
+  "src/main/java/org/zerock/security/CustomLoginSuccessHandler.java": {
+    "sha256": "15c630c72dc59f8121b4c802b3a6769c5de607b9c0e662d203559c4f36e8154f",
+    "code": "0cf7e249b7e589e71393910acc236376c80a85f667e4627fc7706deb44bd91af"
+  },
+  "src/main/java/org/zerock/security/CustomNoOpPasswordEncoder.java": {
+    "sha256": "6d4b35416edf3e9328f0369fdb2ff71af38bcdc08bce42f67aaffc20462b05fd",
+    "code": "d4df5a2415c6a986d4eb1ff0642d248bab489c2a82ba9768dfc061ff9200baea"
+  },
+  "src/main/java/org/zerock/security/CustomUserDetailsService.java": {
+    "sha256": "24d1c1a8b705bf69e47b4186f0dcbb55f8ce8c19a4bebc6f8ac6d63b5bbef27f",
+    "code": "b1487c176a4eae2e7147e2bc7e93355b45e4fd19e10e247054f32e43d70fcbcd"
+  },
+  "src/main/java/org/zerock/security/domain/CustomUser.java": {
+    "sha256": "09c698b27cf0a5ad1cc3bb3339ec2cf21a1697dd3b51384c5687308566991bb1",
+    "code": "e973da444110b4bf989a5cc503c07a3a433b7db23fad2f24712693e86848fec3"
+  },
+  "src/main/java/org/zerock/service/ActualMenuService.java": {
+    "sha256": "9703a45ef6543edd248634a1e1389050fc7260bfc6a84018c4e2e97b149c7000",
+    "code": "49a56ddd2c9c1c1a914a09965e0d64c96c904c369fabe2bddb20bab5448a282b"
+  },
+  "src/main/java/org/zerock/service/BoardService.java": {
+    "sha256": "aa5bba07a41430121a249f551f76ba4b58a080574e61372b756bea017df1fb70",
+    "code": "985515d9f134e70b2790a062d5da56947a5145b31a84b56df987a8292b08005e"
+  },
+  "src/main/java/org/zerock/service/BoardServiceImpl.java": {
+    "sha256": "f64f6877d3b6490aff693db0e27e15dfa2e746e710bf3226fe776bda4958708f",
+    "code": "86041012112e9b7833f7df976beaf090c8b9fe5b76df2465d4078a9b5480197d"
+  },
+  "src/main/java/org/zerock/service/BookmarkService.java": {
+    "sha256": "f206228e910d89988ef936c103abc24fbda87ba0530a8af9ffcbbcd392b4a913",
+    "code": "ead9b4a1c5fa601d092f835aca7b07e36a0405228bb48f26a19409b815a7e72e"
+  },
+  "src/main/java/org/zerock/service/BookmarkServiceImpl.java": {
+    "sha256": "ffcb66c0a064ab0c7253fe4d29e9beaa43ffd43e187702c7aedde62e15aae69a",
+    "code": "a3e2e2441c71b6d588459604843395145ca4731800a49f1c414275a1aae02681"
+  },
+  "src/main/java/org/zerock/service/DailyDietService.java": {
+    "sha256": "61f39ad44699ef8fb9e7edac1a79df867583904fe21f0c979992cacb3376f05b",
+    "code": "cecc942d64c663ca6a0af7a8369a1a066adefe2c1853d3b0e3713491e5423ba1"
+  },
+  "src/main/java/org/zerock/service/DailyDietServiceImpl.java": {
+    "sha256": "da1105018da98e135e1d2c0e5541c5acd6b08e962ac25171516967a6345a3457",
+    "code": "508bd76b58a6f4d6642020c348d0fcd99a1a4f607c854fdb62e5da829b7dcc82"
+  },
+  "src/main/java/org/zerock/service/DailyReviewService.java": {
+    "sha256": "cdb41ececa5bda283ae7772b4be122906dd1faa080d4b08341b30179f9c7ae04",
+    "code": "09793f8797d235720ea0a64db3cbcc6a6c93da7e6fb624d064097f7a96ee1bcb"
+  },
+  "src/main/java/org/zerock/service/DailyReviewServiceImpl.java": {
+    "sha256": "806783cd88b6b75994bb7d03cf64776f7767d1ddeab83bb0b02a75e93ebdb4c7",
+    "code": "ce6165c7b07c53d680beb316cb79f9ffb61fe037958f315ef512a07a6906ec55"
+  },
+  "src/main/java/org/zerock/service/MemberService.java": {
+    "sha256": "ad1917de62a048097da3fed3d96442e737a0df8ec0ae86903e0d79fcf7918d3e",
+    "code": "adb07d0bd55ae1fbfae0ea762ed51270e60fb8c28820cd6eed6a36f446d357af"
+  },
+  "src/main/java/org/zerock/service/MemberServiceImpl.java": {
+    "sha256": "82b5d6c7fa120bbee5bb5cbb97f07bd9ef03c14b35f5bf60c437b269f41fb8a9",
+    "code": "86bb57340a5f118ef9a6e0cb115920b23d2be6638588d3f267f5eb1273f72e22"
+  },
+  "src/main/java/org/zerock/service/MenuReviewService.java": {
+    "sha256": "6024a9927ed94a68b7eaa982cfa01e74170054ba44d707e1d61c9deeeed9b9ac",
+    "code": "245f748c2f71d257e66ed427eb1113c3aa347ff4a9289be44f5dadfd3d82924b"
+  },
+  "src/main/java/org/zerock/service/MenuReviewServiceImpl.java": {
+    "sha256": "3cb22e671f5ba68e9d8bfe2659fa6546ceb20d0caf57ce5056b811b82cd84a62",
+    "code": "ad6c54e074ba4450c4f4522a8129bc769119332426f92da18afc70cd498c8dfd"
+  },
+  "src/main/java/org/zerock/service/MenuService.java": {
+    "sha256": "ddda8044c3796a7fe1115d3e2731ebaf9a05b961c91aebb9d3f4ef9dbf37eb17",
+    "code": "0e7428930287ee9ebdb4a92ada5496e6f15402c59ca50a3dc3bec7f17d769c8d"
+  },
+  "src/main/java/org/zerock/service/MenuServiceImpl.java": {
+    "sha256": "001fbf711810ef35be09bc01218ae41a52ffd2d4c4fc603a2f1cfc6d14dcaf59",
+    "code": "7a7b1a37bce9f2c60c83de5663f3b7d90d6d650b15f49a3e1af8dd454c008297"
+  },
+  "src/main/java/org/zerock/service/ReplyService.java": {
+    "sha256": "dc05fbeed08c0c42e2b66ce768a82bc33028bd255fa03949ac40e65585518664",
+    "code": "f5d70530bfd4841bb7b92df0ac329fa41abbfc8093d4b98e4217277c13bca679"
+  },
+  "src/main/java/org/zerock/service/ReplyServiceImpl.java": {
+    "sha256": "41324a24ad0db867548a0fd3cd1c5a85f8b1db2c478078b1b4c3438f35edf9fa",
+    "code": "8684b13a9b73107a9876497f152c75480aaa51d4a8a99929747f117f8f404435"
+  },
+  "src/main/java/org/zerock/service/SchoolMenuImport.java": {
+    "sha256": "292939fec97aaaa146b20d2802a4d9e96a40a0dc70b752308365af548c591830",
+    "code": "8d171a3f34cdcf7089c532cac7e8317820a837a331e6401cf6af2def21ed5c84"
+  },
+  "src/main/java/org/zerock/service/SchoolMenuWeek.java": {
+    "sha256": "3d4a3224e12236dc256ac998e7cb3ac5c71f5144c235b34c6cf177b82df6cac9",
+    "code": "f37b9ab63aa929d2669cde29eed6448df1bd511f51b5d368c13658ab9597440c"
+  },
+  "src/main/java/org/zerock/service/UserManagementService.java": {
+    "sha256": "51fb90fd0d47d0a518e3e0d42a85134ac05329730618be291b6738426b85b931",
+    "code": "8735ce573c89026771da376dea8d7f25a2b6b376ef37ca403a0480d8e2b8a324"
+  },
+  "src/main/resources/log4j.xml": {
+    "sha256": "d66cdaecb494f1a566bdd6b5a6ca465c60bc3b7691be53a8fbdb046229e4094e",
+    "code": null
+  },
+  "src/main/resources/log4jdbc.log4j2.properties": {
+    "sha256": "f5e54d576c16f2327c40cae7d16bfffab98951ee95689417a940c6cc6e552f3c",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/AdminMenuCategoryMapper.xml": {
+    "sha256": "59e2518dbc16c9d4435cb7263e27c8c5d52c94480900a431e3870b6a3546a679",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/BoardAttachMapper.xml": {
+    "sha256": "c99d512614044764f1832d6330dcf0bbfd44f7c034f1118f175cf05c56bd397e",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/BoardMapper.xml": {
+    "sha256": "69250113eb87e4246ee9e62c899310977228dfa95396446006ed784b03d705ac",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/BookmarkMapper.xml": {
+    "sha256": "5ee8e98c3dfa4cd35e7263027777261a25acd226fd076435ef18cfb36fee04af",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/DailyDietMapper.xml": {
+    "sha256": "5a07e90a6887835fd31ff4fbf52c3a99747175058ce491b846a3de1e15da99b1",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/DailyReviewMapper.xml": {
+    "sha256": "bc77f5d1b504bb10d648fcb0769193524beddd330e3137e29ce34fdcf5b3437b",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/MemberMapper.xml": {
+    "sha256": "9f32eb3afbab0e05e60cd643a4325567e2c968cff184e61d44dd4f443e4f5813",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/MenuMapper.xml": {
+    "sha256": "14f81441f003fd978c8c79a2c45b1dc9b45763d9d35a029a8674fb1014af2b0f",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/MenuReviewMapper.xml": {
+    "sha256": "5d75910164ead3b4cb56cb78839a54d3bb0b44c94260303269deefac21a483be",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/PreferredMenuMapper.xml": {
+    "sha256": "7cd42e4dd97b60724a752a66199493aa50020f6c75232e0dd848df83fe874139",
+    "code": null
+  },
+  "src/main/resources/org/zerock/mapper/ReplyMapper.xml": {
+    "sha256": "9860d2b32daa19806c1437291fe1ec3f87ac8770e8f05994e5558a0ab1f1da37",
+    "code": null
+  },
+  "src/main/webapp/resources/css/admin.css": {
+    "sha256": "f187d4b7d1a5fff2f6759c88df4caccf9b4273af79a95aeb6800cd522d57a2aa",
+    "code": null
+  },
+  "src/main/webapp/resources/css/menu-popup.css": {
+    "sha256": "4f0575be23eea1f5b818b2adf61e79af127f4d3523af9e4274c9585632613e6d",
+    "code": null
+  },
+  "src/main/webapp/resources/css/star-rating.css": {
+    "sha256": "8093fb5607431f5b137b192d91bc38a92b3faee807dedd3639ab5c3b8b35709d",
+    "code": null
+  },
+  "src/main/webapp/resources/data/flot-data.js": {
+    "sha256": "4eb987f3115c8eac830619320bde0cef4d7e131862b8804e0e82a3e88ac83f23",
+    "code": null
+  },
+  "src/main/webapp/resources/data/morris-data.js": {
+    "sha256": "e47cfc894e08fdd86d1f8e3c95f5da9286b1b66068cdb6bc1e73758ee6997114",
+    "code": null
+  },
+  "src/main/webapp/resources/img/attach.png": {
+    "sha256": "45c3353d77ed6573111f8496f937aca9ed44c32ad61ee3b211cd7f583af98c7d",
+    "code": null
+  },
+  "src/main/webapp/resources/js/actual-menu.js": {
+    "sha256": "3c792bf07383aaeabbaec1814633f560df060ef30738ae206d7d41872d196fc4",
+    "code": null
+  },
+  "src/main/webapp/resources/js/admin-status.js": {
+    "sha256": "822bfd2953a93851fc1ba27b9bda7a91d8ca9b00b043870fe40a364698fce822",
+    "code": null
+  },
+  "src/main/webapp/resources/js/daily-review.js": {
+    "sha256": "6ac94e0ade3f34ed3b1f08638f305dfc1a4ee41aee67ce7b1717feb6bbda2395",
+    "code": null
+  },
+  "src/main/webapp/resources/js/home-menu.js": {
+    "sha256": "e3d573a2c4378a7f62ebd5dfcbe78ad3a20d6c0d75493419907f4038db071186",
+    "code": null
+  },
+  "src/main/webapp/resources/js/jquery.min.js": {
+    "sha256": "05b85d96f41fff14d8f608dad03ab71e2c1017c2da0914d7c59291bad7a54f8e",
+    "code": null
+  },
+  "src/main/webapp/resources/js/menu-category.js": {
+    "sha256": "622c50c6267c58cc27821ceac3c1429e9524f74d04c95d1c2297778b19f8f0bc",
+    "code": null
+  },
+  "src/main/webapp/resources/js/menu-popup.js": {
+    "sha256": "b813f0a614bb38cc660f69c158ed25cd9a04895538f6e0095742ab0e60dbb3e4",
+    "code": null
+  },
+  "src/main/webapp/resources/js/reply.js": {
+    "sha256": "6cb732cb2261bd85133d95ef7800a8f1012b8c307852965e2bd85a4d13adf357",
+    "code": null
+  },
+  "src/main/webapp/resources/js/sb-admin-2.js": {
+    "sha256": "0cfc671920f487fc8b3d66eb5d37a35caa2b6d73f228580e193ccc04801f0a1a",
+    "code": null
+  },
+  "src/main/webapp/resources/js/star-rating.js": {
+    "sha256": "f71e029069f2e28454e5e830995c7c9b6e5b32558d37952d38996aa45ec40be5",
+    "code": null
+  },
+  "src/main/webapp/resources/less/mixins.less": {
+    "sha256": "bd8b08b7f363dc6a1b79e83114bb237d9b8606558a11ecf20f3cb57c783a1de8",
+    "code": null
+  },
+  "src/main/webapp/resources/less/sb-admin-2.less": {
+    "sha256": "1c1ecab9dd0ff69269742762b4c7323e025d6feb308b4a7793e33ebc582034a3",
+    "code": null
+  },
+  "src/main/webapp/resources/less/variables.less": {
+    "sha256": "6a967a632346417751bfc68d4322c7d6d3dd73eb79a26baf6a2c5425a6d7d71a",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/blank.html": {
+    "sha256": "d1a26ec3a458418e5358f3ba252a396ddc65a6172d994de619b649cf107ad172",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/buttons.html": {
+    "sha256": "80d21f68b87aa7736be98d579f878a2e8c025f2dcdbfab16afaa5da47bc848ef",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/flot.html": {
+    "sha256": "11540dfb1950a97d7cc0f2421a401379cf0d8d33cdc305ccf0f0a555d44d6b98",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/forms.html": {
+    "sha256": "8d840d39865f5574c2e3d02065755697a6884ec06fd176fa032607cc97dbb0e0",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/grid.html": {
+    "sha256": "66f0ebd6c93b5f732f0eb77842976f9a64652a7f5eac9842796780efd08c3e28",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/icons.html": {
+    "sha256": "16373838c216b70cf197f955f2fe85f18e092b22817ff16ce137fa9d7edfc7de",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/index.html": {
+    "sha256": "d37df427c8050b28e3afb9cb69bdec6cf6ac00dd47d7aec6b26986bf01461191",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/login.html": {
+    "sha256": "86820a1fdeddcd137d935594f6ca20f8b7c95dff13fd61ed3b72e2456807f181",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/morris.html": {
+    "sha256": "a8a2d289bee269555697e9c01f8d694472b270f9984efd4a68d438a41023ab66",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/notifications.html": {
+    "sha256": "29da0037d8ab5e79071b6480fd538675dc6ea526d843ff7de346e2d48f22f2fe",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/panels-wells.html": {
+    "sha256": "6fa69cbe0db94043aba0b966f4624d85a3c91322579ae226cd381b819b6422f2",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/tables.html": {
+    "sha256": "5370a41f5346d116dd51dfd026d2ff2175515a8bc12a11139c6848c667fadee8",
+    "code": null
+  },
+  "src/main/webapp/resources/pages/typography.html": {
+    "sha256": "66ec08dec92dc17048ed3cc0a3f7fbdfc7ad9703c86fcdb9ec2e6dae5204ffa7",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/spring/appServlet/servlet-context.xml": {
+    "sha256": "46945e55395166d9fc24a294f06e7e602c324442536a1fbec780e1e7c52b2880",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/spring/root-context-sample.xml": {
+    "sha256": "eb8f44a29bb2c4d7a16a045a1c5dcc1b8c834231152fb859e3c98f2ce24e5155",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/spring/root-context.xml": {
+    "sha256": "61ad655ead20610a73c75ca053d68dbedf41b35a29df1706a6764e1dcd170866",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/spring/security-context.xml": {
+    "sha256": "af5c4b722a20e958cb0a1a445bec8b62637a16d8e6d18ba25e21e4c0efe1d9d9",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/tags/starRating.tag": {
+    "sha256": "c3233b42475d3309705691cfba4f73118dca7327c7c9679c11cc4cd4efe1210a",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/accessError.jsp": {
+    "sha256": "6d2675f5b23af28bfa7f20dbabd7faabc1fb0e861a34defdc80cc8c0f74b85e5",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/admin-menu-categories.jsp": {
+    "sha256": "23abd579c222508008998d24827a0f5e8a129c7d8a67b88b5f4cc5106ac4a77e",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/admin-preferred-menus.jsp": {
+    "sha256": "db29097428bc374044e469075f104ccb2ed1a64ce2bb1f81f1c1feb46dfc98de",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/admin-report-original.jsp": {
+    "sha256": "b14378c86d54156979e07bd51111a0700a2dace74db3750c0cb6e0a8bab13518",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/admin-reports.jsp": {
+    "sha256": "5cedf05da3adfa094c53dcef9c60261ae9b0698c5306fff82dd0e8a6ad003703",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/admin-users.jsp": {
+    "sha256": "9f8397358837b986ca659df5312599eca9f5118a1a8532a960771fffe0402562",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/admin.jsp": {
+    "sha256": "d9c2883d9060bcfbf21a1d06d98903b81b79ae8fe3a9f34324ab33203d9f7d66",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/board/get.jsp": {
+    "sha256": "f7542960eca919e44cfc0be635adc19a21647d7e924902b3fa8426caee5c6d87",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/board/list.jsp": {
+    "sha256": "5810105c3dc28f7786a2526e0e899fc57786d26444ef4b47d401559c3aff4a1a",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/board/modify.jsp": {
+    "sha256": "4b9b6a3737d4ddf72467043e47149b7543882c1ccaf6670c619fabd68e8adc73",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/board/register.jsp": {
+    "sha256": "0f3ced10a75f16ebc123e5b41e70b21eabbf22b5b3d03dbe1d1667682e7d7bd3",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/board/reviews.jsp": {
+    "sha256": "47b340bb289df0dbeee415873f3cc9bf0597726c14691a9a156ffa6dda625a5b",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/category.jsp": {
+    "sha256": "3265fe5ff538e33b0e1c9fd825f4d969f7b8820d17f315f539e1bcb12aa096d2",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/customLogin.jsp": {
+    "sha256": "19834479f28e6085225ddb9a5c0712a45a4404f3a67bd1cf124b9b8a1e5dcb04",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/customLogout.jsp": {
+    "sha256": "01d4a9f5aafd4cb2f582a8f073974cc130166bdd0f1e976d5297dc5038bc1408",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/customSignup.jsp": {
+    "sha256": "381c8fc2b464614db7974eec283e196995177f0f8e58f11b44ff7ce9316203f6",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/home.jsp": {
+    "sha256": "dbcb00b74a0b5ea1a9ed7fc3737523fe4aab2d7a21f2b62a0626d7693cb56b8a",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/includes/daily-reviews.jsp": {
+    "sha256": "d64820563297fbdf3b589eadc733fa9f840df0797f7530b520094b9ca6eccebd",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/includes/footer.jsp": {
+    "sha256": "009123e1df7bec99569e350c8ac1464d1379d0577863ee45f69c283ee8715381",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/includes/header.jsp": {
+    "sha256": "3806bae36fdee22900cd774e73a873720137daaa00abdca393846f8bd75bb70d",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/main.jsp": {
+    "sha256": "c144c99d59c5a5a5ee926e1374c4542bf0cc91531a019d6eaf103e56648cfe8f",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/menu/popup.jsp": {
+    "sha256": "68536091c8871943d329b8c960b99d18a90072b74f0b3512df8b379067c883c7",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/mypage.jsp": {
+    "sha256": "60b22ddd4443d328e6d15dbf77cdb508a94acd8a3755726a1eba11b989b86a52",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/mypageEdit.jsp": {
+    "sha256": "f91a95d0d1db12717d69568819a1fa8a46a622cd0c28ca06080b96c38a29e7e3",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/views/report-form.jsp": {
+    "sha256": "a84f3dd10c572768acaaba54858b830f84e8f3605c380021b3851f11811ea59b",
+    "code": null
+  },
+  "src/main/webapp/WEB-INF/web.xml": {
+    "sha256": "ab714558048fa656113cb2bd56d2ff51410c45038104d4b8a7993294d6262af1",
+    "code": null
+  },
+  "src/test/browser/daily-review.browser.js": {
+    "sha256": "5a3a1014fd96206769031962839291b20a6b41ed32156e222a8f3922eef4808e",
+    "code": null
+  },
+  "src/test/browser/menu-bookmark.browser.js": {
+    "sha256": "3152fd37ba8398eb6110d44f05231b6676c69ae87f76bb5d0866baa1776e32cd",
+    "code": null
+  },
+  "src/test/java/org/zerock/controller/AdminControllerTests.java": {
+    "sha256": "6c77c71b413af826e765f62190d1379899d0cf2bec66a32b80d22a0b828e56ad",
+    "code": "f1dd7923e546f184649d05ec4e68602cf0b7f187d204f91af8ecce019941b6fb"
+  },
+  "src/test/java/org/zerock/controller/BookmarkControllerTest.java": {
+    "sha256": "2ca5da7400f7ce9598077147654dfdde223569a76f397d2dd352c8d9f391c281",
+    "code": "93977592d106ffe378487f4d49e5d9be29e730be55ee53fae330a1c28f4a6983"
+  },
+  "src/test/java/org/zerock/controller/CategoryControllerTest.java": {
+    "sha256": "bfc8898e41af1040e703fe696bd5a57f5d0e8a5c2ae50f12805f486506d4658f",
+    "code": "b8e8cf65b3108241b6d23bda55a078ff4fd4d5c7d5c3dd7bef32071032dd7d9a"
+  },
+  "src/test/java/org/zerock/controller/DailyReviewControllerTest.java": {
+    "sha256": "2600f2452f23dd04e1cd088163f0088736ba1689640bfdc21b2fb16598f67a22",
+    "code": "42536510e455089953acf040db11b572233b0358aabaa5cb628254b13ea081c5"
+  },
+  "src/test/java/org/zerock/controller/HomeControllerTests.java": {
+    "sha256": "a0b0d64031c120bc43b32f2d2ae93ddef3fb53064ffefd028f6765956cc30c4c",
+    "code": "268d7dc0e0a192c98e43bb9b28931bcdb5881bcecc7833f68bc6e315334c3168"
+  },
+  "src/test/java/org/zerock/controller/MenuControllerTest.java": {
+    "sha256": "32b38979dc9c5a820db349fbd144e813c10aa3e44151641487154d99ae568743",
+    "code": "a017343adb75c699842acb253b61aabe408793311fbd8181ab09f0b79f379db4"
+  },
+  "src/test/java/org/zerock/listener/SessionListenerTests.java": {
+    "sha256": "1adaa2f3b54fdebd0a0217350dcf486d25f4f100b2fd4bdf661e150c9bddc3df",
+    "code": "7f4d7d603734314ae6bf8baf38bc79d1b0a04637e6c0d566455df39139893b52"
+  },
+  "src/test/java/org/zerock/mapper/BookmarkMapperXmlTest.java": {
+    "sha256": "7bb9bf779cca8fd90a685f57988fcdc29ad513d07ef08d5381ddd093d9017596",
+    "code": "a0676e9563d98dbd6e7440a60e55c100034b8f85eff4a66eb3fea63690c9cccd"
+  },
+  "src/test/java/org/zerock/mapper/DailyDietMapperTests.java": {
+    "sha256": "ea03d9a38fe0935c442531d4e48f4c1fccba661c88f471b03b0c6b0a831f7663",
+    "code": "bfed30a2ce45d5ce400ce435e5ce51613f562f3c4a079538a35531546a996073"
+  },
+  "src/test/java/org/zerock/mapper/DailyReviewMapperXmlTest.java": {
+    "sha256": "9b09d4f3e437e5e888db758229bb99748b3459e5b3793746d6b737cb198c9553",
+    "code": "a1371d0eb4487883438d116230fb2020fc057ab57b24b98dce650fa1aac1b90c"
+  },
+  "src/test/java/org/zerock/mapper/MenuMapperXmlTest.java": {
+    "sha256": "e90e211f9e850c930379105e3027c8ccfd9be0bd30a79cbf49bb592f6adfa35c",
+    "code": "bc05fb4679f5dae4556cdfd6fda328a6ea80cbb305064cb0b6b22d981987255c"
+  },
+  "src/test/java/org/zerock/mapper/MenuReviewMapperTests.java": {
+    "sha256": "7e1dd8f75a9929b26a3f0e58abf6074b5a6361679aad4d3f6bb75414429c06c6",
+    "code": "7a40868ef2b94d74ed5aa5f7259ef370f61a3931a981046180cec89c54af5122"
+  },
+  "src/test/java/org/zerock/mapper/MenuReviewMapperXmlTest.java": {
+    "sha256": "81dfce2ef56337c3a142dbf6acabefa056409c1bee0b05a7440f7a4f54592375",
+    "code": "99276150f600d7baebd29b6fadea878268c7c2c3dc288c2a68bcf833f1b7d9d8"
+  },
+  "src/test/java/org/zerock/menu/StubMenuMapper.java": {
+    "sha256": "d9f60acc193c534fc88c66ba46540186fe4b9fce7c3514afb5c14569b4780520",
+    "code": "8b3a0547a3a72e9be606105f2d359985ac95021b805577aa8f4211600d3bfee3"
+  },
+  "src/test/java/org/zerock/security/MemberTests.java": {
+    "sha256": "d8c59d497a476ac5e7cd19c65a400ad62cb6bbba51567e35f241810ae2a36a77",
+    "code": "80da2de3eecb873fb015eea906255283e9ee016e95472c0fec2caaca81a2ab2c"
+  },
+  "src/test/java/org/zerock/security/MenuReviewSecurityTests.java": {
+    "sha256": "9bb9352c48318e8c292195ee7851dae43c83acbee4e4f937966507d5390e41ad",
+    "code": "43fd30e7d43332fd88759113f1b6ac135c9783fb6aad1b337ae67873142b2d41"
+  },
+  "src/test/java/org/zerock/service/BookmarkBrowserIT.java": {
+    "sha256": "f9b96d9262d884c5147b47d64d2ee2f2ba87c8093f8e383b487d7516c620e7b5",
+    "code": "afa9d3b9a08f767104456e1eeb65c4a63f4a284981fbffcb847a4aac4eca7ac1"
+  },
+  "src/test/java/org/zerock/service/BookmarkOracleIT.java": {
+    "sha256": "4e94b2dada8f55a53e2883e244411f06904b238f78a26f8cceb5e8c7c22b2c37",
+    "code": "ce0bbaba576b46e5563207e9ee7c4d9679d6cca473992486d6abb5ed90bce897"
+  },
+  "src/test/java/org/zerock/service/BookmarkServiceTest.java": {
+    "sha256": "660fddbeac4211ad0d3336ab75191df754267fa8264abbc052b14a1b5b2e308b",
+    "code": "a69e2c5b89a736517b94d0893faf07367bbb9687d98e22969f35c5622ec1c839"
+  },
+  "src/test/java/org/zerock/service/DailyReviewBrowserIT.java": {
+    "sha256": "c594a38bb0b5c7fe962b6d245f801559aa04b809317bb69825642fa1cfe36994",
+    "code": "344f66c2c8197477a727703860ba817ef487af9eaff16db6d5fa526607db5080"
+  },
+  "src/test/java/org/zerock/service/DailyReviewOracleIT.java": {
+    "sha256": "3065c9d72cb6bde7d1f453cdf1824a871fbfb3661f3ede44765af0a91ea6964b",
+    "code": "e7df94725c2076c873fbe0473e3bdffc7b583ad5d911eabdfd2be59d77c48c88"
+  },
+  "src/test/java/org/zerock/service/DailyReviewServiceTest.java": {
+    "sha256": "d5e997c2e44bdfc58a03478c4a48376efd0aef517fa0a5d245045a9105454312",
+    "code": "784b00cadfa5832b744afa0ce168bd647e3f2d7b8bb90abbc2698f0c57da3154"
+  },
+  "src/test/java/org/zerock/service/MenuReviewHttpIT.java": {
+    "sha256": "b56f1d5a1a74b45018ba7a265903551ab24867a42cf473dda646c6579edc1a5b",
+    "code": "4105a254d8cd18e3ed5d127d82b60085273bac41556e7b78061600036064af5e"
+  },
+  "src/test/java/org/zerock/service/MenuReviewOracleIT.java": {
+    "sha256": "a2091a035d967ca9bd5df2fd2d8b882d0d38e694c261fa340f07fb32dae190ba",
+    "code": "2e386d5c1b426c9ef32fd80a3878896d428f49b9f9663cffc60a04843adc0067"
+  },
+  "src/test/java/org/zerock/service/MenuReviewServiceTest.java": {
+    "sha256": "f8628e0e8b65c2dc2bd89eb303d6eef023d25ed61788a99388bcde2ddebb28cd",
+    "code": "929be93a6a8e3f7b5c1dbd4fcca48c5fa30471e4b518d264933ae0d333545399"
+  },
+  "src/test/java/org/zerock/service/MenuServiceTest.java": {
+    "sha256": "74b341710100aae0248d1b4a49cc99f6c34cfc4eb109bdacc9a830e2a56f6d68",
+    "code": "0a7a0feb168a296758ecfa1296da5c526a5d1fa4f29a8099117901f6651f3444"
+  },
+  "src/test/js/admin-status.test.js": {
+    "sha256": "9695d457bafb51dc3719b968f5f056165fb9101a406d99c6e0e366e4a56b5aa9",
+    "code": null
+  },
+  "src/test/js/home-menu.test.js": {
+    "sha256": "8c88c59d076e9c4d7f28b2126301f4f4d9ef84fded9007e3681b404570f99adb",
+    "code": null
+  },
+  "src/test/js/menu-bookmark.test.js": {
+    "sha256": "e9e9e7d5704af088accee4bafff10a5914f7057ad3ac034c48636024a704dba7",
+    "code": null
+  },
+  "src/test/js/menu-popup.test.js": {
+    "sha256": "8e1dd71c6a88d1db143c7d70d4d58900f52fbb350fcc08aa9723d145e81a8b5b",
+    "code": null
+  },
+  "src/test/js/sql-schema.test.js": {
+    "sha256": "f1a48a102fa542b50b6ded9a757b554c26c42bf9b211649f2276972facb1b5eb",
+    "code": null
+  },
+  "src/test/js/star-rating.test.js": {
+    "sha256": "8305f4709d2e578735adc74d6096310ca83e6de9a3c753efe3d1cc35a4c8782f",
+    "code": null
+  },
+  "src/test/resources/log4j.xml": {
+    "sha256": "1d9446a4ea12fdce54dc11d37dd08ddb90210cd448325165399bcf0a26a37d6e",
+    "code": null
+  },
+  "sql/admin/01_member_write_limits.sql": {
+    "sha256": "f9af3a291d7a1af86051e8a2353e570777027d4951ac01fe2fec7b6ddc8d4cfc",
+    "code": null
+  },
+  "sql/menu/00_inspect_menu.sql": {
+    "sha256": "ceef1c99b07aaa3305773b0936a9bbc9194f067923cb7b9914fdc69529aef2f0",
+    "code": null
+  },
+  "sql/menu/01_create_menu.sql": {
+    "sha256": "89730fc350ce87ba9b1d4ffe1787d7772594b724ccd6cf65555973d50b345f7f",
+    "code": null
+  },
+  "sql/menu/02_seed_menu_optional.sql": {
+    "sha256": "130ad8e8882b8f99a3aaa19d4eeb5fb3d50c5120286c66368de6a46d6bf3a13a",
+    "code": null
+  },
+  "sql/menu/03_verify_menu.sql": {
+    "sha256": "9be46eed2f89b2faa501cb7a3b7b5484020e149de2f6060b0c1524f1abafcd9e",
+    "code": null
+  },
+  "sql/menu/04_add_requested_menus.sql": {
+    "sha256": "f6367e304423f8ba784639880d65ed134cbc3ad19ec1ea15eb9b148b7f0e23c6",
+    "code": null
+  },
+  "sql/menu/05_create_menu_review.sql": {
+    "sha256": "9860cd394a29a8cd397d2baa70f481b77bf71b345856db93c6f441aa8f2605c7",
+    "code": null
+  },
+  "sql/menu/06_verify_menu_review.sql": {
+    "sha256": "6dd57fe031ddfa456bfcbe96791222ba8db3f4b1f70aa1855b9ad949641b8660",
+    "code": null
+  },
+  "sql/menu/07_menu_review_test_data.sql": {
+    "sha256": "464c6e1f94298ff20f578b991090bfcfeb374b17678e8e47f9030e1e0da00386",
+    "code": null
+  },
+  "sql/menu/08_add_pork_cutlet.sql": {
+    "sha256": "4e648c432344952cba0a67bb740ba7d9298798dbf41a56f46a62cbc09e4cdbe3",
+    "code": null
+  },
+  "sql/menu/09_create_daily_diet.sql": {
+    "sha256": "bc5ae5d21454b2b32c6b07f740414c2d1c6b34a3a0d37fff6f0699cebc251c8f",
+    "code": null
+  },
+  "sql/menu/10_create_bookmark.sql": {
+    "sha256": "384a8404fde604b45066d925e3bdae09d1f56ad4f7598ebed5ddff363cf269f8",
+    "code": null
+  },
+  "sql/menu/11_home_test_data.sql": {
+    "sha256": "e1689cd21d2ea1f94142318f63e5bbac99702de0a1809624023946650d84d8b5",
+    "code": null
+  },
+  "sql/menu/12_create_daily_review.sql": {
+    "sha256": "8f567da9900ae5a6e02881da4b12a721b3170ec5d0e36682ed34e1498255ec44",
+    "code": null
+  },
+  "sql/menu/13_preferred_menu_test_data.sql": {
+    "sha256": "5fa293228c8e5a156a38eb61b3ccb52b47c9a6d5c745ec4ef92144e61601db8b",
+    "code": null
+  },
+  "sql/menu/14_create_content_report.sql": {
+    "sha256": "8923de120b03f4a3035b0553273f09ec272a9a4b5d00ae91d7b679466d8431f1",
+    "code": null
+  },
+  "sql/menu/15_split_daily_reviews.sql": {
+    "sha256": "ed2dbe1424ae04c3e7f579445d6a481119910f87274954af5606c39fbbac37b3",
+    "code": null
+  },
+  "sql/README.md": {
+    "sha256": "260200d37a974ff8a4a6e96df6b82859c269e4dd574f2c38bf909c018b5599f8",
+    "code": null
+  },
+  "pom.xml": {
+    "sha256": "1f2ac86320e4ba36527e9ebbff086552ec50e9c04c04da4e02dd7b5fa0b38c76",
+    "code": null
+  }
+}

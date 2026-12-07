@@ -1,0 +1,205 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>org.zerock.controller.UploadController · 학교식당 리뷰 시스템</title><link rel="stylesheet" href="style.css"></head><body><nav><a class="brand" href="index.html">학교식당 리뷰 시스템</a><input id="search" placeholder="클래스·메서드·변수·파일 검색" aria-label="문서 검색"><div id="results"></div><details open><summary>프로젝트</summary><a href="index.html">프로젝트 개요</a><a href="features.html">기능 및 요청 흐름</a><a href="packages.html">패키지 목록</a><a href="classes.html">클래스 목록</a><a href="hierarchy.html">클래스 계층 구조</a><a href="members.html">클래스 멤버</a><a href="files.html">파일 목록</a><a href="file-analysis.html">파일별 역할·설정</a><a href="javascript.html">JavaScript/JSP 함수</a><a href="methods.html">메서드 목록</a><a href="database.html">데이터베이스 매핑</a><a href="routes.html">요청·화면 연결</a><a href="graphs.html">관계 다이어그램</a><a href="todos.html">TODO 목록</a><a href="bugs.html">BUG 목록</a><a href="report.html">검증 보고서</a><a href="../index.html">Doxygen 진입점</a></details></nav><main><h1>org.zerock.controller.UploadController</h1><p class="badge">CLASS · org.zerock.controller · 운영</p><p>첨부파일 업로드·다운로드 요청을 처리하는 컨트롤러</p><p>패키지 org.zerock.controller. 운영 소스에 선언되어 있다. </p><p><a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L42">src/main/java/org/zerock/controller/UploadController.java:42</a></p><h2>상속·구현 및 관련 클래스</h2><ul></ul><h2>UML 클래스 다이어그램</h2><p>+ public / - private / # protected / ~ package-private. {static}은 정적 멤버이다.</p><a href="uml-org_zerock_controller_UploadController.svg"><img loading="lazy" src="uml-org_zerock_controller_UploadController.svg" alt="UploadController UML"></a><h2>멤버 변수와 상수</h2><table><thead><tr><th>접근·속성</th><th>변수 : 자료형</th><th>역할</th><th>DB 매핑</th></tr></thead><tbody></tbody></table><h2>생성자 및 메서드</h2><ul><li><a href="#org_zerock_controller_UploadController_uploadForm__">uploadForm()</a> — 기본 폼 방식 업로드 테스트 화면으로 이동한다.</li><li><a href="#org_zerock_controller_UploadController_uploadFormPost_MultipartFile___Model_">uploadFormPost(MultipartFile[], Model)</a> — 폼 방식의 다중 파일 업로드를 처리한다.</li><li><a href="#org_zerock_controller_UploadController_uploadAjax__">uploadAjax()</a> — Ajax 방식 파일 업로드 화면으로 이동한다.</li><li><a href="#org_zerock_controller_UploadController_getFolder__">getFolder()</a> — 오늘 날짜 기준의 폴더 경로(yyyy/MM/dd) 문자열을 생성한다.</li><li><a href="#org_zerock_controller_UploadController_checkImageType_File_">checkImageType(File)</a> — 대상 파일이 이미지 파일인지 MIME 타입을 검사한다.</li><li><a href="#org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___">uploadAjaxPost(MultipartFile[])</a> — Ajax를 통한 다중 파일 업로드 및 이미지 썸네일 생성을 처리한다.</li><li><a href="#org_zerock_controller_UploadController_getFile_String_">getFile(String)</a> — 업로드된 이미지(썸네일 또는 원본)의 바이트 데이터를 반환한다.</li><li><a href="#org_zerock_controller_UploadController_downloadFile_String_String_">downloadFile(String, String)</a> — 첨부파일을 원본 파일명으로 다운로드한다.</li><li><a href="#org_zerock_controller_UploadController_deleteFile_String_String_">deleteFile(String, String)</a> — 서버에 업로드된 파일(이미지의 경우 원본 및 썸네일 포함)을 삭제한다.</li></ul><article id="org_zerock_controller_UploadController_uploadForm__"><h2>uploadForm</h2><p>기본 폼 방식 업로드 테스트 화면으로 이동한다.</p><pre>@GetMapping(&quot;/uploadForm&quot;)
+	public void uploadForm()</pre><p>접근 제어: + · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L51">src/main/java/org/zerock/controller/UploadController.java:51</a></p><p>Spring 요청 매핑: @GetMapping(&quot;/uploadForm&quot;) .</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody></tbody></table><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_uploadForm__-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadForm__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.uploadForm()</text></a></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_uploadForm__-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadForm__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.uploadForm()</text></a></svg><details><summary>확정하지 않은 호출 1건</summary><ul><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre></pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+		log.info(&quot;upload form&quot;);
+	}</code></pre></details></article><article id="org_zerock_controller_UploadController_uploadFormPost_MultipartFile___Model_"><h2>uploadFormPost</h2><p>폼 방식의 다중 파일 업로드를 처리한다.</p><pre>@PostMapping(&quot;/uploadFormAction&quot;)
+	public void uploadFormPost(MultipartFile[] uploadFile, Model model)</pre><p>접근 제어: + · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L64">src/main/java/org/zerock/controller/UploadController.java:64</a></p><p>Spring 요청 매핑: @PostMapping(&quot;/uploadFormAction&quot;) . 본문에서 호출하는 주요 처리: multipartFile.getOriginalFilename, multipartFile.getSize, multipartFile.transferTo, e.getMessage.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody><tr><td>uploadFile</td><td>MultipartFile[]</td><td>업로드한 멀티파트 파일 배열</td></tr><tr><td>model</td><td>Model</td><td>JSP 렌더링에 전달할 모델</td></tr></tbody></table><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_uploadFormPost_MultipartFile___Model_-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadFormPost_MultipartFile___Model_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.uploadFormPost(MultipartFile[],Model)</text></a></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_uploadFormPost_MultipartFile___Model_-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadFormPost_MultipartFile___Model_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.uploadFormPost(MultipartFile[],Model)</text></a></svg><details><summary>확정하지 않은 호출 10건</summary><ul><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>multipartFile.getOriginalFilename</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>multipartFile.getSize</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new File</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>multipartFile.getOriginalFilename</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>multipartFile.transferTo</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>log.error</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>e.getMessage</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre></pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+		String uploadFolder = &quot;C:\\upload&quot;;
+
+		for (MultipartFile multipartFile : uploadFile) {
+
+			log.info(&quot;-------------------------------------&quot;);
+			log.info(&quot;Upload File Name: &quot; + multipartFile.getOriginalFilename());
+			log.info(&quot;Upload File Size: &quot; + multipartFile.getSize());
+
+			File saveFile = new File(uploadFolder, multipartFile.getOriginalFilename());
+
+			try {
+				multipartFile.transferTo(saveFile);
+			} catch (Exception e) {
+				log.error(e.getMessage());
+			} // end catch
+		} // end for
+
+	}</code></pre></details></article><article id="org_zerock_controller_UploadController_uploadAjax__"><h2>uploadAjax</h2><p>Ajax 방식 파일 업로드 화면으로 이동한다.</p><pre>@PreAuthorize(&quot;isAuthenticated()&quot;)
+	@GetMapping(&quot;/uploadAjax&quot;)
+	public void uploadAjax()</pre><p>접근 제어: + · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L91">src/main/java/org/zerock/controller/UploadController.java:91</a></p><p>Spring 요청 매핑: @GetMapping(&quot;/uploadAjax&quot;) . 메서드 인가 조건: &quot;isAuthenticated()&quot;.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody></tbody></table><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_uploadAjax__-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadAjax__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.uploadAjax()</text></a></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_uploadAjax__-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadAjax__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.uploadAjax()</text></a></svg><details><summary>확정하지 않은 호출 1건</summary><ul><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre></pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+		log.info(&quot;upload ajax&quot;);
+	}</code></pre></details></article><article id="org_zerock_controller_UploadController_getFolder__"><h2>getFolder</h2><p>오늘 날짜 기준의 폴더 경로(yyyy/MM/dd) 문자열을 생성한다.</p><pre>private String getFolder()</pre><p>접근 제어: - · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L103">src/main/java/org/zerock/controller/UploadController.java:103</a></p><p>본문에서 호출하는 주요 처리: sdf.format, str.replace.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody></tbody></table><h3>반환값</h3><p>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다.</p><details><summary>분기별 반환식</summary><pre>str.replace(&quot;-&quot;, File.separator)</pre></details><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_getFolder__-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_getFolder__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.getFolder()</text></a></svg><h3>호출한 메서드</h3><ul><li><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___">org.zerock.controller.UploadController.uploadAjaxPost(MultipartFile[])</a> — 정적 선언 대상 확인</li></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 108" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_getFolder__-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_getFolder__"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.getFolder()</text></a><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___"><rect x="10" y="52" width="830" height="34" rx="4" fill="#edf3fa"/><text x="18" y="74" font-size="12">org.zerock.controller.UploadController.uploadAjaxPost(MultipartFile[])</text></a><path d="M840 69 H865 V25 H840" fill="none" stroke="#32669b" marker-end="url(#arrow-org_zerock_controller_UploadController_getFolder__-true)"/></svg><details><summary>확정하지 않은 호출 4건</summary><ul><li><code>new SimpleDateFormat</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new Date</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>sdf.format</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>str.replace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre></pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+		SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyy-MM-dd&quot;);
+
+		Date date = new Date();
+
+		String str = sdf.format(date);
+
+		return str.replace(&quot;-&quot;, File.separator);
+	}</code></pre></details></article><article id="org_zerock_controller_UploadController_checkImageType_File_"><h2>checkImageType</h2><p>대상 파일이 이미지 파일인지 MIME 타입을 검사한다.</p><pre>private boolean checkImageType(File file)</pre><p>접근 제어: - · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L121">src/main/java/org/zerock/controller/UploadController.java:121</a></p><p>본문에서 호출하는 주요 처리: Files.probeContentType, file.toPath, contentType.startsWith, e.printStackTrace.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody><tr><td>file</td><td>File</td><td>검사할 파일</td></tr></tbody></table><h3>반환값</h3><p>본문의 비교·검사 조건을 만족하면 true, 만족하지 않으면 false.</p><details><summary>분기별 반환식</summary><pre>contentType.startsWith(&quot;image&quot;)
+false</pre></details><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_checkImageType_File_-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_checkImageType_File_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.checkImageType(File)</text></a></svg><h3>호출한 메서드</h3><ul><li><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___">org.zerock.controller.UploadController.uploadAjaxPost(MultipartFile[])</a> — 정적 선언 대상 확인</li></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 108" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_checkImageType_File_-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_checkImageType_File_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.checkImageType(File)</text></a><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___"><rect x="10" y="52" width="830" height="34" rx="4" fill="#edf3fa"/><text x="18" y="74" font-size="12">org.zerock.controller.UploadController.uploadAjaxPost(MultipartFile[])</text></a><path d="M840 69 H865 V25 H840" fill="none" stroke="#32669b" marker-end="url(#arrow-org_zerock_controller_UploadController_checkImageType_File_-true)"/></svg><details><summary>확정하지 않은 호출 4건</summary><ul><li><code>Files.probeContentType</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>file.toPath</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>contentType.startsWith</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>e.printStackTrace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre></pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+		try {
+			String contentType = Files.probeContentType(file.toPath());
+
+			return contentType.startsWith(&quot;image&quot;);
+
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+
+		return false;
+	}</code></pre></details></article><article id="org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___"><h2>uploadAjaxPost</h2><p>Ajax를 통한 다중 파일 업로드 및 이미지 썸네일 생성을 처리한다.</p><pre>@PreAuthorize(&quot;isAuthenticated()&quot;)
+	@PostMapping(value = &quot;/uploadAjaxAction&quot;, produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
+	@ResponseBody
+	public ResponseEntity&lt;List&lt;AttachFileDTO&gt;&gt; uploadAjaxPost(MultipartFile[] uploadFile)</pre><p>접근 제어: + · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L143">src/main/java/org/zerock/controller/UploadController.java:143</a></p><p>Spring 요청 매핑: @PostMapping(value = &quot;/uploadAjaxAction&quot;, produces = MediaType.APPLICATION_JSON_UTF8_VALUE) . 메서드 인가 조건: &quot;isAuthenticated()&quot;. 본문에서 호출하는 주요 처리: getFolder, uploadPath.exists, uploadPath.mkdirs, multipartFile.getOriginalFilename, uploadFileName.substring, uploadFileName.lastIndexOf, attachDTO.setFileName, UUID.randomUUID 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody><tr><td>uploadFile</td><td>MultipartFile[]</td><td>업로드한 멀티파트 파일 배열</td></tr></tbody></table><h3>반환값</h3><p>처리 상태 코드와 응답 본문을 함께 담는 HTTP 응답.</p><details><summary>분기별 반환식</summary><pre>new ResponseEntity&lt;&gt;(list, HttpStatus.OK)</pre></details><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul><li><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_getFolder__">org.zerock.controller.UploadController.getFolder()</a> — 정적 선언 대상 확인</li><li><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_checkImageType_File_">org.zerock.controller.UploadController.checkImageType(File)</a> — 정적 선언 대상 확인</li></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 152" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.uploadAjaxPost(MultipartFile[])</text></a><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_getFolder__"><rect x="10" y="52" width="830" height="34" rx="4" fill="#edf3fa"/><text x="18" y="74" font-size="12">org.zerock.controller.UploadController.getFolder()</text></a><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_checkImageType_File_"><rect x="10" y="96" width="830" height="34" rx="4" fill="#edf3fa"/><text x="18" y="118" font-size="12">org.zerock.controller.UploadController.checkImageType(File)</text></a><path d="M840 25 H865 V69 H840" fill="none" stroke="#32669b" marker-end="url(#arrow-org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___-false)"/><path d="M840 25 H872 V113 H840" fill="none" stroke="#32669b" marker-end="url(#arrow-org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___-false)"/></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_uploadAjaxPost_MultipartFile___"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.uploadAjaxPost(MultipartFile[])</text></a></svg><details><summary>확정하지 않은 호출 26건</summary><ul><li><code>new ArrayList&lt;&gt;</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new File</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>uploadPath.exists</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>uploadPath.mkdirs</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new AttachFileDTO</code> — 상속·Lombok 생성·외부 메서드 또는 동적 대상 확인 불가</li><li><code>multipartFile.getOriginalFilename</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>uploadFileName.substring</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>uploadFileName.lastIndexOf</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>attachDTO.setFileName</code> — 상속·Lombok 생성·외부 메서드 또는 동적 대상 확인 불가</li><li><code>UUID.randomUUID</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>uuid.toString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new File</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>multipartFile.transferTo</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>attachDTO.setUuid</code> — 상속·Lombok 생성·외부 메서드 또는 동적 대상 확인 불가</li><li><code>uuid.toString</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>attachDTO.setUploadPath</code> — 상속·Lombok 생성·외부 메서드 또는 동적 대상 확인 불가</li><li><code>attachDTO.setImage</code> — 상속·Lombok 생성·외부 메서드 또는 동적 대상 확인 불가</li><li><code>new FileOutputStream</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new File</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>Thumbnailator.createThumbnail</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>multipartFile.getInputStream</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>thumbnail.close</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>list.add</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>e.printStackTrace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new ResponseEntity&lt;&gt;</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre>(uploadPath.exists() == false)
+(checkImageType(saveFile))</pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+		List&lt;AttachFileDTO&gt; list = new ArrayList&lt;&gt;();
+		String uploadFolder = &quot;C:\\upload&quot;;
+
+		String uploadFolderPath = getFolder();
+		// make folder --------
+		File uploadPath = new File(uploadFolder, uploadFolderPath);
+
+		if (uploadPath.exists() == false) {
+			uploadPath.mkdirs();
+		}
+		// make yyyy/MM/dd folder
+
+		for (MultipartFile multipartFile : uploadFile) {
+
+			AttachFileDTO attachDTO = new AttachFileDTO();
+
+			String uploadFileName = multipartFile.getOriginalFilename();
+
+			// IE has file path
+			uploadFileName = uploadFileName.substring(uploadFileName.lastIndexOf(&quot;\\&quot;) + 1);
+			log.info(&quot;only file name: &quot; + uploadFileName);
+			attachDTO.setFileName(uploadFileName);
+
+			UUID uuid = UUID.randomUUID();
+
+			uploadFileName = uuid.toString() + &quot;_&quot; + uploadFileName;
+
+			try {
+				File saveFile = new File(uploadPath, uploadFileName);
+				multipartFile.transferTo(saveFile);
+
+				attachDTO.setUuid(uuid.toString());
+				attachDTO.setUploadPath(uploadFolderPath);
+
+				// check image type file
+				if (checkImageType(saveFile)) {
+
+					attachDTO.setImage(true);
+
+					FileOutputStream thumbnail = new FileOutputStream(new File(uploadPath, &quot;s_&quot; + uploadFileName));
+
+					Thumbnailator.createThumbnail(multipartFile.getInputStream(), thumbnail, 100, 100);
+
+					thumbnail.close();
+				}
+
+				// add to List
+				list.add(attachDTO);
+
+			} catch (Exception e) {
+				e.printStackTrace();
+			}
+
+		} // end for
+		return new ResponseEntity&lt;&gt;(list, HttpStatus.OK);
+	}</code></pre></details></article><article id="org_zerock_controller_UploadController_getFile_String_"><h2>getFile</h2><p>업로드된 이미지(썸네일 또는 원본)의 바이트 데이터를 반환한다.</p><pre>@GetMapping(&quot;/display&quot;)
+	@ResponseBody
+	public ResponseEntity&lt;byte[]&gt; getFile(String fileName)</pre><p>접근 제어: + · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L212">src/main/java/org/zerock/controller/UploadController.java:212</a></p><p>Spring 요청 매핑: @GetMapping(&quot;/display&quot;) . 본문에서 호출하는 주요 처리: header.add, Files.probeContentType, file.toPath, FileCopyUtils.copyToByteArray, e.printStackTrace.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody><tr><td>fileName</td><td>String</td><td>첨부파일 이름 또는 요청 파일 경로</td></tr></tbody></table><h3>반환값</h3><p>처리 상태 코드와 응답 본문을 함께 담는 HTTP 응답.</p><details><summary>분기별 반환식</summary><pre>result</pre></details><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_getFile_String_-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_getFile_String_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.getFile(String)</text></a></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_getFile_String_-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_getFile_String_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.getFile(String)</text></a></svg><details><summary>확정하지 않은 호출 10건</summary><ul><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new File</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new HttpHeaders</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>header.add</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>Files.probeContentType</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>file.toPath</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new ResponseEntity&lt;&gt;</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>FileCopyUtils.copyToByteArray</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>e.printStackTrace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre></pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+		log.info(&quot;fileName: &quot; + fileName);
+
+		File file = new File(&quot;c:\\upload\\&quot; + fileName);
+
+		log.info(&quot;file: &quot; + file);
+
+		ResponseEntity&lt;byte[]&gt; result = null;
+
+		try {
+			HttpHeaders header = new HttpHeaders();
+
+			header.add(&quot;Content-Type&quot;, Files.probeContentType(file.toPath()));
+			result = new ResponseEntity&lt;&gt;(FileCopyUtils.copyToByteArray(file), header, HttpStatus.OK);
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		return result;
+	}</code></pre></details></article><article id="org_zerock_controller_UploadController_downloadFile_String_String_"><h2>downloadFile</h2><p>첨부파일을 원본 파일명으로 다운로드한다.</p><pre>@GetMapping(value = &quot;/download&quot;, produces = MediaType.APPLICATION_OCTET_STREAM_VALUE)
+	@ResponseBody
+	public ResponseEntity&lt;Resource&gt; downloadFile(@RequestHeader(&quot;User-Agent&quot;) String userAgent, String fileName)</pre><p>접근 제어: + · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L244">src/main/java/org/zerock/controller/UploadController.java:244</a></p><p>Spring 요청 매핑: @GetMapping(value = &quot;/download&quot;, produces = MediaType.APPLICATION_OCTET_STREAM_VALUE) . 본문에서 호출하는 주요 처리: resource.exists, resource.getFilename, resourceName.substring, resourceName.indexOf, userAgent.indexOf, URLEncoder.encode(resourceOriginalName, &quot;UTF8&quot;).replaceAll, URLEncoder.encode, resourceOriginalName.getBytes 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody><tr><td>userAgent</td><td>String</td><td>다운로드 파일명 인코딩 판단용 브라우저 정보</td></tr><tr><td>fileName</td><td>String</td><td>첨부파일 이름 또는 요청 파일 경로</td></tr></tbody></table><h3>반환값</h3><p>처리 상태 코드와 응답 본문을 함께 담는 HTTP 응답.</p><details><summary>분기별 반환식</summary><pre>new ResponseEntity&lt;&gt;(HttpStatus.NOT_FOUND)
+new ResponseEntity&lt;Resource&gt;(resource, headers, HttpStatus.OK)</pre></details><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_downloadFile_String_String_-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_downloadFile_String_String_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.downloadFile(String,String)</text></a></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_downloadFile_String_String_-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_downloadFile_String_String_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.downloadFile(String,String)</text></a></svg><details><summary>확정하지 않은 호출 16건</summary><ul><li><code>new FileSystemResource</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>resource.exists</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new ResponseEntity&lt;&gt;</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>resource.getFilename</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>resourceName.substring</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>resourceName.indexOf</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new HttpHeaders</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>userAgent.indexOf</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>userAgent.indexOf</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>URLEncoder.encode(resourceOriginalName, &quot;UTF8&quot;).replaceAll</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>URLEncoder.encode</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new String</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>resourceOriginalName.getBytes</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>headers.add</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>e.printStackTrace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new ResponseEntity&lt;Resource&gt;</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre>(resource.exists() == false)
+(checkIE)</pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+		Resource resource = new FileSystemResource(&quot;c:\\upload\\&quot; + fileName);
+
+		if (resource.exists() == false) {
+			return new ResponseEntity&lt;&gt;(HttpStatus.NOT_FOUND);
+		}
+
+		String resourceName = resource.getFilename();
+
+		// remove UUID
+		String resourceOriginalName = resourceName.substring(resourceName.indexOf(&quot;_&quot;) + 1);
+
+		HttpHeaders headers = new HttpHeaders();
+		try {
+
+			boolean checkIE = (userAgent.indexOf(&quot;MSIE&quot;) &gt; -1 || userAgent.indexOf(&quot;Trident&quot;) &gt; -1);
+
+			String downloadName = null;
+
+			if (checkIE) {
+				downloadName = URLEncoder.encode(resourceOriginalName, &quot;UTF8&quot;).replaceAll(&quot;\\+&quot;, &quot; &quot;);
+			} else {
+				downloadName = new String(resourceOriginalName.getBytes(&quot;UTF-8&quot;), &quot;ISO-8859-1&quot;);
+			}
+
+			headers.add(&quot;Content-Disposition&quot;, &quot;attachment; filename=&quot; + downloadName);
+
+		} catch (UnsupportedEncodingException e) {
+			e.printStackTrace();
+		}
+
+		return new ResponseEntity&lt;Resource&gt;(resource, headers, HttpStatus.OK);
+	}</code></pre></details></article><article id="org_zerock_controller_UploadController_deleteFile_String_String_"><h2>deleteFile</h2><p>서버에 업로드된 파일(이미지의 경우 원본 및 썸네일 포함)을 삭제한다.</p><pre>@PreAuthorize(&quot;isAuthenticated()&quot;)
+	@PostMapping(&quot;/deleteFile&quot;)
+	@ResponseBody
+	public ResponseEntity&lt;String&gt; deleteFile(String fileName, String type)</pre><p>접근 제어: + · <a href="source-src_main_java_org_zerock_controller_UploadController_java.html#L290">src/main/java/org/zerock/controller/UploadController.java:290</a></p><p>Spring 요청 매핑: @PostMapping(&quot;/deleteFile&quot;) . 메서드 인가 조건: &quot;isAuthenticated()&quot;. 본문에서 호출하는 주요 처리: URLDecoder.decode, file.delete, type.equals, file.getAbsolutePath().replace, file.getAbsolutePath, e.printStackTrace. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.</p><table><thead><tr><th>매개변수</th><th>자료형</th><th>역할</th></tr></thead><tbody><tr><td>fileName</td><td>String</td><td>첨부파일 이름 또는 요청 파일 경로</td></tr><tr><td>type</td><td>String</td><td>요청 유형 또는 검색 조건 코드</td></tr></tbody></table><h3>반환값</h3><p>처리 상태 코드와 응답 본문을 함께 담는 HTTP 응답.</p><details><summary>분기별 반환식</summary><pre>new ResponseEntity&lt;&gt;(HttpStatus.NOT_FOUND)
+new ResponseEntity&lt;String&gt;(&quot;deleted&quot;, HttpStatus.OK)</pre></details><h3>예외</h3><ul></ul><p>직접 명시된 전파 예외 없음. 외부 호출의 모든 비검사 예외를 열거한 것은 아니다.</p><h3>호출하는 메서드</h3><ul></ul><svg role="img" aria-label="호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_deleteFile_String_String_-false" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_deleteFile_String_String_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.deleteFile(String,String)</text></a></svg><h3>호출한 메서드</h3><ul></ul><svg role="img" aria-label="피호출 관계" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" style="width:100%;max-height:500px"><defs><marker id="arrow-org_zerock_controller_UploadController_deleteFile_String_String_-true" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#32669b"/></marker></defs><a href="class-org_zerock_controller_UploadController.html#org_zerock_controller_UploadController_deleteFile_String_String_"><rect x="10" y="8" width="830" height="34" rx="4" fill="#c9e4ff"/><text x="18" y="30" font-size="12">org.zerock.controller.UploadController.deleteFile(String,String)</text></a></svg><details><summary>확정하지 않은 호출 13건</summary><ul><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new File</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>URLDecoder.decode</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>file.delete</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>type.equals</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>file.getAbsolutePath().replace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>file.getAbsolutePath</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>log.info</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new File</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>file.delete</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>e.printStackTrace</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new ResponseEntity&lt;&gt;</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li><li><code>new ResponseEntity&lt;String&gt;</code> — 외부 타입·연쇄 호출·람다 수신 객체 또는 동적 대상 확인 불가</li></ul></details><details><summary>조건 분기</summary><pre>(type.equals(&quot;image&quot;))</pre></details><details open><summary>실제 구현 코드</summary><pre><code>{
+
+		log.info(&quot;deleteFile: &quot; + fileName);
+
+		File file;
+
+		try {
+			file = new File(&quot;c:\\upload\\&quot; + URLDecoder.decode(fileName, &quot;UTF-8&quot;));
+
+			file.delete();
+
+			if (type.equals(&quot;image&quot;)) {
+
+				String largeFileName = file.getAbsolutePath().replace(&quot;s_&quot;, &quot;&quot;);
+
+				log.info(&quot;largeFileName: &quot; + largeFileName);
+
+				file = new File(largeFileName);
+
+				file.delete();
+			}
+
+		} catch (UnsupportedEncodingException e) {
+			e.printStackTrace();
+			return new ResponseEntity&lt;&gt;(HttpStatus.NOT_FOUND);
+		}
+
+		return new ResponseEntity&lt;String&gt;(&quot;deleted&quot;, HttpStatus.OK);
+
+	}</code></pre></details></article></main><script src="search-index.js"></script><script src="search.js"></script></body></html>

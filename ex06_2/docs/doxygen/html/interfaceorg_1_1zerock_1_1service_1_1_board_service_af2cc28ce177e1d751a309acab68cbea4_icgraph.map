@@ -1,0 +1,6 @@
+<map id="org.zerock.service.BoardService.removeDailyReview" name="org.zerock.service.BoardService.removeDailyReview">
+<area shape="rect" id="Node000001" title="학식 리뷰 삭제 (이전 날짜 리뷰도 본인 또는 관리자는 삭제 가능)" alt="" coords="252,29,438,72"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#a40a942ee33c5c94c634d926b87b2e1d1" title="학식 리뷰를 삭제한다." alt="" coords="5,29,204,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="233,51,204,53,204,48,239,50"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="142,14,129,10,104,8,82,10,68,15,62,21,64,29,59,28,57,19,65,10,81,5,105,3,130,5,147,13"/>
+</map>

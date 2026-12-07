@@ -1,0 +1,3 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_BookmarkMapperXmlTest" [label="org.zerock.mapper\nBookmarkMapperXmlTest\n+ allOperationsBindUserAndMenuAndDoNotAlterReviews(): void\n+ categoryQueryIncludesUserStateAndActualTotalTogether(): void"];
+}

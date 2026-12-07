@@ -1,0 +1,5 @@
+<map id="org.zerock.mapper.DailyReviewMapper.delete" name="org.zerock.mapper.DailyReviewMapper.delete">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="235,5,442,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_daily_review_service_impl.html#a65f73083ea56744c995f5e5fe5de7763" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,5,187,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,27,187,29,187,24,222,26"/>
+</map>

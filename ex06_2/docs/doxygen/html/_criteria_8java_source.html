@@ -1,0 +1,191 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: src/main/java/org/zerock/domain/Criteria.java 소스 파일</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_criteria_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Criteria.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_criteria_8java.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>org.zerock.domain;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> org.springframework.web.util.UriComponentsBuilder;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> lombok.Getter;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> lombok.Setter;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> lombok.ToString;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>@ToString</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>@Setter</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>@Getter</div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">   18</a></span><span class="keyword">public</span> <span class="keyword">class </span><a class="code hl_function" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a38811b499095e9be643a4045d07ef277">Criteria</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ab72709582f73231284cf03fae8288a30">   23</a></span>    <span class="keyword">private</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ab72709582f73231284cf03fae8288a30">pageNum</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ac5f15e3845bb7e3cfb5c4ba40dbf4126">   28</a></span>    <span class="keyword">private</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ac5f15e3845bb7e3cfb5c4ba40dbf4126">amount</a>;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#aa83b73c4a6dd5023f934339a1edae081">   33</a></span>    <span class="keyword">private</span> String <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#aa83b73c4a6dd5023f934339a1edae081">type</a>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a9e16373ab433f73262a395f28ffebf1a">   38</a></span>    <span class="keyword">private</span> String <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a9e16373ab433f73262a395f28ffebf1a">keyword</a>;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
+<div class="foldopen" id="foldopen00045" data-start="{" data-end="}">
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a38811b499095e9be643a4045d07ef277">   45</a></span>    <span class="keyword">public</span> <a class="code hl_function" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a38811b499095e9be643a4045d07ef277">Criteria</a>() {</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keyword">this</span>(1, 10);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    }</div>
+</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#afbbfe421498e6d333df5941389e97822">   56</a></span>    <span class="keyword">public</span> <a class="code hl_function" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#afbbfe421498e6d333df5941389e97822">Criteria</a>(<span class="keywordtype">int</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ab72709582f73231284cf03fae8288a30">pageNum</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ac5f15e3845bb7e3cfb5c4ba40dbf4126">amount</a>) {</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        this.pageNum = <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ab72709582f73231284cf03fae8288a30">pageNum</a>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        this.amount = <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ac5f15e3845bb7e3cfb5c4ba40dbf4126">amount</a>;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    }</div>
+</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span></div>
+<div class="foldopen" id="foldopen00067" data-start="{" data-end="}">
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a9cbac5a2deec88671f8c30f295b43215">   67</a></span>    <span class="keyword">public</span> String[] <a class="code hl_function" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a9cbac5a2deec88671f8c30f295b43215">getTypeArr</a>() {</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#aa83b73c4a6dd5023f934339a1edae081">type</a> == <span class="keyword">null</span> ? <span class="keyword">new</span> String[] {} : <a class="code hl_variable" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#aa83b73c4a6dd5023f934339a1edae081">type</a>.split(<span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    }</div>
+</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span></div>
+<div class="foldopen" id="foldopen00078" data-start="{" data-end="}">
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#abd0c785ad8da2f5e5e324a0439434e95">   78</a></span>    <span class="keyword">public</span> String <a class="code hl_function" href="classorg_1_1zerock_1_1domain_1_1_criteria.html#abd0c785ad8da2f5e5e324a0439434e95">getListLink</a>() {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        UriComponentsBuilder builder = UriComponentsBuilder.fromPath(<span class="stringliteral">&quot;&quot;</span>)</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>                .queryParam(<span class="stringliteral">&quot;pageNum&quot;</span>, this.pageNum)</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>                .queryParam(<span class="stringliteral">&quot;amount&quot;</span>, this.getAmount())</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>                .queryParam(<span class="stringliteral">&quot;type&quot;</span>, this.getType())</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>                .queryParam(<span class="stringliteral">&quot;keyword&quot;</span>, this.getKeyword());</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        <span class="keywordflow">return</span> builder.toUriString();</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span> </div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    }</div>
+</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>}</div>
+</div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_criteria_html_a38811b499095e9be643a4045d07ef277"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a38811b499095e9be643a4045d07ef277">org.zerock.domain.Criteria.Criteria</a></div><div class="ttdeci">Criteria()</div><div class="ttdoc">기본 생성자 (1페이지, 10개씩 기본 설정) 문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00045">Criteria.java:45</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_criteria_html_a9cbac5a2deec88671f8c30f295b43215"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a9cbac5a2deec88671f8c30f295b43215">org.zerock.domain.Criteria.getTypeArr</a></div><div class="ttdeci">String[] getTypeArr()</div><div class="ttdoc">검색 조건 문자열을 배열로 분리하여 반환</div><div class="ttdef"><b>정의</b> <a href="#l00067">Criteria.java:67</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_criteria_html_a9e16373ab433f73262a395f28ffebf1a"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_criteria.html#a9e16373ab433f73262a395f28ffebf1a">org.zerock.domain.Criteria.keyword</a></div><div class="ttdeci">String keyword</div><div class="ttdoc">검색 키워드 문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00038">Criteria.java:38</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_criteria_html_aa83b73c4a6dd5023f934339a1edae081"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_criteria.html#aa83b73c4a6dd5023f934339a1edae081">org.zerock.domain.Criteria.type</a></div><div class="ttdeci">String type</div><div class="ttdoc">검색 조건 타입 (T: 제목, C: 내용, W: 작성자 조합) 문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00033">Criteria.java:33</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_criteria_html_ab72709582f73231284cf03fae8288a30"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ab72709582f73231284cf03fae8288a30">org.zerock.domain.Criteria.pageNum</a></div><div class="ttdeci">int pageNum</div><div class="ttdoc">현재 페이지 번호 문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00023">Criteria.java:23</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_criteria_html_abd0c785ad8da2f5e5e324a0439434e95"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_criteria.html#abd0c785ad8da2f5e5e324a0439434e95">org.zerock.domain.Criteria.getListLink</a></div><div class="ttdeci">String getListLink()</div><div class="ttdoc">페이징 및 검색 조건을 쿼리 스트링 형태로 생성하여 반환</div><div class="ttdef"><b>정의</b> <a href="#l00078">Criteria.java:78</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_criteria_html_ac5f15e3845bb7e3cfb5c4ba40dbf4126"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_criteria.html#ac5f15e3845bb7e3cfb5c4ba40dbf4126">org.zerock.domain.Criteria.amount</a></div><div class="ttdeci">int amount</div><div class="ttdoc">한 페이지당 출력할 데이터 개수 문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00028">Criteria.java:28</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_criteria_html_afbbfe421498e6d333df5941389e97822"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_criteria.html#afbbfe421498e6d333df5941389e97822">org.zerock.domain.Criteria.Criteria</a></div><div class="ttdeci">Criteria(int pageNum, int amount)</div><div class="ttdoc">페이지 번호와 출력 개수를 지정하는 생성자</div><div class="ttdef"><b>정의</b> <a href="#l00056">Criteria.java:56</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_5eb159725f84c66aafd839904a4acdd0.html">main</a></li><li class="navelem"><a href="dir_fd3f6763802dee1ad875f6c80eac0bda.html">java</a></li><li class="navelem"><a href="dir_daf7592b8ade76cad5a1e82d805df54b.html">org</a></li><li class="navelem"><a href="dir_c5810a85b6f22c3f1e9346166b9756db.html">zerock</a></li><li class="navelem"><a href="dir_ac79e669b1eff14c28a57ae6b076d22c.html">domain</a></li><li class="navelem"><a href="_criteria_8java.html">Criteria.java</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

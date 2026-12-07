@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_BoardController" [label="org.zerock.controller\nBoardController\n- service: BoardService\n+ list(cri: Criteria, model: Model): void\n+ register(): void\n+ register(board: BoardVO, rttr: RedirectAttributes): String\n+ get(bno: Long, cri: Criteria, model: Model): void\n+ modify(board: BoardVO, cri: Criteria, rttr: RedirectAttributes): String\n+ remove(bno: Long, cri: Criteria, rttr: RedirectAttributes, writer: String): String\n- deleteFiles(attachList: List<BoardAttachVO>): void\n+ getAttachList(bno: Long): ResponseEntity<List<BoardAttachVO>>\n- normalizeMealTime(mealTime: String): String\n- buildReviewsRedirect(cri: Criteria, mealTime: String): String\n+ reviews(cri: Criteria, mealTime: String, model: Model): void\n+ modifyDailyReview(review: DailyReviewVO, mealTime: String, cri: Criteria, rttr: RedirectAttributes): String\n+ removeDailyReview(dailyReviewId: Long, userid: String, mealTime: String, cri: Criteria, rttr: RedirectAttributes): String"];
+"org_zerock_service_BoardService" [label="org.zerock.service.BoardService"];
+"org_zerock_domain_PageDTO" [label="org.zerock.domain.PageDTO"];
+"org_zerock_domain_Criteria" [label="org.zerock.domain.Criteria"];
+"org_zerock_controller_BoardController" -> "org_zerock_service_BoardService" [label="멤버 연관"];
+"org_zerock_controller_BoardController" -> "org_zerock_domain_PageDTO" [label="메서드 호출"];
+"org_zerock_controller_BoardController" -> "org_zerock_domain_Criteria" [label="메서드 호출"];
+}

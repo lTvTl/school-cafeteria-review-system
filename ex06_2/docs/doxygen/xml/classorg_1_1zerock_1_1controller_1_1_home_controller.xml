@@ -1,0 +1,287 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_home_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::HomeController</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_home_controller_1abe3339afe217b7d068094007aa1b0cec" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" kindref="compound">DailyDietService</ref></type>
+        <definition>DailyDietService org.zerock.controller.HomeController.dailyDietService</definition>
+        <argsstring></argsstring>
+        <name>dailyDietService</name>
+        <qualifiedname>org.zerock.controller.HomeController.dailyDietService</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>dailyDietService: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" kindref="compound">DailyDietService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/HomeController.java" line="41" column="26" bodyfile="src/main/java/org/zerock/controller/HomeController.java" bodystart="41" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" compoundref="_home_controller_8java" startline="96" endline="121">org.zerock.controller.HomeController.main</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_home_controller_1a07817432b7e4ba32e910e2cf8f4c0c61" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref></type>
+        <definition>DailyReviewService org.zerock.controller.HomeController.dailyReviewService</definition>
+        <argsstring></argsstring>
+        <name>dailyReviewService</name>
+        <qualifiedname>org.zerock.controller.HomeController.dailyReviewService</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>dailyReviewService: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/HomeController.java" line="47" column="28" bodyfile="src/main/java/org/zerock/controller/HomeController.java" bodystart="47" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" compoundref="_home_controller_8java" startline="96" endline="121">org.zerock.controller.HomeController.main</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_home_controller_1a2eb883caccc1318ea71e38dbf1802d59" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" kindref="compound">SchoolMenuWeek</ref></type>
+        <definition>SchoolMenuWeek org.zerock.controller.HomeController.schoolMenuWeek</definition>
+        <argsstring></argsstring>
+        <name>schoolMenuWeek</name>
+        <qualifiedname>org.zerock.controller.HomeController.schoolMenuWeek</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>schoolMenuWeek: schoolMenuWeek 처리 데이터(SchoolMenuWeek). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/HomeController.java" line="53" column="24" bodyfile="src/main/java/org/zerock/controller/HomeController.java" bodystart="53" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" compoundref="_home_controller_8java" startline="96" endline="121">org.zerock.controller.HomeController.main</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" prot="private" static="yes" mutable="no">
+        <type>final Logger</type>
+        <definition>final Logger org.zerock.controller.HomeController.logger</definition>
+        <argsstring></argsstring>
+        <name>logger</name>
+        <qualifiedname>org.zerock.controller.HomeController.logger</qualifiedname>
+        <initializer>= LoggerFactory.getLogger(HomeController.class)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>logger: 처리 로그 기록기.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/HomeController.java" line="60" column="29" bodyfile="src/main/java/org/zerock/controller/HomeController.java" bodystart="60" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ad0bd0ff5facfcbaa593c838a834adc68" compoundref="_home_controller_8java" startline="72" endline="83">org.zerock.controller.HomeController.home</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" compoundref="_home_controller_8java" startline="96" endline="121">org.zerock.controller.HomeController.main</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_home_controller_1ad0bd0ff5facfcbaa593c838a834adc68" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.HomeController.home</definition>
+        <argsstring>(Locale locale, Model model)</argsstring>
+        <name>home</name>
+        <qualifiedname>org.zerock.controller.HomeController.home</qualifiedname>
+        <param>
+          <type>Locale</type>
+          <declname>locale</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>Simply selects the home view to render by returning its name. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>오늘·내일 식단과 메인 화면: 서버 시각을 모델에 넣고 메인 경로로 리다이렉트한다.</para>
+<para>Spring 요청 매핑: @RequestMapping(value = &quot;/&quot;, method = RequestMethod.GET) . 본문에서 호출하는 주요 처리: DateFormat.getDateTimeInstance, dateFormat.format, model.addAttribute. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>locale</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 로캘. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/HomeController.java" line="72" column="15" bodyfile="src/main/java/org/zerock/controller/HomeController.java" bodystart="72" bodyend="83"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ad0bd0ff5facfcbaa593c838a834adc68" compoundref="_home_controller_8java" startline="72" endline="83">org.zerock.controller.HomeController.home</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" compoundref="_home_controller_8java" startline="60">org.zerock.controller.HomeController.logger</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ad0bd0ff5facfcbaa593c838a834adc68" compoundref="_home_controller_8java" startline="72" endline="83">org.zerock.controller.HomeController.home</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.HomeController.main</definition>
+        <argsstring>(Principal principal, Model model, @RequestParam(value=&quot;reviewPage&quot;, defaultValue=&quot;1&quot;) int reviewPage, @RequestParam(value=&quot;reviewMeal&quot;, defaultValue=&quot;&quot;) String reviewMeal)</argsstring>
+        <name>main</name>
+        <qualifiedname>org.zerock.controller.HomeController.main</qualifiedname>
+        <param>
+          <type>Principal</type>
+          <declname>principal</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;reviewPage&quot;, defaultValue=&quot;1&quot;) int</type>
+          <declname>reviewPage</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;reviewMeal&quot;, defaultValue=&quot;&quot;) String</type>
+          <declname>reviewMeal</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>오늘·내일 식단과 메인 화면: 식단을 갱신하고 오늘·내일 식단 및 끼니별 리뷰를 표시한다.</para>
+<para>Spring 요청 매핑: @RequestMapping(value = &quot;/main&quot;, method = RequestMethod.GET) . 본문에서 호출하는 주요 처리: principal.getName, LocalDate.now, ZoneId.of, schoolMenuWeek.refresh, Collections.emptyList, dailyDietService.getDietList, model.addAttribute, dailyReviewService.getPage 등. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>principal</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 인증 주체. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reviewPage</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>reviewPage 처리 데이터(int). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reviewMeal</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>reviewMeal 처리 데이터(String). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/HomeController.java" line="96" column="15" bodyfile="src/main/java/org/zerock/controller/HomeController.java" bodystart="96" bodyend="121"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1abe3339afe217b7d068094007aa1b0cec" compoundref="_home_controller_8java" startline="41">org.zerock.controller.HomeController.dailyDietService</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a07817432b7e4ba32e910e2cf8f4c0c61" compoundref="_home_controller_8java" startline="47">org.zerock.controller.HomeController.dailyReviewService</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service_1aad2a742952cca14518ebf5f3b5198424">org.zerock.service.DailyDietService.getDietList</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" compoundref="_home_controller_8java" startline="60">org.zerock.controller.HomeController.logger</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" compoundref="_home_controller_8java" startline="96" endline="121">org.zerock.controller.HomeController.main</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_school_menu_week_1a3cbd2fddad36414dc0f967f602426b4d" compoundref="_school_menu_week_8java" startline="63" endline="75">org.zerock.service.SchoolMenuWeek.refresh</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a2eb883caccc1318ea71e38dbf1802d59" compoundref="_home_controller_8java" startline="53">org.zerock.controller.HomeController.schoolMenuWeek</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" compoundref="_home_controller_8java" startline="96" endline="121">org.zerock.controller.HomeController.main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_home_controller_1af072c01624a875c0d35c11f992a63b5f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.HomeController.signup</definition>
+        <argsstring>()</argsstring>
+        <name>signup</name>
+        <qualifiedname>org.zerock.controller.HomeController.signup</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>오늘·내일 식단과 메인 화면: 회원가입 화면 이름을 반환한다.</para>
+<para>Spring 요청 매핑: @RequestMapping(value = &quot;/customSignup&quot;, method = RequestMethod.GET) . <simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/HomeController.java" line="130" column="15" bodyfile="src/main/java/org/zerock/controller/HomeController.java" bodystart="130" bodyend="132"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1af072c01624a875c0d35c11f992a63b5f" compoundref="_home_controller_8java" startline="130" endline="132">org.zerock.controller.HomeController.signup</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1af072c01624a875c0d35c11f992a63b5f" compoundref="_home_controller_8java" startline="130" endline="132">org.zerock.controller.HomeController.signup</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Handles requests for the application home page. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>오늘·내일 식단과 메인 화면 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" kindref="compound">org.zerock.service.DailyDietService</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">org.zerock.service.DailyReviewService</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" kindref="compound">org.zerock.service.SchoolMenuWeek</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.HomeController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_home_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-dailyDietService</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-dailyReviewService</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>-schoolMenuWeek</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.DailyDietService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service"/>
+      </node>
+      <node id="3">
+        <label>org.zerock.service.DailyReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service"/>
+      </node>
+      <node id="5">
+        <label>org.zerock.service.SchoolMenuImport</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_school_menu_import"/>
+      </node>
+      <node id="4">
+        <label>org.zerock.service.SchoolMenuWeek</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_school_menu_week"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>-importer</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/HomeController.java" line="35" column="7" bodyfile="src/main/java/org/zerock/controller/HomeController.java" bodystart="35" bodyend="134"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1abe3339afe217b7d068094007aa1b0cec" prot="private" virt="non-virtual"><scope>org::zerock::controller::HomeController</scope><name>dailyDietService</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a07817432b7e4ba32e910e2cf8f4c0c61" prot="private" virt="non-virtual"><scope>org::zerock::controller::HomeController</scope><name>dailyReviewService</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ad0bd0ff5facfcbaa593c838a834adc68" prot="public" virt="non-virtual"><scope>org::zerock::controller::HomeController</scope><name>home</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1ade20b32b240fe4bd028d7c7487169448" prot="private" virt="non-virtual"><scope>org::zerock::controller::HomeController</scope><name>logger</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" prot="public" virt="non-virtual"><scope>org::zerock::controller::HomeController</scope><name>main</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a2eb883caccc1318ea71e38dbf1802d59" prot="private" virt="non-virtual"><scope>org::zerock::controller::HomeController</scope><name>schoolMenuWeek</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1af072c01624a875c0d35c11f992a63b5f" prot="public" virt="non-virtual"><scope>org::zerock::controller::HomeController</scope><name>signup</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

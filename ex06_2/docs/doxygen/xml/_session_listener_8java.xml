@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_session_listener_8java" kind="file" language="Java">
+    <compoundname>SessionListener.java</compoundname>
+    <includes local="no">java.util.concurrent.atomic.AtomicInteger</includes>
+    <includes local="no">javax.servlet.ServletContext</includes>
+    <includes local="no">javax.servlet.ServletContextEvent</includes>
+    <includes local="no">javax.servlet.ServletContextListener</includes>
+    <includes local="no">javax.servlet.http.HttpSessionEvent</includes>
+    <includes local="no">javax.servlet.http.HttpSessionListener</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/listener/SessionListener.java</label>
+        <link refid="_session_listener_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.concurrent.atomic.AtomicInteger</label>
+      </node>
+      <node id="3">
+        <label>javax.servlet.ServletContext</label>
+      </node>
+      <node id="4">
+        <label>javax.servlet.ServletContextEvent</label>
+      </node>
+      <node id="5">
+        <label>javax.servlet.ServletContextListener</label>
+      </node>
+      <node id="6">
+        <label>javax.servlet.http.HttpSessionEvent</label>
+      </node>
+      <node id="7">
+        <label>javax.servlet.http.HttpSessionListener</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1listener_1_1_session_listener" prot="public">org::zerock::listener::SessionListener</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1listener">org::zerock::listener</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="namespaceorg_1_1zerock_1_1listener" refkind="compound"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.listener;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.concurrent.atomic.AtomicInteger;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.ServletContext;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.ServletContextEvent;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.ServletContextListener;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.http.HttpSessionEvent;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.http.HttpSessionListener;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="classorg_1_1zerock_1_1listener_1_1_session_listener" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener" kindref="compound">SessionListener</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/>ServletContextListener,<sp/>HttpSessionListener<sp/>{</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1af93cd7dd01fe92d2037de2e86d4d2417" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1af93cd7dd01fe92d2037de2e86d4d2417" kindref="member">contextInitialized</ref>(ServletContextEvent<sp/>event)<sp/>{</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">event</highlight><highlight class="normal">.getServletContext().setAttribute(</highlight><highlight class="stringliteral">&quot;activeUserCnt&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>AtomicInteger());</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="34" refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a8c3a8d06ced0ac118bea8fd49cc2e460" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a8c3a8d06ced0ac118bea8fd49cc2e460" kindref="member">sessionCreated</ref>(HttpSessionEvent<sp/>event)<sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" kindref="member">counter</ref>(event.getSession().getServletContext()).incrementAndGet();</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="45" refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a3435d257a7a41b93fa5216b64db07ae1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a3435d257a7a41b93fa5216b64db07ae1" kindref="member">sessionDestroyed</ref>(HttpSessionEvent<sp/>event)<sp/>{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" kindref="member">counter</ref>(event.getSession().getServletContext()).updateAndGet(count<sp/>-&gt;<sp/>Math.max(0,<sp/>count<sp/>-<sp/>1));</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" kindref="member">getActiveUserCnt</ref>(ServletContext<sp/>context)<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>AtomicInteger<sp/>count<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" kindref="member">counter</ref>(context);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>count<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>?<sp/>0<sp/>:<sp/>count.get();</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>AtomicInteger<sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" kindref="member">counter</ref>(ServletContext<sp/>context)<sp/>{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(AtomicInteger)<sp/>context.getAttribute(</highlight><highlight class="stringliteral">&quot;activeUserCnt&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="79" refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1af50c4ced19cdaf21897e7e2088d185c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1af50c4ced19cdaf21897e7e2088d185c6" kindref="member">contextDestroyed</ref>(ServletContextEvent<sp/>event)<sp/>{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Keep<sp/>the<sp/>counter<sp/>available<sp/>while<sp/>the<sp/>container<sp/>destroys<sp/>remaining<sp/>sessions.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="82"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/listener/SessionListener.java"/>
+  </compounddef>
+</doxygen>

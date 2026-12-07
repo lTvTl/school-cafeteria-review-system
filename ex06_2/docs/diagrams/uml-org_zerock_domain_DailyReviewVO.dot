@@ -1,0 +1,10 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_DailyReviewVO" [label="org.zerock.domain\nDailyReviewVO\n- dailyReviewId: Long\n- serveDate: Date\n- mealTime: String\n- userid: String\n- userName: String\n- starScore: Integer\n- reviewText: String\n- regDate: Date\n- updateDate: Date\n- editable: boolean"];
+"org_zerock_domain_DailyReviewPage" [label="org.zerock.domain.DailyReviewPage"];
+"org_zerock_service_DailyReviewServiceTest" [label="org.zerock.service.DailyReviewServiceTest"];
+"org_zerock_domain_DailyReviewPage" -> "org_zerock_domain_DailyReviewVO" [label="멤버 연관"];
+"org_zerock_domain_DailyReviewPage" -> "org_zerock_domain_DailyReviewVO" [label="멤버 연관"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_domain_DailyReviewVO" [label="멤버 연관"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_domain_DailyReviewVO" [label="멤버 연관"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_domain_DailyReviewVO" [label="멤버 연관"];
+}

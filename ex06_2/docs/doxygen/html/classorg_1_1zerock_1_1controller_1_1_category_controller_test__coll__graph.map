@@ -1,0 +1,7 @@
+<map id="org.zerock.controller.CategoryControllerTest" name="org.zerock.controller.CategoryControllerTest">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,537,213,852"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper.html" title="Test fixture only: production always uses MyBatis and Oracle." alt="" coords="10,209,208,465"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,463,112,521,107,520,109,468"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="10,5,208,160"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,172,112,210,107,209,109,178"/>
+</map>

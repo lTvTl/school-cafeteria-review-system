@@ -1,0 +1,12 @@
+<map id="org.zerock.controller.BoardController.removeDailyReview" name="org.zerock.controller.BoardController.removeDailyReview">
+<area shape="rect" id="Node000001" title="학식 리뷰를 삭제한다." alt="" coords="5,72,204,115"/>
+<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="57,71,55,62,63,53,80,47,105,45,131,48,149,56,144,57,130,53,104,51,81,53,66,57,60,63,62,72"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#a5fd9193f779cdcfd59add5f047c477dc" title="학식 리뷰 확인 리다이렉트 URL을 생성한다." alt="" coords="252,5,460,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,69,261,51,256,54,189,74"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#a99a1a327f17a0879158c8f8ee46c336e" title="학식 리뷰 끼니 필터 파라미터를 정규화한다." alt="" coords="259,72,453,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="204,91,246,93,240,94,205,96"/>
+<area shape="rect" id="Node000005" href="$interfaceorg_1_1zerock_1_1service_1_1_board_service.html#af2cc28ce177e1d751a309acab68cbea4" title="학식 리뷰 삭제 (이전 날짜 리뷰도 본인 또는 관리자는 삭제 가능)" alt="" coords="263,139,449,181"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="188,113,261,134,256,135,187,118"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1domain_1_1_criteria.html#abd0c785ad8da2f5e5e324a0439434e95" title="페이징 및 검색 조건을 쿼리 스트링 형태로 생성하여 반환" alt="" coords="508,5,704,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="460,24,495,26,490,27,461,29"/>
+</map>

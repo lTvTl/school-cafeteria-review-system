@@ -1,0 +1,289 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" kind="interface" language="Java" prot="public">
+    <compoundname>org::zerock::mapper::BookmarkMapper</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1ac73ce839902c93ccb57b5e33e14a797f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Long</type>
+        <definition>Long org.zerock.mapper.BookmarkMapper.lockMenu</definition>
+        <argsstring>(@Param(&quot;menuId&quot;) Long menuId)</argsstring>
+        <name>lockMenu</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapper.lockMenu</qualifiedname>
+        <param>
+          <type>@Param(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: lockMenu에서 조회 대상 행을 잠근다.</para>
+<para>MyBatis namespace org.zerock.mapper.BookmarkMapper의 statement lockMenu에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/BookmarkMapper.xml. SQL 종류: select; 참조 테이블: tbl_menu. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>lockMenu 처리 데이터(Long) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java" line="20" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" compoundref="_bookmark_service_impl_8java" startline="124" endline="145">org.zerock.service.BookmarkServiceImpl.change</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a8374dc1d5a2a6f682d398dd04dcb614b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.BookmarkMapper.exists</definition>
+        <argsstring>(@Param(&quot;menuId&quot;) Long menuId, @Param(&quot;userid&quot;) String userid)</argsstring>
+        <name>exists</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapper.exists</qualifiedname>
+        <param>
+          <type>@Param(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: exists에서 조건에 맞는 건수 또는 존재 여부를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.BookmarkMapper의 statement exists에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/BookmarkMapper.xml. SQL 종류: select; 참조 테이블: tbl_bookmark. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>exists 처리 데이터(int) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java" line="29" column="9"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" compoundref="_bookmark_service_impl_8java" startline="124" endline="145">org.zerock.service.BookmarkServiceImpl.change</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ac36ad450ff1a0aa61669913c651ad4ef" compoundref="_bookmark_service_impl_8java" startline="155" endline="157">org.zerock.service.BookmarkServiceImpl.status</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a49bca131e86a88c04fad99a9179140f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.BookmarkMapper.insert</definition>
+        <argsstring>(BookmarkVO bookmark)</argsstring>
+        <name>insert</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapper.insert</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kindref="compound">BookmarkVO</ref></type>
+          <declname>bookmark</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: 데이터를 저장한다.</para>
+<para>MyBatis namespace org.zerock.mapper.BookmarkMapper의 statement insert에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/BookmarkMapper.xml. SQL 종류: insert; 참조 테이블: tbl_bookmark. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>bookmark</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>bookmark 처리 데이터(BookmarkVO). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java" line="37" column="9"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" compoundref="_bookmark_service_impl_8java" startline="124" endline="145">org.zerock.service.BookmarkServiceImpl.change</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a7bfc04ed8be9a0c9d546bd54b7c4d43f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.BookmarkMapper.delete</definition>
+        <argsstring>(@Param(&quot;menuId&quot;) Long menuId, @Param(&quot;userid&quot;) String userid)</argsstring>
+        <name>delete</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapper.delete</qualifiedname>
+        <param>
+          <type>@Param(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <param>
+          <type>@Param(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: 대상 데이터의 삭제 SQL을 실행한다.</para>
+<para>MyBatis namespace org.zerock.mapper.BookmarkMapper의 statement delete에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/BookmarkMapper.xml. SQL 종류: delete; 참조 테이블: tbl_bookmark. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java" line="46" column="9"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" compoundref="_bookmark_service_impl_8java" startline="124" endline="145">org.zerock.service.BookmarkServiceImpl.change</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a80fe22128bb045980b586364b32bb89e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.BookmarkMapper.countByMenu</definition>
+        <argsstring>(@Param(&quot;menuId&quot;) Long menuId)</argsstring>
+        <name>countByMenu</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapper.countByMenu</qualifiedname>
+        <param>
+          <type>@Param(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: countByMenu에서 조건에 맞는 건수 또는 존재 여부를 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.BookmarkMapper의 statement countByMenu에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/BookmarkMapper.xml. SQL 종류: select; 참조 테이블: tbl_bookmark. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>countByMenu 처리 데이터(int) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java" line="54" column="9"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1a169609bb55f587650f0a7bd95c1d037b" compoundref="_bookmark_oracle_i_t_8java" startline="184" endline="194">org.zerock.service.BookmarkOracleIT.simultaneous</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ac36ad450ff1a0aa61669913c651ad4ef" compoundref="_bookmark_service_impl_8java" startline="155" endline="157">org.zerock.service.BookmarkServiceImpl.status</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t_1aa32c4ae69b3db42a83b5a8147986a73a" compoundref="_bookmark_oracle_i_t_8java" startline="142" endline="146">org.zerock.service.BookmarkOracleIT.uniqueConstraintStopsOutOfServiceDuplicate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1acae8889e3befed82fc869e8e1c0726c4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kindref="compound">BookmarkVO</ref> &gt;</type>
+        <definition>List&lt; BookmarkVO &gt; org.zerock.mapper.BookmarkMapper.getListByUser</definition>
+        <argsstring>(@Param(&quot;userid&quot;) String userid)</argsstring>
+        <name>getListByUser</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapper.getListByUser</qualifiedname>
+        <param>
+          <type>@Param(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: getListByUser에서 지정 조건에 맞는 목록을 조회한다.</para>
+<para>MyBatis namespace org.zerock.mapper.BookmarkMapper의 statement getListByUser에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/BookmarkMapper.xml. SQL 종류: select; 참조 테이블: tbl_bookmark. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java" line="62" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1a61dbf3a705e9159f7b7675054b87905b" compoundref="_bookmark_service_impl_8java" startline="184" endline="184">org.zerock.service.BookmarkServiceImpl.getMyBookmarks</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a52d7b9aafa5372a3262b4cf087fd300d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int org.zerock.mapper.BookmarkMapper.refreshCount</definition>
+        <argsstring>(@Param(&quot;menuId&quot;) Long menuId)</argsstring>
+        <name>refreshCount</name>
+        <qualifiedname>org.zerock.mapper.BookmarkMapper.refreshCount</qualifiedname>
+        <param>
+          <type>@Param(&quot;menuId&quot;) Long</type>
+          <declname>menuId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>메뉴 북마크: refreshCount에서 대상 데이터를 갱신한다.</para>
+<para>MyBatis namespace org.zerock.mapper.BookmarkMapper의 statement refreshCount에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/BookmarkMapper.xml. SQL 종류: update; 참조 테이블: tbl_menu, tbl_bookmark. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>menuId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>음식 메뉴 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL 실행으로 영향받은 행 수(대상 조건에 맞는 행이 없으면 0). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java" line="70" column="9"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl_1ad3d633faa1a3df1ea7a32d233d0d0b3d" compoundref="_bookmark_service_impl_8java" startline="124" endline="145">org.zerock.service.BookmarkServiceImpl.change</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>메뉴 북마크 계약을 선언하는 인터페이스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1mapper" kindref="compound">org.zerock.mapper</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.mapper.BookmarkMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java" line="12" column="18" bodyfile="src/main/java/org/zerock/mapper/BookmarkMapper.java" bodystart="12" bodyend="71"/>
+    <listofallmembers>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a80fe22128bb045980b586364b32bb89e" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapper</scope><name>countByMenu</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a7bfc04ed8be9a0c9d546bd54b7c4d43f" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapper</scope><name>delete</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a8374dc1d5a2a6f682d398dd04dcb614b" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapper</scope><name>exists</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1acae8889e3befed82fc869e8e1c0726c4" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapper</scope><name>getListByUser</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a49bca131e86a88c04fad99a9179140f4" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapper</scope><name>insert</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1ac73ce839902c93ccb57b5e33e14a797f" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapper</scope><name>lockMenu</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a52d7b9aafa5372a3262b4cf087fd300d" prot="public" virt="non-virtual"><scope>org::zerock::mapper::BookmarkMapper</scope><name>refreshCount</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,27 @@
+var classorg_1_1zerock_1_1service_1_1_daily_review_service_test =
+[
+    [ "administratorCanRemoveAnotherUsersReviewButCannotEditIt", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#affbedd9a309c827a04f3cb5f392cfa45", null ],
+    [ "anonymousCanReadButCannotWrite", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#ad007065c5566f3979ac333a3461132f7", null ],
+    [ "clear", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a7748ab2f957dee6a6da31aa26404367a", null ],
+    [ "expect", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a59c0a3fada494cf530c1c3a050636304", null ],
+    [ "foreignAndMissingReviewsAreProtected", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a2b1abcc9b8b013f57c3d118c2db8da31", null ],
+    [ "identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a4ad9cb9e10d600b9474c7c4c9c228127", null ],
+    [ "login", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a978c7726745868bbb5da7c5fc35f518e", null ],
+    [ "oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#aab88f772e10dbbee08bcd0deb551457f", null ],
+    [ "pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a824a502b6c95f590db876ddab3181a75", null ],
+    [ "recordsSelectedMealAndRejectsUnknownMeal", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a856a67f725edcfd7b47019de6aeb25cf", null ],
+    [ "serviceAndDatabaseBothRejectDuplicate", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a5d83cb68a04b0e9018ed71078f7e7611", null ],
+    [ "setup", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a2677506a7e50e62d6c405b9a2eefaeff", null ],
+    [ "validatesScoreAndUnicodeTextBeforeDatabaseAccess", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#ac3a386b9159c3c9757f62481129c8cb9", null ],
+    [ "calls", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#ae397eed09ab590d750d2713587dee844", null ],
+    [ "duplicate", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#afedc8aaf689fdae6192a766795f5b87d", null ],
+    [ "end", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a370edc5dc9e6ee2922aa5298a0ff5e88", null ],
+    [ "existing", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a3d3263fb8f7c1b9e5134cac29c7b36ca", null ],
+    [ "inserted", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#adb60b0bd68e0b4207eca5791ad15ab2c", null ],
+    [ "own", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#abeaa9125495d000a99389fe912bc3678", null ],
+    [ "service", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a429bddc7d5ab8bd7dda9462317933f50", null ],
+    [ "start", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#aec7eef49c0d96c8835d2ba24a606e012", null ],
+    [ "today", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a8b45b545c903b9950201e4f8adfacc67", null ],
+    [ "total", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#ae04bdb09667e9e7e1923777e21ef199e", null ],
+    [ "writeCount", "classorg_1_1zerock_1_1service_1_1_daily_review_service_test.html#a79068e6eb31b0afbd67d22a96f80b5b0", null ]
+];

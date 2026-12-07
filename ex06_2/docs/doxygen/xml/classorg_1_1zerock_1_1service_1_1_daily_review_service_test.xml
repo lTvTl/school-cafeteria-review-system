@@ -1,0 +1,646 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::DailyReviewServiceTest</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref></type>
+        <definition>DailyReviewService org.zerock.service.DailyReviewServiceTest.service</definition>
+        <argsstring></argsstring>
+        <name>service</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.service</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>service: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="27" column="32" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="27" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" compoundref="_daily_review_service_test_8java" startline="110" endline="117">org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" compoundref="_daily_review_service_test_8java" startline="158" endline="164">org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" compoundref="_daily_review_service_test_8java" startline="200" endline="204">org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a4ad9cb9e10d600b9474c7c4c9c228127" compoundref="_daily_review_service_test_8java" startline="181" endline="185">org.zerock.service.DailyReviewServiceTest.identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" compoundref="_daily_review_service_test_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" compoundref="_daily_review_service_test_8java" startline="222" endline="228">org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a856a67f725edcfd7b47019de6aeb25cf" compoundref="_daily_review_service_test_8java" startline="146" endline="152">org.zerock.service.DailyReviewServiceTest.recordsSelectedMealAndRejectsUnknownMeal</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" compoundref="_daily_review_service_test_8java" startline="191" endline="194">org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ac3a386b9159c3c9757f62481129c8cb9" compoundref="_daily_review_service_test_8java" startline="170" endline="175">org.zerock.service.DailyReviewServiceTest.validatesScoreAndUnicodeTextBeforeDatabaseAccess</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+        <definition>DailyReviewVO org.zerock.service.DailyReviewServiceTest.existing</definition>
+        <argsstring></argsstring>
+        <name>existing</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.existing</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>own 테스트 상태 또는 검증 입력(DailyReviewVO). 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>inserted 테스트 상태 또는 검증 입력(DailyReviewVO). 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>existing: existing 테스트 상태 또는 검증 입력(DailyReviewVO); inserted: inserted 테스트 상태 또는 검증 입력(DailyReviewVO); own: own 테스트 상태 또는 검증 입력(DailyReviewVO). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="40" column="27" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="40" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" compoundref="_daily_review_service_test_8java" startline="110" endline="117">org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" compoundref="_daily_review_service_test_8java" startline="200" endline="204">org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" compoundref="_daily_review_service_test_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" compoundref="_daily_review_service_test_8java" startline="222" endline="228">org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" compoundref="_daily_review_service_test_8java" startline="191" endline="194">org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1adb60b0bd68e0b4207eca5791ad15ab2c" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+        <definition>DailyReviewVO org.zerock.service.DailyReviewServiceTest.inserted</definition>
+        <argsstring></argsstring>
+        <name>inserted</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.inserted</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="40" column="36" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="40" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a4ad9cb9e10d600b9474c7c4c9c228127" compoundref="_daily_review_service_test_8java" startline="181" endline="185">org.zerock.service.DailyReviewServiceTest.identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a856a67f725edcfd7b47019de6aeb25cf" compoundref="_daily_review_service_test_8java" startline="146" endline="152">org.zerock.service.DailyReviewServiceTest.recordsSelectedMealAndRejectsUnknownMeal</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1abeaa9125495d000a99389fe912bc3678" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+        <definition>DailyReviewVO org.zerock.service.DailyReviewServiceTest.own</definition>
+        <argsstring></argsstring>
+        <name>own</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.own</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="40" column="45" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="40" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" compoundref="_daily_review_service_test_8java" startline="222" endline="228">org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" compoundref="_daily_review_service_test_8java" startline="191" endline="194">org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" prot="private" static="no" mutable="no">
+        <type>final List&lt; String &gt;</type>
+        <definition>final List&lt;String&gt; org.zerock.service.DailyReviewServiceTest.calls</definition>
+        <argsstring></argsstring>
+        <name>calls</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.calls</qualifiedname>
+        <initializer>= new ArrayList&lt;&gt;()</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>calls: calls 테스트 상태 또는 검증 입력(List&lt;String&gt;).</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="46" column="24" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="46" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" compoundref="_daily_review_service_test_8java" startline="110" endline="117">org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" compoundref="_daily_review_service_test_8java" startline="158" endline="164">org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" compoundref="_daily_review_service_test_8java" startline="200" endline="204">org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a4ad9cb9e10d600b9474c7c4c9c228127" compoundref="_daily_review_service_test_8java" startline="181" endline="185">org.zerock.service.DailyReviewServiceTest.identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" compoundref="_daily_review_service_test_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" compoundref="_daily_review_service_test_8java" startline="222" endline="228">org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" compoundref="_daily_review_service_test_8java" startline="191" endline="194">org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ac3a386b9159c3c9757f62481129c8cb9" compoundref="_daily_review_service_test_8java" startline="170" endline="175">org.zerock.service.DailyReviewServiceTest.validatesScoreAndUnicodeTextBeforeDatabaseAccess</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a8b45b545c903b9950201e4f8adfacc67" prot="private" static="no" mutable="no">
+        <type>final Date</type>
+        <definition>final Date org.zerock.service.DailyReviewServiceTest.today</definition>
+        <argsstring></argsstring>
+        <name>today</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.today</qualifiedname>
+        <initializer>= new Date(1795392000000L)</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>today: 주간 식단 계산 기준 날짜.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="52" column="24" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="52" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a4ad9cb9e10d600b9474c7c4c9c228127" compoundref="_daily_review_service_test_8java" startline="181" endline="185">org.zerock.service.DailyReviewServiceTest.identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a79068e6eb31b0afbd67d22a96f80b5b0" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.service.DailyReviewServiceTest.writeCount</definition>
+        <argsstring></argsstring>
+        <name>writeCount</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.writeCount</qualifiedname>
+        <initializer>= 1</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>조회 대상 전체 행 수. 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>writeCount: writeCount 테스트 상태 또는 검증 입력(int); total: 조회 대상 전체 행 수. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="61" column="17" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="61" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" compoundref="_daily_review_service_test_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae04bdb09667e9e7e1923777e21ef199e" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.service.DailyReviewServiceTest.total</definition>
+        <argsstring></argsstring>
+        <name>total</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.total</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="61" column="29" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="61" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" compoundref="_daily_review_service_test_8java" startline="222" endline="228">org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1afedc8aaf689fdae6192a766795f5b87d" prot="private" static="no" mutable="no">
+        <type>boolean</type>
+        <definition>boolean org.zerock.service.DailyReviewServiceTest.duplicate</definition>
+        <argsstring></argsstring>
+        <name>duplicate</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.duplicate</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>duplicate: duplicate 테스트 상태 또는 검증 입력(boolean). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="66" column="21" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="66" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" compoundref="_daily_review_service_test_8java" startline="191" endline="194">org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aec7eef49c0d96c8835d2ba24a606e012" prot="private" static="no" mutable="no">
+        <type>long</type>
+        <definition>long org.zerock.service.DailyReviewServiceTest.start</definition>
+        <argsstring></argsstring>
+        <name>start</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.start</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>조회 마지막 행 번호. 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>start: 조회 시작 행 번호; end: 조회 마지막 행 번호. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="75" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="75" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" compoundref="_daily_review_service_test_8java" startline="222" endline="228">org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a370edc5dc9e6ee2922aa5298a0ff5e88" prot="private" static="no" mutable="no">
+        <type>long</type>
+        <definition>long org.zerock.service.DailyReviewServiceTest.end</definition>
+        <argsstring></argsstring>
+        <name>end</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.end</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="75" column="24" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="75" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" compoundref="_daily_review_service_test_8java" startline="222" endline="228">org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.setup</definition>
+        <argsstring>()</argsstring>
+        <name>setup</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.setup</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test" kindref="compound">DailyReviewServiceTest</ref>: setup에서 테스트 실행에 필요한 상태와 의존 객체를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: login, existing.setDailyReviewId, existing.setUserid, existing.setServeDate, existing.setEditable, Proxy.newProxyInstance, getClass().getClassLoader, getClass 등. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>DuplicateKeyException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>AssertionError</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="84" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="84" bodyend="104"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" compoundref="_daily_review_service_impl_8java" startline="39" endline="39">org.zerock.service.DailyReviewServiceImpl.DailyReviewServiceImpl</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1afedc8aaf689fdae6192a766795f5b87d" compoundref="_daily_review_service_test_8java" startline="66">org.zerock.service.DailyReviewServiceTest.duplicate</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a370edc5dc9e6ee2922aa5298a0ff5e88" compoundref="_daily_review_service_test_8java" startline="75">org.zerock.service.DailyReviewServiceTest.end</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.existing</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1adb60b0bd68e0b4207eca5791ad15ab2c" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.inserted</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a978c7726745868bbb5da7c5fc35f518e" compoundref="_daily_review_service_test_8java" startline="130" endline="130">org.zerock.service.DailyReviewServiceTest.login</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1abeaa9125495d000a99389fe912bc3678" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.own</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aec7eef49c0d96c8835d2ba24a606e012" compoundref="_daily_review_service_test_8java" startline="75">org.zerock.service.DailyReviewServiceTest.start</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a8b45b545c903b9950201e4f8adfacc67" compoundref="_daily_review_service_test_8java" startline="52">org.zerock.service.DailyReviewServiceTest.today</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae04bdb09667e9e7e1923777e21ef199e" compoundref="_daily_review_service_test_8java" startline="61">org.zerock.service.DailyReviewServiceTest.total</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a79068e6eb31b0afbd67d22a96f80b5b0" compoundref="_daily_review_service_test_8java" startline="61">org.zerock.service.DailyReviewServiceTest.writeCount</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt</definition>
+        <argsstring>()</argsstring>
+        <name>administratorCanRemoveAnotherUsersReviewButCannotEditIt</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>administratorCanRemoveAnotherUsersReviewButCannotEditIt 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: SecurityContextHolder.getContext().setAuthentication, SecurityContextHolder.getContext, org.springframework.security.core.authority.AuthorityUtils.createAuthorityList, expect, service.modify, existing.setEditable, service.remove, assertTrue 등. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="110" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="110" bodyend="117"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.existing</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" compoundref="_daily_review_service_test_8java" startline="138" endline="140">org.zerock.service.DailyReviewServiceTest.expect</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f">org.zerock.service.DailyReviewService.modify</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a">org.zerock.service.DailyReviewService.remove</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a7748ab2f957dee6a6da31aa26404367a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.clear</definition>
+        <argsstring>()</argsstring>
+        <name>clear</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.clear</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test" kindref="compound">DailyReviewServiceTest</ref>: clear에서 테스트 실행 후 상태 또는 자원을 정리한다.</para>
+<para>본문에서 호출하는 주요 처리: SecurityContextHolder.clearContext. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="123" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="123" bodyend="123"/>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a856a67f725edcfd7b47019de6aeb25cf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.recordsSelectedMealAndRejectsUnknownMeal</definition>
+        <argsstring>()</argsstring>
+        <name>recordsSelectedMealAndRejectsUnknownMeal</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.recordsSelectedMealAndRejectsUnknownMeal</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>recordsSelectedMealAndRejectsUnknownMeal 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: service.register, assertEquals, inserted.getMealTime, expect. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="146" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="146" bodyend="152"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" compoundref="_daily_review_service_test_8java" startline="138" endline="140">org.zerock.service.DailyReviewServiceTest.expect</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1adb60b0bd68e0b4207eca5791ad15ab2c" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.inserted</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</definition>
+        <argsstring>()</argsstring>
+        <name>anonymousCanReadButCannotWrite</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>anonymousCanReadButCannotWrite 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: SecurityContextHolder.clearContext, expect, service.register, service.modify, service.remove, assertTrue, calls.isEmpty, service.getPage 등. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="158" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="158" bodyend="164"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" compoundref="_daily_review_service_test_8java" startline="138" endline="140">org.zerock.service.DailyReviewServiceTest.expect</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f">org.zerock.service.DailyReviewService.modify</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a">org.zerock.service.DailyReviewService.remove</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ac3a386b9159c3c9757f62481129c8cb9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.validatesScoreAndUnicodeTextBeforeDatabaseAccess</definition>
+        <argsstring>()</argsstring>
+        <name>validatesScoreAndUnicodeTextBeforeDatabaseAccess</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.validatesScoreAndUnicodeTextBeforeDatabaseAccess</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>validatesScoreAndUnicodeTextBeforeDatabaseAccess 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: expect, service.register, String.join, Collections.nCopies, assertTrue, calls.isEmpty. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="170" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="170" bodyend="175"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" compoundref="_daily_review_service_test_8java" startline="138" endline="140">org.zerock.service.DailyReviewServiceTest.expect</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a4ad9cb9e10d600b9474c7c4c9c228127" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</definition>
+        <argsstring>()</argsstring>
+        <name>identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: String.join, Collections.nCopies, service.register, assertEquals, inserted.getUserid, inserted.getServeDate, inserted.getReviewText, Arrays.asList. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="181" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="181" bodyend="185"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1adb60b0bd68e0b4207eca5791ad15ab2c" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.inserted</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a8b45b545c903b9950201e4f8adfacc67" compoundref="_daily_review_service_test_8java" startline="52">org.zerock.service.DailyReviewServiceTest.today</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</definition>
+        <argsstring>()</argsstring>
+        <name>serviceAndDatabaseBothRejectDuplicate</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>serviceAndDatabaseBothRejectDuplicate 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: expect, service.register, assertFalse, calls.contains. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="191" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="191" bodyend="194"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1afedc8aaf689fdae6192a766795f5b87d" compoundref="_daily_review_service_test_8java" startline="66">org.zerock.service.DailyReviewServiceTest.duplicate</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.existing</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" compoundref="_daily_review_service_test_8java" startline="138" endline="140">org.zerock.service.DailyReviewServiceTest.expect</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1abeaa9125495d000a99389fe912bc3678" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.own</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</definition>
+        <argsstring>()</argsstring>
+        <name>foreignAndMissingReviewsAreProtected</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>foreignAndMissingReviewsAreProtected 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: login, expect, service.modify, service.remove, assertFalse, calls.contains. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="200" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="200" bodyend="204"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.existing</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" compoundref="_daily_review_service_test_8java" startline="138" endline="140">org.zerock.service.DailyReviewServiceTest.expect</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a978c7726745868bbb5da7c5fc35f518e" compoundref="_daily_review_service_test_8java" startline="130" endline="130">org.zerock.service.DailyReviewServiceTest.login</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f">org.zerock.service.DailyReviewService.modify</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a">org.zerock.service.DailyReviewService.remove</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</definition>
+        <argsstring>()</argsstring>
+        <name>oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: existing.setEditable, expect, service.modify, service.remove, assertTrue, calls.contains, service.register. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="210" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="210" bodyend="216"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.existing</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" compoundref="_daily_review_service_test_8java" startline="138" endline="140">org.zerock.service.DailyReviewServiceTest.expect</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f">org.zerock.service.DailyReviewService.modify</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a">org.zerock.service.DailyReviewService.remove</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a79068e6eb31b0afbd67d22a96f80b5b0" compoundref="_daily_review_service_test_8java" startline="61">org.zerock.service.DailyReviewServiceTest.writeCount</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</definition>
+        <argsstring>()</argsstring>
+        <name>pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: service.getPage, assertEquals, page.getPage, assertSame, page.getOwnReview, Collections.frequency, assertTrue, service.getPage(-1, &quot;[비공개 테스트 값]&quot;).getPage. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="222" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="222" bodyend="228"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" compoundref="_daily_review_service_test_8java" startline="46">org.zerock.service.DailyReviewServiceTest.calls</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a370edc5dc9e6ee2922aa5298a0ff5e88" compoundref="_daily_review_service_test_8java" startline="75">org.zerock.service.DailyReviewServiceTest.end</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.existing</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1abeaa9125495d000a99389fe912bc3678" compoundref="_daily_review_service_test_8java" startline="40">org.zerock.service.DailyReviewServiceTest.own</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" compoundref="_daily_review_service_test_8java" startline="27">org.zerock.service.DailyReviewServiceTest.service</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aec7eef49c0d96c8835d2ba24a606e012" compoundref="_daily_review_service_test_8java" startline="75">org.zerock.service.DailyReviewServiceTest.start</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae04bdb09667e9e7e1923777e21ef199e" compoundref="_daily_review_service_test_8java" startline="61">org.zerock.service.DailyReviewServiceTest.total</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a978c7726745868bbb5da7c5fc35f518e" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.login</definition>
+        <argsstring>(String user)</argsstring>
+        <name>login</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.login</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>user</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test" kindref="compound">DailyReviewServiceTest</ref>: login에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: SecurityContextHolder.getContext().setAuthentication, SecurityContextHolder.getContext, Collections.emptyList. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>user</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>user 테스트 상태 또는 검증 입력(String). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="130" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="130" bodyend="130"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" compoundref="_daily_review_service_test_8java" startline="200" endline="204">org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" compoundref="_daily_review_service_test_8java" startline="84" endline="104">org.zerock.service.DailyReviewServiceTest.setup</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewServiceTest.expect</definition>
+        <argsstring>(HttpStatus status, Runnable action)</argsstring>
+        <name>expect</name>
+        <qualifiedname>org.zerock.service.DailyReviewServiceTest.expect</qualifiedname>
+        <param>
+          <type>HttpStatus</type>
+          <declname>status</declname>
+        </param>
+        <param>
+          <type>Runnable</type>
+          <declname>action</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test" kindref="compound">DailyReviewServiceTest</ref>: expect에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: action.run, fail, assertEquals, e.getStatus. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>status</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>응답 HTTP 상태. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>action</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>action 테스트 상태 또는 검증 입력(Runnable). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="138" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="138" bodyend="140"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" compoundref="_daily_review_service_test_8java" startline="110" endline="117">org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" compoundref="_daily_review_service_test_8java" startline="158" endline="164">org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" compoundref="_daily_review_service_test_8java" startline="200" endline="204">org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" compoundref="_daily_review_service_test_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a856a67f725edcfd7b47019de6aeb25cf" compoundref="_daily_review_service_test_8java" startline="146" endline="152">org.zerock.service.DailyReviewServiceTest.recordsSelectedMealAndRejectsUnknownMeal</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" compoundref="_daily_review_service_test_8java" startline="191" endline="194">org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ac3a386b9159c3c9757f62481129c8cb9" compoundref="_daily_review_service_test_8java" startline="170" endline="175">org.zerock.service.DailyReviewServiceTest.validatesScoreAndUnicodeTextBeforeDatabaseAccess</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref> 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 테스트 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">org.zerock.service.DailyReviewService</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">org.zerock.domain.DailyReviewVO</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.DailyReviewServiceTest</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-service</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-existing</edgelabel>
+          <edgelabel>-inserted</edgelabel>
+          <edgelabel>-own</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.DailyReviewVO</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.DailyReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/service/DailyReviewServiceTest.java" line="22" column="7" bodyfile="src/test/java/org/zerock/service/DailyReviewServiceTest.java" bodystart="22" bodyend="229"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>administratorCanRemoveAnotherUsersReviewButCannotEditIt</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>anonymousCanReadButCannotWrite</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae397eed09ab590d750d2713587dee844" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>calls</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a7748ab2f957dee6a6da31aa26404367a" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>clear</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1afedc8aaf689fdae6192a766795f5b87d" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>duplicate</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a370edc5dc9e6ee2922aa5298a0ff5e88" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>end</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a3d3263fb8f7c1b9e5134cac29c7b36ca" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>existing</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a59c0a3fada494cf530c1c3a050636304" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>expect</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>foreignAndMissingReviewsAreProtected</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a4ad9cb9e10d600b9474c7c4c9c228127" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1adb60b0bd68e0b4207eca5791ad15ab2c" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>inserted</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a978c7726745868bbb5da7c5fc35f518e" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>login</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1abeaa9125495d000a99389fe912bc3678" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>own</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a856a67f725edcfd7b47019de6aeb25cf" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>recordsSelectedMealAndRejectsUnknownMeal</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a429bddc7d5ab8bd7dda9462317933f50" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>service</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>serviceAndDatabaseBothRejectDuplicate</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2677506a7e50e62d6c405b9a2eefaeff" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>setup</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aec7eef49c0d96c8835d2ba24a606e012" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>start</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a8b45b545c903b9950201e4f8adfacc67" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>today</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ae04bdb09667e9e7e1923777e21ef199e" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>total</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ac3a386b9159c3c9757f62481129c8cb9" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>validatesScoreAndUnicodeTextBeforeDatabaseAccess</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a79068e6eb31b0afbd67d22a96f80b5b0" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewServiceTest</scope><name>writeCount</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

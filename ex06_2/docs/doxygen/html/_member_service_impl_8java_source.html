@@ -1,0 +1,269 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: src/main/java/org/zerock/service/MemberServiceImpl.java 소스 파일</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_member_service_impl_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">MemberServiceImpl.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_member_service_impl_8java.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>org.zerock.service;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> org.springframework.beans.factory.annotation.Autowired;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> org.springframework.mail.SimpleMailMessage;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> org.springframework.mail.javamail.JavaMailSender;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> org.springframework.mail.javamail.JavaMailSenderImpl;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> org.springframework.security.crypto.password.PasswordEncoder;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> org.springframework.stereotype.Service;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">import</span> org.springframework.transaction.annotation.Transactional;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">import</span> org.zerock.domain.AuthVO;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">import</span> org.zerock.domain.MemberVO;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">import</span> org.zerock.mapper.MemberMapper;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">import</span> lombok.Setter;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">import</span> lombok.extern.log4j.Log4j;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>@Log4j</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>@Service</div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="};">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html">   26</a></span><span class="keyword">public</span> <span class="keyword">class </span><a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html">MemberServiceImpl</a> <span class="keyword">implements</span> <a class="code hl_interface" href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html">MemberService</a> {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    @Setter(onMethod_ = @Autowired)</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a47f6f92cf2c37b38e455be5fb03bf2d6">   33</a></span>    private <a class="code hl_interface" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html">MemberMapper</a> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a47f6f92cf2c37b38e455be5fb03bf2d6">memberMapper</a>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    @Setter(onMethod_ = @Autowired(required = false))</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a7d637f4827f15fbfd64dd61c19740431">   40</a></span>    private PasswordEncoder <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a7d637f4827f15fbfd64dd61c19740431">pwencoder</a> = new BCryptPasswordEncoder();</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    @Setter(onMethod_ = @Autowired(required = false))</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#abfaed3b8a0b37414fca34ee74d583fc7">   47</a></span>    private JavaMailSender <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#abfaed3b8a0b37414fca34ee74d583fc7">mailSender</a>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    @Override</div>
+<div class="foldopen" id="foldopen00057" data-start="{" data-end="}">
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#ab8441d97541feb99bfee7ce014b98feb">   57</a></span>    public <span class="keywordtype">boolean</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#ab8441d97541feb99bfee7ce014b98feb">isIdDuplicate</a>(String userid) {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a47f6f92cf2c37b38e455be5fb03bf2d6">memberMapper</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a78070c44230727c389bd0037a398781d">checkId</a>(userid) &gt; 0;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    }</div>
+</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    @Transactional</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    @Override</div>
+<div class="foldopen" id="foldopen00069" data-start="{" data-end="}">
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a3bdd7f6f7fd254019bb44ff8999b0f1c">   69</a></span>    <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a3bdd7f6f7fd254019bb44ff8999b0f1c">register</a>(<a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a> member) {</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        log.info(<span class="stringliteral">&quot;회원가입 요청 처리: &quot;</span> + member.getUserid());</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <span class="comment">// 1. 비밀번호 BCrypt 암호화</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        String encodedPw = <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a7d637f4827f15fbfd64dd61c19740431">pwencoder</a>.encode(member.getUserpw());</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        member.setUserpw(encodedPw);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="comment">// 2. tbl_member 테이블에 회원 저장 (userid, userpw, userName)</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a47f6f92cf2c37b38e455be5fb03bf2d6">memberMapper</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#acccf431ad5c09d2dc5d0f5cee5c170b7">insertMember</a>(member);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        <span class="comment">// 3. tbl_member_auth 테이블에 기본 권한(ROLE_USER) 부여</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_auth_v_o.html">AuthVO</a> auth = <span class="keyword">new</span> <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_auth_v_o.html">AuthVO</a>();</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        auth.setUserid(member.getUserid());</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        auth.setAuth(<span class="stringliteral">&quot;ROLE_USER&quot;</span>);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a47f6f92cf2c37b38e455be5fb03bf2d6">memberMapper</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a9790efe8ccbd2343b829c69e084056cf">insertAuth</a>(auth);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        <span class="comment">// TODO: [추후 확장] 특정 조건이나 관리자 승인 등에 따라 추가 권한을 부여하려면 아래에 작성</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    }</div>
+</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    @Override</div>
+<div class="foldopen" id="foldopen00097" data-start="{" data-end="}">
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#ae5ceebc8a761236eeb30ed3d19a7d7a1">   97</a></span>    <span class="keyword">public</span> String <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#ae5ceebc8a761236eeb30ed3d19a7d7a1">sendSchoolEmailCode</a>(String schoolEmail) {</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        <span class="comment">// 1. 6자리 난수 인증코드 생성 (100000 ~ 999999)</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        <span class="keywordtype">int</span> randomNum = <span class="keyword">new</span> java.util.Random().nextInt(900000) + 100000;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        String code = String.valueOf(randomNum);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        log.info(<span class="stringliteral">&quot;==================================================&quot;</span>);</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        log.info(<span class="stringliteral">&quot;[학교 웹메일 인증] 수신 이메일: &quot;</span> + schoolEmail);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>        log.info(<span class="stringliteral">&quot;[학교 웹메일 인증] 발급된 인증번호: &quot;</span> + code);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>        log.info(<span class="stringliteral">&quot;==================================================&quot;</span>);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>        <span class="comment">// 2. JavaMailSender를 통해 실제 이메일 발송</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#abfaed3b8a0b37414fca34ee74d583fc7">mailSender</a> == <span class="keyword">null</span>) {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IllegalStateException(<span class="stringliteral">&quot;root-context.xml에 mailSender가 설정되지 않았습니다.&quot;</span>);</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        }</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>        SimpleMailMessage message = <span class="keyword">new</span> SimpleMailMessage();</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#abfaed3b8a0b37414fca34ee74d583fc7">mailSender</a> instanceof JavaMailSenderImpl) {</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>            String fromUser = ((JavaMailSenderImpl) <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#abfaed3b8a0b37414fca34ee74d583fc7">mailSender</a>).getUsername();</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>            <span class="keywordflow">if</span> (fromUser != <span class="keyword">null</span> &amp;&amp; !fromUser.isEmpty()) {</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>                message.setFrom(fromUser);</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>            }</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        }</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>        message.setTo(schoolEmail);</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        message.setSubject(<span class="stringliteral">&quot;[학식 리뷰 시스템] 학교 웹메일 회원가입 인증번호 안내&quot;</span>);</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        message.setText(<span class="stringliteral">&quot;안녕하세요.\n\n요청하신 학교 웹메일 회원가입 인증번호는 [&quot;</span> + code + <span class="stringliteral">&quot;] 입니다.\n회원가입 화면에 6자리 인증번호를 입력해주세요.&quot;</span>);</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#abfaed3b8a0b37414fca34ee74d583fc7">mailSender</a>.send(message);</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>        <span class="keywordflow">return</span> code;</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    }</div>
+</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    @Override</div>
+<div class="foldopen" id="foldopen00136" data-start="{" data-end="}">
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a1c1772ef0172586043a053a3384dd69d">  136</a></span>    <span class="keyword">public</span> <span class="keywordtype">boolean</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a1c1772ef0172586043a053a3384dd69d">verifySchoolEmailCode</a>(String inputCode, String savedCode) {</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        <span class="keywordflow">if</span> (inputCode == <span class="keyword">null</span> || savedCode == <span class="keyword">null</span>) {</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        }</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>        <span class="keywordflow">return</span> savedCode.equals(inputCode.trim());</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    }</div>
+</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    @Override</div>
+<div class="foldopen" id="foldopen00151" data-start="{" data-end="}">
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a59df4e0871200a3ac7b68daa51b82892">  151</a></span>    <span class="keyword">public</span> <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a> <span class="keyword">get</span>(String userid) {</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a47f6f92cf2c37b38e455be5fb03bf2d6">memberMapper</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a7640ea1d4b43bf70770c4fa881945f24">read</a>(userid);</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    }</div>
+</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>    @Override</div>
+<div class="foldopen" id="foldopen00163" data-start="{" data-end="}">
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#aed01f4d155495030173e8146ba52b7cf">  163</a></span>    <span class="keyword">public</span> <span class="keywordtype">boolean</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#aed01f4d155495030173e8146ba52b7cf">modify</a>(<a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">MemberVO</a> member) {</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>        <span class="keywordflow">if</span> (member.getUserpw() != <span class="keyword">null</span> &amp;&amp; !member.getUserpw().trim().isEmpty()) {</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>            member.setUserpw(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a7d637f4827f15fbfd64dd61c19740431">pwencoder</a>.encode(member.getUserpw().trim()));</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>            member.setUserpw(<span class="keyword">null</span>);</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>        }</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a47f6f92cf2c37b38e455be5fb03bf2d6">memberMapper</a>.<a class="code hl_function" href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a2cb61bab65c0b1d937eec8dadf296302">updateMember</a>(member) == 1;</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    }</div>
+</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span> </div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>}</div>
+</div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_auth_v_o_html"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_auth_v_o.html">org.zerock.domain.AuthVO</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_auth_v_o_8java_source.html#l00012">AuthVO.java:12</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_member_v_o_html"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_member_v_o.html">org.zerock.domain.MemberVO</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_member_v_o_8java_source.html#l00014">MemberVO.java:14</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html">org.zerock.service.MemberServiceImpl</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00026">MemberServiceImpl.java:26</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html_a1c1772ef0172586043a053a3384dd69d"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a1c1772ef0172586043a053a3384dd69d">org.zerock.service.MemberServiceImpl.verifySchoolEmailCode</a></div><div class="ttdeci">boolean verifySchoolEmailCode(String inputCode, String savedCode)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00136">MemberServiceImpl.java:136</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html_a3bdd7f6f7fd254019bb44ff8999b0f1c"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a3bdd7f6f7fd254019bb44ff8999b0f1c">org.zerock.service.MemberServiceImpl.register</a></div><div class="ttdeci">void register(MemberVO member)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00069">MemberServiceImpl.java:69</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html_a47f6f92cf2c37b38e455be5fb03bf2d6"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a47f6f92cf2c37b38e455be5fb03bf2d6">org.zerock.service.MemberServiceImpl.memberMapper</a></div><div class="ttdeci">MemberMapper memberMapper</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00033">MemberServiceImpl.java:33</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html_a7d637f4827f15fbfd64dd61c19740431"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#a7d637f4827f15fbfd64dd61c19740431">org.zerock.service.MemberServiceImpl.pwencoder</a></div><div class="ttdeci">PasswordEncoder pwencoder</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00040">MemberServiceImpl.java:40</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html_ab8441d97541feb99bfee7ce014b98feb"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#ab8441d97541feb99bfee7ce014b98feb">org.zerock.service.MemberServiceImpl.isIdDuplicate</a></div><div class="ttdeci">boolean isIdDuplicate(String userid)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00057">MemberServiceImpl.java:57</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html_abfaed3b8a0b37414fca34ee74d583fc7"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#abfaed3b8a0b37414fca34ee74d583fc7">org.zerock.service.MemberServiceImpl.mailSender</a></div><div class="ttdeci">JavaMailSender mailSender</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00047">MemberServiceImpl.java:47</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html_ae5ceebc8a761236eeb30ed3d19a7d7a1"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#ae5ceebc8a761236eeb30ed3d19a7d7a1">org.zerock.service.MemberServiceImpl.sendSchoolEmailCode</a></div><div class="ttdeci">String sendSchoolEmailCode(String schoolEmail)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00097">MemberServiceImpl.java:97</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_member_service_impl_html_aed01f4d155495030173e8146ba52b7cf"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_member_service_impl.html#aed01f4d155495030173e8146ba52b7cf">org.zerock.service.MemberServiceImpl.modify</a></div><div class="ttdeci">boolean modify(MemberVO member)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00163">MemberServiceImpl.java:163</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_html"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html">org.zerock.mapper.MemberMapper</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_member_mapper_8java_source.html#l00011">MemberMapper.java:11</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_html_a2cb61bab65c0b1d937eec8dadf296302"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a2cb61bab65c0b1d937eec8dadf296302">org.zerock.mapper.MemberMapper.updateMember</a></div><div class="ttdeci">int updateMember(MemberVO member)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_html_a7640ea1d4b43bf70770c4fa881945f24"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a7640ea1d4b43bf70770c4fa881945f24">org.zerock.mapper.MemberMapper.read</a></div><div class="ttdeci">MemberVO read(String userid)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_html_a78070c44230727c389bd0037a398781d"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a78070c44230727c389bd0037a398781d">org.zerock.mapper.MemberMapper.checkId</a></div><div class="ttdeci">int checkId(String userid)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_html_a9790efe8ccbd2343b829c69e084056cf"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#a9790efe8ccbd2343b829c69e084056cf">org.zerock.mapper.MemberMapper.insertAuth</a></div><div class="ttdeci">int insertAuth(AuthVO auth)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_html_acccf431ad5c09d2dc5d0f5cee5c170b7"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html#acccf431ad5c09d2dc5d0f5cee5c170b7">org.zerock.mapper.MemberMapper.insertMember</a></div><div class="ttdeci">int insertMember(MemberVO member)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1service_1_1_member_service_html"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1service_1_1_member_service.html">org.zerock.service.MemberService</a></div><div class="ttdoc">회원 가입 및 회원 관련 비즈니스 로직 인터페이스</div><div class="ttdef"><b>정의</b> <a href="_member_service_8java_source.html#l00013">MemberService.java:13</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_5eb159725f84c66aafd839904a4acdd0.html">main</a></li><li class="navelem"><a href="dir_fd3f6763802dee1ad875f6c80eac0bda.html">java</a></li><li class="navelem"><a href="dir_daf7592b8ade76cad5a1e82d805df54b.html">org</a></li><li class="navelem"><a href="dir_c5810a85b6f22c3f1e9346166b9756db.html">zerock</a></li><li class="navelem"><a href="dir_a8dac44f00bdc78785df90abdf5a9bdb.html">service</a></li><li class="navelem"><a href="_member_service_impl_8java.html">MemberServiceImpl.java</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

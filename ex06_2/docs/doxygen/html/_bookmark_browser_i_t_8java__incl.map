@@ -1,0 +1,15 @@
+<map id="src/test/java/org/zerock/service/BookmarkBrowserIT.java" name="src/test/java/org/zerock/service/BookmarkBrowserIT.java">
+<area shape="rect" id="Node000001" title=" " alt="" coords="262,5,480,48"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,104,124,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="300,51,123,102,122,97,299,46"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="148,104,232,131"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="331,48,230,99,228,94,326,49"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="256,104,332,131"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="356,47,316,94,313,90,351,50"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="356,104,544,131"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="390,46,431,93,426,92,388,51"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="568,104,644,131"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="429,46,557,94,564,98,558,97,556,98,428,51"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="668,96,941,139"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="473,46,690,92,685,93,473,51"/>
+</map>

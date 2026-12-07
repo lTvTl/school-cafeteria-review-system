@@ -1,0 +1,5 @@
+<map id="org.zerock.controller.BoardController.buildReviewsRedirect" name="org.zerock.controller.BoardController.buildReviewsRedirect">
+<area shape="rect" id="Node000001" title="학식 리뷰 확인 리다이렉트 URL을 생성한다." alt="" coords="5,5,214,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1domain_1_1_criteria.html#abd0c785ad8da2f5e5e324a0439434e95" title="페이징 및 검색 조건을 쿼리 스트링 형태로 생성하여 반환" alt="" coords="262,5,458,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,24,249,27,244,27,214,29"/>
+</map>

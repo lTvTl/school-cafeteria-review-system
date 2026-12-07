@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::security::domain::CustomUser</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">User</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a3d0dcc3a76e3cd2f35b8a232cb8de133" prot="private" static="yes" mutable="no">
+        <type>final long</type>
+        <definition>final long org.zerock.security.domain.CustomUser.serialVersionUID</definition>
+        <argsstring></argsstring>
+        <name>serialVersionUID</name>
+        <qualifiedname>org.zerock.security.domain.CustomUser.serialVersionUID</qualifiedname>
+        <initializer>= 1L</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>serialVersionUID: 인증 사용자 직렬화 호환 식별값.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/domain/CustomUser.java" line="27" column="27" bodyfile="src/main/java/org/zerock/security/domain/CustomUser.java" bodystart="27" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a4e18f477157d126f14970fb3228a7220" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+        <definition>MemberVO org.zerock.security.domain.CustomUser.member</definition>
+        <argsstring></argsstring>
+        <name>member</name>
+        <qualifiedname>org.zerock.security.domain.CustomUser.member</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>member: member 처리 데이터(MemberVO). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/domain/CustomUser.java" line="33" column="18" bodyfile="src/main/java/org/zerock/security/domain/CustomUser.java" bodystart="33" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1aa2605cecc995d956c56c0ef366a40c93" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.security.domain.CustomUser.CustomUser</definition>
+        <argsstring>(String username, String password, Collection&lt;? extends GrantedAuthority &gt; authorities)</argsstring>
+        <name>CustomUser</name>
+        <qualifiedname>org.zerock.security.domain.CustomUser.CustomUser</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>username</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>password</declname>
+        </param>
+        <param>
+          <type>Collection&lt;? extends GrantedAuthority &gt;</type>
+          <declname>authorities</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 정보를 포함하는 인증 사용자 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>본문에서 호출하는 주요 처리: super. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>username</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>인증 사용자 이름. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>password</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>인증용 비밀번호(문서에 값은 노출하지 않음). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>authorities</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>인증 사용자 권한 목록. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/domain/CustomUser.java" line="43" column="8" bodyfile="src/main/java/org/zerock/security/domain/CustomUser.java" bodystart="43" bodyend="45"/>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_custom_user_details_service_1ad9337489caec2a2b05a60881765a366b" compoundref="_custom_user_details_service_8java" startline="39" endline="49">org.zerock.security.CustomUserDetailsService.loadUserByUsername</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a104ce9853ed75defcb9c5431fa51a58a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.security.domain.CustomUser.CustomUser</definition>
+        <argsstring>(MemberVO vo)</argsstring>
+        <name>CustomUser</name>
+        <qualifiedname>org.zerock.security.domain.CustomUser.CustomUser</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+          <declname>vo</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 정보를 포함하는 인증 사용자 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>본문에서 호출하는 주요 처리: super, vo.getUserid, vo.getUserpw, vo.getAuthList().stream().map((auth)-&gt;new SimpleGrantedAuthority(auth.getAuth())).collect, vo.getAuthList().stream().map, vo.getAuthList().stream, vo.getAuthList, auth.getAuth 등. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vo</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>vo 처리 데이터(MemberVO). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/domain/CustomUser.java" line="53" column="8" bodyfile="src/main/java/org/zerock/security/domain/CustomUser.java" bodystart="53" bodyend="59"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>회원 정보를 포함하는 인증 사용자 기능을 담당하는 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1security_1_1domain" kindref="compound">org.zerock.security.domain</ref>. 운영 소스에 선언되어 있다. 상위 타입 User. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. <simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">org.zerock.domain.MemberVO</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>User</label>
+      </node>
+      <node id="1">
+        <label>org.zerock.security.domain.CustomUser</label>
+        <link refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>User</label>
+      </node>
+      <node id="1">
+        <label>org.zerock.security.domain.CustomUser</label>
+        <link refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-member</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.MemberVO</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_member_v_o"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/security/domain/CustomUser.java" line="20" column="7" bodyfile="src/main/java/org/zerock/security/domain/CustomUser.java" bodystart="20" bodyend="60"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1aa2605cecc995d956c56c0ef366a40c93" prot="public" virt="non-virtual"><scope>org::zerock::security::domain::CustomUser</scope><name>CustomUser</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a104ce9853ed75defcb9c5431fa51a58a" prot="public" virt="non-virtual"><scope>org::zerock::security::domain::CustomUser</scope><name>CustomUser</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a4e18f477157d126f14970fb3228a7220" prot="private" virt="non-virtual"><scope>org::zerock::security::domain::CustomUser</scope><name>member</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a3d0dcc3a76e3cd2f35b8a232cb8de133" prot="private" virt="non-virtual"><scope>org::zerock::security::domain::CustomUser</scope><name>serialVersionUID</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

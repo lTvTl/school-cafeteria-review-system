@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_DailyReviewService" [label="org.zerock.service\n«interface» DailyReviewService\n+ getPage(requestedPage: int, mealTime: String): DailyReviewPage\n+ register(score: Integer, text: String, mealTime: String): void\n+ modify(reviewId: Long, score: Integer, text: String): void\n+ remove(reviewId: Long): void"];
+"org_zerock_controller_DailyReviewController" [label="org.zerock.controller.DailyReviewController"];
+"org_zerock_controller_HomeController" [label="org.zerock.controller.HomeController"];
+"org_zerock_service_DailyReviewServiceImpl" [label="org.zerock.service.DailyReviewServiceImpl"];
+"org_zerock_service_DailyReviewOracleIT" [label="org.zerock.service.DailyReviewOracleIT"];
+"org_zerock_service_DailyReviewServiceTest" [label="org.zerock.service.DailyReviewServiceTest"];
+"org_zerock_controller_DailyReviewController" -> "org_zerock_service_DailyReviewService" [label="생성자 전달"];
+"org_zerock_controller_HomeController" -> "org_zerock_service_DailyReviewService" [label="의존성 주입"];
+"org_zerock_service_DailyReviewServiceImpl" -> "org_zerock_service_DailyReviewService" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_DailyReviewOracleIT" -> "org_zerock_service_DailyReviewService" [label="멤버 연관"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_service_DailyReviewService" [label="멤버 연관"];
+}

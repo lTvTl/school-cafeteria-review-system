@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_BookmarkVO" [label="org.zerock.domain\nBookmarkVO\n- bookmarkId: Long\n- userid: String\n- menuId: Long\n- regDate: Date"];
+"org_zerock_service_BookmarkServiceTest" [label="org.zerock.service.BookmarkServiceTest"];
+"org_zerock_service_BookmarkServiceTest" -> "org_zerock_domain_BookmarkVO" [label="멤버 연관"];
+}

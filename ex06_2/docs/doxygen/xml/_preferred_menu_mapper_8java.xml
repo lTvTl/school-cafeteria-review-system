@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_preferred_menu_mapper_8java" kind="file" language="Java">
+    <compoundname>PreferredMenuMapper.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.apache.ibatis.annotations.Param</includes>
+    <includes local="no">org.zerock.domain.PreferredMenuVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/mapper/PreferredMenuMapper.java</label>
+        <link refid="_preferred_menu_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.apache.ibatis.annotations.Param</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.PreferredMenuVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" prot="public">org::zerock::mapper::PreferredMenuMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.annotations.Param;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.PreferredMenuVO;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper" kindref="compound">PreferredMenuMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="22" refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper_1a6f20d19afe4231a770ddcbe6e97b0790" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>List&lt;PreferredMenuVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_preferred_menu_mapper_1a6f20d19afe4231a770ddcbe6e97b0790" kindref="member">list</ref>(@Param(</highlight><highlight class="stringliteral">&quot;category&quot;</highlight><highlight class="normal">)<sp/>String<sp/>category,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;ratingBand&quot;</highlight><highlight class="normal">)<sp/>Integer<sp/>ratingBand,</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@Param(</highlight><highlight class="stringliteral">&quot;sort&quot;</highlight><highlight class="normal">)<sp/>String<sp/>sort);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/mapper/PreferredMenuMapper.java"/>
+  </compounddef>
+</doxygen>

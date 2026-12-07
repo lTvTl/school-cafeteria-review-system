@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_SchoolMenuImport" [label="org.zerock.service\nSchoolMenuImport\n- jdbc: JdbcTemplate\n+ SchoolMenuImport(dataSource: DataSource): 생성자\n+ save(week: Map<LocalDate, List<DailyDietVO>>): void"];
+"org_zerock_service_SchoolMenuWeek" [label="org.zerock.service.SchoolMenuWeek"];
+"org_zerock_service_SchoolMenuWeek" -> "org_zerock_service_SchoolMenuImport" [label="의존성 주입"];
+}

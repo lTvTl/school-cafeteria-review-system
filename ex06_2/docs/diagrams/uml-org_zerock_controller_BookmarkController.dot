@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_BookmarkController" [label="org.zerock.controller\nBookmarkController\n- log: Logger {static}\n- service: BookmarkService\n+ BookmarkController(service: BookmarkService): 생성자\n+ add(menuId: Long): BookmarkStatus\n+ remove(menuId: Long): BookmarkStatus\n+ rejected(e: ResponseStatusException): ResponseEntity<Map<String, String>>\n+ failed(e: DataAccessException): ResponseEntity<Map<String, String>>"];
+"org_zerock_service_BookmarkService" [label="org.zerock.service.BookmarkService"];
+"org_zerock_controller_BookmarkControllerTest" [label="org.zerock.controller.BookmarkControllerTest"];
+"org_zerock_controller_BookmarkController" -> "org_zerock_service_BookmarkService" [label="생성자 전달"];
+"org_zerock_controller_BookmarkControllerTest" -> "org_zerock_controller_BookmarkController" [label="메서드 호출"];
+}

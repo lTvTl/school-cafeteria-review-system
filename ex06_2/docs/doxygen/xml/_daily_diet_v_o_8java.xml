@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_daily_diet_v_o_8java" kind="file" language="Java">
+    <compoundname>DailyDietVO.java</compoundname>
+    <includes local="no">java.util.Date</includes>
+    <includes local="no">lombok.Data</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/domain/DailyDietVO.java</label>
+        <link refid="_daily_diet_v_o_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Date</label>
+      </node>
+      <node id="3">
+        <label>lombok.Data</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" prot="public">org::zerock::domain::DailyDietVO</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1domain">org::zerock::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Date;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Data;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal">@Data</highlight></codeline>
+<codeline lineno="12" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" kindref="compound">DailyDietVO</ref><sp/>{</highlight></codeline>
+<codeline lineno="17" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a0b989d03c0dc27211a40ffdf8a057eff" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a0b989d03c0dc27211a40ffdf8a057eff" kindref="member">dietId</ref>;</highlight></codeline>
+<codeline lineno="22" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ab26e7ed8fbbde22516c2589236cfb1cb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Date<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ab26e7ed8fbbde22516c2589236cfb1cb" kindref="member">serveDate</ref>;</highlight></codeline>
+<codeline lineno="27" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a1ed8c14da060ac81c17fc51f046ee8d4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a1ed8c14da060ac81c17fc51f046ee8d4" kindref="member">mealTime</ref>;</highlight></codeline>
+<codeline lineno="32" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aae5c3a3699e2ae241ed527d6c1054541" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aae5c3a3699e2ae241ed527d6c1054541" kindref="member">plannedMenuId</ref>;</highlight></codeline>
+<codeline lineno="37" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aa552fe0ac727202c19e1364af7daa1a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Long<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aa552fe0ac727202c19e1364af7daa1a7" kindref="member">actualMenuId</ref>;</highlight></codeline>
+<codeline lineno="42" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1af9e47692a8d1acc8e79a2cd3a7b5af7e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1af9e47692a8d1acc8e79a2cd3a7b5af7e" kindref="member">isMatched</ref>;</highlight></codeline>
+<codeline lineno="47" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ad45d47f80f44b4e52aa07cebabe34917" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ad45d47f80f44b4e52aa07cebabe34917" kindref="member">menuName</ref>;</highlight></codeline>
+<codeline lineno="52" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a90a261a0a211f0fb144ccc5f3d776c87" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a90a261a0a211f0fb144ccc5f3d776c87" kindref="member">category</ref>;</highlight></codeline>
+<codeline lineno="57" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a890085036ebde50c2adbef3a75994e35" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a890085036ebde50c2adbef3a75994e35" kindref="member">plannedMenuName</ref>;</highlight></codeline>
+<codeline lineno="62" refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a4fc7f0e3eb31acc756fb6a1dce53f698" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a4fc7f0e3eb31acc756fb6a1dce53f698" kindref="member">bookmarked</ref>;</highlight></codeline>
+<codeline lineno="63"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/domain/DailyDietVO.java"/>
+  </compounddef>
+</doxygen>

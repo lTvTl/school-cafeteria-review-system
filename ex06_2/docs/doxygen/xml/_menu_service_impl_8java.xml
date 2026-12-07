@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_service_impl_8java" kind="file" language="Java">
+    <compoundname>MenuServiceImpl.java</compoundname>
+    <includes local="no">java.util.Collections</includes>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.stereotype.Service</includes>
+    <includes local="no">org.springframework.security.authentication.AnonymousAuthenticationToken</includes>
+    <includes local="no">org.springframework.security.core.Authentication</includes>
+    <includes local="no">org.springframework.security.core.context.SecurityContextHolder</includes>
+    <includes local="no">org.zerock.domain.MenuCategory</includes>
+    <includes local="no">org.zerock.domain.MenuVO</includes>
+    <includes local="no">org.zerock.mapper.MenuMapper</includes>
+    <includes local="no">lombok.Setter</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/MenuServiceImpl.java</label>
+        <link refid="_menu_service_impl_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Collections</label>
+      </node>
+      <node id="3">
+        <label>java.util.List</label>
+      </node>
+      <node id="12">
+        <label>lombok.Setter</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.authentication.AnonymousAuthenticationToken</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.security.core.Authentication</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.security.core.context.SecurityContextHolder</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.stereotype.Service</label>
+      </node>
+      <node id="9">
+        <label>org.zerock.domain.MenuCategory</label>
+      </node>
+      <node id="10">
+        <label>org.zerock.domain.MenuVO</label>
+      </node>
+      <node id="11">
+        <label>org.zerock.mapper.MenuMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" prot="public">org::zerock::service::MenuServiceImpl</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Collections;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Service;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.authentication.AnonymousAuthenticationToken;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.Authentication;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.context.SecurityContextHolder;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuCategory;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MenuVO;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.MenuMapper;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Setter;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal">@Service</highlight></codeline>
+<codeline lineno="24" refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" kindref="compound">MenuServiceImpl</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" kindref="compound">MenuService</ref><sp/>{</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/>@Setter(onMethod_<sp/>=<sp/>@Autowired)</highlight></codeline>
+<codeline lineno="31" refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ad2710ff502896a875479567b20f39b72" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>private<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper" kindref="compound">MenuMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ad2710ff502896a875479567b20f39b72" kindref="member">mapper</ref>;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="40" refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a97c7afac803d83cdefa66951b78e1fe8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>List&lt;<ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref>&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a97c7afac803d83cdefa66951b78e1fe8" kindref="member">getList</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ad2710ff502896a875479567b20f39b72" kindref="member">mapper</ref>.getList();</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="52" refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a4211a6136afa4557b2340902fe70a72a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a4211a6136afa4557b2340902fe70a72a" kindref="member">getListByCategory</ref>(String<sp/>category)<sp/>{</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" kindref="member">fromCode</ref>(category);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Authentication<sp/>auth<sp/>=<sp/>SecurityContextHolder.getContext().getAuthentication();</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/>auth<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>!auth.isAuthenticated()<sp/>||<sp/>auth<sp/>instanceof<sp/>AnonymousAuthenticationToken<sp/>?<sp/>null<sp/>:<sp/>auth.getName();</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ad2710ff502896a875479567b20f39b72" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a0e420717652f6fefd687dd9f0da71be5" kindref="member">getListByCategory</ref>(category,<sp/>userid);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="68" refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ab681920214a502a948b8d8417ef2bb67" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" kindref="compound">MenuVO</ref><sp/></highlight><highlight class="keyword">get</highlight><highlight class="normal">(Long<sp/>menuId)<sp/>{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(menuId<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>menuId<sp/>&lt;=<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>IllegalArgumentException(</highlight><highlight class="stringliteral">&quot;Menu<sp/>ID<sp/>must<sp/>be<sp/>positive&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ad2710ff502896a875479567b20f39b72" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1a996e36ca743bf34c27f564de8ad1362d" kindref="member">read</ref>(menuId);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="83" refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a0720c522b459ee5a273cf083ac5084d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1a0720c522b459ee5a273cf083ac5084d0" kindref="member">getCountByCategory</ref>(String<sp/>category)<sp/>{</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" kindref="compound">MenuCategory</ref>.<ref refid="enumorg_1_1zerock_1_1domain_1_1_menu_category_1aaf0cbedf51fd86471f9a8dcb8f1818dd" kindref="member">fromCode</ref>(category);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ad2710ff502896a875479567b20f39b72" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1af76e949d5f1fb6a4c9efafdb50cc29e3" kindref="member">getCountByCategory</ref>(category);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="96" refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1aa4678c40c5a9c99ec5afd024f5b35ec7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;MenuVO&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1aa4678c40c5a9c99ec5afd024f5b35ec7" kindref="member">getBookmarkedListByUserid</ref>(String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(userid<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>userid.trim().isEmpty())<sp/>{</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>Collections.emptyList();</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl_1ad2710ff502896a875479567b20f39b72" kindref="member">mapper</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper_1ae2cbcb17bf75dd292f03e0d61a81808b" kindref="member">getBookmarkedListByUserid</ref>(userid.trim());</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/MenuServiceImpl.java"/>
+  </compounddef>
+</doxygen>

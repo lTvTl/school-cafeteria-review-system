@@ -1,0 +1,5 @@
+<map id="org.zerock.service.BoardService.register" name="org.zerock.service.BoardService.register">
+<area shape="rect" id="Node000001" title="게시글 및 첨부파일 등록" alt="" coords="231,5,397,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#ab86c93657829552df9166fbecdfbf6c6" title="신규 게시글 및 첨부파일을 등록한다." alt="" coords="5,5,183,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,27,183,29,183,24,218,26"/>
+</map>

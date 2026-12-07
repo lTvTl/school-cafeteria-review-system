@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_popup_review_controller_8java" kind="file" language="Java">
+    <compoundname>MenuPopupReviewController.java</compoundname>
+    <includes local="no">org.apache.log4j.Logger</includes>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.dao.DataAccessException</includes>
+    <includes local="no">org.springframework.http.HttpStatus</includes>
+    <includes local="no">org.springframework.security.access.prepost.PreAuthorize</includes>
+    <includes local="no">org.springframework.stereotype.Controller</includes>
+    <includes local="no">org.springframework.web.bind.annotation.*</includes>
+    <includes local="no">org.springframework.web.server.ResponseStatusException</includes>
+    <includes local="no">org.springframework.web.servlet.mvc.support.RedirectAttributes</includes>
+    <includes local="no">org.zerock.service.MenuReviewService</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/controller/MenuPopupReviewController.java</label>
+        <link refid="_menu_popup_review_controller_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.apache.log4j.Logger</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.dao.DataAccessException</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.http.HttpStatus</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.access.prepost.PreAuthorize</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.stereotype.Controller</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.web.bind.annotation.*</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.web.server.ResponseStatusException</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.web.servlet.mvc.support.RedirectAttributes</label>
+      </node>
+      <node id="11">
+        <label>org.zerock.service.MenuReviewService</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller" prot="public">org::zerock::controller::MenuPopupReviewController</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1controller">org::zerock::controller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.controller;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.log4j.Logger;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.dao.DataAccessException;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.HttpStatus;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.access.prepost.PreAuthorize;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Controller;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.bind.annotation.*;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.server.ResponseStatusException;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.servlet.mvc.support.RedirectAttributes;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.service.MenuReviewService;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal">@Controller</highlight></codeline>
+<codeline lineno="21"><highlight class="normal">@RequestMapping(</highlight><highlight class="stringliteral">&quot;/menu/{menuId}/reviews&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="22"><highlight class="normal">@PreAuthorize(</highlight><highlight class="stringliteral">&quot;isAuthenticated()&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="23" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller" refkind="compound"><highlight class="normal">public<sp/>class<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" kindref="member">MenuPopupReviewController</ref><sp/>{</highlight></codeline>
+<codeline lineno="29" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a4f407580d2a1118d13e451f3fa1826bd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>Logger<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a4f407580d2a1118d13e451f3fa1826bd" kindref="member">log</ref><sp/>=<sp/>Logger.getLogger(<ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" kindref="member">MenuPopupReviewController</ref>.class);</highlight></codeline>
+<codeline lineno="35" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" kindref="member">service</ref>;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>@Autowired</highlight></codeline>
+<codeline lineno="44" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a25b2212412964ed8675007944a878186" kindref="member">MenuPopupReviewController</ref>(<ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" kindref="compound">MenuReviewService</ref><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" kindref="member">service</ref>)<sp/>{<sp/>this.service<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" kindref="member">service</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>@PreAuthorize(</highlight><highlight class="stringliteral">&quot;isAuthenticated()<sp/>and<sp/>@userManagementService.canWrite(authentication.name,<sp/>&apos;REVIEW&apos;)&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping</highlight></codeline>
+<codeline lineno="59" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a13045bdf8495466933f2ac75a8b60d04" kindref="member">register</ref>(@PathVariable(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId,</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;starScore&quot;</highlight><highlight class="normal">,<sp/>required<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">)<sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" kindref="member">score</ref>,</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;reviewText&quot;</highlight><highlight class="normal">,<sp/>required<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">)<sp/>String<sp/>text,<sp/>RedirectAttributes<sp/>flash)<sp/>{</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" kindref="member">change</ref>(menuId,<sp/>flash,<sp/>()<sp/>-&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a2d4ae335092d5da9d8c598091b0ce8ad" kindref="member">register</ref>(menuId,<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" kindref="member">score</ref>(<ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" kindref="member">score</ref>),<sp/>text));</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping(</highlight><highlight class="stringliteral">&quot;/{reviewId}/modify&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="78" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a0691dff6aa80e66abc51a01da01d3509" kindref="member">modify</ref>(@PathVariable(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId,<sp/>@PathVariable(</highlight><highlight class="stringliteral">&quot;reviewId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>reviewId,</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;starScore&quot;</highlight><highlight class="normal">,<sp/>required<sp/>=<sp/>false)<sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" kindref="member">score</ref>,</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@RequestParam(value<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;reviewText&quot;</highlight><highlight class="normal">,<sp/>required<sp/>=<sp/>false)<sp/>String<sp/>text,<sp/>RedirectAttributes<sp/>flash)<sp/>{</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" kindref="member">change</ref>(menuId,<sp/>flash,<sp/>()<sp/>-&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1aaa57efdf0719b5eb97066a4a7f8e2acb" kindref="member">modify</ref>(menuId,<sp/>reviewId,<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" kindref="member">score</ref>(<ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" kindref="member">score</ref>),<sp/>text));</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>@PostMapping(</highlight><highlight class="stringliteral">&quot;/{reviewId}/remove&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="94" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac527e8f276a692dde650fe517261a88a" kindref="member">remove</ref>(@PathVariable(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId,<sp/>@PathVariable(</highlight><highlight class="stringliteral">&quot;reviewId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>reviewId,</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>RedirectAttributes<sp/>flash)<sp/>{</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" kindref="member">change</ref>(menuId,<sp/>flash,<sp/>()<sp/>-&gt;<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1ac74fa81017f3d05679034c91f908c301" kindref="member">service</ref>.<ref refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a017e5f21a871823e1196a3ab0ce0d81b" kindref="member">remove</ref>(menuId,<sp/>reviewId));</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a69f8ae148a58306bb71a22acd1ca83f9" kindref="member">change</ref>(Long<sp/>menuId,<sp/>RedirectAttributes<sp/>flash,<sp/>Runnable<sp/>mutation)<sp/>{</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mutation.run();<sp/></highlight><highlight class="comment">//<sp/>Transaction<sp/>proxy<sp/>has<sp/>committed<sp/>before<sp/>this<sp/>returns.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>flash.addFlashAttribute(</highlight><highlight class="stringliteral">&quot;reviewSaved&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>flash.addFlashAttribute(</highlight><highlight class="stringliteral">&quot;successMessage&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;리뷰<sp/>변경사항이<sp/>저장되었습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(ResponseStatusException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(e.getStatus()<sp/>!=<sp/>HttpStatus.BAD_REQUEST<sp/>&amp;&amp;<sp/>e.getStatus()<sp/>!=<sp/>HttpStatus.CONFLICT)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/>e;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>flash.addFlashAttribute(</highlight><highlight class="stringliteral">&quot;errorMessage&quot;</highlight><highlight class="normal">,<sp/>e.getReason());</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(DataAccessException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1a4f407580d2a1118d13e451f3fa1826bd" kindref="member">log</ref>.error(</highlight><highlight class="stringliteral">&quot;Menu<sp/>review<sp/>persistence<sp/>failed<sp/>for<sp/>menu<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>menuId,<sp/>e);</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>flash.addFlashAttribute(</highlight><highlight class="stringliteral">&quot;errorMessage&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;리뷰를<sp/>저장하지<sp/>못했습니다.<sp/>잠시<sp/>후<sp/>다시<sp/>시도해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;redirect:/menu/&quot;</highlight><highlight class="normal"><sp/>+<sp/>menuId;</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131" refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Integer<sp/><ref refid="classorg_1_1zerock_1_1controller_1_1_menu_popup_review_controller_1af7c64bd9983190369ebdc055489f9c27" kindref="member">score</ref>(String<sp/>value)<sp/>{</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>Integer.valueOf(value);<sp/>}</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(NumberFormatException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;별점은<sp/>1~5점<sp/>중<sp/>선택해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="137"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/controller/MenuPopupReviewController.java"/>
+  </compounddef>
+</doxygen>

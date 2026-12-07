@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_DailyReviewControllerTest" [label="org.zerock.controller\nDailyReviewControllerTest\n- mvc: MockMvc\n- arguments: Object[]\n- failure: HttpStatus\n+ setup(): void\n+ registrationUsesPrgAndIgnoresForgedUserDateAndMenu(): void\n+ invalidScoreAndDuplicateReturnErrorFlash(): void\n+ ownershipFailuresAreNotReportedAsSuccess(): void\n+ writesRedirectAndListingIsPublicGet(): void"];
+"org_zerock_controller_DailyReviewController" [label="org.zerock.controller.DailyReviewController"];
+"org_zerock_controller_DailyReviewControllerTest" -> "org_zerock_controller_DailyReviewController" [label="메서드 호출"];
+}

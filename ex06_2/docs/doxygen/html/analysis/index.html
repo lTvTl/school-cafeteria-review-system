@@ -1,0 +1,21 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>학교식당 리뷰 시스템 기술 문서 · 학교식당 리뷰 시스템</title><link rel="stylesheet" href="style.css"></head><body><nav><a class="brand" href="index.html">학교식당 리뷰 시스템</a><input id="search" placeholder="클래스·메서드·변수·파일 검색" aria-label="문서 검색"><div id="results"></div><details open><summary>프로젝트</summary><a href="index.html">프로젝트 개요</a><a href="features.html">기능 및 요청 흐름</a><a href="packages.html">패키지 목록</a><a href="classes.html">클래스 목록</a><a href="hierarchy.html">클래스 계층 구조</a><a href="members.html">클래스 멤버</a><a href="files.html">파일 목록</a><a href="file-analysis.html">파일별 역할·설정</a><a href="javascript.html">JavaScript/JSP 함수</a><a href="methods.html">메서드 목록</a><a href="database.html">데이터베이스 매핑</a><a href="routes.html">요청·화면 연결</a><a href="graphs.html">관계 다이어그램</a><a href="todos.html">TODO 목록</a><a href="bugs.html">BUG 목록</a><a href="report.html">검증 보고서</a><a href="../index.html">Doxygen 진입점</a></details></nav><main><h1>학교식당 리뷰 시스템 기술 문서</h1><p>학교식당의 오늘·내일 식단, 음식별 리뷰와 끼니별 리뷰, 북마크, 게시판, 회원 및 관리자 기능을 제공하는 WAR 웹 애플리케이션이다.</p><p class="note">Doxygen 자동 생성 문서와 이 정적 분석 보충 문서를 함께 제공한다. 이 보충 화면은 자체 생성기 결과이며 Doxygen 자체 출력과 구분된다. 모든 자산은 로컬에 있으며 인터넷 없이 열 수 있다.</p><h2>기술 스택</h2><p>Java 8 소스/타깃 · 로컬 JDK 17 · Maven WAR · Spring MVC/Context/Security 5.2.7.RELEASE · MyBatis 3.4.6 / mybatis-spring 1.3.2 · Oracle JDBC 12.1.0.2 · JSP/JSTL · Lombok 1.18.46 · Jsoup 1.18.3 · JUnit 4.13.2 · JavaScript. POM 프로젝트 이름은 ex05, 버전은 1.0.0-BUILD-SNAPSHOT이다.</p><h2>분석 범위</h2><p>직접 작성한 Java, JSP/tag, JavaScript/CSS, MyBatis XML, SQL, 비민감 Spring 설정, 테스트 및 pom.xml. 외부 라이브러리, 컴파일 결과, 기존 자동 생성 문서, 민감 root-context 설정은 제외했다. 소유권·수명주기를 확인할 수 없어 집합/합성 관계를 단정하지 않는다.</p><pre>{
+  &quot;sourceFiles&quot;: 182,
+  &quot;javaFiles&quot;: 103,
+  &quot;packages&quot;: 8,
+  &quot;classes&quot;: 85,
+  &quot;interfaces&quot;: 19,
+  &quot;enums&quot;: 3,
+  &quot;anonymousClasses&quot;: 2,
+  &quot;methods&quot;: 459,
+  &quot;constructors&quot;: 24,
+  &quot;fields&quot;: 273,
+  &quot;comments&quot;: {
+    &quot;classes&quot;: 107,
+    &quot;methods&quot;: 483,
+    &quot;fields&quot;: 267
+  },
+  &quot;mapperStatements&quot;: 72,
+  &quot;routes&quot;: 58,
+  &quot;staticCallEdges&quot;: 654,
+  &quot;unresolvedCalls&quot;: 2698
+}</pre><h2>전체 시스템 구조</h2><a href="system.svg"><img src="system.svg" alt="전체 시스템 구조"></a><h2>주요 기능</h2><ul><li>로그인·로그아웃 — 구현</li><li>회원가입·학생 인증 — 구현</li><li>회원 권한 관리 — 구현</li><li>음식 메뉴 관리·카테고리 — 구현(조회·수집·분류 확정·실제 메뉴 보정)</li><li>당일·익일 식단 조회 — 구현</li><li>공지 메뉴와 실제 제공 메뉴 비교 — 구현</li><li>메뉴 별점·리뷰 — 구현</li><li>당일 끼니별 학식 리뷰 — 구현</li><li>선호 메뉴·북마크 — 구현</li><li>게시판 — 구현</li><li>댓글 — 구현</li><li>파일 첨부·업로드 — 구현</li><li>마이페이지 — 구현</li><li>관리자 페이지·서버 상태·접속자 수 — 구현</li><li>인기 메뉴 조회 — 부분 구현</li><li>콘텐츠 신고 — 구현</li></ul></main><script src="search-index.js"></script><script src="search.js"></script></body></html>

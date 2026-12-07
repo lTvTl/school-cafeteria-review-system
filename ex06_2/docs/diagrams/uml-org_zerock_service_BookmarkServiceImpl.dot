@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_BookmarkServiceImpl" [label="org.zerock.service\nBookmarkServiceImpl\n- menus: MenuMapper\n- bookmarks: BookmarkMapper\n+ BookmarkServiceImpl(menus: MenuMapper, bookmarks: BookmarkMapper): 생성자\n- currentUser(): String\n- authenticatedUser(): String\n- validateId(menuId: Long): void\n+ add(menuId: Long): BookmarkStatus\n+ remove(menuId: Long): BookmarkStatus\n- change(menuId: Long, add: boolean): BookmarkStatus\n- status(menuId: Long, userid: String): BookmarkStatus\n+ getStatus(menuId: Long): BookmarkStatus\n+ getMyBookmarks(): List<BookmarkVO>"];
+"org_zerock_service_BookmarkService" [label="org.zerock.service.BookmarkService"];
+"org_zerock_mapper_MenuMapper" [label="org.zerock.mapper.MenuMapper"];
+"org_zerock_mapper_BookmarkMapper" [label="org.zerock.mapper.BookmarkMapper"];
+"org_zerock_service_BookmarkOracleIT" [label="org.zerock.service.BookmarkOracleIT"];
+"org_zerock_service_BookmarkServiceTest" [label="org.zerock.service.BookmarkServiceTest"];
+"org_zerock_service_BookmarkServiceImpl" -> "org_zerock_service_BookmarkService" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_BookmarkServiceImpl" -> "org_zerock_mapper_MenuMapper" [label="생성자 전달"];
+"org_zerock_service_BookmarkServiceImpl" -> "org_zerock_mapper_BookmarkMapper" [label="생성자 전달"];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_service_BookmarkServiceImpl" [label="메서드 호출"];
+"org_zerock_service_BookmarkServiceTest" -> "org_zerock_service_BookmarkServiceImpl" [label="메서드 호출"];
+}

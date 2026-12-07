@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_MemberVO" [label="org.zerock.domain\nMemberVO\n- userid: String\n- userpw: String\n- userName: String\n- enabled: boolean\n- regDate: Date\n- updateDate: Date\n- authList: List<AuthVO>"];
+"org_zerock_domain_AuthVO" [label="org.zerock.domain.AuthVO"];
+"org_zerock_security_domain_CustomUser" [label="org.zerock.security.domain.CustomUser"];
+"org_zerock_domain_MemberVO" -> "org_zerock_domain_AuthVO" [label="멤버 연관"];
+"org_zerock_security_domain_CustomUser" -> "org_zerock_domain_MemberVO" [label="생성자 전달"];
+}

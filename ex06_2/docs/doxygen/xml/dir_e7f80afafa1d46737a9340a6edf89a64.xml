@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="dir_e7f80afafa1d46737a9340a6edf89a64" kind="dir">
+    <compoundname>src/test/java/org/zerock/service</compoundname>
+    <innerfile refid="_bookmark_browser_i_t_8java">BookmarkBrowserIT.java</innerfile>
+    <innerfile refid="_bookmark_oracle_i_t_8java">BookmarkOracleIT.java</innerfile>
+    <innerfile refid="_bookmark_service_test_8java">BookmarkServiceTest.java</innerfile>
+    <innerfile refid="_daily_review_browser_i_t_8java">DailyReviewBrowserIT.java</innerfile>
+    <innerfile refid="_daily_review_oracle_i_t_8java">DailyReviewOracleIT.java</innerfile>
+    <innerfile refid="_daily_review_service_test_8java">DailyReviewServiceTest.java</innerfile>
+    <innerfile refid="_menu_review_http_i_t_8java">MenuReviewHttpIT.java</innerfile>
+    <innerfile refid="_menu_review_oracle_i_t_8java">MenuReviewOracleIT.java</innerfile>
+    <innerfile refid="_menu_review_service_test_8java">MenuReviewServiceTest.java</innerfile>
+    <innerfile refid="_menu_service_test_8java">MenuServiceTest.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/test/java/org/zerock/service/"/>
+  </compounddef>
+</doxygen>

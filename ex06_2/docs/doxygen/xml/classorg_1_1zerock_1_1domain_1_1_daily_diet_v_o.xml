@@ -1,0 +1,194 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::domain::DailyDietVO</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a0b989d03c0dc27211a40ffdf8a057eff" prot="private" static="no" mutable="no">
+        <type>Long</type>
+        <definition>Long org.zerock.domain.DailyDietVO.dietId</definition>
+        <argsstring></argsstring>
+        <name>dietId</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.dietId</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>dietId: 식단 행 식별번호. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="17" column="14" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ab26e7ed8fbbde22516c2589236cfb1cb" prot="private" static="no" mutable="no">
+        <type>Date</type>
+        <definition>Date org.zerock.domain.DailyDietVO.serveDate</definition>
+        <argsstring></argsstring>
+        <name>serveDate</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.serveDate</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>serveDate: 식단 제공 날짜. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="22" column="14" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a1ed8c14da060ac81c17fc51f046ee8d4" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.DailyDietVO.mealTime</definition>
+        <argsstring></argsstring>
+        <name>mealTime</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.mealTime</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mealTime: 끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="27" column="16" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aae5c3a3699e2ae241ed527d6c1054541" prot="private" static="no" mutable="no">
+        <type>Long</type>
+        <definition>Long org.zerock.domain.DailyDietVO.plannedMenuId</definition>
+        <argsstring></argsstring>
+        <name>plannedMenuId</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.plannedMenuId</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>plannedMenuId: 공지된 메뉴의 식별번호. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="32" column="14" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aa552fe0ac727202c19e1364af7daa1a7" prot="private" static="no" mutable="no">
+        <type>Long</type>
+        <definition>Long org.zerock.domain.DailyDietVO.actualMenuId</definition>
+        <argsstring></argsstring>
+        <name>actualMenuId</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.actualMenuId</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>actualMenuId: 실제로 제공된 메뉴 식별번호(null이면 공지 메뉴 사용). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="37" column="14" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1af9e47692a8d1acc8e79a2cd3a7b5af7e" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.DailyDietVO.isMatched</definition>
+        <argsstring></argsstring>
+        <name>isMatched</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.isMatched</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>isMatched: 공지 메뉴와 실제 메뉴 일치 표시(Y/N). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="42" column="16" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ad45d47f80f44b4e52aa07cebabe34917" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.DailyDietVO.menuName</definition>
+        <argsstring></argsstring>
+        <name>menuName</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.menuName</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>menuName: 음식 메뉴 이름. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="47" column="16" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a90a261a0a211f0fb144ccc5f3d776c87" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.DailyDietVO.category</definition>
+        <argsstring></argsstring>
+        <name>category</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.category</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>category: 메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="52" column="16" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a890085036ebde50c2adbef3a75994e35" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String org.zerock.domain.DailyDietVO.plannedMenuName</definition>
+        <argsstring></argsstring>
+        <name>plannedMenuName</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.plannedMenuName</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>plannedMenuName: 공지 메뉴 이름. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="57" column="16" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a4fc7f0e3eb31acc756fb6a1dce53f698" prot="private" static="no" mutable="no">
+        <type>boolean</type>
+        <definition>boolean org.zerock.domain.DailyDietVO.bookmarked</definition>
+        <argsstring></argsstring>
+        <name>bookmarked</name>
+        <qualifiedname>org.zerock.domain.DailyDietVO.bookmarked</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>bookmarked: 현재 사용자 북마크 여부. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="62" column="17" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="62" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>DailyDiet 데이터를 전달하는 객체</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1domain" kindref="compound">org.zerock.domain</ref>. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.domain.DailyDietVO</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/domain/DailyDietVO.java" line="12" column="7" bodyfile="src/main/java/org/zerock/domain/DailyDietVO.java" bodystart="12" bodyend="63"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aa552fe0ac727202c19e1364af7daa1a7" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>actualMenuId</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a4fc7f0e3eb31acc756fb6a1dce53f698" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>bookmarked</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a90a261a0a211f0fb144ccc5f3d776c87" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>category</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a0b989d03c0dc27211a40ffdf8a057eff" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>dietId</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1af9e47692a8d1acc8e79a2cd3a7b5af7e" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>isMatched</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a1ed8c14da060ac81c17fc51f046ee8d4" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>mealTime</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ad45d47f80f44b4e52aa07cebabe34917" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>menuName</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1aae5c3a3699e2ae241ed527d6c1054541" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>plannedMenuId</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1a890085036ebde50c2adbef3a75994e35" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>plannedMenuName</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o_1ab26e7ed8fbbde22516c2589236cfb1cb" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyDietVO</scope><name>serveDate</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_PreferredMenuMapper" [label="org.zerock.mapper\n«interface» PreferredMenuMapper\n+ list(category: String, ratingBand: Integer, sort: String): List<PreferredMenuVO>"];
+"org_zerock_controller_PreferredMenuController" [label="org.zerock.controller.PreferredMenuController"];
+"org_zerock_controller_PreferredMenuController" -> "org_zerock_mapper_PreferredMenuMapper" [label="생성자 전달"];
+}

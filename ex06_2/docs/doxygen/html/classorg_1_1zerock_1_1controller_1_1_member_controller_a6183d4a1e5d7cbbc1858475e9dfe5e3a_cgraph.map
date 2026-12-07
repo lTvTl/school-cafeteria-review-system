@@ -1,0 +1,5 @@
+<map id="org.zerock.controller.MemberController.sendAuthMail" name="org.zerock.controller.MemberController.sendAuthMail">
+<area shape="rect" id="Node000001" title="학교 웹메일 인증번호 발송 (AJAX 호출용: POST /member/sendMail)" alt="" coords="5,5,196,48"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1service_1_1_member_service.html#a6101625c7027385c3bfa566a1d76d7f7" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="244,5,445,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,24,231,26,225,27,196,29"/>
+</map>

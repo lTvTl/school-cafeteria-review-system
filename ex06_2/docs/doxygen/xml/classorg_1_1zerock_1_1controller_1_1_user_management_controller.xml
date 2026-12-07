@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_user_management_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::UserManagementController</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" prot="private" static="no" mutable="no">
+        <type>final <ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">UserManagementService</ref></type>
+        <definition>final UserManagementService org.zerock.controller.UserManagementController.users</definition>
+        <argsstring></argsstring>
+        <name>users</name>
+        <qualifiedname>org.zerock.controller.UserManagementController.users</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>users: 회원 권한 조회·변경 서비스.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/UserManagementController.java" line="28" column="41" bodyfile="src/main/java/org/zerock/controller/UserManagementController.java" bodystart="28" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a749619b1bed5b6b1cd21b1fcb8c3ea47" compoundref="_user_management_controller_8java" startline="48" endline="58">org.zerock.controller.UserManagementController.list</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a78f62832cdd5663b8f070cf393ded824" compoundref="_user_management_controller_8java" startline="77" endline="90">org.zerock.controller.UserManagementController.update</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1adf91d556ffaa5f3766290033c145e18c" compoundref="_user_management_controller_8java" startline="35" endline="35">org.zerock.controller.UserManagementController.UserManagementController</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1adf91d556ffaa5f3766290033c145e18c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.controller.UserManagementController.UserManagementController</definition>
+        <argsstring>(UserManagementService users)</argsstring>
+        <name>UserManagementController</name>
+        <qualifiedname>org.zerock.controller.UserManagementController.UserManagementController</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">UserManagementService</ref></type>
+          <declname>users</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 권한과 작성 제한 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>users</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 권한 조회·변경 서비스. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/UserManagementController.java" line="35" column="12" bodyfile="src/main/java/org/zerock/controller/UserManagementController.java" bodystart="35" bodyend="35"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" compoundref="_user_management_controller_8java" startline="28">org.zerock.controller.UserManagementController.users</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a749619b1bed5b6b1cd21b1fcb8c3ea47" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.UserManagementController.list</definition>
+        <argsstring>(@RequestParam(value=&quot;q&quot;, defaultValue=&quot;&quot;) String q, @RequestParam(value=&quot;page&quot;, defaultValue=&quot;1&quot;) int page, Model model, Principal principal)</argsstring>
+        <name>list</name>
+        <qualifiedname>org.zerock.controller.UserManagementController.list</qualifiedname>
+        <param>
+          <type>@RequestParam(value=&quot;q&quot;, defaultValue=&quot;&quot;) String</type>
+          <declname>q</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;page&quot;, defaultValue=&quot;1&quot;) int</type>
+          <declname>page</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <param>
+          <type>Principal</type>
+          <declname>principal</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 권한과 작성 제한: 조건에 맞는 목록을 조회한다.</para>
+<para>Spring 요청 매핑: @GetMapping . 본문에서 호출하는 주요 처리: Math.max, users.list, q.trim, model.addAttribute, rows.subList, Math.min, rows.size, principal.getName. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>q</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 검색어. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>page</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 또는 응답 페이지 번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>principal</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 인증 주체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/UserManagementController.java" line="48" column="19" bodyfile="src/main/java/org/zerock/controller/UserManagementController.java" bodystart="48" bodyend="58"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a131b4550904dc44a6f34665892182601" compoundref="_user_management_service_8java" startline="107" endline="114">org.zerock.service.UserManagementService.list</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" compoundref="_user_management_controller_8java" startline="28">org.zerock.controller.UserManagementController.users</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a78f62832cdd5663b8f070cf393ded824" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.UserManagementController.update</definition>
+        <argsstring>(@RequestParam(&quot;userid&quot;) String userid, @RequestParam(&quot;role&quot;) String role, @RequestParam(value=&quot;board&quot;, defaultValue=&quot;false&quot;) boolean board, @RequestParam(value=&quot;reply&quot;, defaultValue=&quot;false&quot;) boolean reply, @RequestParam(value=&quot;review&quot;, defaultValue=&quot;false&quot;) boolean review, @RequestParam(value=&quot;q&quot;, defaultValue=&quot;&quot;) String q, @RequestParam(value=&quot;page&quot;, defaultValue=&quot;1&quot;) int page, Principal principal, RedirectAttributes flash)</argsstring>
+        <name>update</name>
+        <qualifiedname>org.zerock.controller.UserManagementController.update</qualifiedname>
+        <param>
+          <type>@RequestParam(&quot;userid&quot;) String</type>
+          <declname>userid</declname>
+        </param>
+        <param>
+          <type>@RequestParam(&quot;role&quot;) String</type>
+          <declname>role</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;board&quot;, defaultValue=&quot;false&quot;) boolean</type>
+          <declname>board</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;reply&quot;, defaultValue=&quot;false&quot;) boolean</type>
+          <declname>reply</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;review&quot;, defaultValue=&quot;false&quot;) boolean</type>
+          <declname>review</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;q&quot;, defaultValue=&quot;&quot;) String</type>
+          <declname>q</declname>
+        </param>
+        <param>
+          <type>@RequestParam(value=&quot;page&quot;, defaultValue=&quot;1&quot;) int</type>
+          <declname>page</declname>
+        </param>
+        <param>
+          <type>Principal</type>
+          <declname>principal</declname>
+        </param>
+        <param>
+          <type>RedirectAttributes</type>
+          <declname>flash</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원 권한과 작성 제한: 데이터를 갱신한다.</para>
+<para>Spring 요청 매핑: @PostMapping . 본문에서 호출하는 주요 처리: &quot;admin&quot;.equals, &quot;user&quot;.equals, users.update, principal.getName, flash.addAttribute, flash.addFlashAttribute. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>role</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청한 회원 권한. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>board</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>게시글 작성 제한 요청값. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reply</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>댓글 작성 제한 요청값. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>review</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리뷰 작성 제한 요청값. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>q</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 검색어. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>page</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 또는 응답 페이지 번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>principal</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 인증 주체. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>flash</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>리다이렉트 일회성 메시지 전달 객체. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>org.springframework.web.server.ResponseStatusException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/UserManagementController.java" line="77" column="19" bodyfile="src/main/java/org/zerock/controller/UserManagementController.java" bodystart="77" bodyend="90"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1adefb7e1e55cdad5f7f2c056d7a046365" compoundref="_user_management_service_8java" startline="129" endline="144">org.zerock.service.UserManagementService.update</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" compoundref="_user_management_controller_8java" startline="28">org.zerock.controller.UserManagementController.users</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>회원 권한과 작성 제한 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">org.zerock.service.UserManagementService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.UserManagementController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-users</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.UserManagementService</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_user_management_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/UserManagementController.java" line="22" column="7" bodyfile="src/main/java/org/zerock/controller/UserManagementController.java" bodystart="22" bodyend="91"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a749619b1bed5b6b1cd21b1fcb8c3ea47" prot="public" virt="non-virtual"><scope>org::zerock::controller::UserManagementController</scope><name>list</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a78f62832cdd5663b8f070cf393ded824" prot="public" virt="non-virtual"><scope>org::zerock::controller::UserManagementController</scope><name>update</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1adf91d556ffaa5f3766290033c145e18c" prot="public" virt="non-virtual"><scope>org::zerock::controller::UserManagementController</scope><name>UserManagementController</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_user_management_controller_1a4f158a0eeb2d7a9b4044a12154caab13" prot="private" virt="non-virtual"><scope>org::zerock::controller::UserManagementController</scope><name>users</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

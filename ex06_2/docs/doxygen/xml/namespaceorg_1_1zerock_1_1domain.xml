@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="namespaceorg_1_1zerock_1_1domain" kind="namespace" language="Java">
+    <compoundname>org::zerock::domain</compoundname>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_attach_file_d_t_o" prot="public">org::zerock::domain::AttachFileDTO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o" prot="public">org::zerock::domain::AuthVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o" prot="public">org::zerock::domain::BoardAttachVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" prot="public">org::zerock::domain::BoardVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_bookmark_status" prot="public">org::zerock::domain::BookmarkStatus</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" prot="public">org::zerock::domain::BookmarkVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_criteria" prot="public">org::zerock::domain::Criteria</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_daily_diet_v_o" prot="public">org::zerock::domain::DailyDietVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page" prot="public">org::zerock::domain::DailyReviewPage</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" prot="public">org::zerock::domain::DailyReviewSummary</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" prot="public">org::zerock::domain::DailyReviewVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" prot="public">org::zerock::domain::MemberVO</innerclass>
+    <innerclass refid="enumorg_1_1zerock_1_1domain_1_1_menu_category" prot="public">org::zerock::domain::MenuCategory</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_menu_review_page" prot="public">org::zerock::domain::MenuReviewPage</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_menu_review_summary" prot="public">org::zerock::domain::MenuReviewSummary</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_menu_review_v_o" prot="public">org::zerock::domain::MenuReviewVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_menu_v_o" prot="public">org::zerock::domain::MenuVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_page_d_t_o" prot="public">org::zerock::domain::PageDTO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_pending_menu_v_o" prot="public">org::zerock::domain::PendingMenuVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o" prot="public">org::zerock::domain::PreferredMenuVO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_reply_page_d_t_o" prot="public">org::zerock::domain::ReplyPageDTO</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" prot="public">org::zerock::domain::ReplyVO</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/main/java/org/zerock/domain/AttachFileDTO.java" line="1" column="15"/>
+  </compounddef>
+</doxygen>

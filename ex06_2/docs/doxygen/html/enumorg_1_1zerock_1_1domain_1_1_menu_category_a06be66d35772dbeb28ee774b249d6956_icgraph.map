@@ -1,0 +1,17 @@
+<map id="org.zerock.domain.MenuCategory.MenuCategory" name="org.zerock.domain.MenuCategory.MenuCategory">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="653,60,873,103"/>
+<area shape="rect" id="Node000002" href="$enumorg_1_1zerock_1_1domain_1_1_menu_category.html#aaf0cbedf51fd86471f9a8dcb8f1818dd" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="328,112,605,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="635,101,562,114,561,109,640,99"/>
+<area shape="rect" id="Node000003" href="$enumorg_1_1zerock_1_1domain_1_1_menu_category.html#a5a44d8ea93af858f2048c5cd60e7ad91" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,5,280,32"/>
+<area shape="poly" id="edge8_Node000001_Node000003" title=" " alt="" coords="636,71,280,35,280,30,639,67"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="423,105,357,76,279,47,235,35,234,30,280,41,359,71,428,104"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1domain_1_1_preferred_menu_v_o.html#a01661c877b3861824aad8fa1f0f8aa97" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="50,56,235,99"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="355,110,236,94,235,88,359,108"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1zerock_1_1service_1_1_menu_service_impl.html#a0720c522b459ee5a273cf083ac5084d0" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="38,123,247,165"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="310,135,248,141,246,135,315,133"/>
+<area shape="rect" id="Node000008" href="$classorg_1_1zerock_1_1service_1_1_menu_service_impl.html#a4211a6136afa4557b2340902fe70a72a" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="38,189,247,232"/>
+<area shape="poly" id="edge5_Node000002_Node000008" title=" " alt="" coords="400,145,280,180,236,191,234,186,279,175,405,142"/>
+<area shape="rect" id="Node000010" href="$classorg_1_1zerock_1_1controller_1_1_menu_controller.html#a7628976df10e397c8302f9cf916e96cb" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="55,280,230,323"/>
+<area shape="poly" id="edge6_Node000002_Node000010" title=" " alt="" coords="436,147,366,197,281,246,203,282,201,277,278,242,363,192,431,149"/>
+<area shape="poly" id="edge7_Node000010_Node000010" title=" " alt="" coords="194,265,176,261,142,259,112,261,92,266,85,271,87,280,82,279,80,270,90,261,111,255,143,253,177,256,200,264"/>
+</map>

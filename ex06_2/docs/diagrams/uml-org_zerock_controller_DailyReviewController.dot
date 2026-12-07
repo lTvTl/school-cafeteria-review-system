@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_DailyReviewController" [label="org.zerock.controller\nDailyReviewController\n- log: Logger {static}\n- service: DailyReviewService\n+ DailyReviewController(service: DailyReviewService): 생성자\n+ list(page: int, redirect: RedirectAttributes): String\n+ register(mealTime: String, score: String, text: String, flash: RedirectAttributes): String\n+ modify(reviewId: Long, mealTime: String, score: String, text: String, flash: RedirectAttributes): String\n+ remove(reviewId: Long, mealTime: String, flash: RedirectAttributes): String\n- change(flash: RedirectAttributes, mutation: Runnable): String\n- score(value: String): Integer"];
+"org_zerock_service_DailyReviewService" [label="org.zerock.service.DailyReviewService"];
+"org_zerock_controller_DailyReviewControllerTest" [label="org.zerock.controller.DailyReviewControllerTest"];
+"org_zerock_controller_DailyReviewController" -> "org_zerock_service_DailyReviewService" [label="생성자 전달"];
+"org_zerock_controller_DailyReviewControllerTest" -> "org_zerock_controller_DailyReviewController" [label="메서드 호출"];
+}

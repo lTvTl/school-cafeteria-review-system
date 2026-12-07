@@ -1,0 +1,990 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: org.zerock.service.BoardServiceImpl 클래스 참조</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classorg_1_1zerock_1_1service_1_1_board_service_impl.html','','classorg_1_1zerock_1_1service_1_1_board_service_impl-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">org.zerock.service.BoardServiceImpl 클래스 참조</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>소스 파일: <a class="el" href="_board_service_impl_8java.html">BoardServiceImpl.java</a>  
+ <a href="#details">더 자세히 ...</a></p>
+<div class="dynheader">
+org.zerock.service.BoardServiceImpl에 대한 상속 다이어그램 : </div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl__inherit__graph.svg" width="191" height="870"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+org.zerock.service.BoardServiceImpl에 대한 협력 다이어그램:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl__coll__graph.svg" width="870" height="878"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 멤버 함수</h2></td></tr>
+<tr class="memitem:aa041f10d8d15b4f4b75e22c21ef35fb7" id="r_aa041f10d8d15b4f4b75e22c21ef35fb7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa041f10d8d15b4f4b75e22c21ef35fb7">register</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a> board)</td></tr>
+<tr class="memdesc:aa041f10d8d15b4f4b75e22c21ef35fb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">게시글과 첨부파일을 함께 등록한다.  <br /></td></tr>
+<tr class="memitem:a2ab5017e344205b31966040672ffa1e3" id="r_a2ab5017e344205b31966040672ffa1e3"><td class="memItemLeft"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2ab5017e344205b31966040672ffa1e3">get</a> (Long bno)</td></tr>
+<tr class="memdesc:a2ab5017e344205b31966040672ffa1e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">특정 번호의 게시글을 상세 조회한다.  <br /></td></tr>
+<tr class="memitem:ad7995107a6b1c58f51aaf23fa98eaab7" id="r_ad7995107a6b1c58f51aaf23fa98eaab7"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#ad7995107a6b1c58f51aaf23fa98eaab7">modify</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a> board)</td></tr>
+<tr class="memdesc:ad7995107a6b1c58f51aaf23fa98eaab7"><td class="mdescLeft">&#160;</td><td class="mdescRight">게시글 본문과 첨부파일 목록을 수정한다.  <br /></td></tr>
+<tr class="memitem:a15b44ece45b93f5ae3cd908bdd22a466" id="r_a15b44ece45b93f5ae3cd908bdd22a466"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a15b44ece45b93f5ae3cd908bdd22a466">remove</a> (Long bno)</td></tr>
+<tr class="memdesc:a15b44ece45b93f5ae3cd908bdd22a466"><td class="mdescLeft">&#160;</td><td class="mdescRight">게시글 삭제 시 외래키로 연결된 댓글과 첨부파일을 먼저 삭제한 뒤 게시글을 삭제한다.  <br /></td></tr>
+<tr class="memitem:ae83cd136e7f8927a1955bdc4981cc6c2" id="r_ae83cd136e7f8927a1955bdc4981cc6c2"><td class="memItemLeft">List&lt; <a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae83cd136e7f8927a1955bdc4981cc6c2">getList</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">Criteria</a> cri)</td></tr>
+<tr class="memdesc:ae83cd136e7f8927a1955bdc4981cc6c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">페이징 및 검색 조건에 맞는 게시글 목록을 조회한다.  <br /></td></tr>
+<tr class="memitem:a048d9a8361db595c43f90517e3385420" id="r_a048d9a8361db595c43f90517e3385420"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a048d9a8361db595c43f90517e3385420">getTotal</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">Criteria</a> cri)</td></tr>
+<tr class="memdesc:a048d9a8361db595c43f90517e3385420"><td class="mdescLeft">&#160;</td><td class="mdescRight">검색 조건에 맞는 전체 게시글 수를 조회한다.  <br /></td></tr>
+<tr class="memitem:a2ccedc6958ab3f11a9f23b8479712819" id="r_a2ccedc6958ab3f11a9f23b8479712819"><td class="memItemLeft">List&lt; <a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o.html">BoardAttachVO</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2ccedc6958ab3f11a9f23b8479712819">getAttachList</a> (Long bno)</td></tr>
+<tr class="memdesc:a2ccedc6958ab3f11a9f23b8479712819"><td class="mdescLeft">&#160;</td><td class="mdescRight">특정 게시글에 속한 첨부파일 목록을 조회한다.  <br /></td></tr>
+<tr class="memitem:a2308cb7f6de2ed1cd7204918973e6006" id="r_a2308cb7f6de2ed1cd7204918973e6006"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2308cb7f6de2ed1cd7204918973e6006">removeAttach</a> (Long bno)</td></tr>
+<tr class="memdesc:a2308cb7f6de2ed1cd7204918973e6006"><td class="mdescLeft">&#160;</td><td class="mdescRight">특정 게시글의 첨부파일을 DB에서 모두 삭제한다.  <br /></td></tr>
+<tr class="memitem:aee8a039cb372da82a9ac885dc2ff562a" id="r_aee8a039cb372da82a9ac885dc2ff562a"><td class="memItemLeft">List&lt; <a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aee8a039cb372da82a9ac885dc2ff562a">getListByWriter</a> (String writer)</td></tr>
+<tr class="memdesc:aee8a039cb372da82a9ac885dc2ff562a"><td class="mdescLeft">&#160;</td><td class="mdescRight">문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a9c73fb196863d7b1d7bc191ce6d246a7" id="r_a9c73fb196863d7b1d7bc191ce6d246a7"><td class="memItemLeft">List&lt; <a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9c73fb196863d7b1d7bc191ce6d246a7">getDailyReviewList</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">Criteria</a> cri, String mealTime)</td></tr>
+<tr class="memdesc:a9c73fb196863d7b1d7bc191ce6d246a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">페이징 및 끼니 필터 조건에 맞는 학식 리뷰 목록을 조회한다.  <br /></td></tr>
+<tr class="memitem:aae56693ef4577b3331c228f3baf5f693" id="r_aae56693ef4577b3331c228f3baf5f693"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aae56693ef4577b3331c228f3baf5f693">getDailyReviewTotal</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">Criteria</a> cri, String mealTime)</td></tr>
+<tr class="memdesc:aae56693ef4577b3331c228f3baf5f693"><td class="mdescLeft">&#160;</td><td class="mdescRight">끼니 필터 조건에 맞는 오늘의 학식 리뷰 개수를 조회한다.  <br /></td></tr>
+<tr class="memitem:aa253d936651ea2af41c06e7dcd230348" id="r_aa253d936651ea2af41c06e7dcd230348"><td class="memItemLeft"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_summary.html">DailyReviewSummary</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa253d936651ea2af41c06e7dcd230348">getDailyReviewSummary</a> (String mealTime)</td></tr>
+<tr class="memdesc:aa253d936651ea2af41c06e7dcd230348"><td class="mdescLeft">&#160;</td><td class="mdescRight">오늘 작성된 학식 리뷰의 평균 별점 및 별점별 개수를 조회한다.  <br /></td></tr>
+<tr class="memitem:a33b38ac12e81534ea214fc70f300b514" id="r_a33b38ac12e81534ea214fc70f300b514"><td class="memItemLeft"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a>&#160;</td><td class="memItemRight"><a class="el" href="#a33b38ac12e81534ea214fc70f300b514">getDailyReview</a> (Long dailyReviewId)</td></tr>
+<tr class="memdesc:a33b38ac12e81534ea214fc70f300b514"><td class="mdescLeft">&#160;</td><td class="mdescRight">특정 학식 리뷰를 단건 조회한다.  <br /></td></tr>
+<tr class="memitem:ab77feb3347f0c6599e03411a12ece995" id="r_ab77feb3347f0c6599e03411a12ece995"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#ab77feb3347f0c6599e03411a12ece995">modifyDailyReview</a> (<a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> review)</td></tr>
+<tr class="memdesc:ab77feb3347f0c6599e03411a12ece995"><td class="mdescLeft">&#160;</td><td class="mdescRight">당일 작성한 본인의 학식 리뷰를 수정한다.  <br /></td></tr>
+<tr class="memitem:a723f5c8cb1232717ca478209814a7e15" id="r_a723f5c8cb1232717ca478209814a7e15"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a723f5c8cb1232717ca478209814a7e15">removeDailyReview</a> (Long dailyReviewId)</td></tr>
+<tr class="memdesc:a723f5c8cb1232717ca478209814a7e15"><td class="mdescLeft">&#160;</td><td class="mdescRight">학식 리뷰를 삭제한다.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private 속성</h2></td></tr>
+<tr class="memitem:aedb7b7038a8e29ac54e845b266041fb2" id="r_aedb7b7038a8e29ac54e845b266041fb2"><td class="memItemLeft"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html">BoardMapper</a>&#160;</td><td class="memItemRight"><a class="el" href="#aedb7b7038a8e29ac54e845b266041fb2">mapper</a></td></tr>
+<tr class="memdesc:aedb7b7038a8e29ac54e845b266041fb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">게시글 Mapper 문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:ae97a9bf59e734df312450e3258b2258f" id="r_ae97a9bf59e734df312450e3258b2258f"><td class="memItemLeft"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html">BoardAttachMapper</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae97a9bf59e734df312450e3258b2258f">attachMapper</a></td></tr>
+<tr class="memdesc:ae97a9bf59e734df312450e3258b2258f"><td class="mdescLeft">&#160;</td><td class="mdescRight">첨부파일 Mapper 문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+<tr class="memitem:a6468c6b694a7194b7742c5f910d52e03" id="r_a6468c6b694a7194b7742c5f910d52e03"><td class="memItemLeft"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html">ReplyMapper</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6468c6b694a7194b7742c5f910d52e03">replyMapper</a></td></tr>
+<tr class="memdesc:a6468c6b694a7194b7742c5f910d52e03"><td class="mdescLeft">&#160;</td><td class="mdescRight">댓글 Mapper (게시글 삭제 시 댓글 선삭제용) 문서화 분석: 실제 선언과 본문을 기준으로 작성.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">상세한 설명</h2>
+<div class="textblock"><p>소스 파일: <a class="el" href="_board_service_impl_8java.html">BoardServiceImpl.java</a> </p>
+<p>커뮤니티 게시판 비즈니스 로직을 구현하는 Service 클래스</p>
+<p>게시글 CRUD 및 첨부파일·댓글 연동을 트랜잭션 단위로 처리한다. 문서화 분석: 실제 선언과 본문을 기준으로 작성.</p>
+<p>패키지 <a class="el" href="namespaceorg_1_1zerock_1_1service.html">org.zerock.service</a>. 운영 소스에 선언되어 있다. 구현 인터페이스: <a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html" title="소스 파일: BoardService.java">BoardService</a>. </p><dl class="section see"><dt>참고</dt><dd><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html" title="소스 파일: BoardMapper.java">org.zerock.mapper.BoardMapper</a> </dd>
+<dd>
+<a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html" title="소스 파일: BoardAttachMapper.java">org.zerock.mapper.BoardAttachMapper</a> </dd>
+<dd>
+<a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html" title="소스 파일: ReplyMapper.java">org.zerock.mapper.ReplyMapper</a> </dd></dl>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00032">32</a> 번째 라인에서 정의되었습니다.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">멤버 함수 문서화</h2>
+<a id="a2ab5017e344205b31966040672ffa1e3" name="a2ab5017e344205b31966040672ffa1e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ab5017e344205b31966040672ffa1e3">&#9670;&#160;</a></span>get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a> org.zerock.service.BoardServiceImpl.get </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>bno</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>특정 번호의 게시글을 상세 조회한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bno</td><td>게시글 번호 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>게시글 VO 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>본문에서 호출하는 주요 처리: mapper.read. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a6f737dbfd2d81843344e1afdf6fd4b8e">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00085">85</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>                                 {</div>
+<div class="line"><span class="lineno">   86</span> </div>
+<div class="line"><span class="lineno">   87</span>        log.info(<span class="stringliteral">&quot;get......&quot;</span> + bno);</div>
+<div class="line"><span class="lineno">   88</span> </div>
+<div class="line"><span class="lineno">   89</span>        <span class="keywordflow">return</span> mapper.read(bno);</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a045dcfc141e09d1d97a852cd9c2e1218">org.zerock.mapper.BoardMapper.read()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_a2ab5017e344205b31966040672ffa1e3_cgraph.svg" width="464" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a2ccedc6958ab3f11a9f23b8479712819" name="a2ccedc6958ab3f11a9f23b8479712819"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ccedc6958ab3f11a9f23b8479712819">&#9670;&#160;</a></span>getAttachList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt; <a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o.html">BoardAttachVO</a> &gt; org.zerock.service.BoardServiceImpl.getAttachList </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>bno</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>특정 게시글에 속한 첨부파일 목록을 조회한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bno</td><td>게시글 번호 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>첨부파일 목록 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>본문에서 호출하는 주요 처리: attachMapper.findByBno. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a49d75feb82e24d37542922d79155edb4">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00202">202</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  202</span>                                                       {</div>
+<div class="line"><span class="lineno">  203</span> </div>
+<div class="line"><span class="lineno">  204</span>        log.info(<span class="stringliteral">&quot;get Attach list by bno&quot;</span> + bno);</div>
+<div class="line"><span class="lineno">  205</span> </div>
+<div class="line"><span class="lineno">  206</span>        <span class="keywordflow">return</span> attachMapper.findByBno(bno);</div>
+<div class="line"><span class="lineno">  207</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_board_service_impl_8java_source.html#l00044">attachMapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#a02a290778eb3329f1c0385e862f2fb2a">org.zerock.mapper.BoardAttachMapper.findByBno()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_a2ccedc6958ab3f11a9f23b8479712819_cgraph.svg" width="436" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a33b38ac12e81534ea214fc70f300b514" name="a33b38ac12e81534ea214fc70f300b514"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33b38ac12e81534ea214fc70f300b514">&#9670;&#160;</a></span>getDailyReview()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> org.zerock.service.BoardServiceImpl.getDailyReview </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>dailyReviewId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>특정 학식 리뷰를 단건 조회한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dailyReviewId</td><td>학식 리뷰 번호 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>학식 리뷰 VO 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>본문에서 호출하는 주요 처리: mapper.readDailyReview. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a3b741801e1a159014e64826611836c2f">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00293">293</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  293</span>                                                            {</div>
+<div class="line"><span class="lineno">  294</span> </div>
+<div class="line"><span class="lineno">  295</span>        log.info(<span class="stringliteral">&quot;get daily review: &quot;</span> + dailyReviewId);</div>
+<div class="line"><span class="lineno">  296</span> </div>
+<div class="line"><span class="lineno">  297</span>        <span class="keywordflow">return</span> mapper.readDailyReview(dailyReviewId);</div>
+<div class="line"><span class="lineno">  298</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a8ad58100398e7a0a76b4e681422ba1a8">org.zerock.mapper.BoardMapper.readDailyReview()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_a33b38ac12e81534ea214fc70f300b514_cgraph.svg" width="484" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a9c73fb196863d7b1d7bc191ce6d246a7" name="a9c73fb196863d7b1d7bc191ce6d246a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c73fb196863d7b1d7bc191ce6d246a7">&#9670;&#160;</a></span>getDailyReviewList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt; <a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a> &gt; org.zerock.service.BoardServiceImpl.getDailyReviewList </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">Criteria</a></td>          <td class="paramname"><span class="paramname"><em>cri</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>mealTime</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>페이징 및 끼니 필터 조건에 맞는 학식 리뷰 목록을 조회한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cri</td><td>페이징 조건 </td></tr>
+    <tr><td class="paramname">mealTime</td><td>끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>학식 리뷰 목록 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>본문에서 호출하는 주요 처리: mapper.getDailyReviewListWithPaging. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a43586e423be57f0d53f78bf0a7e1d2a2">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00247">247</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  247</span>                                                                                 {</div>
+<div class="line"><span class="lineno">  248</span> </div>
+<div class="line"><span class="lineno">  249</span>        log.info(<span class="stringliteral">&quot;get daily review list with criteria: &quot;</span> + cri + <span class="stringliteral">&quot;, mealTime: &quot;</span> + mealTime);</div>
+<div class="line"><span class="lineno">  250</span> </div>
+<div class="line"><span class="lineno">  251</span>        <span class="keywordflow">return</span> mapper.getDailyReviewListWithPaging(cri, mealTime);</div>
+<div class="line"><span class="lineno">  252</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#ab54904f2a80213a5dab5564939950f7d">org.zerock.mapper.BoardMapper.getDailyReviewListWithPaging()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_a9c73fb196863d7b1d7bc191ce6d246a7_cgraph.svg" width="499" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa253d936651ea2af41c06e7dcd230348" name="aa253d936651ea2af41c06e7dcd230348"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa253d936651ea2af41c06e7dcd230348">&#9670;&#160;</a></span>getDailyReviewSummary()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_summary.html">DailyReviewSummary</a> org.zerock.service.BoardServiceImpl.getDailyReviewSummary </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>mealTime</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>오늘 작성된 학식 리뷰의 평균 별점 및 별점별 개수를 조회한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mealTime</td><td>끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>학식 리뷰 별점 통계 요약 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>본문에서 호출하는 주요 처리: mapper.getDailyReviewSummary. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#aec2c9a37f8419df771d23ea85a80bf9c">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00278">278</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  278</span>                                                                     {</div>
+<div class="line"><span class="lineno">  279</span> </div>
+<div class="line"><span class="lineno">  280</span>        log.info(<span class="stringliteral">&quot;get daily review summary, mealTime: &quot;</span> + mealTime);</div>
+<div class="line"><span class="lineno">  281</span> </div>
+<div class="line"><span class="lineno">  282</span>        <span class="keywordflow">return</span> mapper.getDailyReviewSummary(mealTime);</div>
+<div class="line"><span class="lineno">  283</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a27d81703c83af458404348d38dd93852">org.zerock.mapper.BoardMapper.getDailyReviewSummary()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_aa253d936651ea2af41c06e7dcd230348_cgraph.svg" width="534" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aae56693ef4577b3331c228f3baf5f693" name="aae56693ef4577b3331c228f3baf5f693"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae56693ef4577b3331c228f3baf5f693">&#9670;&#160;</a></span>getDailyReviewTotal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int org.zerock.service.BoardServiceImpl.getDailyReviewTotal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">Criteria</a></td>          <td class="paramname"><span class="paramname"><em>cri</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>mealTime</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>끼니 필터 조건에 맞는 오늘의 학식 리뷰 개수를 조회한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cri</td><td>페이징 조건 </td></tr>
+    <tr><td class="paramname">mealTime</td><td>끼니 필터 (BREAKFAST, LUNCH 또는 null/빈 문자열 시 전체) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>학식 리뷰 총 개수 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>본문에서 호출하는 주요 처리: mapper.getDailyReviewTotalCount. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a9898f4afa2fd14a41dc884177555d80a">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00263">263</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  263</span>                                                                  {</div>
+<div class="line"><span class="lineno">  264</span> </div>
+<div class="line"><span class="lineno">  265</span>        log.info(<span class="stringliteral">&quot;get daily review total count, mealTime: &quot;</span> + mealTime);</div>
+<div class="line"><span class="lineno">  266</span> </div>
+<div class="line"><span class="lineno">  267</span>        <span class="keywordflow">return</span> mapper.getDailyReviewTotalCount(cri, mealTime);</div>
+<div class="line"><span class="lineno">  268</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a5ad487e9cbe003b1b6445e764e41b79a">org.zerock.mapper.BoardMapper.getDailyReviewTotalCount()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_aae56693ef4577b3331c228f3baf5f693_cgraph.svg" width="506" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae83cd136e7f8927a1955bdc4981cc6c2" name="ae83cd136e7f8927a1955bdc4981cc6c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae83cd136e7f8927a1955bdc4981cc6c2">&#9670;&#160;</a></span>getList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt; <a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a> &gt; org.zerock.service.BoardServiceImpl.getList </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">Criteria</a></td>          <td class="paramname"><span class="paramname"><em>cri</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>페이징 및 검색 조건에 맞는 게시글 목록을 조회한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cri</td><td>페이징 및 검색 조건 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>게시글 목록 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>본문에서 호출하는 주요 처리: mapper.getListWithPaging. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#acb512979ee8ae31ce4bd50843d9c38a7">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00173">173</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  173</span>                                               {</div>
+<div class="line"><span class="lineno">  174</span> </div>
+<div class="line"><span class="lineno">  175</span>        log.info(<span class="stringliteral">&quot;get List with criteria: &quot;</span> + cri);</div>
+<div class="line"><span class="lineno">  176</span> </div>
+<div class="line"><span class="lineno">  177</span>        <span class="keywordflow">return</span> mapper.getListWithPaging(cri);</div>
+<div class="line"><span class="lineno">  178</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a29ffa393d1b2063fd993454ba6f5c7ae">org.zerock.mapper.BoardMapper.getListWithPaging()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_ae83cd136e7f8927a1955bdc4981cc6c2_cgraph.svg" width="458" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aee8a039cb372da82a9ac885dc2ff562a" name="aee8a039cb372da82a9ac885dc2ff562a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee8a039cb372da82a9ac885dc2ff562a">&#9670;&#160;</a></span>getListByWriter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt; <a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a> &gt; org.zerock.service.BoardServiceImpl.getListByWriter </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>writer</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+<p>게시판과 게시판 학식 리뷰: getListByWriter에서 지정 조건에 맞는 목록을 조회한다.</p>
+<p>본문에서 호출하는 주요 처리: mapper.getListByWriter. </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">writer</td><td>게시글 작성자 아이디. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다. </dd></dl>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#ab3f684a02cf1a5179130cb2e152ad7ee">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00231">231</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  231</span>                                                        {</div>
+<div class="line"><span class="lineno">  232</span> </div>
+<div class="line"><span class="lineno">  233</span>        log.info(<span class="stringliteral">&quot;get board list by writer: &quot;</span> + writer);</div>
+<div class="line"><span class="lineno">  234</span> </div>
+<div class="line"><span class="lineno">  235</span>        <span class="keywordflow">return</span> mapper.getListByWriter(writer);</div>
+<div class="line"><span class="lineno">  236</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a6897f84220763dd965a2d70ff868eba5">org.zerock.mapper.BoardMapper.getListByWriter()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_aee8a039cb372da82a9ac885dc2ff562a_cgraph.svg" width="475" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a048d9a8361db595c43f90517e3385420" name="a048d9a8361db595c43f90517e3385420"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a048d9a8361db595c43f90517e3385420">&#9670;&#160;</a></span>getTotal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int org.zerock.service.BoardServiceImpl.getTotal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_criteria.html">Criteria</a></td>          <td class="paramname"><span class="paramname"><em>cri</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>검색 조건에 맞는 전체 게시글 수를 조회한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cri</td><td>검색 조건 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>전체 게시글 수 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>본문에서 호출하는 주요 처리: mapper.getTotalCount. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#af73c008d2782477fb2441eb008143d76">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00188">188</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  188</span>                                      {</div>
+<div class="line"><span class="lineno">  189</span> </div>
+<div class="line"><span class="lineno">  190</span>        log.info(<span class="stringliteral">&quot;get total count&quot;</span>);</div>
+<div class="line"><span class="lineno">  191</span>        <span class="keywordflow">return</span> mapper.getTotalCount(cri);</div>
+<div class="line"><span class="lineno">  192</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a45034695cd0d4b764224261cb94d436e">org.zerock.mapper.BoardMapper.getTotalCount()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_a048d9a8361db595c43f90517e3385420_cgraph.svg" width="458" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ad7995107a6b1c58f51aaf23fa98eaab7" name="ad7995107a6b1c58f51aaf23fa98eaab7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7995107a6b1c58f51aaf23fa98eaab7">&#9670;&#160;</a></span>modify()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean org.zerock.service.BoardServiceImpl.modify </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a></td>          <td class="paramname"><span class="paramname"><em>board</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>게시글 본문과 첨부파일 목록을 수정한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">board</td><td>수정할 게시글 및 첨부파일 정보 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>수정 성공 여부 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: attachMapper.deleteAll, board.getBno, mapper.update, board.getAttachList, board.getAttachList().forEach, attach.setBno, attachMapper.insert. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a705cb6d11ab5dc186ce0127c5c389998">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00102">102</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  102</span>                                         {</div>
+<div class="line"><span class="lineno">  103</span> </div>
+<div class="line"><span class="lineno">  104</span>        log.info(<span class="stringliteral">&quot;modify......&quot;</span> + board);</div>
+<div class="line"><span class="lineno">  105</span> </div>
+<div class="line"><span class="lineno">  106</span>        attachMapper.deleteAll(board.getBno());</div>
+<div class="line"><span class="lineno">  107</span> </div>
+<div class="line"><span class="lineno">  108</span>        <span class="keywordtype">boolean</span> modifyResult = mapper.update(board) == 1;</div>
+<div class="line"><span class="lineno">  109</span>        </div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">if</span> (modifyResult &amp;&amp; board.getAttachList() != <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>            board.getAttachList().forEach(attach -&gt; {</div>
+<div class="line"><span class="lineno">  113</span> </div>
+<div class="line"><span class="lineno">  114</span>                attach.setBno(board.getBno());</div>
+<div class="line"><span class="lineno">  115</span>                attachMapper.insert(attach);</div>
+<div class="line"><span class="lineno">  116</span>            });</div>
+<div class="line"><span class="lineno">  117</span>        }</div>
+<div class="line"><span class="lineno">  118</span> </div>
+<div class="line"><span class="lineno">  119</span>        <span class="keywordflow">return</span> modifyResult;</div>
+<div class="line"><span class="lineno">  120</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_board_service_impl_8java_source.html#l00044">attachMapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#ad7f906059bb18c3173df2dd2084aa80a">org.zerock.mapper.BoardAttachMapper.deleteAll()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#a62f2d6aa2eaa189dd44c32836c534d14">org.zerock.mapper.BoardAttachMapper.insert()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a0b99482ab9b9b4ed7763a5e87b45b493">org.zerock.mapper.BoardMapper.update()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_ad7995107a6b1c58f51aaf23fa98eaab7_cgraph.svg" width="479" height="171"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab77feb3347f0c6599e03411a12ece995" name="ab77feb3347f0c6599e03411a12ece995"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab77feb3347f0c6599e03411a12ece995">&#9670;&#160;</a></span>modifyDailyReview()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean org.zerock.service.BoardServiceImpl.modifyDailyReview </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o.html">DailyReviewVO</a></td>          <td class="paramname"><span class="paramname"><em>review</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>당일 작성한 본인의 학식 리뷰를 수정한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">review</td><td>수정할 학식 리뷰 정보 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>수정 성공 여부 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: mapper.updateDailyReview. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a89e1a7438010ff82769c9d4776e15123">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00309">309</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  309</span>                                                           {</div>
+<div class="line"><span class="lineno">  310</span> </div>
+<div class="line"><span class="lineno">  311</span>        log.info(<span class="stringliteral">&quot;modify daily review: &quot;</span> + review);</div>
+<div class="line"><span class="lineno">  312</span> </div>
+<div class="line"><span class="lineno">  313</span>        <span class="keywordflow">return</span> mapper.updateDailyReview(review) == 1;</div>
+<div class="line"><span class="lineno">  314</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a37b6341f2bd9814cb1936efaf99b76ff">org.zerock.mapper.BoardMapper.updateDailyReview()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_ab77feb3347f0c6599e03411a12ece995_cgraph.svg" width="520" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa041f10d8d15b4f4b75e22c21ef35fb7" name="aa041f10d8d15b4f4b75e22c21ef35fb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa041f10d8d15b4f4b75e22c21ef35fb7">&#9670;&#160;</a></span>register()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void org.zerock.service.BoardServiceImpl.register </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classorg_1_1zerock_1_1domain_1_1_board_v_o.html">BoardVO</a></td>          <td class="paramname"><span class="paramname"><em>board</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>게시글과 첨부파일을 함께 등록한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">board</td><td>등록할 게시글 및 첨부파일 목록 문서화 분석: 실제 선언과 본문을 기준으로 작성.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: mapper.insertSelectKey, board.getAttachList, board.getAttachList().size, board.getAttachList().forEach, attach.setBno, board.getBno, attachMapper.insert. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#ab6a8c8670b5dcd8d7175d2520c1ecfdc">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00060">60</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>                                        {</div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>        log.info(<span class="stringliteral">&quot;register......&quot;</span> + board);</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>        mapper.insertSelectKey(board);</div>
+<div class="line"><span class="lineno">   65</span> </div>
+<div class="line"><span class="lineno">   66</span>        <span class="keywordflow">if</span> (board.getAttachList() == <span class="keyword">null</span> || board.getAttachList().size() &lt;= 0) {</div>
+<div class="line"><span class="lineno">   67</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   68</span>        }</div>
+<div class="line"><span class="lineno">   69</span> </div>
+<div class="line"><span class="lineno">   70</span>        board.getAttachList().forEach(attach -&gt; {</div>
+<div class="line"><span class="lineno">   71</span> </div>
+<div class="line"><span class="lineno">   72</span>            attach.setBno(board.getBno());</div>
+<div class="line"><span class="lineno">   73</span>            attachMapper.insert(attach);</div>
+<div class="line"><span class="lineno">   74</span>        });</div>
+<div class="line"><span class="lineno">   75</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>, <a class="el" href="_board_service_impl_8java_source.html#l00060">register()</a>.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_board_service_impl_8java_source.html#l00060">register()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_aa041f10d8d15b4f4b75e22c21ef35fb7_cgraph.svg" width="178" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+이 함수를 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_aa041f10d8d15b4f4b75e22c21ef35fb7_icgraph.svg" width="178" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a15b44ece45b93f5ae3cd908bdd22a466" name="a15b44ece45b93f5ae3cd908bdd22a466"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15b44ece45b93f5ae3cd908bdd22a466">&#9670;&#160;</a></span>remove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean org.zerock.service.BoardServiceImpl.remove </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>bno</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>게시글 삭제 시 외래키로 연결된 댓글과 첨부파일을 먼저 삭제한 뒤 게시글을 삭제한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bno</td><td>삭제할 게시글 번호 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>삭제 성공 여부 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: replyMapper.deleteAll, attachMapper.deleteAll, mapper.delete. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a014b3556b038b38c11c31c228e3f1a9d">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00147">147</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  147</span>                                    {</div>
+<div class="line"><span class="lineno">  148</span> </div>
+<div class="line"><span class="lineno">  149</span>        log.info(<span class="stringliteral">&quot;remove....&quot;</span> + bno);</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>        replyMapper.deleteAll(bno);</div>
+<div class="line"><span class="lineno">  152</span>        attachMapper.deleteAll(bno);</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>        <span class="keywordflow">return</span> mapper.delete(bno) == 1;</div>
+<div class="line"><span class="lineno">  155</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_board_service_impl_8java_source.html#l00044">attachMapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a59f689f53f57eb63ccb3d4fcfea3c63b">org.zerock.mapper.BoardMapper.delete()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#ad7f906059bb18c3173df2dd2084aa80a">org.zerock.mapper.BoardAttachMapper.deleteAll()</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html#a82e3873d62669768f94026399ac0812f">org.zerock.mapper.ReplyMapper.deleteAll()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>, <a class="el" href="_board_service_impl_8java_source.html#l00050">replyMapper</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_a15b44ece45b93f5ae3cd908bdd22a466_cgraph.svg" width="490" height="155"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a2308cb7f6de2ed1cd7204918973e6006" name="a2308cb7f6de2ed1cd7204918973e6006"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2308cb7f6de2ed1cd7204918973e6006">&#9670;&#160;</a></span>removeAttach()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void org.zerock.service.BoardServiceImpl.removeAttach </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>bno</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>특정 게시글의 첨부파일을 DB에서 모두 삭제한다. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bno</td><td>게시글 번호 문서화 분석: 실제 선언과 본문을 기준으로 작성.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>본문에서 호출하는 주요 처리: attachMapper.deleteAll. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#a79621aa4d531205e560bd8a2d91ca3b6">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00216">216</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  216</span>                                       {</div>
+<div class="line"><span class="lineno">  217</span> </div>
+<div class="line"><span class="lineno">  218</span>        log.info(<span class="stringliteral">&quot;remove all attach files&quot;</span>);</div>
+<div class="line"><span class="lineno">  219</span> </div>
+<div class="line"><span class="lineno">  220</span>        attachMapper.deleteAll(bno);</div>
+<div class="line"><span class="lineno">  221</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="_board_service_impl_8java_source.html#l00044">attachMapper</a>, <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#ad7f906059bb18c3173df2dd2084aa80a">org.zerock.mapper.BoardAttachMapper.deleteAll()</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_a2308cb7f6de2ed1cd7204918973e6006_cgraph.svg" width="440" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a723f5c8cb1232717ca478209814a7e15" name="a723f5c8cb1232717ca478209814a7e15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a723f5c8cb1232717ca478209814a7e15">&#9670;&#160;</a></span>removeDailyReview()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean org.zerock.service.BoardServiceImpl.removeDailyReview </td>
+          <td>(</td>
+          <td class="paramtype">Long</td>          <td class="paramname"><span class="paramname"><em>dailyReviewId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>학식 리뷰를 삭제한다. </p>
+<p>(이전 날짜 리뷰도 삭제 가능) </p><dl class="params"><dt>매개변수</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dailyReviewId</td><td>삭제할 학식 리뷰 번호 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>삭제 성공 여부 문서화 분석: 실제 선언과 본문을 기준으로 작성.</dd></dl>
+<p>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: mapper.deleteDailyReview. </p>
+
+<p><a class="el" href="interfaceorg_1_1zerock_1_1service_1_1_board_service.html#af2cc28ce177e1d751a309acab68cbea4">org.zerock.service.BoardService</a>를 구현.</p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00325">325</a> 번째 라인에서 정의되었습니다.</p>
+<div class="fragment"><div class="line"><span class="lineno">  325</span>                                                         {</div>
+<div class="line"><span class="lineno">  326</span> </div>
+<div class="line"><span class="lineno">  327</span>        log.info(<span class="stringliteral">&quot;remove daily review: &quot;</span> + dailyReviewId);</div>
+<div class="line"><span class="lineno">  328</span> </div>
+<div class="line"><span class="lineno">  329</span>        <span class="keywordflow">return</span> mapper.deleteDailyReview(dailyReviewId) == 1;</div>
+<div class="line"><span class="lineno">  330</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">다음을 참조함 :  <a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a7a293520b57031d4832ec922ae1fd243">org.zerock.mapper.BoardMapper.deleteDailyReview()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00038">mapper</a>.</p>
+<div class="dynheader">
+이 함수 내부에서 호출하는 함수들에 대한 그래프입니다.:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classorg_1_1zerock_1_1service_1_1_board_service_impl_a723f5c8cb1232717ca478209814a7e15_cgraph.svg" width="520" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">멤버 데이터 문서화</h2>
+<a id="ae97a9bf59e734df312450e3258b2258f" name="ae97a9bf59e734df312450e3258b2258f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae97a9bf59e734df312450e3258b2258f">&#9670;&#160;</a></span>attachMapper</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html">BoardAttachMapper</a> org.zerock.service.BoardServiceImpl.attachMapper</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>첨부파일 Mapper 문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00044">44</a> 번째 라인에서 정의되었습니다.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_board_service_impl_8java_source.html#l00202">getAttachList()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00102">modify()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00147">remove()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00216">removeAttach()</a>.</p>
+
+</div>
+</div>
+<a id="aedb7b7038a8e29ac54e845b266041fb2" name="aedb7b7038a8e29ac54e845b266041fb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedb7b7038a8e29ac54e845b266041fb2">&#9670;&#160;</a></span>mapper</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html">BoardMapper</a> org.zerock.service.BoardServiceImpl.mapper</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>게시글 Mapper 문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00038">38</a> 번째 라인에서 정의되었습니다.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_board_service_impl_8java_source.html#l00085">get()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00293">getDailyReview()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00247">getDailyReviewList()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00278">getDailyReviewSummary()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00263">getDailyReviewTotal()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00173">getList()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00231">getListByWriter()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00188">getTotal()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00102">modify()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00309">modifyDailyReview()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00060">register()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00147">remove()</a>, <a class="el" href="_board_service_impl_8java_source.html#l00325">removeDailyReview()</a>.</p>
+
+</div>
+</div>
+<a id="a6468c6b694a7194b7742c5f910d52e03" name="a6468c6b694a7194b7742c5f910d52e03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6468c6b694a7194b7742c5f910d52e03">&#9670;&#160;</a></span>replyMapper</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper.html">ReplyMapper</a> org.zerock.service.BoardServiceImpl.replyMapper</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>댓글 Mapper (게시글 삭제 시 댓글 선삭제용) 문서화 분석: 실제 선언과 본문을 기준으로 작성. </p>
+
+<p class="definition"><a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a> 파일의 <a class="el" href="_board_service_impl_8java_source.html#l00050">50</a> 번째 라인에서 정의되었습니다.</p>
+
+<p class="reference">다음에 의해서 참조됨 :  <a class="el" href="_board_service_impl_8java_source.html#l00147">remove()</a>.</p>
+
+</div>
+</div>
+<hr/>이 클래스에 대한 문서화 페이지는 다음의 파일로부터 생성되었습니다.:<ul>
+<li>src/main/java/org/zerock/service/<a class="el" href="_board_service_impl_8java_source.html">BoardServiceImpl.java</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>org</b></li><li class="navelem"><b>zerock</b></li><li class="navelem"><a href="namespaceorg_1_1zerock_1_1service.html">service</a></li><li class="navelem"><a href="classorg_1_1zerock_1_1service_1_1_board_service_impl.html">BoardServiceImpl</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

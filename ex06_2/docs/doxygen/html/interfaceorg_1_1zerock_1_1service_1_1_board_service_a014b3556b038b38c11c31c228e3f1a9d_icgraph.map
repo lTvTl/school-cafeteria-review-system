@@ -1,0 +1,6 @@
+<map id="org.zerock.service.BoardService.remove" name="org.zerock.service.BoardService.remove">
+<area shape="rect" id="Node000001" title="게시글 삭제 (댓글 및 첨부파일 일괄 삭제 포함)" alt="" coords="231,29,397,72"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1controller_1_1_board_controller.html#a0281f3a65e3d090ec2c2d53fec3d4505" title="게시글과 첨부파일을 삭제한다." alt="" coords="5,29,183,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,51,183,53,183,48,218,50"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="128,14,116,10,94,8,73,10,61,15,56,21,57,29,52,28,50,19,58,10,72,5,94,3,118,5,133,13"/>
+</map>

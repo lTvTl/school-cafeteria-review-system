@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuServiceTest" [label="org.zerock.service\nMenuServiceTest\n- mapper: StubMenuMapper\n- service: MenuServiceImpl\n+ clearSecurity(): void\n+ setUp(): void\n+ rejectsInvalidCodesBeforeBothQueries(): void\n+ listDetailAndCountUseSameMenuIdentifier(): void\n+ rejectsInvalidMenuIdsWithoutQuery(): void\n+ categoryReadsAuthenticatedBookmarkStateInOneQuery(): void\n+ bookmarkedListReturnsEmptyForBlankUseridAndQueriesTrimmedUserid(): void"];
+"org_zerock_menu_StubMenuMapper" [label="org.zerock.menu.StubMenuMapper"];
+"org_zerock_service_MenuServiceImpl" [label="org.zerock.service.MenuServiceImpl"];
+"org_zerock_service_MenuServiceTest" -> "org_zerock_menu_StubMenuMapper" [label="멤버 연관"];
+"org_zerock_service_MenuServiceTest" -> "org_zerock_service_MenuServiceImpl" [label="멤버 연관"];
+}

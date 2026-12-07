@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1listener_1_1_session_listener" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::listener::SessionListener</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">ServletContextListener</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">HttpSessionListener</basecompoundref>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1listener_1_1_session_listener_1af93cd7dd01fe92d2037de2e86d4d2417" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.listener.SessionListener.contextInitialized</definition>
+        <argsstring>(ServletContextEvent event)</argsstring>
+        <name>contextInitialized</name>
+        <qualifiedname>org.zerock.listener.SessionListener.contextInitialized</qualifiedname>
+        <param>
+          <type>ServletContextEvent</type>
+          <declname>event</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>애플리케이션별 활성 세션 집계: 컨텍스트의 활성 세션 계수를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: event.getServletContext().setAttribute, event.getServletContext. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>서블릿 컨텍스트 또는 세션 수명주기 이벤트. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/listener/SessionListener.java" line="23" column="13" bodyfile="src/main/java/org/zerock/listener/SessionListener.java" bodystart="23" bodyend="25"/>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1listener_1_1_session_listener_1a8c3a8d06ced0ac118bea8fd49cc2e460" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.listener.SessionListener.sessionCreated</definition>
+        <argsstring>(HttpSessionEvent event)</argsstring>
+        <name>sessionCreated</name>
+        <qualifiedname>org.zerock.listener.SessionListener.sessionCreated</qualifiedname>
+        <param>
+          <type>HttpSessionEvent</type>
+          <declname>event</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>애플리케이션별 활성 세션 집계: 새 세션을 활성 세션 집계에 반영한다.</para>
+<para>본문에서 호출하는 주요 처리: counter(event.getSession().getServletContext()).incrementAndGet, counter, event.getSession().getServletContext, event.getSession. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>서블릿 컨텍스트 또는 세션 수명주기 이벤트. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/listener/SessionListener.java" line="34" column="13" bodyfile="src/main/java/org/zerock/listener/SessionListener.java" bodystart="34" bodyend="36"/>
+        <references refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" compoundref="_session_listener_8java" startline="68" endline="70">org.zerock.listener.SessionListener.counter</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1listener_1_1_session_listener_1a3435d257a7a41b93fa5216b64db07ae1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.listener.SessionListener.sessionDestroyed</definition>
+        <argsstring>(HttpSessionEvent event)</argsstring>
+        <name>sessionDestroyed</name>
+        <qualifiedname>org.zerock.listener.SessionListener.sessionDestroyed</qualifiedname>
+        <param>
+          <type>HttpSessionEvent</type>
+          <declname>event</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>애플리케이션별 활성 세션 집계: 만료된 세션을 활성 세션 집계에서 제외한다.</para>
+<para>본문에서 호출하는 주요 처리: counter(event.getSession().getServletContext()).updateAndGet, counter, event.getSession().getServletContext, event.getSession, Math.max. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>서블릿 컨텍스트 또는 세션 수명주기 이벤트. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/listener/SessionListener.java" line="45" column="13" bodyfile="src/main/java/org/zerock/listener/SessionListener.java" bodystart="45" bodyend="47"/>
+        <references refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" compoundref="_session_listener_8java" startline="68" endline="70">org.zerock.listener.SessionListener.counter</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1listener_1_1_session_listener_1af50c4ced19cdaf21897e7e2088d185c6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.listener.SessionListener.contextDestroyed</definition>
+        <argsstring>(ServletContextEvent event)</argsstring>
+        <name>contextDestroyed</name>
+        <qualifiedname>org.zerock.listener.SessionListener.contextDestroyed</qualifiedname>
+        <param>
+          <type>ServletContextEvent</type>
+          <declname>event</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>애플리케이션별 활성 세션 집계: 컨텍스트 종료 콜백을 처리한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>서블릿 컨텍스트 또는 세션 수명주기 이벤트. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/listener/SessionListener.java" line="79" column="13" bodyfile="src/main/java/org/zerock/listener/SessionListener.java" bodystart="79" bodyend="81"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int org.zerock.listener.SessionListener.getActiveUserCnt</definition>
+        <argsstring>(ServletContext context)</argsstring>
+        <name>getActiveUserCnt</name>
+        <qualifiedname>org.zerock.listener.SessionListener.getActiveUserCnt</qualifiedname>
+        <param>
+          <type>ServletContext</type>
+          <declname>context</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>애플리케이션별 활성 세션 집계: 현재 컨텍스트의 활성 세션 개수를 반환한다.</para>
+<para>본문에서 호출하는 주요 처리: counter, count.get. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>context</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>세션 집계값을 보관할 서블릿 컨텍스트. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>해당 서블릿 컨텍스트에 현재 살아 있는 HTTP 세션 수. 실제 사람 수와 동일하지 않다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/listener/SessionListener.java" line="56" column="19" bodyfile="src/main/java/org/zerock/listener/SessionListener.java" bodystart="56" bodyend="59"/>
+        <references refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" compoundref="_session_listener_8java" startline="68" endline="70">org.zerock.listener.SessionListener.counter</references>
+        <referencedby refid="classorg_1_1zerock_1_1listener_1_1_session_listener_tests_1a6e1bafca0efa77fb9fe3211f79d19ed1" compoundref="_session_listener_tests_8java" startline="47" endline="72">org.zerock.listener.SessionListenerTests.concurrentSessionsRemainAccurateAndContextsAreIsolated</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1listener_1_1_session_listener_tests_1af5f9e152533b231800ae7ffb2b28a224" compoundref="_session_listener_tests_8java" startline="26" endline="39">org.zerock.listener.SessionListenerTests.countsLiveSessionsWithoutCountingIdChangesAsNewVisitors</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1ad68dcff14f660463e59dbb68f7578e5f" compoundref="_admin_controller_8java" startline="49" endline="59">org.zerock.controller.AdminController.status</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>AtomicInteger</type>
+        <definition>static AtomicInteger org.zerock.listener.SessionListener.counter</definition>
+        <argsstring>(ServletContext context)</argsstring>
+        <name>counter</name>
+        <qualifiedname>org.zerock.listener.SessionListener.counter</qualifiedname>
+        <param>
+          <type>ServletContext</type>
+          <declname>context</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>애플리케이션별 활성 세션 집계: 컨텍스트에 보관된 원자적 세션 계수를 얻는다.</para>
+<para>본문에서 호출하는 주요 처리: context.getAttribute. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>context</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>세션 집계값을 보관할 서블릿 컨텍스트. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>counter 처리 데이터(AtomicInteger) 결과. 구체적인 반환식은 메서드 상세에 기록한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/listener/SessionListener.java" line="68" column="30" bodyfile="src/main/java/org/zerock/listener/SessionListener.java" bodystart="68" bodyend="70"/>
+        <referencedby refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" compoundref="_session_listener_8java" startline="56" endline="59">org.zerock.listener.SessionListener.getActiveUserCnt</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a8c3a8d06ced0ac118bea8fd49cc2e460" compoundref="_session_listener_8java" startline="34" endline="36">org.zerock.listener.SessionListener.sessionCreated</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a3435d257a7a41b93fa5216b64db07ae1" compoundref="_session_listener_8java" startline="45" endline="47">org.zerock.listener.SessionListener.sessionDestroyed</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>애플리케이션별 활성 세션 집계 기능을 담당하는 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1listener" kindref="compound">org.zerock.listener</ref>. 운영 소스에 선언되어 있다. 구현 인터페이스: ServletContextListener, HttpSessionListener. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="3">
+        <label>HttpSessionListener</label>
+      </node>
+      <node id="2">
+        <label>ServletContextListener</label>
+      </node>
+      <node id="1">
+        <label>org.zerock.listener.SessionListener</label>
+        <link refid="classorg_1_1zerock_1_1listener_1_1_session_listener"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="3">
+        <label>HttpSessionListener</label>
+      </node>
+      <node id="2">
+        <label>ServletContextListener</label>
+      </node>
+      <node id="1">
+        <label>org.zerock.listener.SessionListener</label>
+        <link refid="classorg_1_1zerock_1_1listener_1_1_session_listener"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/listener/SessionListener.java" line="15" column="7" bodyfile="src/main/java/org/zerock/listener/SessionListener.java" bodystart="15" bodyend="82"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1af50c4ced19cdaf21897e7e2088d185c6" prot="public" virt="non-virtual"><scope>org::zerock::listener::SessionListener</scope><name>contextDestroyed</name></member>
+      <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1af93cd7dd01fe92d2037de2e86d4d2417" prot="public" virt="non-virtual"><scope>org::zerock::listener::SessionListener</scope><name>contextInitialized</name></member>
+      <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a9dd64ad29a5475d1bc3a0d850940794c" prot="private" virt="non-virtual"><scope>org::zerock::listener::SessionListener</scope><name>counter</name></member>
+      <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" prot="public" virt="non-virtual"><scope>org::zerock::listener::SessionListener</scope><name>getActiveUserCnt</name></member>
+      <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a8c3a8d06ced0ac118bea8fd49cc2e460" prot="public" virt="non-virtual"><scope>org::zerock::listener::SessionListener</scope><name>sessionCreated</name></member>
+      <member refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a3435d257a7a41b93fa5216b64db07ae1" prot="public" virt="non-virtual"><scope>org::zerock::listener::SessionListener</scope><name>sessionDestroyed</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_ActualMenuService" [label="org.zerock.service\nActualMenuService\n- jdbc: JdbcTemplate\n+ ActualMenuService(source: DataSource): 생성자\n+ search(query: String): List<Map<String,Object>>\n+ replace(dietId: long, expected: long, input: String, selected: Long): void"];
+"org_zerock_controller_ActualMenuController" [label="org.zerock.controller.ActualMenuController"];
+"org_zerock_controller_ActualMenuController" -> "org_zerock_service_ActualMenuService" [label="생성자 전달"];
+}

@@ -1,0 +1,25 @@
+<map id="src/test/java/org/zerock/service/BookmarkServiceTest.java" name="src/test/java/org/zerock/service/BookmarkServiceTest.java">
+<area shape="rect" id="Node000001" title=" " alt="" coords="742,5,969,48"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,104,124,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="739,33,465,55,300,73,136,99,119,102,118,97,135,93,299,68,464,49,744,32"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="148,104,299,131"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="738,39,540,65,312,99,290,103,289,98,311,93,540,59,744,39"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="323,104,398,131"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="738,38,583,62,496,78,411,99,403,101,402,96,409,93,495,73,582,57,744,38"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="422,104,499,131"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="744,44,629,69,511,99,503,101,502,96,509,93,628,64,738,45"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="522,96,692,139"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="800,48,680,93,679,88,794,49"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="716,96,994,139"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="857,46,857,82,853,79,853,50"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="1018,96,1287,139"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="925,46,1071,91,1066,91,925,51"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1311,96,1522,139"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="970,42,1298,95,1293,96,969,48"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1546,104,1684,131"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="969,32,1229,53,1382,71,1534,93,1557,100,1551,100,1533,99,1381,76,1228,59,969,37"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="1708,96,1901,139"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="969,31,1291,52,1490,70,1696,96,1690,96,1489,75,1291,57,969,36"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1924,96,2106,139"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="969,28,1148,34,1380,46,1642,65,1912,96,1906,96,1642,70,1380,51,1148,39,970,33"/>
+</map>

@@ -16,13 +16,32 @@ import org.zerock.service.MenuService;
 import lombok.AllArgsConstructor;
 import lombok.extern.log4j.Log4j;
 
+/**
+ * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+ * @brief 음식 카테고리 요청을 처리하는 컨트롤러
+ * @details 패키지 org.zerock.controller. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다.
+ * @see org.zerock.service.MenuService
+ */
 @Controller
 @Log4j
 @AllArgsConstructor
 public class CategoryController {
 
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief service: MenuService 처리 의존 객체.
+	 */
 	private MenuService service;
 
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief 음식 카테고리: category에서 선언된 입력에 대한 처리 절차를 수행한다.
+	 * @details Spring 요청 매핑: \@GetMapping("/category") . 본문에서 호출하는 주요 처리: model.addAttribute, MenuCategory.values, Collections.emptyList, MenuCategory.fromType, response.setStatus, category.getType, category.getLabel, service.getListByCategory 등.
+	 * @param type 요청 유형 또는 검색 조건 코드.
+	 * @param model JSP 렌더링에 전달할 모델.
+	 * @param response 현재 HTTP 응답.
+	 * @return 처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다.
+	 */
 	@GetMapping("/category")
 	public String category(@RequestParam(value = "type", required = false) String type,
 			Model model, HttpServletResponse response) {

@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1domain_1_1_daily_review_page" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::domain::DailyReviewPage</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ac766229c9e9e47457e37656bdc79eb61" prot="private" static="no" mutable="no">
+        <type>Date</type>
+        <definition>Date org.zerock.domain.DailyReviewPage.serveDate</definition>
+        <argsstring></argsstring>
+        <name>serveDate</name>
+        <qualifiedname>org.zerock.domain.DailyReviewPage.serveDate</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>serveDate: 식단 제공 날짜. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyReviewPage.java" line="20" column="18" bodyfile="src/main/java/org/zerock/domain/DailyReviewPage.java" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1aceab210a20e926cf8445974638fc60ac" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" kindref="compound">DailyReviewSummary</ref></type>
+        <definition>DailyReviewSummary org.zerock.domain.DailyReviewPage.summary</definition>
+        <argsstring></argsstring>
+        <name>summary</name>
+        <qualifiedname>org.zerock.domain.DailyReviewPage.summary</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>summary: 별점 집계 결과. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyReviewPage.java" line="25" column="32" bodyfile="src/main/java/org/zerock/domain/DailyReviewPage.java" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ab83b0fcaf3d140b2bbbf0a9465cbc2ec" prot="private" static="no" mutable="no">
+        <type>List&lt; <ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref> &gt;</type>
+        <definition>List&lt;DailyReviewVO&gt; org.zerock.domain.DailyReviewPage.reviews</definition>
+        <argsstring></argsstring>
+        <name>reviews</name>
+        <qualifiedname>org.zerock.domain.DailyReviewPage.reviews</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>reviews: 리뷰 목록 또는 리뷰 데이터 접근 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyReviewPage.java" line="30" column="18" bodyfile="src/main/java/org/zerock/domain/DailyReviewPage.java" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ae4c0b34401a9f318c3e0096f55e2cd76" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref></type>
+        <definition>DailyReviewVO org.zerock.domain.DailyReviewPage.ownReview</definition>
+        <argsstring></argsstring>
+        <name>ownReview</name>
+        <qualifiedname>org.zerock.domain.DailyReviewPage.ownReview</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>ownReview: 현재 사용자가 해당 끼니에 작성한 리뷰. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyReviewPage.java" line="35" column="27" bodyfile="src/main/java/org/zerock/domain/DailyReviewPage.java" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1afb3697d351d7d5072597f958435f35d6" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.DailyReviewPage.page</definition>
+        <argsstring></argsstring>
+        <name>page</name>
+        <qualifiedname>org.zerock.domain.DailyReviewPage.page</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>page: 요청 또는 응답 페이지 번호. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyReviewPage.java" line="40" column="17" bodyfile="src/main/java/org/zerock/domain/DailyReviewPage.java" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1a154f0cd9e17717e5d0e9c17188417e0a" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.domain.DailyReviewPage.totalPages</definition>
+        <argsstring></argsstring>
+        <name>totalPages</name>
+        <qualifiedname>org.zerock.domain.DailyReviewPage.totalPages</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>totalPages: 전체 페이지 수. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/domain/DailyReviewPage.java" line="45" column="17" bodyfile="src/main/java/org/zerock/domain/DailyReviewPage.java" bodystart="45" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>당일 리뷰 페이지 데이터를 전달하는 객체</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1domain" kindref="compound">org.zerock.domain</ref>. 운영 소스에 선언되어 있다. Lombok 생성 멤버는 소스에 명시된 메서드 집계에서 제외한다. <simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" kindref="compound">org.zerock.domain.DailyReviewSummary</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">org.zerock.domain.DailyReviewVO</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.domain.DailyReviewPage</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-summary</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-ownReview</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.domain.DailyReviewSummary</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary"/>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.DailyReviewVO</label>
+        <link refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/domain/DailyReviewPage.java" line="15" column="7" bodyfile="src/main/java/org/zerock/domain/DailyReviewPage.java" bodystart="15" bodyend="46"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ae4c0b34401a9f318c3e0096f55e2cd76" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyReviewPage</scope><name>ownReview</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1afb3697d351d7d5072597f958435f35d6" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyReviewPage</scope><name>page</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ab83b0fcaf3d140b2bbbf0a9465cbc2ec" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyReviewPage</scope><name>reviews</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1ac766229c9e9e47457e37656bdc79eb61" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyReviewPage</scope><name>serveDate</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1aceab210a20e926cf8445974638fc60ac" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyReviewPage</scope><name>summary</name></member>
+      <member refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page_1a154f0cd9e17717e5d0e9c17188417e0a" prot="private" virt="non-virtual"><scope>org::zerock::domain::DailyReviewPage</scope><name>totalPages</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

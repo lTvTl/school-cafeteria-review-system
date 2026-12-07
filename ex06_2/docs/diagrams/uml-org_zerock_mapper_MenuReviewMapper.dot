@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_MenuReviewMapper" [label="org.zerock.mapper\n«interface» MenuReviewMapper\n+ lockMenu(menuId: Long): Long\n+ getList(menuId: Long, start: long, end: long): List<MenuReviewVO>\n+ getListByUserid(userid: String): List<MenuReviewVO>\n+ read(reviewId: Long): MenuReviewVO\n+ countToday(menuId: Long, userid: String): int\n+ getSummary(menuId: Long): MenuReviewSummary\n+ insert(review: MenuReviewVO): int\n+ update(review: MenuReviewVO): int\n+ delete(menuId: Long, reviewId: Long, userid: String): int\n+ refreshAverage(menuId: Long): int"];
+"org_zerock_service_MenuReviewServiceImpl" [label="org.zerock.service.MenuReviewServiceImpl"];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service.MenuReviewOracleIT"];
+"org_zerock_service_MenuReviewServiceImpl" -> "org_zerock_mapper_MenuReviewMapper" [label="생성자 전달"];
+"org_zerock_service_MenuReviewOracleIT" -> "org_zerock_mapper_MenuReviewMapper" [label="멤버 연관"];
+}

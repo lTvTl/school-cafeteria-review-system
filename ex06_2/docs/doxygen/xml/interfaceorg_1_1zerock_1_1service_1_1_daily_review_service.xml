@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kind="interface" language="Java" prot="public">
+    <compoundname>org::zerock::service::DailyReviewService</compoundname>
+    <derivedcompoundref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl" prot="public" virt="non-virtual">org.zerock.service.DailyReviewServiceImpl</derivedcompoundref>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page" kindref="compound">DailyReviewPage</ref></type>
+        <definition>DailyReviewPage org.zerock.service.DailyReviewService.getPage</definition>
+        <argsstring>(int requestedPage, String mealTime)</argsstring>
+        <name>getPage</name>
+        <qualifiedname>org.zerock.service.DailyReviewService.getPage</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4">getPage</reimplementedby>
+        <param>
+          <type>int</type>
+          <declname>requestedPage</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 리뷰 목록과 통계를 페이지 단위로 조회한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>requestedPage</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>사용자가 요청한 페이지 번호(서비스에서 유효 범위로 보정). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조회 대상, 별점 집계, 보정한 페이지 번호 및 해당 페이지 리뷰 목록. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewService.java" line="19" column="21"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" compoundref="_daily_review_service_test_8java" startline="158" endline="164">org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a49252d5bd9b642c4d7f6ae4b6bc16aaa" compoundref="_daily_review_oracle_i_t_8java" startline="118" endline="124">org.zerock.service.DailyReviewOracleIT.breakfastAndLunchHaveIndependentDailyLimits</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_home_controller_1a359e900799dc3eee145903b19ef9e0ea" compoundref="_home_controller_8java" startline="96" endline="121">org.zerock.controller.HomeController.main</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" compoundref="_daily_review_oracle_i_t_8java" startline="103" endline="103">org.zerock.service.DailyReviewOracleIT.ownId</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" compoundref="_daily_review_oracle_i_t_8java" startline="216" endline="230">org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a824a502b6c95f590db876ddab3181a75" compoundref="_daily_review_service_test_8java" startline="222" endline="228">org.zerock.service.DailyReviewServiceTest.pagingUsesOneCapturedDayAndOwnReviewIsFetchedOnEveryPage</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" compoundref="_daily_review_oracle_i_t_8java" startline="74" endline="83">org.zerock.service.DailyReviewOracleIT.setup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1abc3320d3d13dc9e3d760f62d579cb405" compoundref="_daily_review_oracle_i_t_8java" startline="237" endline="250">org.zerock.service.DailyReviewOracleIT.simultaneousRegistrationsHaveOneWinner</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a54884b041fc13503c21f3b5ca40a4c1f" compoundref="_daily_review_oracle_i_t_8java" startline="206" endline="210">org.zerock.service.DailyReviewOracleIT.transactionRollbackDoesNotLeaveReview</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewService.register</definition>
+        <argsstring>(Integer score, String text, String mealTime)</argsstring>
+        <name>register</name>
+        <qualifiedname>org.zerock.service.DailyReviewService.register</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1">register</reimplementedby>
+        <param>
+          <type>Integer</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>mealTime</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 데이터를 등록한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mealTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>끼니 코드(BREAKFAST 조식, LUNCH 중식; 조회 필터는 호출자 규약 참조). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewService.java" line="28" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" compoundref="_daily_review_service_test_8java" startline="158" endline="164">org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a49252d5bd9b642c4d7f6ae4b6bc16aaa" compoundref="_daily_review_oracle_i_t_8java" startline="118" endline="124">org.zerock.service.DailyReviewOracleIT.breakfastAndLunchHaveIndependentDailyLimits</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" compoundref="_daily_review_oracle_i_t_8java" startline="168" endline="179">org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a4ad9cb9e10d600b9474c7c4c9c228127" compoundref="_daily_review_service_test_8java" startline="181" endline="185">org.zerock.service.DailyReviewServiceTest.identityAndDateComeFromServerAndThousandKoreanCharactersAreAllowed</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" compoundref="_daily_review_service_test_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" compoundref="_daily_review_oracle_i_t_8java" startline="216" endline="230">org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a856a67f725edcfd7b47019de6aeb25cf" compoundref="_daily_review_service_test_8java" startline="146" endline="152">org.zerock.service.DailyReviewServiceTest.recordsSelectedMealAndRejectsUnknownMeal</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1a30798a3d075a23691d0d4a748a2c4055" compoundref="_daily_review_controller_8java" startline="72" endline="76">org.zerock.controller.DailyReviewController.register</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a5d83cb68a04b0e9018ed71078f7e7611" compoundref="_daily_review_service_test_8java" startline="191" endline="194">org.zerock.service.DailyReviewServiceTest.serviceAndDatabaseBothRejectDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a54884b041fc13503c21f3b5ca40a4c1f" compoundref="_daily_review_oracle_i_t_8java" startline="206" endline="210">org.zerock.service.DailyReviewOracleIT.transactionRollbackDoesNotLeaveReview</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" compoundref="_daily_review_oracle_i_t_8java" startline="185" endline="190">org.zerock.service.DailyReviewOracleIT.unicodeContentAndThousandCharactersRoundTrip</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ac3a386b9159c3c9757f62481129c8cb9" compoundref="_daily_review_service_test_8java" startline="170" endline="175">org.zerock.service.DailyReviewServiceTest.validatesScoreAndUnicodeTextBeforeDatabaseAccess</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewService.modify</definition>
+        <argsstring>(Long reviewId, Integer score, String text)</argsstring>
+        <name>modify</name>
+        <qualifiedname>org.zerock.service.DailyReviewService.modify</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18">modify</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <param>
+          <type>Integer</type>
+          <declname>score</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 데이터를 수정한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>당일 끼니별 학식 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>score</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>요청 별점(리뷰 서비스에서 1~5 검증). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>입력 리뷰 본문. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewService.java" line="37" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" compoundref="_daily_review_service_test_8java" startline="110" endline="117">org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" compoundref="_daily_review_service_test_8java" startline="158" endline="164">org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" compoundref="_daily_review_service_test_8java" startline="200" endline="204">org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1aa84435a3e9d80956a335aaf037c2b050" compoundref="_daily_review_controller_8java" startline="91" endline="96">org.zerock.controller.DailyReviewController.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" compoundref="_daily_review_service_test_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" compoundref="_daily_review_oracle_i_t_8java" startline="185" endline="190">org.zerock.service.DailyReviewOracleIT.unicodeContentAndThousandCharactersRoundTrip</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewService.remove</definition>
+        <argsstring>(Long reviewId)</argsstring>
+        <name>remove</name>
+        <qualifiedname>org.zerock.service.DailyReviewService.remove</qualifiedname>
+        <reimplementedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763">remove</reimplementedby>
+        <param>
+          <type>Long</type>
+          <declname>reviewId</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>당일 끼니별 학식 리뷰: 대상 데이터를 삭제한다.</para>
+<para>구현 클래스에서 실행할 서비스 계약이며, 구현별 검증과 예외는 해당 구현을 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reviewId</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>당일 끼니별 학식 리뷰 식별번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/DailyReviewService.java" line="44" column="10"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1affbedd9a309c827a04f3cb5f392cfa45" compoundref="_daily_review_service_test_8java" startline="110" endline="117">org.zerock.service.DailyReviewServiceTest.administratorCanRemoveAnotherUsersReviewButCannotEditIt</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1ad007065c5566f3979ac333a3461132f7" compoundref="_daily_review_service_test_8java" startline="158" endline="164">org.zerock.service.DailyReviewServiceTest.anonymousCanReadButCannotWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1a2b1abcc9b8b013f57c3d118c2db8da31" compoundref="_daily_review_service_test_8java" startline="200" endline="204">org.zerock.service.DailyReviewServiceTest.foreignAndMissingReviewsAreProtected</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test_1aab88f772e10dbbee08bcd0deb551457f" compoundref="_daily_review_service_test_8java" startline="210" endline="216">org.zerock.service.DailyReviewServiceTest.oldReviewCanOnlyBeDeletedAndDayIsRecheckedDuringWrite</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_daily_review_controller_1ae43eda58c40c943118c4c767b06cd3a3" compoundref="_daily_review_controller_8java" startline="108" endline="111">org.zerock.controller.DailyReviewController.remove</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>당일 끼니별 학식 리뷰 계약을 선언하는 인터페이스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>org.zerock.service.DailyReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.DailyReviewServiceImpl</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.DailyReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/DailyReviewService.java" line="10" column="18" bodyfile="src/main/java/org/zerock/service/DailyReviewService.java" bodystart="10" bodyend="45"/>
+    <listofallmembers>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewService</scope><name>getPage</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewService</scope><name>modify</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewService</scope><name>register</name></member>
+      <member refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewService</scope><name>remove</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

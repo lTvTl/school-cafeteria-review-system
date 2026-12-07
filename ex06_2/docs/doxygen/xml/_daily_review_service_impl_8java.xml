@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_daily_review_service_impl_8java" kind="file" language="Java">
+    <compoundname>DailyReviewServiceImpl.java</compoundname>
+    <includes local="no">java.util.Date</includes>
+    <includes local="no">org.springframework.beans.factory.annotation.Autowired</includes>
+    <includes local="no">org.springframework.dao.DuplicateKeyException</includes>
+    <includes local="no">org.springframework.http.HttpStatus</includes>
+    <includes local="no">org.springframework.security.authentication.AnonymousAuthenticationToken</includes>
+    <includes local="no">org.springframework.security.core.Authentication</includes>
+    <includes local="no">org.springframework.security.core.context.SecurityContextHolder</includes>
+    <includes local="no">org.springframework.stereotype.Service</includes>
+    <includes local="no">org.springframework.transaction.annotation.Transactional</includes>
+    <includes local="no">org.springframework.web.server.ResponseStatusException</includes>
+    <includes local="no">org.zerock.domain.DailyReviewPage</includes>
+    <includes local="no">org.zerock.domain.DailyReviewVO</includes>
+    <includes local="no">org.zerock.mapper.DailyReviewMapper</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/DailyReviewServiceImpl.java</label>
+        <link refid="_daily_review_service_impl_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Date</label>
+      </node>
+      <node id="3">
+        <label>org.springframework.beans.factory.annotation.Autowired</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.dao.DuplicateKeyException</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.http.HttpStatus</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.authentication.AnonymousAuthenticationToken</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.security.core.Authentication</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.security.core.context.SecurityContextHolder</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.stereotype.Service</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.transaction.annotation.Transactional</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.web.server.ResponseStatusException</label>
+      </node>
+      <node id="12">
+        <label>org.zerock.domain.DailyReviewPage</label>
+      </node>
+      <node id="13">
+        <label>org.zerock.domain.DailyReviewVO</label>
+      </node>
+      <node id="14">
+        <label>org.zerock.mapper.DailyReviewMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl" prot="public">org::zerock::service::DailyReviewServiceImpl</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Date;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.annotation.Autowired;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.dao.DuplicateKeyException;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.HttpStatus;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.authentication.AnonymousAuthenticationToken;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.Authentication;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.context.SecurityContextHolder;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Service;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.transaction.annotation.Transactional;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.server.ResponseStatusException;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyReviewPage;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyReviewVO;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.DailyReviewMapper;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal">@Service</highlight></codeline>
+<codeline lineno="24" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" kindref="member">DailyReviewServiceImpl</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref><sp/>{</highlight></codeline>
+<codeline lineno="30" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">DailyReviewMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>@Autowired</highlight></codeline>
+<codeline lineno="39" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" kindref="member">DailyReviewServiceImpl</ref>(<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">DailyReviewMapper</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>)<sp/>{<sp/>this.reviews<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" kindref="member">currentUser</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Authentication<sp/>auth<sp/>=<sp/>SecurityContextHolder.getContext().getAuthentication();</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>auth<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>!auth.isAuthenticated()<sp/>||<sp/>auth<sp/>instanceof<sp/>AnonymousAuthenticationToken</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>?<sp/>null<sp/>:<sp/>auth.getName();</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" kindref="member">authenticatedUser</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>user<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" kindref="member">currentUser</ref>();</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(user<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.UNAUTHORIZED,<sp/></highlight><highlight class="stringliteral">&quot;로그인<sp/>후<sp/>리뷰를<sp/>작성해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>user;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>String<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" kindref="member">validate</ref>(Integer<sp/>score,<sp/>String<sp/>text)<sp/>{</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(score<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>score<sp/>&lt;<sp/>1<sp/>||<sp/>score<sp/>&gt;<sp/>5)</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;별점은<sp/>1~5점<sp/>중<sp/>선택해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(text<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>text.codePoints().allMatch(c<sp/>-&gt;<sp/>Character.isWhitespace(c)<sp/>||<sp/>Character.isSpaceChar(c)))</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;리뷰<sp/>내용을<sp/>입력해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(text.codePointCount(0,<sp/>text.length())<sp/>&gt;<sp/>1000)</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;리뷰는<sp/>1,000자<sp/>이내로<sp/>입력해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>text.trim();</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" kindref="member">lock</ref>(String<sp/>userid)<sp/>{</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>A<sp/>stable<sp/>parent<sp/>row<sp/>serializes<sp/>register/modify/delete<sp/>even<sp/>when<sp/>no<sp/>review<sp/>exists<sp/>yet.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ad514af341fed1256a57e8324dfb6fdfb" kindref="member">lockUser</ref>(userid)<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.UNAUTHORIZED,<sp/></highlight><highlight class="stringliteral">&quot;회원<sp/>정보를<sp/>확인할<sp/>수<sp/>없습니다.<sp/>다시<sp/>로그인해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" kindref="member">owned</ref>(Long<sp/>reviewId,<sp/>String<sp/>userid,<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>allowAdmin)<sp/>{</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/>review<sp/>=<sp/>reviewId<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal"><sp/>||<sp/>reviewId<sp/>&lt;=<sp/>0<sp/>?<sp/>null<sp/>:<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea" kindref="member">read</ref>(reviewId);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(review<sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.NOT_FOUND,<sp/></highlight><highlight class="stringliteral">&quot;리뷰를<sp/>찾을<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!userid.equals(review.getUserid())<sp/>&amp;&amp;<sp/>!(allowAdmin<sp/>&amp;&amp;<sp/>SecurityContextHolder.getContext().getAuthentication().getAuthorities()</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.stream().anyMatch(role<sp/>-&gt;<sp/></highlight><highlight class="stringliteral">&quot;ROLE_ADMIN&quot;</highlight><highlight class="normal">.equals(role.getAuthority()))))</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.FORBIDDEN,<sp/></highlight><highlight class="stringliteral">&quot;본인이<sp/>작성한<sp/>리뷰만<sp/>변경할<sp/>수<sp/>있습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>review;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional(readOnly<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="127" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page" kindref="compound">DailyReviewPage</ref><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1afb0d61fd0202f7e2be29aa04a7527ff4" kindref="member">getPage</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>requestedPage,<sp/>String<sp/>mealTime)<sp/>{</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Capture<sp/>one<sp/>database<sp/>day<sp/>for<sp/>the<sp/>entire<sp/>response,<sp/>even<sp/>across<sp/>midnight.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Date<sp/>today<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8" kindref="member">today</ref>();</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page" kindref="compound">DailyReviewPage</ref><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page" kindref="compound">DailyReviewPage</ref>();</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setServeDate(today);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setSummary(<ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1aff6056d6cdd67fb8d485b6ad7a3fa5d6" kindref="member">getSummary</ref>(today,<sp/>mealTime));</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>totalPages<sp/>=<sp/>(int)<sp/>Math.max(1L,<sp/>(result.getSummary().getReviewCount()<sp/>+<sp/>9L)<sp/>/<sp/>10L);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>page<sp/>=<sp/>Math.max(1,<sp/>Math.min(requestedPage,<sp/>totalPages));</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setPage(page);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setTotalPages(totalPages);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.setReviews(<ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a84e6fb911e46d92bb9cf0461f66f52b5" kindref="member">getList</ref>(today,<sp/>(page<sp/>-<sp/>1L)<sp/>*<sp/>10L<sp/>+<sp/>1,<sp/>page<sp/>*<sp/>10L,<sp/>mealTime));</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ab98e410b030edd780d42cae839089a08" kindref="member">currentUser</ref>();</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(userid<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>result.setOwnReview(<ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14" kindref="member">findOwn</ref>(today,<sp/>userid,<sp/>mealTime));</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>result;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="154" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3f4f52a044324dbaa67cdb3bae536df1" kindref="member">register</ref>(Integer<sp/>score,<sp/>String<sp/>text,<sp/>String<sp/>mealTime)<sp/>{</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" kindref="member">authenticatedUser</ref>();</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!</highlight><highlight class="stringliteral">&quot;BREAKFAST&quot;</highlight><highlight class="normal">.equals(mealTime)<sp/>&amp;&amp;<sp/>!</highlight><highlight class="stringliteral">&quot;LUNCH&quot;</highlight><highlight class="normal">.equals(mealTime))</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;조식<sp/>또는<sp/>중식을<sp/>선택해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>content<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" kindref="member">validate</ref>(score,<sp/>text);</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" kindref="member">lock</ref>(userid);</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Date<sp/>today<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8" kindref="member">today</ref>();</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14" kindref="member">findOwn</ref>(today,<sp/>userid,<sp/>mealTime)<sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.CONFLICT,<sp/></highlight><highlight class="stringliteral">&quot;해당<sp/>끼니의<sp/>리뷰를<sp/>이미<sp/>작성했습니다.<sp/>내<sp/>리뷰를<sp/>수정해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/>review<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref>();</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setServeDate(today);</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setMealTime(mealTime);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setUserid(userid);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setStarScore(score);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setReviewText(content);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a7379e34cb9993f563bf0e7685b92067b" kindref="member">insert</ref>(review)<sp/>!=<sp/>1)</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.CONFLICT,<sp/></highlight><highlight class="stringliteral">&quot;오늘<sp/>해당<sp/>끼니에<sp/>등록된<sp/>식단이<sp/>없습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(DuplicateKeyException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.CONFLICT,<sp/></highlight><highlight class="stringliteral">&quot;해당<sp/>끼니의<sp/>리뷰를<sp/>이미<sp/>작성했습니다.<sp/>내<sp/>리뷰를<sp/>수정해<sp/>주세요.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Daily<sp/>averages<sp/>are<sp/>aggregated<sp/>from<sp/>this<sp/>table<sp/>on<sp/>GET,<sp/>never<sp/>cached<sp/>on<sp/>tbl_menu.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="189" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a43564e5adda30ae6ef429ac403befa18" kindref="member">modify</ref>(Long<sp/>reviewId,<sp/>Integer<sp/>score,<sp/>String<sp/>text)<sp/>{</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" kindref="member">authenticatedUser</ref>();</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>content<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a3d729e5bd9cd5767ab7b4fcd60a59169" kindref="member">validate</ref>(score,<sp/>text);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" kindref="member">lock</ref>(userid);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/>review<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" kindref="member">owned</ref>(reviewId,<sp/>userid,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!review.isEditable())<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.FORBIDDEN,<sp/></highlight><highlight class="stringliteral">&quot;리뷰는<sp/>작성한<sp/>당일에만<sp/>수정할<sp/>수<sp/>있습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setStarScore(score);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>review.setReviewText(content);</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a5f7633777c4132a2e0e0ec7a678cd965" kindref="member">update</ref>(review)<sp/>!=<sp/>1)</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.FORBIDDEN,<sp/></highlight><highlight class="stringliteral">&quot;리뷰<sp/>수정<sp/>가능<sp/>시간이<sp/>지났습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="210" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a65f73083ea56744c995f5e5fe5de7763" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">remove</highlight><highlight class="normal">(Long<sp/>reviewId)<sp/>{</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>userid<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1aacf11b6fdaf9fb704797438215bda087" kindref="member">authenticatedUser</ref>();</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a2763d63905f09819479f0f17adc6ea0a" kindref="member">lock</ref>(userid);</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/>review<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a5dcaf32c0ed7b59b5517a96f39bce426" kindref="member">owned</ref>(reviewId,<sp/>userid,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a805ff2c4c3b71ad8fc0be1b791449844" kindref="member">reviews</ref>.<ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ab42b26bb796d3a9e131b0beeebc78433" kindref="member">delete</ref>(reviewId,<sp/>review.getUserid())<sp/>!=<sp/>1)</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus.CONFLICT,<sp/></highlight><highlight class="stringliteral">&quot;리뷰가<sp/>이미<sp/>변경되었습니다.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="226" refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>ResponseStatusException<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1a7d94839261ef391ff3331db637717a1d" kindref="member">failure</ref>(HttpStatus<sp/>status,<sp/>String<sp/>message)<sp/>{</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(status,<sp/>message);</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="229"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/DailyReviewServiceImpl.java"/>
+  </compounddef>
+</doxygen>

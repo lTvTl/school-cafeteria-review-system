@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_reply_mapper_8java" kind="file" language="Java">
+    <compoundname>ReplyMapper.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.apache.ibatis.annotations.Param</includes>
+    <includes local="no">org.zerock.domain.Criteria</includes>
+    <includes local="no">org.zerock.domain.ReplyVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/mapper/ReplyMapper.java</label>
+        <link refid="_reply_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.apache.ibatis.annotations.Param</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.Criteria</label>
+      </node>
+      <node id="5">
+        <label>org.zerock.domain.ReplyVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper" prot="public">org::zerock::mapper::ReplyMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.annotations.Param;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.Criteria;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.ReplyVO;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper" kindref="compound">ReplyMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1af5a42b39dead7176d454924c8da9d828" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1af5a42b39dead7176d454924c8da9d828" kindref="member">insert</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>vo);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a0317cfd1ffe1cee575c130aa51d86d4a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a0317cfd1ffe1cee575c130aa51d86d4a" kindref="member">read</ref>(Long<sp/>rno);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1af739c69de27fbd90196a03269388fa76" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1af739c69de27fbd90196a03269388fa76" kindref="member">delete</ref>(Long<sp/>rno);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ae8e0730305c8adc97a2b5734b4fe5029" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ae8e0730305c8adc97a2b5734b4fe5029" kindref="member">update</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_reply_v_o" kindref="compound">ReplyVO</ref><sp/>reply);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a2913093a29cb9ff8a2ed6fab70e12651" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;ReplyVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a2913093a29cb9ff8a2ed6fab70e12651" kindref="member">getList</ref>(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ad4195aea81469efc6e27c06a87c00edf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;ReplyVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1ad4195aea81469efc6e27c06a87c00edf" kindref="member">getListWithPaging</ref>(@Param(</highlight><highlight class="stringliteral">&quot;cri&quot;</highlight><highlight class="normal">)<sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/>cri,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;bno&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>bno);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1aa54b50349e2445a77f8916e2a687a050" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1aa54b50349e2445a77f8916e2a687a050" kindref="member">getCountByBno</ref>(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a82e3873d62669768f94026399ac0812f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a82e3873d62669768f94026399ac0812f" kindref="member">deleteAll</ref>(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a3627371a0292c401b2dd325e353d4f8f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;ReplyVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_reply_mapper_1a3627371a0292c401b2dd325e353d4f8f" kindref="member">getListByReplyer</ref>(String<sp/>replyer);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/mapper/ReplyMapper.java"/>
+  </compounddef>
+</doxygen>

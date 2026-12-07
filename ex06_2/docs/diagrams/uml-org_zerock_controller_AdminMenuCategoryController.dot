@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_controller_AdminMenuCategoryController" [label="org.zerock.controller\nAdminMenuCategoryController\n- OPTIONS: List<MenuCategory> {static}\n- mapper: AdminMenuCategoryMapper\n- schoolMenuWeek: SchoolMenuWeek\n+ AdminMenuCategoryController(mapper: AdminMenuCategoryMapper, schoolMenuWeek: SchoolMenuWeek): 생성자\n+ list(model: Model): String\n+ confirm(menuId: long, category: MenuCategory, redirect: RedirectAttributes): String"];
+"org_zerock_domain_MenuCategory" [label="org.zerock.domain.MenuCategory"];
+"org_zerock_mapper_AdminMenuCategoryMapper" [label="org.zerock.mapper.AdminMenuCategoryMapper"];
+"org_zerock_service_SchoolMenuWeek" [label="org.zerock.service.SchoolMenuWeek"];
+"org_zerock_controller_AdminMenuCategoryController" -> "org_zerock_domain_MenuCategory" [label="멤버 연관"];
+"org_zerock_controller_AdminMenuCategoryController" -> "org_zerock_mapper_AdminMenuCategoryMapper" [label="생성자 전달"];
+"org_zerock_controller_AdminMenuCategoryController" -> "org_zerock_service_SchoolMenuWeek" [label="생성자 전달"];
+}

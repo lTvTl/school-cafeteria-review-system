@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_security_domain_CustomUser" [label="org.zerock.security.domain\nCustomUser\n- serialVersionUID: long {static}\n- member: MemberVO\n+ CustomUser(username: String, password: String, authorities: Collection<? extends GrantedAuthority>): 생성자\n+ CustomUser(vo: MemberVO): 생성자"];
+"User" [label="User"];
+"org_zerock_domain_MemberVO" [label="org.zerock.domain.MemberVO"];
+"org_zerock_security_CustomUserDetailsService" [label="org.zerock.security.CustomUserDetailsService"];
+"org_zerock_security_domain_CustomUser" -> "User" [label="상속",arrowhead=empty];
+"org_zerock_security_domain_CustomUser" -> "org_zerock_domain_MemberVO" [label="생성자 전달"];
+"org_zerock_security_CustomUserDetailsService" -> "org_zerock_security_domain_CustomUser" [label="메서드 호출"];
+}

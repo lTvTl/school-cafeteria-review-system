@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="namespaceorg_1_1zerock_1_1service" kind="namespace" language="Java">
+    <compoundname>org::zerock::service</compoundname>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service" prot="public">org::zerock::service::ActualMenuService</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" prot="public">org::zerock::service::BoardService</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_board_service_impl" prot="public">org::zerock::service::BoardServiceImpl</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_bookmark_browser_i_t" prot="public">org::zerock::service::BookmarkBrowserIT</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_bookmark_oracle_i_t" prot="public">org::zerock::service::BookmarkOracleIT</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service" prot="public">org::zerock::service::BookmarkService</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl" prot="public">org::zerock::service::BookmarkServiceImpl</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_bookmark_service_test" prot="public">org::zerock::service::BookmarkServiceTest</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" prot="public">org::zerock::service::DailyDietService</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_daily_diet_service_impl" prot="public">org::zerock::service::DailyDietServiceImpl</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_daily_review_browser_i_t" prot="public">org::zerock::service::DailyReviewBrowserIT</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" prot="public">org::zerock::service::DailyReviewOracleIT</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" prot="public">org::zerock::service::DailyReviewService</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl" prot="public">org::zerock::service::DailyReviewServiceImpl</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_test" prot="public">org::zerock::service::DailyReviewServiceTest</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" prot="public">org::zerock::service::MemberService</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_member_service_impl" prot="public">org::zerock::service::MemberServiceImpl</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_review_http_i_t" prot="public">org::zerock::service::MenuReviewHttpIT</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" prot="public">org::zerock::service::MenuReviewOracleIT</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service" prot="public">org::zerock::service::MenuReviewService</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_impl" prot="public">org::zerock::service::MenuReviewServiceImpl</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_review_service_test" prot="public">org::zerock::service::MenuReviewServiceTest</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_menu_service" prot="public">org::zerock::service::MenuService</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_service_impl" prot="public">org::zerock::service::MenuServiceImpl</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_menu_service_test" prot="public">org::zerock::service::MenuServiceTest</innerclass>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_reply_service" prot="public">org::zerock::service::ReplyService</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_reply_service_impl" prot="public">org::zerock::service::ReplyServiceImpl</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_school_menu_import" prot="public">org::zerock::service::SchoolMenuImport</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_school_menu_week" prot="public">org::zerock::service::SchoolMenuWeek</innerclass>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_user_management_service" prot="public">org::zerock::service::UserManagementService</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/main/java/org/zerock/service/ActualMenuService.java" line="1" column="15"/>
+  </compounddef>
+</doxygen>

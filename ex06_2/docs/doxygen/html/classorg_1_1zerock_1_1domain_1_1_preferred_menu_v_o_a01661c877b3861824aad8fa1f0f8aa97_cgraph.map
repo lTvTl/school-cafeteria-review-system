@@ -1,0 +1,9 @@
+<map id="org.zerock.domain.PreferredMenuVO.getCategoryLabel" name="org.zerock.domain.PreferredMenuVO.getCategoryLabel">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,35,191,77"/>
+<area shape="rect" id="Node000002" href="$enumorg_1_1zerock_1_1domain_1_1_menu_category.html#aaf0cbedf51fd86471f9a8dcb8f1818dd" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="239,13,516,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,44,231,42,226,43,192,49"/>
+<area shape="rect" id="Node000004" href="$enumorg_1_1zerock_1_1domain_1_1_menu_category.html#a4bc3aba8bb64a6ba3e9a276cca7439c1" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="258,64,496,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="191,63,246,71,240,72,191,68"/>
+<area shape="rect" id="Node000003" href="$enumorg_1_1zerock_1_1domain_1_1_menu_category.html#a06be66d35772dbeb28ee774b249d6956" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="564,5,784,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="516,24,551,26,546,27,516,29"/>
+</map>

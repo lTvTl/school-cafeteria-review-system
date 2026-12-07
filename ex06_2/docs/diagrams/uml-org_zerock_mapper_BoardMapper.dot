@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_BoardMapper" [label="org.zerock.mapper\n«interface» BoardMapper\n+ getList(): List<BoardVO>\n+ getListWithPaging(cri: Criteria): List<BoardVO>\n+ insert(board: BoardVO): void\n+ insertSelectKey(board: BoardVO): Integer\n+ read(bno: Long): BoardVO\n+ delete(bno: Long): int\n+ update(board: BoardVO): int\n+ getTotalCount(cri: Criteria): int\n+ updateReplyCnt(bno: Long, amount: int): void\n+ findByBno(bno: Long): List<BoardAttachVO>\n+ getListByWriter(writer: String): List<BoardVO>\n+ getDailyReviewListWithPaging(cri: Criteria, mealTime: String): List<DailyReviewVO>\n+ getDailyReviewTotalCount(cri: Criteria, mealTime: String): int\n+ getDailyReviewSummary(mealTime: String): DailyReviewSummary\n+ readDailyReview(dailyReviewId: Long): DailyReviewVO\n+ updateDailyReview(review: DailyReviewVO): int\n+ deleteDailyReview(dailyReviewId: Long): int"];
+"org_zerock_service_BoardServiceImpl" [label="org.zerock.service.BoardServiceImpl"];
+"org_zerock_service_ReplyServiceImpl" [label="org.zerock.service.ReplyServiceImpl"];
+"org_zerock_service_BoardServiceImpl" -> "org_zerock_mapper_BoardMapper" [label="의존성 주입"];
+"org_zerock_service_ReplyServiceImpl" -> "org_zerock_mapper_BoardMapper" [label="의존성 주입"];
+}

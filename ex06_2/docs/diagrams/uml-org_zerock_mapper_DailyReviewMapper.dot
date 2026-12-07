@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_DailyReviewMapper" [label="org.zerock.mapper\n«interface» DailyReviewMapper\n+ today(): Date\n+ lockUser(userid: String): String\n+ getSummary(serveDate: Date, mealTime: String): DailyReviewSummary\n+ getList(serveDate: Date, start: long, end: long, mealTime: String): List<DailyReviewVO>\n+ findOwn(serveDate: Date, userid: String, mealTime: String): DailyReviewVO\n+ read(reviewId: Long): DailyReviewVO\n+ insert(review: DailyReviewVO): int\n+ update(review: DailyReviewVO): int\n+ delete(reviewId: Long, userid: String): int"];
+"org_zerock_service_DailyReviewServiceImpl" [label="org.zerock.service.DailyReviewServiceImpl"];
+"org_zerock_service_DailyReviewOracleIT" [label="org.zerock.service.DailyReviewOracleIT"];
+"org_zerock_service_DailyReviewServiceImpl" -> "org_zerock_mapper_DailyReviewMapper" [label="생성자 전달"];
+"org_zerock_service_DailyReviewOracleIT" -> "org_zerock_mapper_DailyReviewMapper" [label="멤버 연관"];
+}

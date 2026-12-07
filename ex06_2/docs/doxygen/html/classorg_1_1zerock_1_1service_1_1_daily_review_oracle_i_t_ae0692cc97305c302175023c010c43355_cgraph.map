@@ -1,0 +1,15 @@
+<map id="org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime" name="org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="5,97,291,156"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t.html#ad12895fdcd9448cea3d2a5275103c6a7" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="361,5,524,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,94,338,57,361,52,357,54,340,63,234,99"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t.html#a31e9cd91ec6dbac6b83c50db8c534b0f" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="361,72,524,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="291,108,348,103,343,105,292,113"/>
+<area shape="rect" id="Node000006" href="$interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper.html#a0f3298726942ca01a083dc5b925f96ea" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="339,139,546,181"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="291,140,326,146,320,147,292,146"/>
+<area shape="rect" id="Node000007" href="$interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html#a75ae0375f972f532ad9a1c92a6714c9c" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="361,205,524,248"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="233,154,340,191,362,200,356,200,338,196,233,159"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t.html#ae9bd9bc0623dde3167149634609b56da" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="594,5,802,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="524,24,581,26,576,27,525,29"/>
+<area shape="rect" id="Node000005" href="$interfaceorg_1_1zerock_1_1service_1_1_daily_review_service.html#a925ba30db6846edc9afcc906847e0104" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="617,72,779,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="524,91,604,93,599,94,524,96"/>
+</map>

@@ -1,0 +1,11 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuServiceImpl" [label="org.zerock.service\nMenuServiceImpl\n- mapper: MenuMapper\n+ getList(): List<MenuVO>\n+ getListByCategory(category: String): List<MenuVO>\n+ get(menuId: Long): MenuVO\n+ getCountByCategory(category: String): int\n+ getBookmarkedListByUserid(userid: String): List<MenuVO>"];
+"org_zerock_service_MenuService" [label="org.zerock.service.MenuService"];
+"org_zerock_mapper_MenuMapper" [label="org.zerock.mapper.MenuMapper"];
+"org_zerock_service_MenuServiceTest" [label="org.zerock.service.MenuServiceTest"];
+"org_zerock_domain_MenuCategory" [label="org.zerock.domain.MenuCategory"];
+"org_zerock_service_MenuServiceImpl" -> "org_zerock_service_MenuService" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_MenuServiceImpl" -> "org_zerock_mapper_MenuMapper" [label="의존성 주입"];
+"org_zerock_service_MenuServiceTest" -> "org_zerock_service_MenuServiceImpl" [label="멤버 연관"];
+"org_zerock_service_MenuServiceImpl" -> "org_zerock_domain_MenuCategory" [label="메서드 호출"];
+}

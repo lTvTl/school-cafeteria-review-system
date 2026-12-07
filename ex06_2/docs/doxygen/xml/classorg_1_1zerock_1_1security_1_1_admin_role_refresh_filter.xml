@@ -1,0 +1,214 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::security::AdminRoleRefreshFilter</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">OncePerRequestFilter</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" prot="private" static="no" mutable="no">
+        <type>final <ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">UserManagementService</ref></type>
+        <definition>final UserManagementService org.zerock.security.AdminRoleRefreshFilter.users</definition>
+        <argsstring></argsstring>
+        <name>users</name>
+        <qualifiedname>org.zerock.security.AdminRoleRefreshFilter.users</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>users: 회원 권한 조회·변경 서비스.</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" line="23" column="41" bodyfile="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" bodystart="23" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a91191f915c13652e4f144a15cc89cd0e" compoundref="_admin_role_refresh_filter_8java" startline="30" endline="30">org.zerock.security.AdminRoleRefreshFilter.AdminRoleRefreshFilter</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a73e86e8a788c0c1d0c7f69822c4d3579" compoundref="_admin_role_refresh_filter_8java" startline="55" endline="67">org.zerock.security.AdminRoleRefreshFilter.doFilterInternal</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a91191f915c13652e4f144a15cc89cd0e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>org.zerock.security.AdminRoleRefreshFilter.AdminRoleRefreshFilter</definition>
+        <argsstring>(UserManagementService users)</argsstring>
+        <name>AdminRoleRefreshFilter</name>
+        <qualifiedname>org.zerock.security.AdminRoleRefreshFilter.AdminRoleRefreshFilter</qualifiedname>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">UserManagementService</ref></type>
+          <declname>users</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회수된 관리자 권한의 세션 무효화 객체의 초기 상태와 의존 객체를 설정한다.</para>
+<para>선언된 값을 사용하며 구현 소스의 반환·대입 절차를 따른다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>users</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 권한 조회·변경 서비스. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" line="30" column="12" bodyfile="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" bodystart="30" bodyend="30"/>
+        <references refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" compoundref="_admin_role_refresh_filter_8java" startline="23">org.zerock.security.AdminRoleRefreshFilter.users</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a1a366c9521f5893b7c96debb6014997b" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean org.zerock.security.AdminRoleRefreshFilter.shouldNotFilter</definition>
+        <argsstring>(HttpServletRequest request)</argsstring>
+        <name>shouldNotFilter</name>
+        <qualifiedname>org.zerock.security.AdminRoleRefreshFilter.shouldNotFilter</qualifiedname>
+        <param>
+          <type>HttpServletRequest</type>
+          <declname>request</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회수된 관리자 권한의 세션 무효화: 정적 리소스 요청의 필터 제외 여부를 반환한다.</para>
+<para>본문에서 호출하는 주요 처리: request.getServletPath().startsWith, request.getServletPath. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>request</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 요청. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>본문의 비교·검사 조건을 만족하면 true, 만족하지 않으면 false. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" line="40" column="23" bodyfile="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" bodystart="40" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a73e86e8a788c0c1d0c7f69822c4d3579" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.security.AdminRoleRefreshFilter.doFilterInternal</definition>
+        <argsstring>(HttpServletRequest request, HttpServletResponse response, FilterChain chain)</argsstring>
+        <name>doFilterInternal</name>
+        <qualifiedname>org.zerock.security.AdminRoleRefreshFilter.doFilterInternal</qualifiedname>
+        <param>
+          <type>HttpServletRequest</type>
+          <declname>request</declname>
+        </param>
+        <param>
+          <type>HttpServletResponse</type>
+          <declname>response</declname>
+        </param>
+        <param>
+          <type>FilterChain</type>
+          <declname>chain</declname>
+        </param>
+        <exceptions> throws ServletException, IOException </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회수된 관리자 권한의 세션 무효화: 회수된 관리자 권한을 검사하고 요청을 이어 처리한다.</para>
+<para>본문에서 호출하는 주요 처리: SecurityContextHolder.getContext().getAuthentication, SecurityContextHolder.getContext, auth.getAuthorities().stream().anyMatch, auth.getAuthorities().stream, auth.getAuthorities, &quot;ROLE_ADMIN&quot;.equals, a.getAuthority, users.isAdmin 등. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>request</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 요청. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>response</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 응답. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>chain</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>다음 보안·서블릿 필터 체인. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>ServletException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" line="55" column="20" bodyfile="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" bodystart="55" bodyend="67"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_user_management_service_1a9302054059ae1246c95e85d7b57632c2" compoundref="_user_management_service_8java" startline="94" endline="97">org.zerock.service.UserManagementService.isAdmin</references>
+        <references refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" compoundref="_admin_role_refresh_filter_8java" startline="23">org.zerock.security.AdminRoleRefreshFilter.users</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>회수된 관리자 권한의 세션 무효화 기능을 담당하는 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1security" kindref="compound">org.zerock.security</ref>. 운영 소스에 선언되어 있다. 상위 타입 OncePerRequestFilter. <simplesect kind="see"><para><ref refid="classorg_1_1zerock_1_1service_1_1_user_management_service" kindref="compound">org.zerock.service.UserManagementService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>OncePerRequestFilter</label>
+      </node>
+      <node id="1">
+        <label>org.zerock.security.AdminRoleRefreshFilter</label>
+        <link refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>OncePerRequestFilter</label>
+      </node>
+      <node id="1">
+        <label>org.zerock.security.AdminRoleRefreshFilter</label>
+        <link refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-users</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>org.zerock.service.UserManagementService</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_user_management_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" line="17" column="7" bodyfile="src/main/java/org/zerock/security/AdminRoleRefreshFilter.java" bodystart="17" bodyend="68"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a91191f915c13652e4f144a15cc89cd0e" prot="public" virt="non-virtual"><scope>org::zerock::security::AdminRoleRefreshFilter</scope><name>AdminRoleRefreshFilter</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a73e86e8a788c0c1d0c7f69822c4d3579" prot="protected" virt="non-virtual"><scope>org::zerock::security::AdminRoleRefreshFilter</scope><name>doFilterInternal</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1a1a366c9521f5893b7c96debb6014997b" prot="protected" virt="non-virtual"><scope>org::zerock::security::AdminRoleRefreshFilter</scope><name>shouldNotFilter</name></member>
+      <member refid="classorg_1_1zerock_1_1security_1_1_admin_role_refresh_filter_1aad207fda0c806acedfd995736f0b20ed" prot="private" virt="non-virtual"><scope>org::zerock::security::AdminRoleRefreshFilter</scope><name>users</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::security::CustomAccessDeniedHandler</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">AccessDeniedHandler</basecompoundref>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler_1a586edcec413417f73212e515834c290b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.security.CustomAccessDeniedHandler.handle</definition>
+        <argsstring>(HttpServletRequest request, HttpServletResponse response, AccessDeniedException accessException)</argsstring>
+        <name>handle</name>
+        <qualifiedname>org.zerock.security.CustomAccessDeniedHandler.handle</qualifiedname>
+        <param>
+          <type>HttpServletRequest</type>
+          <declname>request</declname>
+        </param>
+        <param>
+          <type>HttpServletResponse</type>
+          <declname>response</declname>
+        </param>
+        <param>
+          <type>AccessDeniedException</type>
+          <declname>accessException</declname>
+        </param>
+        <exceptions> throws IOException, ServletException </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>인가 실패 리다이렉트: 접근 거부 요청을 오류 화면으로 이동시킨다.</para>
+<para>본문에서 호출하는 주요 처리: response.sendRedirect. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>request</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 요청. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>response</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 응답. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>accessException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>인가 실패 예외. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>ServletException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/security/CustomAccessDeniedHandler.java" line="33" column="15" bodyfile="src/main/java/org/zerock/security/CustomAccessDeniedHandler.java" bodystart="33" bodyend="43"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>인가 실패 리다이렉트 기능을 담당하는 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1security" kindref="compound">org.zerock.security</ref>. 운영 소스에 선언되어 있다. 구현 인터페이스: AccessDeniedHandler. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>AccessDeniedHandler</label>
+      </node>
+      <node id="1">
+        <label>org.zerock.security.CustomAccessDeniedHandler</label>
+        <link refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>AccessDeniedHandler</label>
+      </node>
+      <node id="1">
+        <label>org.zerock.security.CustomAccessDeniedHandler</label>
+        <link refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/security/CustomAccessDeniedHandler.java" line="20" column="7" bodyfile="src/main/java/org/zerock/security/CustomAccessDeniedHandler.java" bodystart="20" bodyend="45"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1security_1_1_custom_access_denied_handler_1a586edcec413417f73212e515834c290b" prot="public" virt="non-virtual"><scope>org::zerock::security::CustomAccessDeniedHandler</scope><name>handle</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

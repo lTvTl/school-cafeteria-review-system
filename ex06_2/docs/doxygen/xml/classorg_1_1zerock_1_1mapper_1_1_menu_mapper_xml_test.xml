@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::mapper::MenuMapperXmlTest</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" prot="private" static="no" mutable="no">
+        <type>Configuration</type>
+        <definition>Configuration org.zerock.mapper.MenuMapperXmlTest.configuration</definition>
+        <argsstring></argsstring>
+        <name>configuration</name>
+        <qualifiedname>org.zerock.mapper.MenuMapperXmlTest.configuration</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>configuration: configuration 테스트 상태 또는 검증 입력(Configuration). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" line="26" column="23" bodyfile="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" bodystart="26" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1ad48cf2708b9a2c0b0a35bd94c6e9074c" compoundref="_menu_mapper_xml_test_8java" startline="110" endline="123">org.zerock.mapper.MenuMapperXmlTest.bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4c450dc24fc11e4fb0210ff8dfda153f" compoundref="_menu_mapper_xml_test_8java" startline="75" endline="86">org.zerock.mapper.MenuMapperXmlTest.categoryQueriesBindValuesRatherThanInterpolateSql</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20514396915b8de5a0efff90c59a1ed2" compoundref="_menu_mapper_xml_test_8java" startline="52" endline="67">org.zerock.mapper.MenuMapperXmlTest.explicitResultMapIncludesEveryColumn</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20f4e5be30b4ec9f372da495c5cda661" compoundref="_menu_mapper_xml_test_8java" startline="94" endline="102">org.zerock.mapper.MenuMapperXmlTest.listOrderingAndDetailParameterAreRegistered</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a63f4cefdec6af15107b34d719aaa6612" compoundref="_menu_mapper_xml_test_8java" startline="40" endline="44">org.zerock.mapper.MenuMapperXmlTest.loadMapperFromClasspath</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String org.zerock.mapper.MenuMapperXmlTest.PREFIX</definition>
+        <argsstring></argsstring>
+        <name>PREFIX</name>
+        <qualifiedname>org.zerock.mapper.MenuMapperXmlTest.PREFIX</qualifiedname>
+        <initializer>= &quot;[비공개 테스트 값]&quot;</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>PREFIX: PREFIX 테스트 상태 또는 검증 입력(String).</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" line="32" column="29" bodyfile="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" bodystart="32" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1ad48cf2708b9a2c0b0a35bd94c6e9074c" compoundref="_menu_mapper_xml_test_8java" startline="110" endline="123">org.zerock.mapper.MenuMapperXmlTest.bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4c450dc24fc11e4fb0210ff8dfda153f" compoundref="_menu_mapper_xml_test_8java" startline="75" endline="86">org.zerock.mapper.MenuMapperXmlTest.categoryQueriesBindValuesRatherThanInterpolateSql</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20514396915b8de5a0efff90c59a1ed2" compoundref="_menu_mapper_xml_test_8java" startline="52" endline="67">org.zerock.mapper.MenuMapperXmlTest.explicitResultMapIncludesEveryColumn</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20f4e5be30b4ec9f372da495c5cda661" compoundref="_menu_mapper_xml_test_8java" startline="94" endline="102">org.zerock.mapper.MenuMapperXmlTest.listOrderingAndDetailParameterAreRegistered</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a63f4cefdec6af15107b34d719aaa6612" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.mapper.MenuMapperXmlTest.loadMapperFromClasspath</definition>
+        <argsstring>()</argsstring>
+        <name>loadMapperFromClasspath</name>
+        <qualifiedname>org.zerock.mapper.MenuMapperXmlTest.loadMapperFromClasspath</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test" kindref="compound">MenuMapperXmlTest</ref>: loadMapperFromClasspath에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: configuration.addMapper. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" line="40" column="13" bodyfile="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" bodystart="40" bodyend="44"/>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" compoundref="_menu_mapper_xml_test_8java" startline="26">org.zerock.mapper.MenuMapperXmlTest.configuration</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20514396915b8de5a0efff90c59a1ed2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.mapper.MenuMapperXmlTest.explicitResultMapIncludesEveryColumn</definition>
+        <argsstring>()</argsstring>
+        <name>explicitResultMapIncludesEveryColumn</name>
+        <qualifiedname>org.zerock.mapper.MenuMapperXmlTest.explicitResultMapIncludesEveryColumn</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>explicitResultMapIncludesEveryColumn 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: configuration.getResultMap, assertEquals, resultMap.getType, resultMap.getResultMappings, actual.put, mapping.getColumn, mapping.getProperty, actual.size 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" line="52" column="13" bodyfile="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" bodystart="52" bodyend="67"/>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" compoundref="_menu_mapper_xml_test_8java" startline="26">org.zerock.mapper.MenuMapperXmlTest.configuration</references>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" compoundref="_menu_mapper_xml_test_8java" startline="32">org.zerock.mapper.MenuMapperXmlTest.PREFIX</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4c450dc24fc11e4fb0210ff8dfda153f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.mapper.MenuMapperXmlTest.categoryQueriesBindValuesRatherThanInterpolateSql</definition>
+        <argsstring>()</argsstring>
+        <name>categoryQueriesBindValuesRatherThanInterpolateSql</name>
+        <qualifiedname>org.zerock.mapper.MenuMapperXmlTest.categoryQueriesBindValuesRatherThanInterpolateSql</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>categoryQueriesBindValuesRatherThanInterpolateSql 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: params.put, configuration.getMappedStatement(PREFIX + statement).getBoundSql, configuration.getMappedStatement, bound.getSql().replaceAll(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).trim, bound.getSql().replaceAll, bound.getSql, assertTrue, sql.contains 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" line="75" column="13" bodyfile="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" bodystart="75" bodyend="86"/>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" compoundref="_menu_mapper_xml_test_8java" startline="26">org.zerock.mapper.MenuMapperXmlTest.configuration</references>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" compoundref="_menu_mapper_xml_test_8java" startline="32">org.zerock.mapper.MenuMapperXmlTest.PREFIX</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20f4e5be30b4ec9f372da495c5cda661" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.mapper.MenuMapperXmlTest.listOrderingAndDetailParameterAreRegistered</definition>
+        <argsstring>()</argsstring>
+        <name>listOrderingAndDetailParameterAreRegistered</name>
+        <qualifiedname>org.zerock.mapper.MenuMapperXmlTest.listOrderingAndDetailParameterAreRegistered</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>listOrderingAndDetailParameterAreRegistered 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: configuration.getMappedStatement(PREFIX + statement).getBoundSql(null).getSql, configuration.getMappedStatement(PREFIX + statement).getBoundSql, configuration.getMappedStatement, assertTrue, sql.contains, configuration.getMappedStatement(PREFIX + &quot;[비공개 테스트 값]&quot;).getBoundSql, detail.getSql().contains, detail.getSql 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" line="94" column="13" bodyfile="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" bodystart="94" bodyend="102"/>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" compoundref="_menu_mapper_xml_test_8java" startline="26">org.zerock.mapper.MenuMapperXmlTest.configuration</references>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" compoundref="_menu_mapper_xml_test_8java" startline="32">org.zerock.mapper.MenuMapperXmlTest.PREFIX</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1ad48cf2708b9a2c0b0a35bd94c6e9074c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.mapper.MenuMapperXmlTest.bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder</definition>
+        <argsstring>()</argsstring>
+        <name>bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder</name>
+        <qualifiedname>org.zerock.mapper.MenuMapperXmlTest.bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: params.put, configuration.getMappedStatement(PREFIX + &quot;[비공개 테스트 값]&quot;).getBoundSql, configuration.getMappedStatement, bound.getSql().replaceAll(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).trim, bound.getSql().replaceAll, bound.getSql, assertTrue, sql.contains 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" line="110" column="13" bodyfile="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" bodystart="110" bodyend="123"/>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" compoundref="_menu_mapper_xml_test_8java" startline="26">org.zerock.mapper.MenuMapperXmlTest.configuration</references>
+        <references refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" compoundref="_menu_mapper_xml_test_8java" startline="32">org.zerock.mapper.MenuMapperXmlTest.PREFIX</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>MenuMapperXml 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1mapper" kindref="compound">org.zerock.mapper</ref>. 테스트 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.mapper.MenuMapperXmlTest</label>
+        <link refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" line="21" column="7" bodyfile="src/test/java/org/zerock/mapper/MenuMapperXmlTest.java" bodystart="21" bodyend="124"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1ad48cf2708b9a2c0b0a35bd94c6e9074c" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MenuMapperXmlTest</scope><name>bookmarkedListQueryBindsUseridAndJoinsMenusInRecentOrder</name></member>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4c450dc24fc11e4fb0210ff8dfda153f" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MenuMapperXmlTest</scope><name>categoryQueriesBindValuesRatherThanInterpolateSql</name></member>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a4af36ac91dbdd8690d5ba2b2a3365a60" prot="private" virt="non-virtual"><scope>org::zerock::mapper::MenuMapperXmlTest</scope><name>configuration</name></member>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20514396915b8de5a0efff90c59a1ed2" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MenuMapperXmlTest</scope><name>explicitResultMapIncludesEveryColumn</name></member>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a20f4e5be30b4ec9f372da495c5cda661" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MenuMapperXmlTest</scope><name>listOrderingAndDetailParameterAreRegistered</name></member>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a63f4cefdec6af15107b34d719aaa6612" prot="public" virt="non-virtual"><scope>org::zerock::mapper::MenuMapperXmlTest</scope><name>loadMapperFromClasspath</name></member>
+      <member refid="classorg_1_1zerock_1_1mapper_1_1_menu_mapper_xml_test_1a0f37ed2dc87032e82f355b31f30eb7ee" prot="private" virt="non-virtual"><scope>org::zerock::mapper::MenuMapperXmlTest</scope><name>PREFIX</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

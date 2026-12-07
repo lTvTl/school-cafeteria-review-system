@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_board_attach_mapper_8java" kind="file" language="Java">
+    <compoundname>BoardAttachMapper.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.zerock.domain.BoardAttachVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/mapper/BoardAttachMapper.java</label>
+        <link refid="_board_attach_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.BoardAttachVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper" prot="public">org::zerock::mapper::BoardAttachMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BoardAttachVO;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper" kindref="compound">BoardAttachMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a62f2d6aa2eaa189dd44c32836c534d14" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a62f2d6aa2eaa189dd44c32836c534d14" kindref="member">insert</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_board_attach_v_o" kindref="compound">BoardAttachVO</ref><sp/>vo);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a3fd43df8e271f76d7bffc37811049c36" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a3fd43df8e271f76d7bffc37811049c36" kindref="member">delete</ref>(String<sp/>uuid);</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a02a290778eb3329f1c0385e862f2fb2a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;BoardAttachVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1a02a290778eb3329f1c0385e862f2fb2a" kindref="member">findByBno</ref>(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1ad7f906059bb18c3173df2dd2084aa80a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1ad7f906059bb18c3173df2dd2084aa80a" kindref="member">deleteAll</ref>(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1aab8941fe56b59d490440547223a39177" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;BoardAttachVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper_1aab8941fe56b59d490440547223a39177" kindref="member">getOldFiles</ref>();</highlight></codeline>
+<codeline lineno="55"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/mapper/BoardAttachMapper.java"/>
+  </compounddef>
+</doxygen>

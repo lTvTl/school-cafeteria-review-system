@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_daily_diet_service_8java" kind="file" language="Java">
+    <compoundname>DailyDietService.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.zerock.domain.DailyDietVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/DailyDietService.java</label>
+        <link refid="_daily_diet_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.DailyDietVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" prot="public">org::zerock::service::DailyDietService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyDietVO;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service" kindref="compound">DailyDietService</ref><sp/>{</highlight></codeline>
+<codeline lineno="20" refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service_1aad2a742952cca14518ebf5f3b5198424" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>List&lt;DailyDietVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_diet_service_1aad2a742952cca14518ebf5f3b5198424" kindref="member">getDietList</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>dayOffset,<sp/>String<sp/>userid);</highlight></codeline>
+<codeline lineno="21"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/DailyDietService.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_daily_review_mapper_8java" kind="file" language="Java">
+    <compoundname>DailyReviewMapper.java</compoundname>
+    <includes local="no">java.util.Date</includes>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.apache.ibatis.annotations.Param</includes>
+    <includes local="no">org.zerock.domain.DailyReviewVO</includes>
+    <includes local="no">org.zerock.domain.DailyReviewSummary</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/mapper/DailyReviewMapper.java</label>
+        <link refid="_daily_review_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Date</label>
+      </node>
+      <node id="3">
+        <label>java.util.List</label>
+      </node>
+      <node id="4">
+        <label>org.apache.ibatis.annotations.Param</label>
+      </node>
+      <node id="6">
+        <label>org.zerock.domain.DailyReviewSummary</label>
+      </node>
+      <node id="5">
+        <label>org.zerock.domain.DailyReviewVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" prot="public">org::zerock::mapper::DailyReviewMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Date;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.annotations.Param;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyReviewVO;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyReviewSummary;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">DailyReviewMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="21" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>Date<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8" kindref="member">today</ref>();</highlight></codeline>
+<codeline lineno="29" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ad514af341fed1256a57e8324dfb6fdfb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>String<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ad514af341fed1256a57e8324dfb6fdfb" kindref="member">lockUser</ref>(@Param(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid);</highlight></codeline>
+<codeline lineno="38" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1aff6056d6cdd67fb8d485b6ad7a3fa5d6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" kindref="compound">DailyReviewSummary</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1aff6056d6cdd67fb8d485b6ad7a3fa5d6" kindref="member">getSummary</ref>(@Param(</highlight><highlight class="stringliteral">&quot;serveDate&quot;</highlight><highlight class="normal">)<sp/>Date<sp/>serveDate,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;mealTime&quot;</highlight><highlight class="normal">)<sp/>String<sp/>mealTime);</highlight></codeline>
+<codeline lineno="49" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a84e6fb911e46d92bb9cf0461f66f52b5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>List&lt;DailyReviewVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a84e6fb911e46d92bb9cf0461f66f52b5" kindref="member">getList</ref>(@Param(</highlight><highlight class="stringliteral">&quot;serveDate&quot;</highlight><highlight class="normal">)<sp/>Date<sp/>serveDate,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;start&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>start,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;end&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>end,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;mealTime&quot;</highlight><highlight class="normal">)<sp/>String<sp/>mealTime);</highlight></codeline>
+<codeline lineno="59" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a8b492540a9d7f7d03faac78fe5e09f14" kindref="member">findOwn</ref>(@Param(</highlight><highlight class="stringliteral">&quot;serveDate&quot;</highlight><highlight class="normal">)<sp/>Date<sp/>serveDate,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;mealTime&quot;</highlight><highlight class="normal">)<sp/>String<sp/>mealTime);</highlight></codeline>
+<codeline lineno="67" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea" kindref="member">read</ref>(@Param(</highlight><highlight class="stringliteral">&quot;reviewId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>reviewId);</highlight></codeline>
+<codeline lineno="75" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a7379e34cb9993f563bf0e7685b92067b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a7379e34cb9993f563bf0e7685b92067b" kindref="member">insert</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/>review);</highlight></codeline>
+<codeline lineno="83" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a5f7633777c4132a2e0e0ec7a678cd965" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a5f7633777c4132a2e0e0ec7a678cd965" kindref="member">update</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/>review);</highlight></codeline>
+<codeline lineno="92" refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ab42b26bb796d3a9e131b0beeebc78433" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1ab42b26bb796d3a9e131b0beeebc78433" kindref="member">delete</ref>(@Param(</highlight><highlight class="stringliteral">&quot;reviewId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>reviewId,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/mapper/DailyReviewMapper.java"/>
+  </compounddef>
+</doxygen>

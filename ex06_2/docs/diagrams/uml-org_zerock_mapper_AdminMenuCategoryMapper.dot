@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_mapper_AdminMenuCategoryMapper" [label="org.zerock.mapper\n«interface» AdminMenuCategoryMapper\n+ pending(monday: java.sql.Date): List<PendingMenuVO>\n+ confirm(menuId: long, category: String, monday: java.sql.Date): int"];
+"org_zerock_controller_AdminMenuCategoryController" [label="org.zerock.controller.AdminMenuCategoryController"];
+"org_zerock_controller_AdminMenuCategoryController" -> "org_zerock_mapper_AdminMenuCategoryMapper" [label="생성자 전달"];
+}

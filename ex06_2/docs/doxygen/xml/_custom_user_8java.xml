@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_custom_user_8java" kind="file" language="Java">
+    <compoundname>CustomUser.java</compoundname>
+    <includes local="no">java.util.Collection</includes>
+    <includes local="no">java.util.stream.Collectors</includes>
+    <includes local="no">org.springframework.security.core.GrantedAuthority</includes>
+    <includes local="no">org.springframework.security.core.authority.SimpleGrantedAuthority</includes>
+    <includes local="no">org.springframework.security.core.userdetails.User</includes>
+    <includes local="no">org.zerock.domain.MemberVO</includes>
+    <includes local="no">lombok.Getter</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/security/domain/CustomUser.java</label>
+        <link refid="_custom_user_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Collection</label>
+      </node>
+      <node id="3">
+        <label>java.util.stream.Collectors</label>
+      </node>
+      <node id="8">
+        <label>lombok.Getter</label>
+      </node>
+      <node id="4">
+        <label>org.springframework.security.core.GrantedAuthority</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.security.core.authority.SimpleGrantedAuthority</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.security.core.userdetails.User</label>
+      </node>
+      <node id="7">
+        <label>org.zerock.domain.MemberVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user" prot="public">org::zerock::security::domain::CustomUser</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1security_1_1domain">org::zerock::security::domain</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="namespaceorg_1_1zerock_1_1security_1_1domain" refkind="compound"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.security.domain;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Collection;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.stream.Collectors;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.GrantedAuthority;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.authority.SimpleGrantedAuthority;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.userdetails.User;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MemberVO;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>lombok.Getter;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal">@Getter</highlight></codeline>
+<codeline lineno="20" refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1aa2605cecc995d956c56c0ef366a40c93" kindref="member">CustomUser</ref><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/>User<sp/>{</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a3d0dcc3a76e3cd2f35b8a232cb8de133" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a3d0dcc3a76e3cd2f35b8a232cb8de133" kindref="member">serialVersionUID</ref><sp/>=<sp/>1L;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a4e18f477157d126f14970fb3228a7220" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/><ref refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a4e18f477157d126f14970fb3228a7220" kindref="member">member</ref>;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1aa2605cecc995d956c56c0ef366a40c93" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1aa2605cecc995d956c56c0ef366a40c93" kindref="member">CustomUser</ref>(String<sp/>username,<sp/>String<sp/>password,<sp/>Collection&lt;?<sp/>extends<sp/>GrantedAuthority&gt;<sp/>authorities)<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>super(username,<sp/>password,<sp/>authorities);</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a104ce9853ed75defcb9c5431fa51a58a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1domain_1_1_custom_user_1a104ce9853ed75defcb9c5431fa51a58a" kindref="member">CustomUser</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/>vo)<sp/>{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>super(vo.getUserid(),<sp/>vo.getUserpw(),<sp/>vo.getAuthList().stream()</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.map(auth<sp/>-&gt;<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>SimpleGrantedAuthority(auth.getAuth())).collect(Collectors.toList()));</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.member<sp/>=<sp/>vo;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="60"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/security/domain/CustomUser.java"/>
+  </compounddef>
+</doxygen>

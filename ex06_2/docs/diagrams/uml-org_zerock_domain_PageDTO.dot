@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_PageDTO" [label="org.zerock.domain\nPageDTO\n- startPage: int\n- endPage: int\n- prev: boolean\n- next: boolean\n- total: int\n- cri: Criteria\n+ PageDTO(cri: Criteria, total: int): 생성자"];
+"org_zerock_domain_Criteria" [label="org.zerock.domain.Criteria"];
+"org_zerock_controller_BoardController" [label="org.zerock.controller.BoardController"];
+"org_zerock_domain_PageDTO" -> "org_zerock_domain_Criteria" [label="생성자 전달"];
+"org_zerock_controller_BoardController" -> "org_zerock_domain_PageDTO" [label="메서드 호출"];
+}

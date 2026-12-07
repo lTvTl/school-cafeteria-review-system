@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_actual_menu_service_8java" kind="file" language="Java">
+    <compoundname>ActualMenuService.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">java.util.Map</includes>
+    <includes local="no">javax.sql.DataSource</includes>
+    <includes local="no">org.springframework.http.HttpStatus</includes>
+    <includes local="no">org.springframework.jdbc.core.JdbcTemplate</includes>
+    <includes local="no">org.springframework.stereotype.Service</includes>
+    <includes local="no">org.springframework.transaction.annotation.Transactional</includes>
+    <includes local="no">org.springframework.web.server.ResponseStatusException</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/ActualMenuService.java</label>
+        <link refid="_actual_menu_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>java.util.Map</label>
+      </node>
+      <node id="4">
+        <label>javax.sql.DataSource</label>
+      </node>
+      <node id="5">
+        <label>org.springframework.http.HttpStatus</label>
+      </node>
+      <node id="6">
+        <label>org.springframework.jdbc.core.JdbcTemplate</label>
+      </node>
+      <node id="7">
+        <label>org.springframework.stereotype.Service</label>
+      </node>
+      <node id="8">
+        <label>org.springframework.transaction.annotation.Transactional</label>
+      </node>
+      <node id="9">
+        <label>org.springframework.web.server.ResponseStatusException</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service" prot="public">org::zerock::service::ActualMenuService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="namespaceorg_1_1zerock_1_1service" refkind="compound"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Map;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.sql.DataSource;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.http.HttpStatus;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.jdbc.core.JdbcTemplate;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.stereotype.Service;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.transaction.annotation.Transactional;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.server.ResponseStatusException;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal">@Service</highlight></codeline>
+<codeline lineno="18" refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1aff1fa48b75a2bc6007e8034fca91a4d1" kindref="member">ActualMenuService</ref><sp/>{</highlight></codeline>
+<codeline lineno="24" refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>JdbcTemplate<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1aff1fa48b75a2bc6007e8034fca91a4d1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1aff1fa48b75a2bc6007e8034fca91a4d1" kindref="member">ActualMenuService</ref>(DataSource<sp/>source)<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>JdbcTemplate(source);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1af4af2146017540716072735970896dfe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;Map&lt;String,Object&gt;&gt;<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1af4af2146017540716072735970896dfe" kindref="member">search</ref>(String<sp/>query)<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.queryForList(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>(SELECT<sp/>menu_id<sp/>id,<sp/>menu_name<sp/>name,<sp/>category<sp/>FROM<sp/>tbl_menu&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>WHERE<sp/>INSTR(LOWER(menu_name),<sp/>LOWER(?))<sp/>&gt;<sp/>0&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>ORDER<sp/>BY<sp/>CASE<sp/>WHEN<sp/>menu_name<sp/>=<sp/>?<sp/>THEN<sp/>0<sp/>ELSE<sp/>1<sp/>END,<sp/>menu_name,<sp/>category,<sp/>menu_id)&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>WHERE<sp/>ROWNUM<sp/>&lt;=<sp/>10&quot;</highlight><highlight class="normal">,<sp/>query.trim(),<sp/>query.trim());</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/>@Transactional</highlight></codeline>
+<codeline lineno="61" refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1acc049e0395d808b15526522a46a92a1f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1acc049e0395d808b15526522a46a92a1f" kindref="member">replace</ref>(</highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>dietId,<sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>expected,<sp/>String<sp/>input,<sp/>Long<sp/>selected)<sp/>{</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>String<sp/>name<sp/>=<sp/>input.trim();</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(name.isEmpty()<sp/>||<sp/>name.length()<sp/>&gt;<sp/>100)</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.BAD_REQUEST);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Match<sp/>the<sp/>import<sp/>lock<sp/>order.<sp/>Serialize<sp/>duplicate<sp/>checks<sp/>across<sp/>the<sp/>meal&apos;s<sp/>rows.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.execute(</highlight><highlight class="stringliteral">&quot;LOCK<sp/>TABLE<sp/>tbl_daily_diet<sp/>IN<sp/>SHARE<sp/>ROW<sp/>EXCLUSIVE<sp/>MODE&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>List&lt;Map&lt;String,Object&gt;&gt;<sp/>rows<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.queryForList(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>d.planned_menu_id,<sp/>NVL(d.actual_menu_id,d.planned_menu_id)<sp/>current_id,&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>d.meal_time,<sp/>m.category<sp/>FROM<sp/>tbl_daily_diet<sp/>d<sp/>JOIN<sp/>tbl_menu<sp/>m<sp/>ON<sp/>m.menu_id=d.planned_menu_id&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>WHERE<sp/>d.diet_id=?<sp/>AND<sp/>d.serve_date=TRUNC(SYSDATE)&quot;</highlight><highlight class="normal">,<sp/>dietId);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(rows.isEmpty())<sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.NOT_FOUND);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Map&lt;String,Object&gt;<sp/>row<sp/>=<sp/>rows.get(0);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(((Number)row.get(</highlight><highlight class="stringliteral">&quot;CURRENT_ID&quot;</highlight><highlight class="normal">)).longValue()<sp/>!=<sp/>expected)</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.CONFLICT);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Long<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal"><sp/>=<sp/>selected;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">id</highlight><highlight class="normal"><sp/>==<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.execute(</highlight><highlight class="stringliteral">&quot;LOCK<sp/>TABLE<sp/>tbl_menu<sp/>IN<sp/>SHARE<sp/>ROW<sp/>EXCLUSIVE<sp/>MODE&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>List&lt;Long&gt;<sp/>matches<sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.queryForList(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>menu_id<sp/>FROM<sp/>tbl_menu<sp/>WHERE<sp/>menu_name=?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>ORDER<sp/>BY<sp/>CASE<sp/>WHEN<sp/>category=?<sp/>THEN<sp/>0<sp/>ELSE<sp/>1<sp/>END,<sp/>menu_id&quot;</highlight><highlight class="normal">,<sp/>Long.class,<sp/>name,<sp/>row.get(</highlight><highlight class="stringliteral">&quot;CATEGORY&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(matches.isEmpty())<sp/>{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal"><sp/>=<sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.queryForObject(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>seq_menu.NEXTVAL<sp/>FROM<sp/>dual&quot;</highlight><highlight class="normal">,<sp/>Long.class);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.update(</highlight><highlight class="stringliteral">&quot;INSERT<sp/>INTO<sp/>tbl_menu(menu_id,menu_name,category)<sp/>VALUES(?,?,?)&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">,<sp/>name,<sp/>row.get(</highlight><highlight class="stringliteral">&quot;CATEGORY&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(org.springframework.dao.DataIntegrityViolationException<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.BAD_REQUEST,<sp/></highlight><highlight class="stringliteral">&quot;메뉴<sp/>이름을<sp/>저장할<sp/>수<sp/>없습니다.&quot;</highlight><highlight class="normal">,<sp/>e);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal"><sp/>=<sp/>matches.get(0);</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.queryForObject(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>COUNT(*)<sp/>FROM<sp/>tbl_menu<sp/>WHERE<sp/>menu_id=?<sp/>AND<sp/>menu_name=?&quot;</highlight><highlight class="normal">,<sp/>Integer.class,<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">,<sp/>name)<sp/>==<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.BAD_REQUEST);</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.queryForObject(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>COUNT(*)<sp/>FROM<sp/>tbl_daily_diet<sp/>WHERE<sp/>serve_date=TRUNC(SYSDATE)<sp/>AND<sp/>meal_time=?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>AND<sp/>diet_id&lt;&gt;?<sp/>AND<sp/>NVL(actual_menu_id,planned_menu_id)=?&quot;</highlight><highlight class="normal">,<sp/>Integer.class,<sp/>row.get(</highlight><highlight class="stringliteral">&quot;MEAL_TIME&quot;</highlight><highlight class="normal">),<sp/>dietId,<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>&gt;<sp/>0)</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ResponseStatusException(HttpStatus.CONFLICT);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1service_1_1_actual_menu_service_1a110c72106455d1800dcf1873aef54258" kindref="member">jdbc</ref>.update(</highlight><highlight class="stringliteral">&quot;UPDATE<sp/>tbl_daily_diet<sp/>SET<sp/>actual_menu_id=?,<sp/>is_matched=CASE<sp/>WHEN<sp/>planned_menu_id=?<sp/>THEN<sp/>&apos;Y&apos;<sp/>ELSE<sp/>&apos;N&apos;<sp/>END&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>WHERE<sp/>diet_id=?&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">,<sp/>dietId);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="98"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/ActualMenuService.java"/>
+  </compounddef>
+</doxygen>

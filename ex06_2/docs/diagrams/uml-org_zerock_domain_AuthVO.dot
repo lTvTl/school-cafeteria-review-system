@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_AuthVO" [label="org.zerock.domain\nAuthVO\n- userid: String\n- auth: String"];
+"org_zerock_domain_MemberVO" [label="org.zerock.domain.MemberVO"];
+"org_zerock_domain_MemberVO" -> "org_zerock_domain_AuthVO" [label="멤버 연관"];
+}

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_admin_menu_category_mapper_8java" kind="file" language="Java">
+    <compoundname>AdminMenuCategoryMapper.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.apache.ibatis.annotations.Param</includes>
+    <includes local="no">org.zerock.domain.PendingMenuVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/mapper/AdminMenuCategoryMapper.java</label>
+        <link refid="_admin_menu_category_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.apache.ibatis.annotations.Param</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.PendingMenuVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper" prot="public">org::zerock::mapper::AdminMenuCategoryMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="namespaceorg_1_1zerock_1_1mapper" refkind="compound"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.annotations.Param;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.PendingMenuVO;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper" kindref="compound">AdminMenuCategoryMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="20" refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_1ac914e96a28854246c753973fb879c358" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>List&lt;PendingMenuVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_1ac914e96a28854246c753973fb879c358" kindref="member">pending</ref>(@Param(</highlight><highlight class="stringliteral">&quot;monday&quot;</highlight><highlight class="normal">)<sp/>java.sql.Date<sp/>monday);</highlight></codeline>
+<codeline lineno="30" refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_1af2d1f9aca9bb0709e95c1931c18cc5e8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_admin_menu_category_mapper_1af2d1f9aca9bb0709e95c1931c18cc5e8" kindref="member">confirm</ref>(@Param(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>menuId,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;category&quot;</highlight><highlight class="normal">)<sp/>String<sp/>category,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;monday&quot;</highlight><highlight class="normal">)<sp/>java.sql.Date<sp/>monday);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/mapper/AdminMenuCategoryMapper.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_daily_review_service_8java" kind="file" language="Java">
+    <compoundname>DailyReviewService.java</compoundname>
+    <includes local="no">org.zerock.domain.DailyReviewPage</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/DailyReviewService.java</label>
+        <link refid="_daily_review_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.domain.DailyReviewPage</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" prot="public">org::zerock::service::DailyReviewService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyReviewPage;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref><sp/>{</highlight></codeline>
+<codeline lineno="19" refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_page" kindref="compound">DailyReviewPage</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104" kindref="member">getPage</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>requestedPage,<sp/>String<sp/>mealTime);</highlight></codeline>
+<codeline lineno="28" refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c" kindref="member">register</ref>(Integer<sp/>score,<sp/>String<sp/>text,<sp/>String<sp/>mealTime);</highlight></codeline>
+<codeline lineno="37" refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f" kindref="member">modify</ref>(Long<sp/>reviewId,<sp/>Integer<sp/>score,<sp/>String<sp/>text);</highlight></codeline>
+<codeline lineno="44" refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">remove</highlight><highlight class="normal">(Long<sp/>reviewId);</highlight></codeline>
+<codeline lineno="45"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/DailyReviewService.java"/>
+  </compounddef>
+</doxygen>

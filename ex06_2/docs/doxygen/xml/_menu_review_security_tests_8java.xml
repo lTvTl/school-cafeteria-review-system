@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_menu_review_security_tests_8java" kind="file" language="Java">
+    <compoundname>MenuReviewSecurityTests.java</compoundname>
+    <includes local="no">org.junit.Assert.*</includes>
+    <includes local="no">java.lang.reflect.Proxy</includes>
+    <includes local="no">java.util.concurrent.atomic.AtomicBoolean</includes>
+    <includes local="no">javax.servlet.Filter</includes>
+    <includes local="no">javax.sql.DataSource</includes>
+    <includes local="no">org.junit.After</includes>
+    <includes local="no">org.junit.Before</includes>
+    <includes local="no">org.junit.Test</includes>
+    <includes local="no">org.springframework.beans.factory.xml.XmlBeanDefinitionReader</includes>
+    <includes local="no">org.springframework.context.annotation.AnnotationConfigUtils</includes>
+    <includes local="no">org.springframework.mock.web.*</includes>
+    <includes local="no">org.springframework.security.authentication.UsernamePasswordAuthenticationToken</includes>
+    <includes local="no">org.springframework.security.core.authority.AuthorityUtils</includes>
+    <includes local="no">org.springframework.security.core.context.SecurityContextImpl</includes>
+    <includes local="no">org.springframework.security.web.context.HttpSessionSecurityContextRepository</includes>
+    <includes local="no">org.springframework.security.web.csrf.CsrfToken</includes>
+    <includes local="no">org.springframework.security.web.csrf.HttpSessionCsrfTokenRepository</includes>
+    <includes local="no">org.springframework.web.context.support.GenericWebApplicationContext</includes>
+    <includes local="no">org.zerock.mapper.MemberMapper</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/test/java/org/zerock/security/MenuReviewSecurityTests.java</label>
+        <link refid="_menu_review_security_tests_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>java.lang.reflect.Proxy</label>
+      </node>
+      <node id="4">
+        <label>java.util.concurrent.atomic.AtomicBoolean</label>
+      </node>
+      <node id="5">
+        <label>javax.servlet.Filter</label>
+      </node>
+      <node id="6">
+        <label>javax.sql.DataSource</label>
+      </node>
+      <node id="7">
+        <label>org.junit.After</label>
+      </node>
+      <node id="2">
+        <label>org.junit.Assert.*</label>
+      </node>
+      <node id="8">
+        <label>org.junit.Before</label>
+      </node>
+      <node id="9">
+        <label>org.junit.Test</label>
+      </node>
+      <node id="10">
+        <label>org.springframework.beans.factory.xml.XmlBeanDefinitionReader</label>
+      </node>
+      <node id="11">
+        <label>org.springframework.context.annotation.AnnotationConfigUtils</label>
+      </node>
+      <node id="12">
+        <label>org.springframework.mock.web.*</label>
+      </node>
+      <node id="13">
+        <label>org.springframework.security.authentication.UsernamePasswordAuthenticationToken</label>
+      </node>
+      <node id="14">
+        <label>org.springframework.security.core.authority.AuthorityUtils</label>
+      </node>
+      <node id="15">
+        <label>org.springframework.security.core.context.SecurityContextImpl</label>
+      </node>
+      <node id="16">
+        <label>org.springframework.security.web.context.HttpSessionSecurityContextRepository</label>
+      </node>
+      <node id="17">
+        <label>org.springframework.security.web.csrf.CsrfToken</label>
+      </node>
+      <node id="18">
+        <label>org.springframework.security.web.csrf.HttpSessionCsrfTokenRepository</label>
+      </node>
+      <node id="19">
+        <label>org.springframework.web.context.support.GenericWebApplicationContext</label>
+      </node>
+      <node id="20">
+        <label>org.zerock.mapper.MemberMapper</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests" prot="public">org::zerock::security::MenuReviewSecurityTests</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1security">org::zerock::security</innernamespace>
+    <innernamespace refid="namespaceorg_1_1springframework_1_1mock_1_1web">org::springframework::mock::web</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.security;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>org.junit.Assert.*;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.lang.reflect.Proxy;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.concurrent.atomic.AtomicBoolean;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.servlet.Filter;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>javax.sql.DataSource;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.After;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.Before;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.junit.Test;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.beans.factory.xml.XmlBeanDefinitionReader;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.context.annotation.AnnotationConfigUtils;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.mock.web.*;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.authentication.UsernamePasswordAuthenticationToken;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.authority.AuthorityUtils;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.core.context.SecurityContextImpl;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.web.context.HttpSessionSecurityContextRepository;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.web.csrf.CsrfToken;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.security.web.csrf.HttpSessionCsrfTokenRepository;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.springframework.web.context.support.GenericWebApplicationContext;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.mapper.MemberMapper;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests" kindref="compound">MenuReviewSecurityTests</ref><sp/>{</highlight></codeline>
+<codeline lineno="33" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>GenericWebApplicationContext<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref>;</highlight></codeline>
+<codeline lineno="38" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>Filter<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kindref="member">filter</ref>;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a0352ebae626bdb7bfa6b2f349258eb39" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Before<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a0352ebae626bdb7bfa6b2f349258eb39" kindref="member">setUp</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>GenericWebApplicationContext(</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockServletContext());</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>AnnotationConfigUtils.registerAnnotationConfigProcessors(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref>);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref>.getBeanFactory().registerSingleton(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>Proxy.newProxyInstance(</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>DataSource.class.getClassLoader(),<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Class&lt;?&gt;[]{DataSource.class},</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(proxy,<sp/>method,<sp/>args)<sp/>-&gt;<sp/>{<sp/>throw<sp/>new<sp/>AssertionError(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);<sp/>}));</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref>.getBeanFactory().registerSingleton(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>Proxy.newProxyInstance(</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kindref="compound">MemberMapper</ref>.class.getClassLoader(),<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Class&lt;?&gt;[]{MemberMapper.class},</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(proxy,<sp/>method,<sp/>args)<sp/>-&gt;<sp/>{<sp/>throw<sp/>new<sp/>AssertionError(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);<sp/>}));</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>XmlBeanDefinitionReader(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref>).loadBeanDefinitions(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref>.refresh();</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kindref="member">filter</ref><sp/>=<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref>.getBean(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>Filter.class);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="64" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aaac95e2ebd626e98cf3ab0e2ef1a61ba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@After<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aaac95e2ebd626e98cf3ab0e2ef1a61ba" kindref="member">close</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref><sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aac5beb24402ef3b541459167809aca2b" kindref="member">context</ref>.close();<sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>MockHttpServletRequest<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>(String<sp/>path,<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>loggedIn,<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>csrf)<sp/>{</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockHttpServletRequest<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletRequest(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>path);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>.setServletPath(path);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>.setSession(</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpSession());</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(loggedIn)<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>.getSession().setAttribute(HttpSessionSecurityContextRepository.SPRING_SECURITY_CONTEXT_KEY,</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>SecurityContextImpl(</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>UsernamePasswordAuthenticationToken(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>AuthorityUtils.createAuthorityList(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))));</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(csrf)<sp/>{</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HttpSessionCsrfTokenRepository<sp/>repository<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>HttpSessionCsrfTokenRepository();</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CsrfToken<sp/>token<sp/>=<sp/>repository.generateToken(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>repository.saveToken(token,<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>,<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletResponse());</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>.setParameter(token.getParameterName(),<sp/>token.getToken());</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="95" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a280ef0ced2015a5df7e6cfc0cbfe51df" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a280ef0ced2015a5df7e6cfc0cbfe51df" kindref="member">anonymousCannotReachAnyWriteEndpoint</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>path<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>AtomicBoolean<sp/>reached<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>AtomicBoolean();<sp/>MockHttpServletResponse<sp/>response<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletResponse();</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kindref="member">filter</ref>.doFilter(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>(path,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">),<sp/>response,<sp/>(req,<sp/>res)<sp/>-&gt;<sp/>reached.set(</highlight><highlight class="keyword">true</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertFalse(reached.get());<sp/>assertEquals(302,<sp/>response.getStatus());</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(response.getRedirectedUrl().endsWith(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="109" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa55a269459db960d01c68797f94f54fa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa55a269459db960d01c68797f94f54fa" kindref="member">authenticatedWriteRequiresCsrf</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>path<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>AtomicBoolean<sp/>reached<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>AtomicBoolean();<sp/>MockHttpServletResponse<sp/>response<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletResponse();</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kindref="member">filter</ref>.doFilter(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>(path,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">),<sp/>response,<sp/>(req,<sp/>res)<sp/>-&gt;<sp/>reached.set(</highlight><highlight class="keyword">true</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertFalse(reached.get());<sp/>assertEquals(302,<sp/>response.getStatus());</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>response.getRedirectedUrl());</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kindref="member">filter</ref>.doFilter(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>(path,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">),<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletResponse(),<sp/>(req,<sp/>res)<sp/>-&gt;<sp/>reached.set(</highlight><highlight class="keyword">true</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(reached.get());</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1ad3ca1e5b3058190a9ec2ecf45fff0eec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1ad3ca1e5b3058190a9ec2ecf45fff0eec" kindref="member">adminRoutesRejectAnonymousAndRegularMembers</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>path<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>loggedIn<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal">[]{</highlight><highlight class="keyword">false</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockHttpServletRequest<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref><sp/>=<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>(path,<sp/>loggedIn,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>.setMethod(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>AtomicBoolean<sp/>reached<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>AtomicBoolean();</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockHttpServletResponse<sp/>response<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletResponse();</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kindref="member">filter</ref>.doFilter(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>,<sp/>response,<sp/>(req,<sp/>res)<sp/>-&gt;<sp/>reached.set(</highlight><highlight class="keyword">true</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertFalse(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>+<sp/>path,<sp/>reached.get());</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(302,<sp/>response.getStatus());</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(response.getRedirectedUrl().endsWith(loggedIn<sp/>?<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal"><sp/>:<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a1c7096580333512095ee9c59d31fc934" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a1c7096580333512095ee9c59d31fc934" kindref="member">anonymousCanReadBothReviewSystems</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>path<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockHttpServletRequest<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref><sp/>=<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>(path,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>.setMethod(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>AtomicBoolean<sp/>reached<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>AtomicBoolean();</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kindref="member">filter</ref>.doFilter(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>,<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletResponse(),<sp/>(req,res)<sp/>-&gt;<sp/>reached.set(</highlight><highlight class="keyword">true</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(path,<sp/>reached.get());</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="162" refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a4c702b138dd85d7dd8186a43f80530b5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>@Test<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a4c702b138dd85d7dd8186a43f80530b5" kindref="member">adminRoutesAllowAdminAndStillRequireCsrfForWrites</ref>()<sp/>throws<sp/>Exception<sp/>{</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>path<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(String<sp/>method<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>String[]{</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>csrf<sp/>:<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal">[]{</highlight><highlight class="keyword">false</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">})<sp/>{</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MockHttpServletRequest<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref><sp/>=<sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>(path,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">,<sp/>csrf);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>.setMethod(method);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>.getSession().setAttribute(HttpSessionSecurityContextRepository.SPRING_SECURITY_CONTEXT_KEY,</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>SecurityContextImpl(</highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>UsernamePasswordAuthenticationToken(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">,<sp/>AuthorityUtils.createAuthorityList(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">))));</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>AtomicBoolean<sp/>reached<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>AtomicBoolean();</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1a145759925ca7a2170e92da19efd8df21" kindref="member">filter</ref>.doFilter(<ref refid="classorg_1_1zerock_1_1security_1_1_menu_review_security_tests_1aa8fbf3f6d0b6f692467942939ff4de38" kindref="member">request</ref>,<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>MockHttpServletResponse(),<sp/>(req,<sp/>res)<sp/>-&gt;<sp/>reached.set(</highlight><highlight class="keyword">true</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(method.equals(</highlight><highlight class="stringliteral">&quot;[비공개<sp/>테스트<sp/>값]&quot;</highlight><highlight class="normal">)<sp/>||<sp/>csrf,<sp/>reached.get());</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="177"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/test/java/org/zerock/security/MenuReviewSecurityTests.java"/>
+  </compounddef>
+</doxygen>

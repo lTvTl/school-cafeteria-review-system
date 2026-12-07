@@ -1,0 +1,10 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuReviewServiceTest" [label="org.zerock.service\nMenuReviewServiceTest\n- service: MenuReviewService\n- existing: MenuReviewVO\n- calls: List<String>\n- duplicates: int\n- menuExists: boolean\n- updateCount: int\n- total: int\n- start: long\n- end: long\n- inserted: MenuReviewVO\n+ setUp(): void\n+ administratorCanRemoveAnotherUsersReviewButCannotEditIt(): void\n+ clearSecurity(): void\n- login(id: String): void\n- expect(status: HttpStatus, action: Runnable): void\n+ unauthenticatedMutationIsRejected(): void\n+ validatesStarsAndUnicodeWhitespaceBeforeWriting(): void\n+ acceptsThousandKoreanCharactersAndUsesAuthenticatedIdentity(): void\n+ duplicatesDoNotWriteOrRefresh(): void\n+ missingMenuAndInvalidIdAreNotFound(): void\n+ otherUsersCannotModifyOrDelete(): void\n+ reviewMustBelongToRequestedMenu(): void\n+ oldReviewCannotBeModifiedButCanBeDeleted(): void\n+ midnightBoundaryBlocksUpdateAndAverageRefresh(): void\n+ modificationsLockBeforeReadingAndRefreshAfterWriting(): void\n+ pagingClampsBoundsWithoutIntegerOverflow(): void"];
+"org_zerock_service_MenuReviewService" [label="org.zerock.service.MenuReviewService"];
+"org_zerock_domain_MenuReviewVO" [label="org.zerock.domain.MenuReviewVO"];
+"org_zerock_service_MenuReviewServiceImpl" [label="org.zerock.service.MenuReviewServiceImpl"];
+"org_zerock_service_MenuReviewServiceTest" -> "org_zerock_service_MenuReviewService" [label="멤버 연관"];
+"org_zerock_service_MenuReviewServiceTest" -> "org_zerock_domain_MenuReviewVO" [label="멤버 연관"];
+"org_zerock_service_MenuReviewServiceTest" -> "org_zerock_domain_MenuReviewVO" [label="멤버 연관"];
+"org_zerock_service_MenuReviewServiceTest" -> "org_zerock_service_MenuReviewServiceImpl" [label="메서드 호출"];
+}

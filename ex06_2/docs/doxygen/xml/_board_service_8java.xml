@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_board_service_8java" kind="file" language="Java">
+    <compoundname>BoardService.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.zerock.domain.BoardAttachVO</includes>
+    <includes local="no">org.zerock.domain.BoardVO</includes>
+    <includes local="no">org.zerock.domain.Criteria</includes>
+    <includes local="no">org.zerock.domain.DailyReviewSummary</includes>
+    <includes local="no">org.zerock.domain.DailyReviewVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/service/BoardService.java</label>
+        <link refid="_board_service_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.BoardAttachVO</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.BoardVO</label>
+      </node>
+      <node id="5">
+        <label>org.zerock.domain.Criteria</label>
+      </node>
+      <node id="6">
+        <label>org.zerock.domain.DailyReviewSummary</label>
+      </node>
+      <node id="7">
+        <label>org.zerock.domain.DailyReviewVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" prot="public">org::zerock::service::BoardService</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1service">org::zerock::service</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.service;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BoardAttachVO;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BoardVO;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.Criteria;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyReviewSummary;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.DailyReviewVO;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service" kindref="compound">BoardService</ref><sp/>{</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1ab6a8c8670b5dcd8d7175d2520c1ecfdc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1ab6a8c8670b5dcd8d7175d2520c1ecfdc" kindref="member">register</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref><sp/>board);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a6f737dbfd2d81843344e1afdf6fd4b8e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref><sp/></highlight><highlight class="keyword">get</highlight><highlight class="normal">(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a705cb6d11ab5dc186ce0127c5c389998" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a705cb6d11ab5dc186ce0127c5c389998" kindref="member">modify</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_board_v_o" kindref="compound">BoardVO</ref><sp/>board);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a014b3556b038b38c11c31c228e3f1a9d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">remove</highlight><highlight class="normal">(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>public<sp/>List&lt;BoardVO&gt;<sp/>getList();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1acb512979ee8ae31ce4bd50843d9c38a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;BoardVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1acb512979ee8ae31ce4bd50843d9c38a7" kindref="member">getList</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/>cri);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1af73c008d2782477fb2441eb008143d76" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1af73c008d2782477fb2441eb008143d76" kindref="member">getTotal</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/>cri);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="81" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a49d75feb82e24d37542922d79155edb4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;BoardAttachVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a49d75feb82e24d37542922d79155edb4" kindref="member">getAttachList</ref>(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="89" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a79621aa4d531205e560bd8a2d91ca3b6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a79621aa4d531205e560bd8a2d91ca3b6" kindref="member">removeAttach</ref>(Long<sp/>bno);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1ab3f684a02cf1a5179130cb2e152ad7ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;BoardVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1ab3f684a02cf1a5179130cb2e152ad7ee" kindref="member">getListByWriter</ref>(String<sp/>writer);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a43586e423be57f0d53f78bf0a7e1d2a2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;DailyReviewVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a43586e423be57f0d53f78bf0a7e1d2a2" kindref="member">getDailyReviewList</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/>cri,<sp/>String<sp/>mealTime);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a9898f4afa2fd14a41dc884177555d80a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a9898f4afa2fd14a41dc884177555d80a" kindref="member">getDailyReviewTotal</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_criteria" kindref="compound">Criteria</ref><sp/>cri,<sp/>String<sp/>mealTime);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1aec2c9a37f8419df771d23ea85a80bf9c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_summary" kindref="compound">DailyReviewSummary</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1aec2c9a37f8419df771d23ea85a80bf9c" kindref="member">getDailyReviewSummary</ref>(String<sp/>mealTime);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a3b741801e1a159014e64826611836c2f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a3b741801e1a159014e64826611836c2f" kindref="member">getDailyReview</ref>(Long<sp/>dailyReviewId);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a89e1a7438010ff82769c9d4776e15123" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1a89e1a7438010ff82769c9d4776e15123" kindref="member">modifyDailyReview</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_daily_review_v_o" kindref="compound">DailyReviewVO</ref><sp/>review);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1af2cc28ce177e1d751a309acab68cbea4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1service_1_1_board_service_1af2cc28ce177e1d751a309acab68cbea4" kindref="member">removeDailyReview</ref>(Long<sp/>dailyReviewId);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/service/BoardService.java"/>
+  </compounddef>
+</doxygen>

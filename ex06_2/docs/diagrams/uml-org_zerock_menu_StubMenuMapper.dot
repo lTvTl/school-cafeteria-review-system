@@ -1,0 +1,11 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_menu_StubMenuMapper" [label="org.zerock.menu\nStubMenuMapper\n+ rows: List<MenuVO>\n+ calls: int\n+ lastCategory: String\n+ lastUserid: String\n+ failure: RuntimeException\n+ getList(): List<MenuVO>\n+ getListByCategory(category: String, userid: String): List<MenuVO>\n+ read(menuId: Long): MenuVO\n+ getCountByCategory(category: String): int\n+ getBookmarkedListByUserid(userid: String): List<MenuVO>"];
+"org_zerock_controller_CategoryControllerTest" [label="org.zerock.controller.CategoryControllerTest"];
+"org_zerock_mapper_MenuMapper" [label="org.zerock.mapper.MenuMapper"];
+"org_zerock_domain_MenuVO" [label="org.zerock.domain.MenuVO"];
+"org_zerock_service_MenuServiceTest" [label="org.zerock.service.MenuServiceTest"];
+"org_zerock_controller_CategoryControllerTest" -> "org_zerock_menu_StubMenuMapper" [label="멤버 연관"];
+"org_zerock_menu_StubMenuMapper" -> "org_zerock_mapper_MenuMapper" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_menu_StubMenuMapper" -> "org_zerock_domain_MenuVO" [label="멤버 연관"];
+"org_zerock_service_MenuServiceTest" -> "org_zerock_menu_StubMenuMapper" [label="멤버 연관"];
+}

@@ -1,0 +1,7 @@
+<map id="org.zerock.service.MemberServiceImpl" name="org.zerock.service.MemberServiceImpl">
+<area shape="rect" id="Node000001" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="101,269,270,483"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1service_1_1_member_service.html" title="회원 가입 및 회원 관련 비즈니스 로직 인터페이스" alt="" coords="5,5,174,197"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,208,151,270,146,270,127,214"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper.html" title="문서화 분석: 실제 선언과 본문을 기준으로 작성." alt="" coords="198,16,368,187"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="255,184,231,254,227,252,251,189"/>
+</map>

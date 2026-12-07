@@ -1,0 +1,8 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuReviewHttpIT" [label="org.zerock.service\nMenuReviewHttpIT\n- fixture: MenuReviewOracleIT\n- password: String\n- path: String\n- alice: Client\n- bob: Client\n- BASE: String {static}\n+ connect(): void {static}\n+ setup(): void\n+ cleanup(): void\n- login(client: Client, user: String): void\n- params(pairs: String...): Map<String,String>\n- token(html: String): String\n- post(client: Client, url: String, fields: String...): Response\n- redirected(result: Response): void\n+ anonymousReadAndSecurityFiltersPreserveExistingPages(): void\n+ loginCrudPrgXssAndParentSummaryUseCommittedValues(): void\n+ authenticatedTamperingDuplicatesAndPastDateAreBlocked(): void"];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service.MenuReviewOracleIT"];
+"org_zerock_service_MenuReviewHttpIT_Client" [label="org.zerock.service.MenuReviewHttpIT.Client"];
+"org_zerock_service_MenuReviewHttpIT" -> "org_zerock_service_MenuReviewOracleIT" [label="멤버 연관"];
+"org_zerock_service_MenuReviewHttpIT" -> "org_zerock_service_MenuReviewHttpIT_Client" [label="멤버 연관"];
+"org_zerock_service_MenuReviewHttpIT" -> "org_zerock_service_MenuReviewHttpIT_Client" [label="멤버 연관"];
+}

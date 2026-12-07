@@ -1,0 +1,5 @@
+<map id="org.zerock.mapper.BoardMapper.readDailyReview" name="org.zerock.mapper.BoardMapper.readDailyReview">
+<area shape="rect" id="Node000001" title="특정 학식 리뷰 단건 조회 (당일 작성 여부 editable 포함)" alt="" coords="240,5,479,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#a33b38ac12e81534ea214fc70f300b514" title="특정 학식 리뷰를 단건 조회한다." alt="" coords="5,5,192,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,27,192,29,192,24,227,26"/>
+</map>

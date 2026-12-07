@@ -1,0 +1,5 @@
+<map id="org.zerock.controller.ReplyController.get" name="org.zerock.controller.ReplyController.get">
+<area shape="rect" id="Node000001" title="특정 번호의 댓글 상세 정보를 조회한다." alt="" coords="5,5,183,48"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1service_1_1_reply_service.html#acf525e1b3fd61a5b0ff54166b32b8bfe" title="댓글 상세 조회" alt="" coords="231,5,397,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,24,217,26,212,27,183,29"/>
+</map>

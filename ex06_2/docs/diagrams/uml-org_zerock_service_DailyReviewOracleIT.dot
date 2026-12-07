@@ -1,0 +1,11 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_DailyReviewOracleIT" [label="org.zerock.service\nDailyReviewOracleIT\n- mapper: DailyReviewMapper {static}\n- fixture: MenuReviewOracleIT\n- service: DailyReviewService\n- baselineCount: int\n- extraUsers: List<String>\n+ connect(): void {static}\n+ setup(): void\n+ cleanup(): void\n- ownId(): Long\n- expect(status: HttpStatus, action: Runnable): void\n+ breakfastAndLunchHaveIndependentDailyLimits(): void\n+ wholeMealAndFoodReviewsNeverAffectEachOther(): void\n+ ownershipOldDatesAndTodayFilteringAreEnforced(): void\n+ databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime(): void\n+ unicodeContentAndThousandCharactersRoundTrip(): void\n+ midnightGuardRejectsStaleServerDateAtInsert(): void\n+ transactionRollbackDoesNotLeaveReview(): void\n+ pagingReturnsTenNewestAndOwnReviewOnLaterPages(): void\n+ simultaneousRegistrationsHaveOneWinner(): void"];
+"org_zerock_mapper_DailyReviewMapper" [label="org.zerock.mapper.DailyReviewMapper"];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service.MenuReviewOracleIT"];
+"org_zerock_service_DailyReviewService" [label="org.zerock.service.DailyReviewService"];
+"org_zerock_service_DailyReviewServiceImpl" [label="org.zerock.service.DailyReviewServiceImpl"];
+"org_zerock_service_DailyReviewOracleIT" -> "org_zerock_mapper_DailyReviewMapper" [label="멤버 연관"];
+"org_zerock_service_DailyReviewOracleIT" -> "org_zerock_service_MenuReviewOracleIT" [label="멤버 연관"];
+"org_zerock_service_DailyReviewOracleIT" -> "org_zerock_service_DailyReviewService" [label="멤버 연관"];
+"org_zerock_service_DailyReviewOracleIT" -> "org_zerock_service_DailyReviewServiceImpl" [label="메서드 호출"];
+}

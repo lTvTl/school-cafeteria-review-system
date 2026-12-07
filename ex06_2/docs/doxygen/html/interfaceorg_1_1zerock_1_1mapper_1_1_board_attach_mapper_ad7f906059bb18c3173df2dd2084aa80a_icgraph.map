@@ -1,0 +1,9 @@
+<map id="org.zerock.mapper.BoardAttachMapper.deleteAll" name="org.zerock.mapper.BoardAttachMapper.deleteAll">
+<area shape="rect" id="Node000001" title="특정 게시글의 첨부파일 전체 삭제" alt="" coords="229,72,434,115"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#ad7995107a6b1c58f51aaf23fa98eaab7" title="게시글 본문과 첨부파일 목록을 수정한다." alt="" coords="10,5,176,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="236,68,172,51,172,46,241,67"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#a15b44ece45b93f5ae3cd908bdd22a466" title="게시글 삭제 시 외래키로 연결된 댓글과 첨부파일을 먼저 삭제한 뒤 게시글을 삭제한다." alt="" coords="10,72,176,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="210,94,177,96,176,91,216,93"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1zerock_1_1service_1_1_board_service_impl.html#a2308cb7f6de2ed1cd7204918973e6006" title="특정 게시글의 첨부파일을 DB에서 모두 삭제한다." alt="" coords="5,139,181,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="241,119,173,141,171,135,236,120"/>
+</map>

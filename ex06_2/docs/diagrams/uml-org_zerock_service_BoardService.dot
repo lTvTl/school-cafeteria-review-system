@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_BoardService" [label="org.zerock.service\n«interface» BoardService\n+ register(board: BoardVO): void\n+ get(bno: Long): BoardVO\n+ modify(board: BoardVO): boolean\n+ remove(bno: Long): boolean\n+ getList(cri: Criteria): List<BoardVO>\n+ getTotal(cri: Criteria): int\n+ getAttachList(bno: Long): List<BoardAttachVO>\n+ removeAttach(bno: Long): void\n+ getListByWriter(writer: String): List<BoardVO>\n+ getDailyReviewList(cri: Criteria, mealTime: String): List<DailyReviewVO>\n+ getDailyReviewTotal(cri: Criteria, mealTime: String): int\n+ getDailyReviewSummary(mealTime: String): DailyReviewSummary\n+ getDailyReview(dailyReviewId: Long): DailyReviewVO\n+ modifyDailyReview(review: DailyReviewVO): boolean\n+ removeDailyReview(dailyReviewId: Long): boolean"];
+"org_zerock_controller_BoardController" [label="org.zerock.controller.BoardController"];
+"org_zerock_controller_MemberController" [label="org.zerock.controller.MemberController"];
+"org_zerock_service_BoardServiceImpl" [label="org.zerock.service.BoardServiceImpl"];
+"org_zerock_controller_BoardController" -> "org_zerock_service_BoardService" [label="멤버 연관"];
+"org_zerock_controller_MemberController" -> "org_zerock_service_BoardService" [label="의존성 주입"];
+"org_zerock_service_BoardServiceImpl" -> "org_zerock_service_BoardService" [label="인터페이스 구현",arrowhead=empty];
+}

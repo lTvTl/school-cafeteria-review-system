@@ -1,0 +1,231 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>학교식당 리뷰 시스템: src/test/java/org/zerock/service/BookmarkServiceTest.java 소스 파일</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">학교식당 리뷰 시스템
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="검색" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_bookmark_service_test_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">BookmarkServiceTest.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_bookmark_service_test_8java.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>org.zerock.service;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> <span class="keyword">static</span> org.junit.Assert.*;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> java.lang.reflect.Proxy;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> java.util.*;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> org.junit.*;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> org.springframework.http.HttpStatus;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> org.springframework.security.authentication.UsernamePasswordAuthenticationToken;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> org.springframework.security.core.context.SecurityContextHolder;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">import</span> org.springframework.web.server.ResponseStatusException;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">import</span> org.zerock.domain.*;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">import</span> org.zerock.mapper.BookmarkMapper;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">import</span> org.zerock.menu.StubMenuMapper;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="foldopen" id="foldopen00022" data-start="{" data-end="};">
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html">   22</a></span><span class="keyword">public</span> <span class="keyword">class </span><a class="code hl_class" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html">BookmarkServiceTest</a> {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">   27</a></span>    <span class="keyword">private</span> <a class="code hl_interface" href="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service.html">BookmarkService</a> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">   33</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> List&lt;String&gt; <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>=<span class="keyword">new</span> ArrayList&lt;&gt;();</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a894b43116b340dd5f05ee0b55f84c6ac">   38</a></span>    <span class="keyword">private</span> <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o.html">BookmarkVO</a> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a894b43116b340dd5f05ee0b55f84c6ac">inserted</a>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ac40c8c18de11f9d4cad6fc3750547c8d">   47</a></span>    <span class="keyword">private</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a1a26033c2acac29817b232cef2db3921">exists</a>, <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ac40c8c18de11f9d4cad6fc3750547c8d">count</a>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a4fdf09863a0946ecd14b11ee3a07107b">   52</a></span>    <span class="keyword">private</span> <span class="keywordtype">boolean</span> <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a4fdf09863a0946ecd14b11ee3a07107b">missing</a>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ad085edd507acddbd68ff13efb578cdb4">   57</a></span>    <span class="keyword">private</span> String <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ad085edd507acddbd68ff13efb578cdb4">deletedUser</a>;</div>
+<div class="foldopen" id="foldopen00064" data-start="{" data-end="}">
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#aecb204046fc5cd439c926b47337553e3">   64</a></span>    @Before <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#aecb204046fc5cd439c926b47337553e3">setup</a>() {</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        SecurityContextHolder.getContext().setAuthentication(<span class="keyword">new</span> UsernamePasswordAuthenticationToken(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,Collections.emptyList()));</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper.html">StubMenuMapper</a> menus=<span class="keyword">new</span> <a class="code hl_class" href="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper.html">StubMenuMapper</a>(); <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_menu_v_o.html">MenuVO</a> <a class="code hl_package" href="namespaceorg_1_1zerock_1_1menu.html">menu</a>=<span class="keyword">new</span> <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_menu_v_o.html">MenuVO</a>();<a class="code hl_package" href="namespaceorg_1_1zerock_1_1menu.html">menu</a>.setMenuId(1L);menus.<a class="code hl_variable" href="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper.html#aa36dacd3fe76b0b8c4421194ee7cf470">rows</a>.add(<a class="code hl_package" href="namespaceorg_1_1zerock_1_1menu.html">menu</a>);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <a class="code hl_interface" href="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html">BookmarkMapper</a> <a class="code hl_package" href="namespaceorg_1_1zerock_1_1mapper.html">mapper</a>=(<a class="code hl_interface" href="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html">BookmarkMapper</a>)Proxy.newProxyInstance(getClass().getClassLoader(),<span class="keyword">new</span> Class&lt;?&gt;[]{<a class="code hl_interface" href="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html">BookmarkMapper</a>.class},(p,m,a)-&gt;{</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>            <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.add(m.getName());</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>            <span class="keywordflow">switch</span>(m.getName()) {</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>                case <span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>: return missing?null:a[0];</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>                case <span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>: return exists;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>                case <span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>: inserted=(BookmarkVO)a[0];exists=1;count++;return 1;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>                case <span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>: deletedUser=(String)a[1];int removed=exists;count-=exists;exists=0;return removed;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>                case <span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>:return 1;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>                case <span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>:return count;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>                case <span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>: assertEquals(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,a[0]);return Collections.emptyList();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>                default:throw new AssertionError(m.getName());</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>            }</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        });</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        <a class="code hl_package" href="namespaceorg_1_1zerock_1_1service.html">service</a>=<span class="keyword">new</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html#af0146ce33e692aa199ae08eec3ccb232">BookmarkServiceImpl</a>(menus,<a class="code hl_package" href="namespaceorg_1_1zerock_1_1mapper.html">mapper</a>);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    }</div>
+</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a59e565c40f55ab7d78094449364f1d82">   87</a></span>    @After <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a59e565c40f55ab7d78094449364f1d82">clear</a>(){SecurityContextHolder.clearContext();}</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">   95</a></span>    <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">expect</a>(HttpStatus status,Runnable action){<span class="keywordflow">try</span>{action.run();fail(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>+status);}<span class="keywordflow">catch</span>(ResponseStatusException e){assertEquals(status,e.getStatus());}}</div>
+<div class="foldopen" id="foldopen00101" data-start="{" data-end="}">
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a6d32d5b0e4ed8c29c47e997547696faa">  101</a></span>    @Test <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a6d32d5b0e4ed8c29c47e997547696faa">writesAndPrivateListRequireAuthentication</a>() {</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        SecurityContextHolder.clearContext();<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">expect</a>(HttpStatus.UNAUTHORIZED,()-&gt;service.add(1L));<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">expect</a>(HttpStatus.UNAUTHORIZED,()-&gt;service.remove(1L));<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">expect</a>(HttpStatus.UNAUTHORIZED,()-&gt;service.getMyBookmarks());assertTrue(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.isEmpty());</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        assertFalse(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>.getStatus(1L).isBookmarked());assertFalse(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.contains(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    }</div>
+</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span></div>
+<div class="foldopen" id="foldopen00110" data-start="{" data-end="}">
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a6beb13e8a004a1856b9c37af9316982d">  110</a></span>    @Test <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a6beb13e8a004a1856b9c37af9316982d">repeatedAddIsIdempotentAndUsesAuthenticatedUser</a>() {</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        <a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_bookmark_status.html">BookmarkStatus</a> first=<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>.add(1L);assertTrue(first.isBookmarked());assertEquals(1,first.getBookmarkCnt());assertEquals(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a894b43116b340dd5f05ee0b55f84c6ac">inserted</a>.getUserid());</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>        <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>.add(1L);assertEquals(1,Collections.frequency(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>,<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));assertEquals(2,Collections.frequency(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>,<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>        assertEquals(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.get(0));assertTrue(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.indexOf(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>)&lt;<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.indexOf(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    }</div>
+</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span></div>
+<div class="foldopen" id="foldopen00120" data-start="{" data-end="}">
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a2344dee15a650e19e0e43fb7be9b5cee">  120</a></span>    @Test <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a2344dee15a650e19e0e43fb7be9b5cee">removalCannotDeleteAnotherUserAndNeverMakesCountNegative</a>() {</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ac40c8c18de11f9d4cad6fc3750547c8d">count</a>=2;<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a1a26033c2acac29817b232cef2db3921">exists</a>=1;<a class="code hl_class" href="classorg_1_1zerock_1_1domain_1_1_bookmark_status.html">BookmarkStatus</a> state=<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>.remove(1L);assertFalse(state.isBookmarked());assertEquals(1,state.getBookmarkCnt());assertEquals(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>,<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ad085edd507acddbd68ff13efb578cdb4">deletedUser</a>);</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        assertEquals(1,<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>.remove(1L).getBookmarkCnt());</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    }</div>
+</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span></div>
+<div class="foldopen" id="foldopen00129" data-start="{" data-end="}">
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ae3b03db97523fdc4a05b134e208ea44c">  129</a></span>    @Test <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ae3b03db97523fdc4a05b134e208ea44c">invalidAndMissingMenusReturn404BeforeWriting</a>() {</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        <span class="keywordflow">for</span>(Long <span class="keywordtype">id</span>:<span class="keyword">new</span> Long[]{<span class="keyword">null</span>,0L,-1L})<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">expect</a>(HttpStatus.NOT_FOUND,()-&gt;service.add(<span class="keywordtype">id</span>));assertTrue(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.isEmpty());</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>        <a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a4fdf09863a0946ecd14b11ee3a07107b">missing</a>=<span class="keyword">true</span>;<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">expect</a>(HttpStatus.NOT_FOUND,()-&gt;service.add(99L));<a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">expect</a>(HttpStatus.NOT_FOUND,()-&gt;service.remove(99L));assertFalse(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.contains(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));assertFalse(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">calls</a>.contains(<span class="stringliteral">&quot;[비공개 테스트 값]&quot;</span>));</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">expect</a>(HttpStatus.NOT_FOUND,()-&gt;service.getStatus(99L));</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    }</div>
+</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno"><a class="line" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a07ec61a886a6d4b92ad0a36867b216cc">  139</a></span>    @Test <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a07ec61a886a6d4b92ad0a36867b216cc">readsReturnActualCountAndUserList</a>(){<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ac40c8c18de11f9d4cad6fc3750547c8d">count</a>=5;<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a1a26033c2acac29817b232cef2db3921">exists</a>=1;assertEquals(5,<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>.getStatus(1L).getBookmarkCnt());assertTrue(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>.getStatus(1L).isBookmarked());assertTrue(<a class="code hl_variable" href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">service</a>.getMyBookmarks().isEmpty());}</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>}</div>
+</div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_bookmark_status_html"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_bookmark_status.html">org.zerock.domain.BookmarkStatus</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_bookmark_status_8java_source.html#l00013">BookmarkStatus.java:13</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_bookmark_v_o_html"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o.html">org.zerock.domain.BookmarkVO</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_bookmark_v_o_8java_source.html#l00012">BookmarkVO.java:12</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1domain_1_1_menu_v_o_html"><div class="ttname"><a href="classorg_1_1zerock_1_1domain_1_1_menu_v_o.html">org.zerock.domain.MenuVO</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_menu_v_o_8java_source.html#l00013">MenuVO.java:13</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_html"><div class="ttname"><a href="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper.html">org.zerock.menu.StubMenuMapper</a></div><div class="ttdoc">Test fixture only: production always uses MyBatis and Oracle.</div><div class="ttdef"><b>정의</b> <a href="_stub_menu_mapper_8java_source.html#l00015">StubMenuMapper.java:15</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1menu_1_1_stub_menu_mapper_html_aa36dacd3fe76b0b8c4421194ee7cf470"><div class="ttname"><a href="classorg_1_1zerock_1_1menu_1_1_stub_menu_mapper.html#aa36dacd3fe76b0b8c4421194ee7cf470">org.zerock.menu.StubMenuMapper.rows</a></div><div class="ttdeci">final List&lt; MenuVO &gt; rows</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_stub_menu_mapper_8java_source.html#l00021">StubMenuMapper.java:21</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_impl_html_af0146ce33e692aa199ae08eec3ccb232"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_impl.html#af0146ce33e692aa199ae08eec3ccb232">org.zerock.service.BookmarkServiceImpl.BookmarkServiceImpl</a></div><div class="ttdeci">BookmarkServiceImpl(MenuMapper menus, BookmarkMapper bookmarks)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_bookmark_service_impl_8java_source.html#l00048">BookmarkServiceImpl.java:48</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html">org.zerock.service.BookmarkServiceTest</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00022">BookmarkServiceTest.java:22</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a07ec61a886a6d4b92ad0a36867b216cc"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a07ec61a886a6d4b92ad0a36867b216cc">org.zerock.service.BookmarkServiceTest.readsReturnActualCountAndUserList</a></div><div class="ttdeci">void readsReturnActualCountAndUserList()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00139">BookmarkServiceTest.java:139</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a1a26033c2acac29817b232cef2db3921"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a1a26033c2acac29817b232cef2db3921">org.zerock.service.BookmarkServiceTest.exists</a></div><div class="ttdeci">int exists</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00047">BookmarkServiceTest.java:47</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a2344dee15a650e19e0e43fb7be9b5cee"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a2344dee15a650e19e0e43fb7be9b5cee">org.zerock.service.BookmarkServiceTest.removalCannotDeleteAnotherUserAndNeverMakesCountNegative</a></div><div class="ttdeci">void removalCannotDeleteAnotherUserAndNeverMakesCountNegative()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00120">BookmarkServiceTest.java:120</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a34ea68a37c24f9f0ffd6c849bbad2086"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a34ea68a37c24f9f0ffd6c849bbad2086">org.zerock.service.BookmarkServiceTest.service</a></div><div class="ttdeci">BookmarkService service</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00027">BookmarkServiceTest.java:27</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a427b29af1d6b463a2f665f6c091ff4d3"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a427b29af1d6b463a2f665f6c091ff4d3">org.zerock.service.BookmarkServiceTest.calls</a></div><div class="ttdeci">final List&lt; String &gt; calls</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00033">BookmarkServiceTest.java:33</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a4fdf09863a0946ecd14b11ee3a07107b"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a4fdf09863a0946ecd14b11ee3a07107b">org.zerock.service.BookmarkServiceTest.missing</a></div><div class="ttdeci">boolean missing</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00052">BookmarkServiceTest.java:52</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a59e565c40f55ab7d78094449364f1d82"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a59e565c40f55ab7d78094449364f1d82">org.zerock.service.BookmarkServiceTest.clear</a></div><div class="ttdeci">void clear()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00087">BookmarkServiceTest.java:87</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a6beb13e8a004a1856b9c37af9316982d"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a6beb13e8a004a1856b9c37af9316982d">org.zerock.service.BookmarkServiceTest.repeatedAddIsIdempotentAndUsesAuthenticatedUser</a></div><div class="ttdeci">void repeatedAddIsIdempotentAndUsesAuthenticatedUser()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00110">BookmarkServiceTest.java:110</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a6d32d5b0e4ed8c29c47e997547696faa"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a6d32d5b0e4ed8c29c47e997547696faa">org.zerock.service.BookmarkServiceTest.writesAndPrivateListRequireAuthentication</a></div><div class="ttdeci">void writesAndPrivateListRequireAuthentication()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00101">BookmarkServiceTest.java:101</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a7d9e395e3fd51284bb6806a803b270f4"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a7d9e395e3fd51284bb6806a803b270f4">org.zerock.service.BookmarkServiceTest.expect</a></div><div class="ttdeci">void expect(HttpStatus status, Runnable action)</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00095">BookmarkServiceTest.java:95</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_a894b43116b340dd5f05ee0b55f84c6ac"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#a894b43116b340dd5f05ee0b55f84c6ac">org.zerock.service.BookmarkServiceTest.inserted</a></div><div class="ttdeci">BookmarkVO inserted</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00038">BookmarkServiceTest.java:38</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_ac40c8c18de11f9d4cad6fc3750547c8d"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ac40c8c18de11f9d4cad6fc3750547c8d">org.zerock.service.BookmarkServiceTest.count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>정의</b> <a href="#l00047">BookmarkServiceTest.java:47</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_ad085edd507acddbd68ff13efb578cdb4"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ad085edd507acddbd68ff13efb578cdb4">org.zerock.service.BookmarkServiceTest.deletedUser</a></div><div class="ttdeci">String deletedUser</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00057">BookmarkServiceTest.java:57</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_ae3b03db97523fdc4a05b134e208ea44c"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#ae3b03db97523fdc4a05b134e208ea44c">org.zerock.service.BookmarkServiceTest.invalidAndMissingMenusReturn404BeforeWriting</a></div><div class="ttdeci">void invalidAndMissingMenusReturn404BeforeWriting()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00129">BookmarkServiceTest.java:129</a></div></div>
+<div class="ttc" id="aclassorg_1_1zerock_1_1service_1_1_bookmark_service_test_html_aecb204046fc5cd439c926b47337553e3"><div class="ttname"><a href="classorg_1_1zerock_1_1service_1_1_bookmark_service_test.html#aecb204046fc5cd439c926b47337553e3">org.zerock.service.BookmarkServiceTest.setup</a></div><div class="ttdeci">void setup()</div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="#l00064">BookmarkServiceTest.java:64</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_html"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper.html">org.zerock.mapper.BookmarkMapper</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_bookmark_mapper_8java_source.html#l00012">BookmarkMapper.java:12</a></div></div>
+<div class="ttc" id="ainterfaceorg_1_1zerock_1_1service_1_1_bookmark_service_html"><div class="ttname"><a href="interfaceorg_1_1zerock_1_1service_1_1_bookmark_service.html">org.zerock.service.BookmarkService</a></div><div class="ttdoc">문서화 분석: 실제 선언과 본문을 기준으로 작성.</div><div class="ttdef"><b>정의</b> <a href="_bookmark_service_8java_source.html#l00012">BookmarkService.java:12</a></div></div>
+<div class="ttc" id="anamespaceorg_1_1zerock_1_1mapper_html"><div class="ttname"><a href="namespaceorg_1_1zerock_1_1mapper.html">org.zerock.mapper</a></div><div class="ttdef"><b>정의</b> <a href="_admin_menu_category_mapper_8java_source.html#l00001">AdminMenuCategoryMapper.java:1</a></div></div>
+<div class="ttc" id="anamespaceorg_1_1zerock_1_1menu_html"><div class="ttname"><a href="namespaceorg_1_1zerock_1_1menu.html">org.zerock.menu</a></div><div class="ttdef"><b>정의</b> <a href="_stub_menu_mapper_8java_source.html#l00001">StubMenuMapper.java:1</a></div></div>
+<div class="ttc" id="anamespaceorg_1_1zerock_1_1service_html"><div class="ttname"><a href="namespaceorg_1_1zerock_1_1service.html">org.zerock.service</a></div><div class="ttdef"><b>정의</b> <a href="_actual_menu_service_8java_source.html#l00001">ActualMenuService.java:1</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_120ed4da3e3217b1e7fc0b4f48568e79.html">test</a></li><li class="navelem"><a href="dir_97debbc39e3b917fca663601bb2b0709.html">java</a></li><li class="navelem"><a href="dir_96589a7c16c3e343f1421d4211dea239.html">org</a></li><li class="navelem"><a href="dir_927797a40f68b75e5b2981f64c26aa75.html">zerock</a></li><li class="navelem"><a href="dir_e7f80afafa1d46737a9340a6edf89a64.html">service</a></li><li class="navelem"><a href="_bookmark_service_test_8java.html">BookmarkServiceTest.java</a></li>
+    <li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

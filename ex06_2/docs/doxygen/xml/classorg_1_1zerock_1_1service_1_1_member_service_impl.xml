@@ -1,0 +1,350 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_member_service_impl" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::MemberServiceImpl</compoundname>
+    <basecompoundref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" prot="public" virt="non-virtual">org.zerock.service.MemberService</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kindref="compound">MemberMapper</ref></type>
+        <definition>MemberMapper org.zerock.service.MemberServiceImpl.memberMapper</definition>
+        <argsstring></argsstring>
+        <name>memberMapper</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.memberMapper</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>memberMapper: <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kindref="compound">MemberMapper</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="33" column="22" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="33" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a59df4e0871200a3ac7b68daa51b82892" compoundref="_member_service_impl_8java" startline="151" endline="153">org.zerock.service.MemberServiceImpl.get</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" compoundref="_member_service_impl_8java" startline="57" endline="59">org.zerock.service.MemberServiceImpl.isIdDuplicate</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1aed01f4d155495030173e8146ba52b7cf" compoundref="_member_service_impl_8java" startline="163" endline="170">org.zerock.service.MemberServiceImpl.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" compoundref="_member_service_impl_8java" startline="69" endline="86">org.zerock.service.MemberServiceImpl.register</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" prot="private" static="no" mutable="no">
+        <type>PasswordEncoder</type>
+        <definition>PasswordEncoder org.zerock.service.MemberServiceImpl.pwencoder</definition>
+        <argsstring></argsstring>
+        <name>pwencoder</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.pwencoder</qualifiedname>
+        <initializer>= new BCryptPasswordEncoder()</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>pwencoder: pwencoder 처리 데이터(PasswordEncoder). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="40" column="25" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="40" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1aed01f4d155495030173e8146ba52b7cf" compoundref="_member_service_impl_8java" startline="163" endline="170">org.zerock.service.MemberServiceImpl.modify</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" compoundref="_member_service_impl_8java" startline="69" endline="86">org.zerock.service.MemberServiceImpl.register</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" prot="private" static="no" mutable="no">
+        <type>JavaMailSender</type>
+        <definition>JavaMailSender org.zerock.service.MemberServiceImpl.mailSender</definition>
+        <argsstring></argsstring>
+        <name>mailSender</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.mailSender</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mailSender: mailSender 처리 데이터(JavaMailSender). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="47" column="24" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="47" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ae5ceebc8a761236eeb30ed3d19a7d7a1" compoundref="_member_service_impl_8java" startline="97" endline="125">org.zerock.service.MemberServiceImpl.sendSchoolEmailCode</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean org.zerock.service.MemberServiceImpl.isIdDuplicate</definition>
+        <argsstring>(String userid)</argsstring>
+        <name>isIdDuplicate</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.isIdDuplicate</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a38450a266bfee872fd51d19940b4ba8f">isIdDuplicate</reimplements>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 회원 아이디 중복 여부를 조회한다.</para>
+<para>본문에서 호출하는 주요 처리: memberMapper.checkId. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>해당 아이디의 DB 건수가 양수이면 true, 아니면 false. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="57" column="16" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="57" bodyend="59"/>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a78070c44230727c389bd0037a398781d">org.zerock.mapper.MemberMapper.checkId</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" compoundref="_member_service_impl_8java" startline="57" endline="59">org.zerock.service.MemberServiceImpl.isIdDuplicate</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" compoundref="_member_service_impl_8java" startline="33">org.zerock.service.MemberServiceImpl.memberMapper</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" compoundref="_member_service_impl_8java" startline="57" endline="59">org.zerock.service.MemberServiceImpl.isIdDuplicate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.MemberServiceImpl.register</definition>
+        <argsstring>(MemberVO member)</argsstring>
+        <name>register</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.register</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1aad974c73d91d89d446c0ccf8c4bd7dfd">register</reimplements>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+          <declname>member</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>비밀번호를 인코딩하고 회원과 ROLE_USER 권한을 한 트랜잭션으로 등록한다.</para>
+<para>Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: member.getUserid, pwencoder.encode, member.getUserpw, member.setUserpw, memberMapper.insertMember, auth.setUserid, auth.setAuth, memberMapper.insertAuth. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>member</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>member 처리 데이터(MemberVO). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="69" column="13" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="69" bodyend="86"/>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a9790efe8ccbd2343b829c69e084056cf">org.zerock.mapper.MemberMapper.insertAuth</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1acccf431ad5c09d2dc5d0f5cee5c170b7">org.zerock.mapper.MemberMapper.insertMember</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" compoundref="_member_service_impl_8java" startline="33">org.zerock.service.MemberServiceImpl.memberMapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" compoundref="_member_service_impl_8java" startline="40">org.zerock.service.MemberServiceImpl.pwencoder</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ae5ceebc8a761236eeb30ed3d19a7d7a1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.service.MemberServiceImpl.sendSchoolEmailCode</definition>
+        <argsstring>(String schoolEmail)</argsstring>
+        <name>sendSchoolEmailCode</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.sendSchoolEmailCode</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a6101625c7027385c3bfa566a1d76d7f7">sendSchoolEmailCode</reimplements>
+        <param>
+          <type>String</type>
+          <declname>schoolEmail</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 6자리 인증번호를 생성하여 학교 메일로 전송한다.</para>
+<para>본문에서 호출하는 주요 처리: String.valueOf, ((JavaMailSenderImpl)mailSender).getUsername, fromUser.isEmpty, message.setFrom, message.setTo, message.setSubject, message.setText, mailSender.send. 조건 분기 3개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>schoolEmail</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>학생 인증 메일 수신 주소. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>메일로 발송한 6자리 인증번호 문자열. 컨트롤러가 세션에 저장한다. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IllegalStateException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="97" column="15" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="97" bodyend="125"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" compoundref="_member_service_impl_8java" startline="47">org.zerock.service.MemberServiceImpl.mailSender</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a1c1772ef0172586043a053a3384dd69d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean org.zerock.service.MemberServiceImpl.verifySchoolEmailCode</definition>
+        <argsstring>(String inputCode, String savedCode)</argsstring>
+        <name>verifySchoolEmailCode</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.verifySchoolEmailCode</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1a4bbc2b08ff5ec97d868aeb065472a74e">verifySchoolEmailCode</reimplements>
+        <param>
+          <type>String</type>
+          <declname>inputCode</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>savedCode</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 입력 인증번호와 저장된 인증번호를 비교한다.</para>
+<para>본문에서 호출하는 주요 처리: savedCode.equals, inputCode.trim. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>inputCode</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>사용자가 입력한 인증번호. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>savedCode</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>세션에 보관한 인증번호. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>두 값이 null이 아니고 입력 앞뒤 공백을 제거한 값이 저장 코드와 같으면 true, 아니면 false. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="136" column="16" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="136" bodyend="141"/>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a59df4e0871200a3ac7b68daa51b82892" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+        <definition>MemberVO org.zerock.service.MemberServiceImpl.get</definition>
+        <argsstring>(String userid)</argsstring>
+        <name>get</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.get</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1ad7edaf7405923e0f7963bff33731d47f">get</reimplements>
+        <param>
+          <type>String</type>
+          <declname>userid</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 단건 정보를 조회한다.</para>
+<para>본문에서 호출하는 주요 처리: memberMapper.read. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>userid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>회원 식별 아이디. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>조회된 대상 데이터. 단건 Mapper 조회에서 대상 행이 없으면 null일 수 있다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="151" column="17" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="151" bodyend="153"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" compoundref="_member_service_impl_8java" startline="33">org.zerock.service.MemberServiceImpl.memberMapper</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a7640ea1d4b43bf70770c4fa881945f24">org.zerock.mapper.MemberMapper.read</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_member_service_impl_1aed01f4d155495030173e8146ba52b7cf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean org.zerock.service.MemberServiceImpl.modify</definition>
+        <argsstring>(MemberVO member)</argsstring>
+        <name>modify</name>
+        <qualifiedname>org.zerock.service.MemberServiceImpl.modify</qualifiedname>
+        <reimplements refid="interfaceorg_1_1zerock_1_1service_1_1_member_service_1aab854ee9f4d9c772546de679eaeb07f1">modify</reimplements>
+        <param>
+          <type><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref></type>
+          <declname>member</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보: 데이터를 수정한다.</para>
+<para>본문에서 호출하는 주요 처리: member.getUserpw, member.getUserpw().trim().isEmpty, member.getUserpw().trim, member.setUserpw, pwencoder.encode, memberMapper.updateMember. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>member</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>member 처리 데이터(MemberVO). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>데이터 변경 성공 여부. 구현의 영향받은 행 수 또는 성공 조건이 충족되면 true, 아니면 false. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="163" column="16" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="163" bodyend="170"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" compoundref="_member_service_impl_8java" startline="33">org.zerock.service.MemberServiceImpl.memberMapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" compoundref="_member_service_impl_8java" startline="40">org.zerock.service.MemberServiceImpl.pwencoder</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a2cb61bab65c0b1d937eec8dadf296302">org.zerock.mapper.MemberMapper.updateMember</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>회원가입·학생 메일 인증·회원 정보 처리를 담당하는 서비스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 운영 소스에 선언되어 있다. 구현 인터페이스: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_member_service" kindref="compound">MemberService</ref>. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kindref="compound">org.zerock.mapper.MemberMapper</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>org.zerock.service.MemberServiceImpl</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_member_service_impl"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.MemberService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_member_service"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.MemberServiceImpl</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_member_service_impl"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-memberMapper</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>org.zerock.mapper.MemberMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper"/>
+      </node>
+      <node id="2">
+        <label>org.zerock.service.MemberService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_member_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/service/MemberServiceImpl.java" line="26" column="7" bodyfile="src/main/java/org/zerock/service/MemberServiceImpl.java" bodystart="26" bodyend="172"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a59df4e0871200a3ac7b68daa51b82892" prot="public" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>get</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ab8441d97541feb99bfee7ce014b98feb" prot="public" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>isIdDuplicate</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1abfaed3b8a0b37414fca34ee74d583fc7" prot="private" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>mailSender</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a47f6f92cf2c37b38e455be5fb03bf2d6" prot="private" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>memberMapper</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1aed01f4d155495030173e8146ba52b7cf" prot="public" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>modify</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a7d637f4827f15fbfd64dd61c19740431" prot="private" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>pwencoder</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a3bdd7f6f7fd254019bb44ff8999b0f1c" prot="public" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>register</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1ae5ceebc8a761236eeb30ed3d19a7d7a1" prot="public" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>sendSchoolEmailCode</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_member_service_impl_1a1c1772ef0172586043a053a3384dd69d" prot="public" virt="non-virtual"><scope>org::zerock::service::MemberServiceImpl</scope><name>verifySchoolEmailCode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

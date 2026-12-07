@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1controller_1_1_admin_controller" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::controller::AdminController</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_admin_controller_1a057b3244fde07df00fc613f141e8033c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String org.zerock.controller.AdminController.admin</definition>
+        <argsstring>(HttpServletRequest request, HttpServletResponse response, Model model)</argsstring>
+        <name>admin</name>
+        <qualifiedname>org.zerock.controller.AdminController.admin</qualifiedname>
+        <param>
+          <type>HttpServletRequest</type>
+          <declname>request</declname>
+        </param>
+        <param>
+          <type>HttpServletResponse</type>
+          <declname>response</declname>
+        </param>
+        <param>
+          <type>Model</type>
+          <declname>model</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>관리자 서버 상태: 서버 상태를 관리자 화면 모델에 전달한다.</para>
+<para>Spring 요청 매핑: @GetMapping({&quot;&quot;, &quot;/server&quot;}) . 본문에서 호출하는 주요 처리: model.addAllAttributes, status. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>request</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 요청. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>response</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 응답. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>model</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JSP 렌더링에 전달할 모델. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>처리 결과의 JSP 뷰 이름 또는 redirect:로 시작하는 리다이렉트 경로. 조건별 경로는 아래 반환식을 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/AdminController.java" line="34" column="15" bodyfile="src/main/java/org/zerock/controller/AdminController.java" bodystart="34" bodyend="37"/>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1ad68dcff14f660463e59dbb68f7578e5f" compoundref="_admin_controller_8java" startline="49" endline="59">org.zerock.controller.AdminController.status</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1controller_1_1_admin_controller_1ad68dcff14f660463e59dbb68f7578e5f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Map&lt; String, Object &gt;</type>
+        <definition>Map&lt; String, Object &gt; org.zerock.controller.AdminController.status</definition>
+        <argsstring>(HttpServletRequest request, HttpServletResponse response)</argsstring>
+        <name>status</name>
+        <qualifiedname>org.zerock.controller.AdminController.status</qualifiedname>
+        <param>
+          <type>HttpServletRequest</type>
+          <declname>request</declname>
+        </param>
+        <param>
+          <type>HttpServletResponse</type>
+          <declname>response</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>JVM 메모리 사용률과 활성 세션 수로 관리자 상태 응답을 만든다.</para>
+<para>Spring 요청 매핑: @GetMapping(&quot;/status&quot;) . 본문에서 호출하는 주요 처리: response.setHeader, request.getSession, Runtime.getRuntime, runtime.totalMemory, runtime.freeMemory, runtime.maxMemory, status.put, <ref refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" kindref="member">SessionListener.getActiveUserCnt</ref> 등. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>request</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 요청. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>response</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>현재 HTTP 응답. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>serverStatus(NORMAL/BUSY), memoryUsage(퍼센트), activeUserCnt(활성 세션 수)를 담은 맵. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main/java/org/zerock/controller/AdminController.java" line="49" column="12" bodyfile="src/main/java/org/zerock/controller/AdminController.java" bodystart="49" bodyend="59"/>
+        <references refid="classorg_1_1zerock_1_1listener_1_1_session_listener_1a2b03148d5413003b91ce9f749ed7caa5" compoundref="_session_listener_8java" startline="56" endline="59">org.zerock.listener.SessionListener.getActiveUserCnt</references>
+        <references refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1ad68dcff14f660463e59dbb68f7578e5f" compoundref="_admin_controller_8java" startline="49" endline="59">org.zerock.controller.AdminController.status</references>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1a057b3244fde07df00fc613f141e8033c" compoundref="_admin_controller_8java" startline="34" endline="37">org.zerock.controller.AdminController.admin</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1ad68dcff14f660463e59dbb68f7578e5f" compoundref="_admin_controller_8java" startline="49" endline="59">org.zerock.controller.AdminController.status</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>관리자 서버 상태 요청을 처리하는 컨트롤러</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1controller" kindref="compound">org.zerock.controller</ref>. 운영 소스에 선언되어 있다. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.controller.AdminController</label>
+        <link refid="classorg_1_1zerock_1_1controller_1_1_admin_controller"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/main/java/org/zerock/controller/AdminController.java" line="23" column="7" bodyfile="src/main/java/org/zerock/controller/AdminController.java" bodystart="23" bodyend="60"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1a057b3244fde07df00fc613f141e8033c" prot="public" virt="non-virtual"><scope>org::zerock::controller::AdminController</scope><name>admin</name></member>
+      <member refid="classorg_1_1zerock_1_1controller_1_1_admin_controller_1ad68dcff14f660463e59dbb68f7578e5f" prot="public" virt="non-virtual"><scope>org::zerock::controller::AdminController</scope><name>status</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

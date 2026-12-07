@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_bookmark_mapper_8java" kind="file" language="Java">
+    <compoundname>BookmarkMapper.java</compoundname>
+    <includes local="no">java.util.List</includes>
+    <includes local="no">org.apache.ibatis.annotations.Param</includes>
+    <includes local="no">org.zerock.domain.BookmarkVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/mapper/BookmarkMapper.java</label>
+        <link refid="_bookmark_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.List</label>
+      </node>
+      <node id="3">
+        <label>org.apache.ibatis.annotations.Param</label>
+      </node>
+      <node id="4">
+        <label>org.zerock.domain.BookmarkVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" prot="public">org::zerock::mapper::BookmarkMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.apache.ibatis.annotations.Param;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.BookmarkVO;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper" kindref="compound">BookmarkMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="20" refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1ac73ce839902c93ccb57b5e33e14a797f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>Long<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1ac73ce839902c93ccb57b5e33e14a797f" kindref="member">lockMenu</ref>(@Param(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="29" refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a8374dc1d5a2a6f682d398dd04dcb614b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a8374dc1d5a2a6f682d398dd04dcb614b" kindref="member">exists</ref>(@Param(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid);</highlight></codeline>
+<codeline lineno="37" refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a49bca131e86a88c04fad99a9179140f4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a49bca131e86a88c04fad99a9179140f4" kindref="member">insert</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_bookmark_v_o" kindref="compound">BookmarkVO</ref><sp/>bookmark);</highlight></codeline>
+<codeline lineno="46" refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a7bfc04ed8be9a0c9d546bd54b7c4d43f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a7bfc04ed8be9a0c9d546bd54b7c4d43f" kindref="member">delete</ref>(@Param(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId,<sp/>@Param(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid);</highlight></codeline>
+<codeline lineno="54" refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a80fe22128bb045980b586364b32bb89e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a80fe22128bb045980b586364b32bb89e" kindref="member">countByMenu</ref>(@Param(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="62" refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1acae8889e3befed82fc869e8e1c0726c4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>List&lt;BookmarkVO&gt;<sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1acae8889e3befed82fc869e8e1c0726c4" kindref="member">getListByUser</ref>(@Param(</highlight><highlight class="stringliteral">&quot;userid&quot;</highlight><highlight class="normal">)<sp/>String<sp/>userid);</highlight></codeline>
+<codeline lineno="70" refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a52d7b9aafa5372a3262b4cf087fd300d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_bookmark_mapper_1a52d7b9aafa5372a3262b4cf087fd300d" kindref="member">refreshCount</ref>(@Param(</highlight><highlight class="stringliteral">&quot;menuId&quot;</highlight><highlight class="normal">)<sp/>Long<sp/>menuId);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/mapper/BookmarkMapper.java"/>
+  </compounddef>
+</doxygen>

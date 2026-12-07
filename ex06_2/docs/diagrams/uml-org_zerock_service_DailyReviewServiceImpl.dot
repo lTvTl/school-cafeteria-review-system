@@ -1,0 +1,11 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_DailyReviewServiceImpl" [label="org.zerock.service\nDailyReviewServiceImpl\n- reviews: DailyReviewMapper\n+ DailyReviewServiceImpl(reviews: DailyReviewMapper): 생성자\n- currentUser(): String\n- authenticatedUser(): String\n- validate(score: Integer, text: String): String\n- lock(userid: String): void\n- owned(reviewId: Long, userid: String, allowAdmin: boolean): DailyReviewVO\n+ getPage(requestedPage: int, mealTime: String): DailyReviewPage\n+ register(score: Integer, text: String, mealTime: String): void\n+ modify(reviewId: Long, score: Integer, text: String): void\n+ remove(reviewId: Long): void\n- failure(status: HttpStatus, message: String): ResponseStatusException {static}"];
+"org_zerock_service_DailyReviewService" [label="org.zerock.service.DailyReviewService"];
+"org_zerock_mapper_DailyReviewMapper" [label="org.zerock.mapper.DailyReviewMapper"];
+"org_zerock_service_DailyReviewOracleIT" [label="org.zerock.service.DailyReviewOracleIT"];
+"org_zerock_service_DailyReviewServiceTest" [label="org.zerock.service.DailyReviewServiceTest"];
+"org_zerock_service_DailyReviewServiceImpl" -> "org_zerock_service_DailyReviewService" [label="인터페이스 구현",arrowhead=empty];
+"org_zerock_service_DailyReviewServiceImpl" -> "org_zerock_mapper_DailyReviewMapper" [label="생성자 전달"];
+"org_zerock_service_DailyReviewOracleIT" -> "org_zerock_service_DailyReviewServiceImpl" [label="메서드 호출"];
+"org_zerock_service_DailyReviewServiceTest" -> "org_zerock_service_DailyReviewServiceImpl" [label="메서드 호출"];
+}

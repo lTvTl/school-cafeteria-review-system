@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_domain_MenuReviewPage" [label="org.zerock.domain\nMenuReviewPage\n- menu: MenuVO\n- summary: MenuReviewSummary\n- reviews: List<MenuReviewVO>\n- page: int\n- totalPages: int"];
+"org_zerock_domain_MenuVO" [label="org.zerock.domain.MenuVO"];
+"org_zerock_domain_MenuReviewSummary" [label="org.zerock.domain.MenuReviewSummary"];
+"org_zerock_domain_MenuReviewVO" [label="org.zerock.domain.MenuReviewVO"];
+"org_zerock_domain_MenuReviewPage" -> "org_zerock_domain_MenuVO" [label="멤버 연관"];
+"org_zerock_domain_MenuReviewPage" -> "org_zerock_domain_MenuReviewSummary" [label="멤버 연관"];
+"org_zerock_domain_MenuReviewPage" -> "org_zerock_domain_MenuReviewVO" [label="멤버 연관"];
+}

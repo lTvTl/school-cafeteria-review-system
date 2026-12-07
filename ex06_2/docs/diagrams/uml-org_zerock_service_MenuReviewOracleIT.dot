@@ -1,0 +1,21 @@
+digraph G { graph [rankdir=LR, bgcolor="white", overlap=false]; node [shape=box, fontname="Malgun Gothic", fontsize=11]; edge [fontname="Malgun Gothic", fontsize=9];
+"org_zerock_service_MenuReviewOracleIT" [label="org.zerock.service\nMenuReviewOracleIT\n# dataSource: DataSource {static}\n# jdbc: JdbcTemplate {static}\n# menus: MenuMapper {static}\n# mapper: MenuReviewMapper {static}\n# service: MenuReviewService\n# menuId: Long\n# otherMenuId: Long\n# alice: String\n# bob: String\n+ connect(): void {static}\n# transactional(reviewMapper: MenuReviewMapper): MenuReviewService\n+ fixture(): void\n# newMenu(): Long\n# login(user: String): void\n# expect(status: HttpStatus, action: Runnable): void\n# reviewId(): Long\n# storedAverage(): double\n+ cleanup(): void\n+ persistsCrudAndAverageWithRealMapper(): void\n+ enforcesDayAndOwnershipInDatabaseBackedService(): void\n+ databaseUniqueIndexRejectsBypassedDuplicateInsert(): void\n+ storesThousandKoreanCharactersAndEscapableTextUnmodified(): void\n+ paginationIsStableAndMenuScoped(): void\n+ averageFailureRollsBackReviewInsertion(): void\n- concurrent(first: String, second: String): List<Integer>\n+ concurrentSameUserHasExactlyOneSuccess(): void\n+ concurrentDifferentUsersKeepAverageConsistent(): void"];
+"org_zerock_service_BookmarkOracleIT" [label="org.zerock.service.BookmarkOracleIT"];
+"org_zerock_service_DailyReviewOracleIT" [label="org.zerock.service.DailyReviewOracleIT"];
+"org_zerock_service_MenuReviewHttpIT" [label="org.zerock.service.MenuReviewHttpIT"];
+"org_zerock_mapper_MenuMapper" [label="org.zerock.mapper.MenuMapper"];
+"org_zerock_mapper_MenuReviewMapper" [label="org.zerock.mapper.MenuReviewMapper"];
+"org_zerock_service_MenuReviewService" [label="org.zerock.service.MenuReviewService"];
+"org_zerock_service_BookmarkBrowserIT" [label="org.zerock.service.BookmarkBrowserIT"];
+"org_zerock_service_DailyReviewBrowserIT" [label="org.zerock.service.DailyReviewBrowserIT"];
+"org_zerock_service_MenuReviewServiceImpl" [label="org.zerock.service.MenuReviewServiceImpl"];
+"org_zerock_service_BookmarkOracleIT" -> "org_zerock_service_MenuReviewOracleIT" [label="멤버 연관"];
+"org_zerock_service_DailyReviewOracleIT" -> "org_zerock_service_MenuReviewOracleIT" [label="멤버 연관"];
+"org_zerock_service_MenuReviewHttpIT" -> "org_zerock_service_MenuReviewOracleIT" [label="멤버 연관"];
+"org_zerock_service_MenuReviewOracleIT" -> "org_zerock_mapper_MenuMapper" [label="멤버 연관"];
+"org_zerock_service_MenuReviewOracleIT" -> "org_zerock_mapper_MenuReviewMapper" [label="멤버 연관"];
+"org_zerock_service_MenuReviewOracleIT" -> "org_zerock_service_MenuReviewService" [label="멤버 연관"];
+"org_zerock_service_BookmarkBrowserIT" -> "org_zerock_service_MenuReviewOracleIT" [label="메서드 호출"];
+"org_zerock_service_DailyReviewBrowserIT" -> "org_zerock_service_MenuReviewOracleIT" [label="메서드 호출"];
+"org_zerock_service_MenuReviewOracleIT" -> "org_zerock_service_MenuReviewServiceImpl" [label="메서드 호출"];
+}

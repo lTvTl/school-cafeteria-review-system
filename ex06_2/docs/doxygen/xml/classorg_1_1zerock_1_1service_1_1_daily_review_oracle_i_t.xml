@@ -1,0 +1,597 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" kind="class" language="Java" prot="public">
+    <compoundname>org::zerock::service::DailyReviewOracleIT</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" prot="private" static="yes" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">DailyReviewMapper</ref></type>
+        <definition>DailyReviewMapper org.zerock.service.DailyReviewOracleIT.mapper</definition>
+        <argsstring></argsstring>
+        <name>mapper</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.mapper</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>mapper: <ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">DailyReviewMapper</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="33" column="38" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="33" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1afaaaa736e15601df6c3efe434cae5dee" compoundref="_daily_review_oracle_i_t_8java" startline="62" endline="68">org.zerock.service.DailyReviewOracleIT.connect</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" compoundref="_daily_review_oracle_i_t_8java" startline="168" endline="179">org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a69b474099a9bf6e91f1d1f2a7b8f9ffe" compoundref="_daily_review_oracle_i_t_8java" startline="196" endline="200">org.zerock.service.DailyReviewOracleIT.midnightGuardRejectsStaleServerDateAtInsert</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" compoundref="_daily_review_oracle_i_t_8java" startline="74" endline="83">org.zerock.service.DailyReviewOracleIT.setup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" compoundref="_daily_review_oracle_i_t_8java" startline="185" endline="190">org.zerock.service.DailyReviewOracleIT.unicodeContentAndThousandCharactersRoundTrip</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" prot="private" static="no" mutable="no">
+        <type><ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t" kindref="compound">MenuReviewOracleIT</ref></type>
+        <definition>MenuReviewOracleIT org.zerock.service.DailyReviewOracleIT.fixture</definition>
+        <argsstring></argsstring>
+        <name>fixture</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.fixture</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>fixture: fixture 테스트 상태 또는 검증 입력(MenuReviewOracleIT). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="38" column="32" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="38" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad3557a0a90da73c15905bb271048f409" compoundref="_daily_review_oracle_i_t_8java" startline="89" endline="96">org.zerock.service.DailyReviewOracleIT.cleanup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad12895fdcd9448cea3d2a5275103c6a7" compoundref="_daily_review_oracle_i_t_8java" startline="111" endline="111">org.zerock.service.DailyReviewOracleIT.expect</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a69b474099a9bf6e91f1d1f2a7b8f9ffe" compoundref="_daily_review_oracle_i_t_8java" startline="196" endline="200">org.zerock.service.DailyReviewOracleIT.midnightGuardRejectsStaleServerDateAtInsert</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" compoundref="_daily_review_oracle_i_t_8java" startline="216" endline="230">org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" compoundref="_daily_review_oracle_i_t_8java" startline="74" endline="83">org.zerock.service.DailyReviewOracleIT.setup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" prot="private" static="no" mutable="no">
+        <type><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref></type>
+        <definition>DailyReviewService org.zerock.service.DailyReviewOracleIT.service</definition>
+        <argsstring></argsstring>
+        <name>service</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.service</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>service: <ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">DailyReviewService</ref> 처리 의존 객체. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="43" column="32" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="43" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a49252d5bd9b642c4d7f6ae4b6bc16aaa" compoundref="_daily_review_oracle_i_t_8java" startline="118" endline="124">org.zerock.service.DailyReviewOracleIT.breakfastAndLunchHaveIndependentDailyLimits</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" compoundref="_daily_review_oracle_i_t_8java" startline="168" endline="179">org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" compoundref="_daily_review_oracle_i_t_8java" startline="103" endline="103">org.zerock.service.DailyReviewOracleIT.ownId</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" compoundref="_daily_review_oracle_i_t_8java" startline="216" endline="230">org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" compoundref="_daily_review_oracle_i_t_8java" startline="74" endline="83">org.zerock.service.DailyReviewOracleIT.setup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1abc3320d3d13dc9e3d760f62d579cb405" compoundref="_daily_review_oracle_i_t_8java" startline="237" endline="250">org.zerock.service.DailyReviewOracleIT.simultaneousRegistrationsHaveOneWinner</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a54884b041fc13503c21f3b5ca40a4c1f" compoundref="_daily_review_oracle_i_t_8java" startline="206" endline="210">org.zerock.service.DailyReviewOracleIT.transactionRollbackDoesNotLeaveReview</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" compoundref="_daily_review_oracle_i_t_8java" startline="185" endline="190">org.zerock.service.DailyReviewOracleIT.unicodeContentAndThousandCharactersRoundTrip</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a481814b64ec6e6cce01c5c62a3bd27fc" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int org.zerock.service.DailyReviewOracleIT.baselineCount</definition>
+        <argsstring></argsstring>
+        <name>baselineCount</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.baselineCount</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>baselineCount: baselineCount 테스트 상태 또는 검증 입력(int). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="48" column="17" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="48" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" compoundref="_daily_review_oracle_i_t_8java" startline="216" endline="230">org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" compoundref="_daily_review_oracle_i_t_8java" startline="74" endline="83">org.zerock.service.DailyReviewOracleIT.setup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1abc3320d3d13dc9e3d760f62d579cb405" compoundref="_daily_review_oracle_i_t_8java" startline="237" endline="250">org.zerock.service.DailyReviewOracleIT.simultaneousRegistrationsHaveOneWinner</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a566baa88575c7648dbd13010a0310553" prot="private" static="no" mutable="no">
+        <type>final List&lt; String &gt;</type>
+        <definition>final List&lt;String&gt; org.zerock.service.DailyReviewOracleIT.extraUsers</definition>
+        <argsstring></argsstring>
+        <name>extraUsers</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.extraUsers</qualifiedname>
+        <initializer>= new ArrayList&lt;&gt;()</initializer>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>extraUsers: extraUsers 테스트 상태 또는 검증 입력(List&lt;String&gt;).</para>
+<para>초기화 후 참조를 다시 대입하지 않는 멤버이다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="54" column="24" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="54" bodyend="-1"/>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad3557a0a90da73c15905bb271048f409" compoundref="_daily_review_oracle_i_t_8java" startline="89" endline="96">org.zerock.service.DailyReviewOracleIT.cleanup</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" compoundref="_daily_review_oracle_i_t_8java" startline="216" endline="230">org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1afaaaa736e15601df6c3efe434cae5dee" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void org.zerock.service.DailyReviewOracleIT.connect</definition>
+        <argsstring>()</argsstring>
+        <name>connect</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.connect</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" kindref="compound">DailyReviewOracleIT</ref>: connect에서 테스트 실행에 필요한 상태와 의존 객체를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: Assume.assumeTrue, Boolean.getBoolean, <ref refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1acfc25c50e8d39df5b4c5f9a257b7e207" kindref="member">MenuReviewOracleIT.connect</ref>, factory.setDataSource, config.addMapper, factory.setConfiguration, factory.getObject. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="62" column="25" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="62" bodyend="68"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1acfc25c50e8d39df5b4c5f9a257b7e207" compoundref="_menu_review_oracle_i_t_8java" startline="88" endline="106">org.zerock.service.MenuReviewOracleIT.connect</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a00179d00e1e55bd3f7f5e8a4867ac899" compoundref="_menu_review_oracle_i_t_8java" startline="40">org.zerock.service.MenuReviewOracleIT.dataSource</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" compoundref="_daily_review_oracle_i_t_8java" startline="33">org.zerock.service.DailyReviewOracleIT.mapper</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.setup</definition>
+        <argsstring>()</argsstring>
+        <name>setup</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.setup</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" kindref="compound">DailyReviewOracleIT</ref>: setup에서 테스트 실행에 필요한 상태와 의존 객체를 준비한다.</para>
+<para>본문에서 호출하는 주요 처리: fixture.fixture, Arrays.asList, MenuReviewOracleIT.jdbc.update, proxy.addAdvice, proxy.getProxy, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getSummary().getReviewCount, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getSummary, service.getPage. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="74" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="74" bodyend="83"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a481814b64ec6e6cce01c5c62a3bd27fc" compoundref="_daily_review_oracle_i_t_8java" startline="48">org.zerock.service.DailyReviewOracleIT.baselineCount</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_service_impl_1ad733513cba189720ce8e3eed2f1fabab" compoundref="_daily_review_service_impl_8java" startline="39" endline="39">org.zerock.service.DailyReviewServiceImpl.DailyReviewServiceImpl</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a00179d00e1e55bd3f7f5e8a4867ac899" compoundref="_menu_review_oracle_i_t_8java" startline="40">org.zerock.service.MenuReviewOracleIT.dataSource</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" compoundref="_daily_review_oracle_i_t_8java" startline="38">org.zerock.service.DailyReviewOracleIT.fixture</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1aca0f6c2b3faeef9652ee6c845df63db9" compoundref="_menu_review_oracle_i_t_8java" startline="126" endline="131">org.zerock.service.MenuReviewOracleIT.fixture</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" compoundref="_menu_review_oracle_i_t_8java" startline="45">org.zerock.service.MenuReviewOracleIT.jdbc</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" compoundref="_daily_review_oracle_i_t_8java" startline="33">org.zerock.service.DailyReviewOracleIT.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab0995fc3237bdd1695b27e01f8774dd4" compoundref="_menu_review_oracle_i_t_8java" startline="65">org.zerock.service.MenuReviewOracleIT.menuId</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad3557a0a90da73c15905bb271048f409" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.cleanup</definition>
+        <argsstring>()</argsstring>
+        <name>cleanup</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.cleanup</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" kindref="compound">DailyReviewOracleIT</ref>: cleanup에서 테스트 실행 후 상태 또는 자원을 정리한다.</para>
+<para>본문에서 호출하는 주요 처리: users.add, MenuReviewOracleIT.jdbc.update, fixture.cleanup. 조건 분기 2개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="89" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="89" bodyend="96"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" compoundref="_menu_review_oracle_i_t_8java" startline="75">org.zerock.service.MenuReviewOracleIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" compoundref="_menu_review_oracle_i_t_8java" startline="80">org.zerock.service.MenuReviewOracleIT.bob</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a6d7e7d176293ba9693a172aded651a71" compoundref="_menu_review_oracle_i_t_8java" startline="176" endline="180">org.zerock.service.MenuReviewOracleIT.cleanup</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a566baa88575c7648dbd13010a0310553" compoundref="_daily_review_oracle_i_t_8java" startline="54">org.zerock.service.DailyReviewOracleIT.extraUsers</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" compoundref="_daily_review_oracle_i_t_8java" startline="38">org.zerock.service.DailyReviewOracleIT.fixture</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" compoundref="_menu_review_oracle_i_t_8java" startline="45">org.zerock.service.MenuReviewOracleIT.jdbc</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab0995fc3237bdd1695b27e01f8774dd4" compoundref="_menu_review_oracle_i_t_8java" startline="65">org.zerock.service.MenuReviewOracleIT.menuId</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a49252d5bd9b642c4d7f6ae4b6bc16aaa" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.breakfastAndLunchHaveIndependentDailyLimits</definition>
+        <argsstring>()</argsstring>
+        <name>breakfastAndLunchHaveIndependentDailyLimits</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.breakfastAndLunchHaveIndependentDailyLimits</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>breakfastAndLunchHaveIndependentDailyLimits 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: service.register, assertEquals, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getOwnReview().getReviewText, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getOwnReview, service.getPage, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getOwnReview().getReviewText, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getOwnReview, expect. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="118" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="118" bodyend="124"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad12895fdcd9448cea3d2a5275103c6a7" compoundref="_daily_review_oracle_i_t_8java" startline="111" endline="111">org.zerock.service.DailyReviewOracleIT.expect</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</definition>
+        <argsstring>()</argsstring>
+        <name>wholeMealAndFoodReviewsNeverAffectEachOther</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>wholeMealAndFoodReviewsNeverAffectEachOther 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: service.register, ownId, assertEquals, fixture.storedAverage, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getSummary, service.getPage, before.getReviewCount, fixture.service.register 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="131" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="131" bodyend="145"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a481814b64ec6e6cce01c5c62a3bd27fc" compoundref="_daily_review_oracle_i_t_8java" startline="48">org.zerock.service.DailyReviewOracleIT.baselineCount</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" compoundref="_daily_review_oracle_i_t_8java" startline="38">org.zerock.service.DailyReviewOracleIT.fixture</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1af46c6088de05776fdd7e3861da7e9991">org.zerock.service.MenuReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" compoundref="_daily_review_oracle_i_t_8java" startline="33">org.zerock.service.DailyReviewOracleIT.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ab0995fc3237bdd1695b27e01f8774dd4" compoundref="_menu_review_oracle_i_t_8java" startline="65">org.zerock.service.MenuReviewOracleIT.menuId</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f">org.zerock.service.DailyReviewService.modify</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" compoundref="_daily_review_oracle_i_t_8java" startline="103" endline="103">org.zerock.service.DailyReviewOracleIT.ownId</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea">org.zerock.mapper.DailyReviewMapper.read</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service_1a2d4ae335092d5da9d8c598091b0ce8ad">org.zerock.service.MenuReviewService.register</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a">org.zerock.service.DailyReviewService.remove</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a97650386a7a5d4d04c4cf36606f55dad" compoundref="_menu_review_oracle_i_t_8java" startline="60">org.zerock.service.MenuReviewOracleIT.service</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a07c0d25d714aca04a78264eebbd24997" compoundref="_menu_review_oracle_i_t_8java" startline="170" endline="170">org.zerock.service.MenuReviewOracleIT.storedAverage</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</definition>
+        <argsstring>()</argsstring>
+        <name>ownershipOldDatesAndTodayFilteringAreEnforced</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>ownershipOldDatesAndTodayFilteringAreEnforced 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: service.register, ownId, fixture.login, expect, service.modify, service.remove, MenuReviewOracleIT.jdbc.update, assertFalse 등. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="151" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="151" bodyend="162"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" compoundref="_menu_review_oracle_i_t_8java" startline="75">org.zerock.service.MenuReviewOracleIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a481814b64ec6e6cce01c5c62a3bd27fc" compoundref="_daily_review_oracle_i_t_8java" startline="48">org.zerock.service.DailyReviewOracleIT.baselineCount</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a62fb7c505ff08115f5974d9d809565f1" compoundref="_menu_review_oracle_i_t_8java" startline="80">org.zerock.service.MenuReviewOracleIT.bob</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad12895fdcd9448cea3d2a5275103c6a7" compoundref="_daily_review_oracle_i_t_8java" startline="111" endline="111">org.zerock.service.DailyReviewOracleIT.expect</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" compoundref="_daily_review_oracle_i_t_8java" startline="38">org.zerock.service.DailyReviewOracleIT.fixture</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" compoundref="_menu_review_oracle_i_t_8java" startline="45">org.zerock.service.MenuReviewOracleIT.jdbc</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ad132104666a4bda7460d17cfe6d82172" compoundref="_menu_review_oracle_i_t_8java" startline="148" endline="148">org.zerock.service.MenuReviewOracleIT.login</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" compoundref="_daily_review_oracle_i_t_8java" startline="33">org.zerock.service.DailyReviewOracleIT.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" compoundref="_daily_review_oracle_i_t_8java" startline="103" endline="103">org.zerock.service.DailyReviewOracleIT.ownId</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea">org.zerock.mapper.DailyReviewMapper.read</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a16b2fa67785cce08727ac7067421840a">org.zerock.service.DailyReviewService.remove</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</definition>
+        <argsstring>()</argsstring>
+        <name>databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: service.register, ownId, expect, Arrays.asList, MenuReviewOracleIT.jdbc.update, fail, assertNotNull, mapper.read. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="168" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="168" bodyend="179"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad12895fdcd9448cea3d2a5275103c6a7" compoundref="_daily_review_oracle_i_t_8java" startline="111" endline="111">org.zerock.service.DailyReviewOracleIT.expect</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" compoundref="_menu_review_oracle_i_t_8java" startline="45">org.zerock.service.MenuReviewOracleIT.jdbc</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" compoundref="_daily_review_oracle_i_t_8java" startline="33">org.zerock.service.DailyReviewOracleIT.mapper</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" compoundref="_daily_review_oracle_i_t_8java" startline="103" endline="103">org.zerock.service.DailyReviewOracleIT.ownId</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea">org.zerock.mapper.DailyReviewMapper.read</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.unicodeContentAndThousandCharactersRoundTrip</definition>
+        <argsstring>()</argsstring>
+        <name>unicodeContentAndThousandCharactersRoundTrip</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.unicodeContentAndThousandCharactersRoundTrip</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>unicodeContentAndThousandCharactersRoundTrip 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: String.join, Collections.nCopies, service.register, ownId, assertEquals, mapper.read(id).getReviewText, mapper.read, service.modify 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="185" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="185" bodyend="190"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" compoundref="_daily_review_oracle_i_t_8java" startline="33">org.zerock.service.DailyReviewOracleIT.mapper</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1ac10322e98c55ee7ea26bb78d929e603f">org.zerock.service.DailyReviewService.modify</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" compoundref="_daily_review_oracle_i_t_8java" startline="103" endline="103">org.zerock.service.DailyReviewOracleIT.ownId</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea">org.zerock.mapper.DailyReviewMapper.read</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a69b474099a9bf6e91f1d1f2a7b8f9ffe" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.midnightGuardRejectsStaleServerDateAtInsert</definition>
+        <argsstring>()</argsstring>
+        <name>midnightGuardRejectsStaleServerDateAtInsert</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.midnightGuardRejectsStaleServerDateAtInsert</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>midnightGuardRejectsStaleServerDateAtInsert 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: stale.setUserid, stale.setStarScore, stale.setReviewText, stale.setServeDate, mapper.today().getTime, mapper.today, assertEquals, mapper.insert 등. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="196" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="196" bodyend="200"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" compoundref="_menu_review_oracle_i_t_8java" startline="75">org.zerock.service.MenuReviewOracleIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" compoundref="_daily_review_oracle_i_t_8java" startline="38">org.zerock.service.DailyReviewOracleIT.fixture</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a7379e34cb9993f563bf0e7685b92067b">org.zerock.mapper.DailyReviewMapper.insert</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" compoundref="_daily_review_oracle_i_t_8java" startline="33">org.zerock.service.DailyReviewOracleIT.mapper</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a0f3298726942ca01a083dc5b925f96ea">org.zerock.mapper.DailyReviewMapper.read</references>
+        <references refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper_1a4b88e45a2e548a9646653a2c8b459da8">org.zerock.mapper.DailyReviewMapper.today</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a54884b041fc13503c21f3b5ca40a4c1f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.transactionRollbackDoesNotLeaveReview</definition>
+        <argsstring>()</argsstring>
+        <name>transactionRollbackDoesNotLeaveReview</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.transactionRollbackDoesNotLeaveReview</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>transactionRollbackDoesNotLeaveReview 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: transaction.execute, service.register, status.setRollbackOnly, assertNull, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getOwnReview, service.getPage. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="206" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="206" bodyend="210"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a00179d00e1e55bd3f7f5e8a4867ac899" compoundref="_menu_review_oracle_i_t_8java" startline="40">org.zerock.service.MenuReviewOracleIT.dataSource</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</definition>
+        <argsstring>()</argsstring>
+        <name>pagingReturnsTenNewestAndOwnReviewOnLaterPages</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>pagingReturnsTenNewestAndOwnReviewOnLaterPages 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: service.register, ownId, UUID.randomUUID().toString().replace(&quot;[비공개 테스트 값]&quot;, &quot;[비공개 테스트 값]&quot;).substring, UUID.randomUUID().toString().replace, UUID.randomUUID().toString, UUID.randomUUID, extraUsers.add, MenuReviewOracleIT.jdbc.update 등. JdbcTemplate을 통해 SQL을 직접 실행한다. MyBatis Mapper를 거치지 않는다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="216" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="216" bodyend="230"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a0b438381bac21dacbf1065ef89d2ed1a" compoundref="_menu_review_oracle_i_t_8java" startline="75">org.zerock.service.MenuReviewOracleIT.alice</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a481814b64ec6e6cce01c5c62a3bd27fc" compoundref="_daily_review_oracle_i_t_8java" startline="48">org.zerock.service.DailyReviewOracleIT.baselineCount</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a566baa88575c7648dbd13010a0310553" compoundref="_daily_review_oracle_i_t_8java" startline="54">org.zerock.service.DailyReviewOracleIT.extraUsers</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" compoundref="_daily_review_oracle_i_t_8java" startline="38">org.zerock.service.DailyReviewOracleIT.fixture</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1a5e392978acd35752df089391375f7063" compoundref="_menu_review_oracle_i_t_8java" startline="45">org.zerock.service.MenuReviewOracleIT.jdbc</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ad132104666a4bda7460d17cfe6d82172" compoundref="_menu_review_oracle_i_t_8java" startline="148" endline="148">org.zerock.service.MenuReviewOracleIT.login</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" compoundref="_daily_review_oracle_i_t_8java" startline="103" endline="103">org.zerock.service.DailyReviewOracleIT.ownId</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a75ae0375f972f532ad9a1c92a6714c9c">org.zerock.service.DailyReviewService.register</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1abc3320d3d13dc9e3d760f62d579cb405" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.simultaneousRegistrationsHaveOneWinner</definition>
+        <argsstring>()</argsstring>
+        <name>simultaneousRegistrationsHaveOneWinner</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.simultaneousRegistrationsHaveOneWinner</qualifiedname>
+        <exceptions> throws Exception </exceptions>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>simultaneousRegistrationsHaveOneWinner 시나리오의 결과와 예외를 검증한다.</para>
+<para>본문에서 호출하는 주요 처리: Executors.newFixedThreadPool, results.add, pool.submit, fixture.login, ready.countDown, go.await, service.register, e.getStatus().value 등. 현재 스레드의 Spring Security 인증 컨텍스트를 사용한다. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>Exception</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>본문의 해당 예외 발생 조건 또는 호출한 처리에서 이 예외가 전파될 때. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="237" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="237" bodyend="250"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a481814b64ec6e6cce01c5c62a3bd27fc" compoundref="_daily_review_oracle_i_t_8java" startline="48">org.zerock.service.DailyReviewOracleIT.baselineCount</references>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Long</type>
+        <definition>Long org.zerock.service.DailyReviewOracleIT.ownId</definition>
+        <argsstring>()</argsstring>
+        <name>ownId</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.ownId</qualifiedname>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" kindref="compound">DailyReviewOracleIT</ref>: ownId에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: service.getPage(1, &quot;[비공개 테스트 값]&quot;).getOwnReview().getDailyReviewId, service.getPage(1, &quot;[비공개 테스트 값]&quot;).getOwnReview, service.getPage. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <simplesect kind="return"><para>Long 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="103" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="103" bodyend="103"/>
+        <references refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service_1a925ba30db6846edc9afcc906847e0104">org.zerock.service.DailyReviewService.getPage</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" compoundref="_daily_review_oracle_i_t_8java" startline="43">org.zerock.service.DailyReviewOracleIT.service</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" compoundref="_daily_review_oracle_i_t_8java" startline="168" endline="179">org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" compoundref="_daily_review_oracle_i_t_8java" startline="216" endline="230">org.zerock.service.DailyReviewOracleIT.pagingReturnsTenNewestAndOwnReviewOnLaterPages</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" compoundref="_daily_review_oracle_i_t_8java" startline="185" endline="190">org.zerock.service.DailyReviewOracleIT.unicodeContentAndThousandCharactersRoundTrip</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" compoundref="_daily_review_oracle_i_t_8java" startline="131" endline="145">org.zerock.service.DailyReviewOracleIT.wholeMealAndFoodReviewsNeverAffectEachOther</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad12895fdcd9448cea3d2a5275103c6a7" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void org.zerock.service.DailyReviewOracleIT.expect</definition>
+        <argsstring>(HttpStatus status, Runnable action)</argsstring>
+        <name>expect</name>
+        <qualifiedname>org.zerock.service.DailyReviewOracleIT.expect</qualifiedname>
+        <param>
+          <type>HttpStatus</type>
+          <declname>status</declname>
+        </param>
+        <param>
+          <type>Runnable</type>
+          <declname>action</declname>
+        </param>
+        <briefdescription>
+<para>문서화 분석: 실제 선언과 본문을 기준으로 작성. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t" kindref="compound">DailyReviewOracleIT</ref>: expect에서 선언된 입력에 대한 처리 절차를 수행한다.</para>
+<para>본문에서 호출하는 주요 처리: fixture.expect. 테스트 코드이며 운영 요청 처리 경로가 아니다. DB·HTTP·브라우저 통합 테스트의 실행 조건은 검증 보고서를 참조한다. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>status</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>응답 HTTP 상태. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>action</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>action 테스트 상태 또는 검증 입력(Runnable). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="111" column="18" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="111" bodyend="111"/>
+        <references refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t_1ae9bd9bc0623dde3167149634609b56da" compoundref="_menu_review_oracle_i_t_8java" startline="156" endline="156">org.zerock.service.MenuReviewOracleIT.expect</references>
+        <references refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" compoundref="_daily_review_oracle_i_t_8java" startline="38">org.zerock.service.DailyReviewOracleIT.fixture</references>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a49252d5bd9b642c4d7f6ae4b6bc16aaa" compoundref="_daily_review_oracle_i_t_8java" startline="118" endline="124">org.zerock.service.DailyReviewOracleIT.breakfastAndLunchHaveIndependentDailyLimits</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" compoundref="_daily_review_oracle_i_t_8java" startline="168" endline="179">org.zerock.service.DailyReviewOracleIT.databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</referencedby>
+        <referencedby refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" compoundref="_daily_review_oracle_i_t_8java" startline="151" endline="162">org.zerock.service.DailyReviewOracleIT.ownershipOldDatesAndTodayFilteringAreEnforced</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Opt in with -DmenuReview.dbTest=true -DdailyReview.dbTest=true. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Only UUID fixtures are removed. 문서화 분석: 실제 선언과 본문을 기준으로 작성.</para>
+<para>DailyReviewOracle 관련 동작을 검증하는 테스트 또는 테스트 보조 클래스</para>
+<para>패키지 <ref refid="namespaceorg_1_1zerock_1_1service" kindref="compound">org.zerock.service</ref>. 테스트 소스에 선언되어 있다. <simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper" kindref="compound">org.zerock.mapper.DailyReviewMapper</ref> </para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service" kindref="compound">org.zerock.service.DailyReviewService</ref> </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>org.zerock.service.DailyReviewOracleIT</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>-mapper</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>-fixture</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>-service</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.mapper.DailyReviewMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_daily_review_mapper"/>
+      </node>
+      <node id="4">
+        <label>org.zerock.mapper.MenuMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_mapper"/>
+      </node>
+      <node id="5">
+        <label>org.zerock.mapper.MenuReviewMapper</label>
+        <link refid="interfaceorg_1_1zerock_1_1mapper_1_1_menu_review_mapper"/>
+      </node>
+      <node id="7">
+        <label>org.zerock.service.DailyReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_daily_review_service"/>
+      </node>
+      <node id="3">
+        <label>org.zerock.service.MenuReviewOracleIT</label>
+        <link refid="classorg_1_1zerock_1_1service_1_1_menu_review_oracle_i_t"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>#menus</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>#mapper</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>#service</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>org.zerock.service.MenuReviewService</label>
+        <link refid="interfaceorg_1_1zerock_1_1service_1_1_menu_review_service"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/test/java/org/zerock/service/DailyReviewOracleIT.java" line="28" column="7" bodyfile="src/test/java/org/zerock/service/DailyReviewOracleIT.java" bodystart="28" bodyend="251"/>
+    <listofallmembers>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a481814b64ec6e6cce01c5c62a3bd27fc" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>baselineCount</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a49252d5bd9b642c4d7f6ae4b6bc16aaa" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>breakfastAndLunchHaveIndependentDailyLimits</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad3557a0a90da73c15905bb271048f409" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>cleanup</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1afaaaa736e15601df6c3efe434cae5dee" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>connect</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ae0692cc97305c302175023c010c43355" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>databaseConstraintsStopBypassedDuplicateInvalidScoreAndTime</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1ad12895fdcd9448cea3d2a5275103c6a7" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>expect</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a566baa88575c7648dbd13010a0310553" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>extraUsers</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a93e278c058de8023e484062a83e83fc3" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>fixture</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a3da4a460cf8303f662a60bd77290a3fb" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>mapper</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a69b474099a9bf6e91f1d1f2a7b8f9ffe" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>midnightGuardRejectsStaleServerDateAtInsert</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a64667aab7fecbc46992d3875a73b45ef" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>ownershipOldDatesAndTodayFilteringAreEnforced</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a31e9cd91ec6dbac6b83c50db8c534b0f" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>ownId</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a5cb419f74bc56ba6d92c49728e093725" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>pagingReturnsTenNewestAndOwnReviewOnLaterPages</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a13860a10e1a9ad2286bf853825b7212c" prot="private" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>service</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a63929897049693aee60cdf3ad24b5574" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>setup</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1abc3320d3d13dc9e3d760f62d579cb405" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>simultaneousRegistrationsHaveOneWinner</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a54884b041fc13503c21f3b5ca40a4c1f" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>transactionRollbackDoesNotLeaveReview</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a07e90815c0c13aadeb47965f597f786e" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>unicodeContentAndThousandCharactersRoundTrip</name></member>
+      <member refid="classorg_1_1zerock_1_1service_1_1_daily_review_oracle_i_t_1a307e60d75c2370454db626bbfe9890a8" prot="public" virt="non-virtual"><scope>org::zerock::service::DailyReviewOracleIT</scope><name>wholeMealAndFoodReviewsNeverAffectEachOther</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,9 @@
+<map id="org.zerock.service.BoardServiceImpl.modify" name="org.zerock.service.BoardServiceImpl.modify">
+<area shape="rect" id="Node000001" title="게시글 본문과 첨부파일 목록을 수정한다." alt="" coords="5,72,172,115"/>
+<area shape="rect" id="Node000002" href="$interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#ad7f906059bb18c3173df2dd2084aa80a" title="특정 게시글의 첨부파일 전체 삭제" alt="" coords="244,5,449,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,69,249,51,244,54,173,74"/>
+<area shape="rect" id="Node000003" href="$interfaceorg_1_1zerock_1_1mapper_1_1_board_attach_mapper.html#a62f2d6aa2eaa189dd44c32836c534d14" title="첨부파일 등록 (bno 는 BoardMapper.insertSelectKey 로 확보된 값)" alt="" coords="244,72,449,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,91,231,93,226,94,173,96"/>
+<area shape="rect" id="Node000004" href="$interfaceorg_1_1zerock_1_1mapper_1_1_board_mapper.html#a0b99482ab9b9b4ed7763a5e87b45b493" title="게시글 수정" alt="" coords="220,139,473,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="172,112,220,124,260,135,255,135,219,129,172,118"/>
+</map>

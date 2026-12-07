@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="ko">
+  <compounddef id="_member_mapper_8java" kind="file" language="Java">
+    <compoundname>MemberMapper.java</compoundname>
+    <includes local="no">org.zerock.domain.AuthVO</includes>
+    <includes local="no">org.zerock.domain.MemberVO</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/main/java/org/zerock/mapper/MemberMapper.java</label>
+        <link refid="_member_mapper_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>org.zerock.domain.AuthVO</label>
+      </node>
+      <node id="3">
+        <label>org.zerock.domain.MemberVO</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" prot="public">org::zerock::mapper::MemberMapper</innerclass>
+    <innernamespace refid="namespaceorg_1_1zerock_1_1mapper">org::zerock::mapper</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="keyword">package<sp/></highlight><highlight class="normal">org.zerock.mapper;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.AuthVO;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>org.zerock.domain.MemberVO;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper" kindref="compound">MemberMapper</ref><sp/>{</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>회원<sp/>정보<sp/>및<sp/>권한<sp/>조회<sp/>(로그인<sp/>시<sp/>사용)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a7640ea1d4b43bf70770c4fa881945f24" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a7640ea1d4b43bf70770c4fa881945f24" kindref="member">read</ref>(String<sp/>userid);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>아이디<sp/>중복<sp/>체크<sp/>(0이면<sp/>사용<sp/>가능,<sp/>1<sp/>이상이면<sp/>중복)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a78070c44230727c389bd0037a398781d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a78070c44230727c389bd0037a398781d" kindref="member">checkId</ref>(String<sp/>userid);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>회원<sp/>기본<sp/>정보<sp/>등록<sp/>(userid,<sp/>userpw,<sp/>userName)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1acccf431ad5c09d2dc5d0f5cee5c170b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1acccf431ad5c09d2dc5d0f5cee5c170b7" kindref="member">insertMember</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/>member);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>회원<sp/>권한<sp/>등록<sp/>(기본<sp/>ROLE_USER<sp/>등)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a9790efe8ccbd2343b829c69e084056cf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a9790efe8ccbd2343b829c69e084056cf" kindref="member">insertAuth</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_auth_v_o" kindref="compound">AuthVO</ref><sp/>auth);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>회원<sp/>정보<sp/>수정<sp/>(이름<sp/>및<sp/>비밀번호)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a2cb61bab65c0b1d937eec8dadf296302" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceorg_1_1zerock_1_1mapper_1_1_member_mapper_1a2cb61bab65c0b1d937eec8dadf296302" kindref="member">updateMember</ref>(<ref refid="classorg_1_1zerock_1_1domain_1_1_member_v_o" kindref="compound">MemberVO</ref><sp/>member);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/main/java/org/zerock/mapper/MemberMapper.java"/>
+  </compounddef>
+</doxygen>
