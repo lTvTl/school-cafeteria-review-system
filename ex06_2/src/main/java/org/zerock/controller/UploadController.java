@@ -10,7 +10,12 @@ import java.nio.file.Files;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
+import java.util.Set;
 import java.util.UUID;
 
 import org.springframework.core.io.FileSystemResource;
@@ -28,6 +33,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.ResponseBody;
 import org.springframework.web.multipart.MultipartFile;
+import org.springframework.web.server.ResponseStatusException;
 import org.zerock.domain.AttachFileDTO;
 
 import lombok.extern.log4j.Log4j;
@@ -42,6 +48,66 @@ import net.coobird.thumbnailator.Thumbnailator;
 @Controller
 @Log4j
 public class UploadController {
+
+	/** @brief 업로드 파일 저장 루트 경로(기존 값 유지). BoardController의 첨부 삭제도 이 값을 사용한다. */
+	public static final String UPLOAD_ROOT = "C:\\upload";
+
+	/** @brief 업로드 가능한 파일 한 개의 최대 크기(5MB). register/modify.jsp의 클라이언트 검사와 같은 값이며 size >= 이 값이면 거부한다.
+	 *  web.xml multipart max-file-size(20MB)는 이 값보다 크게 두어, 초과 시 컨테이너 오류 대신 아래 검사가 400과 사유를 응답한다. */
+	public static final long MAX_UPLOAD_SIZE = 5242880L;
+
+	/** @brief 업로드 금지 확장자(소문자). register/modify.jsp의 클라이언트 검사와 같은 규칙이다. */
+	static final Set<String> BLOCKED_EXTENSIONS = Collections
+			.unmodifiableSet(new HashSet<>(Arrays.asList("exe", "sh", "zip", "alz")));
+
+	/**
+	 * @brief 업로드 파일 한 개가 서버 규칙(파일명, 크기, 금지 확장자)을 만족하는지 검사한다.
+	 * @details 경로 구분자 앞부분은 버리고, 끝의 점·공백(Windows가 무시함)을 제거한 뒤 소문자로 바꿔
+	 *          첫 번째 점 뒤의 모든 구간을 확장자로 검사한다. 따라서 .EXE 같은 대소문자 변형과
+	 *          a.exe.jpg, a.zip.txt 같은 이중 확장자도 거부한다.
+	 * @param file 검사할 업로드 파일. null이면 거부한다.
+	 * @return 거부 사유 메시지. 통과하면 null.
+	 */
+	static String validateUpload(MultipartFile file) {
+		if (file == null) {
+			return "업로드할 파일이 없습니다.";
+		}
+		String name = file.getOriginalFilename();
+		if (name == null) {
+			return "파일 이름이 올바르지 않습니다.";
+		}
+		name = name.substring(Math.max(name.lastIndexOf('/'), name.lastIndexOf('\\')) + 1);
+		while (!name.isEmpty() && (name.endsWith(".") || name.endsWith(" "))) {
+			name = name.substring(0, name.length() - 1);
+		}
+		if (name.isEmpty()) {
+			return "파일 이름이 올바르지 않습니다.";
+		}
+		if (file.getSize() >= MAX_UPLOAD_SIZE) {
+			return "파일 사이즈 초과: 파일당 5MB 미만만 업로드할 수 있습니다.";
+		}
+		String[] parts = name.toLowerCase(Locale.ROOT).split("\\.", -1);
+		for (int i = 1; i < parts.length; i++) {
+			if (BLOCKED_EXTENSIONS.contains(parts[i].trim())) {
+				return "해당 종류의 파일은 업로드할 수 없습니다: " + parts[i].trim();
+			}
+		}
+		return null;
+	}
+
+	/** 요청에 포함된 모든 파일을 검사해 첫 번째 거부 사유를 반환한다. 저장 전에 호출해 부분 저장을 막는다. */
+	private static String validateAll(MultipartFile[] files) {
+		if (files == null) {
+			return null;
+		}
+		for (MultipartFile file : files) {
+			String reason = validateUpload(file);
+			if (reason != null) {
+				return reason;
+			}
+		}
+		return null;
+	}
 
 	/**
 	 * @brief 기본 폼 방식 업로드 테스트 화면으로 이동한다.
@@ -64,7 +130,12 @@ public class UploadController {
 	@PostMapping("/uploadFormAction")
 	public void uploadFormPost(MultipartFile[] uploadFile, Model model) {
 
-		String uploadFolder = "C:\\upload";
+		String rejected = validateAll(uploadFile);
+		if (rejected != null) {
+			throw new ResponseStatusException(HttpStatus.BAD_REQUEST, rejected);
+		}
+
+		String uploadFolder = UPLOAD_ROOT;
 
 		for (MultipartFile multipartFile : uploadFile) {
 
@@ -143,10 +214,16 @@ public class UploadController {
 	@PreAuthorize("isAuthenticated()")
 	@PostMapping(value = "/uploadAjaxAction", produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
 	@ResponseBody
-	public ResponseEntity<List<AttachFileDTO>> uploadAjaxPost(MultipartFile[] uploadFile) {
+	public ResponseEntity<?> uploadAjaxPost(MultipartFile[] uploadFile) {
+
+		String rejected = validateAll(uploadFile);
+		if (rejected != null) {
+			log.warn("upload rejected: " + rejected);
+			return new ResponseEntity<>(Collections.singletonMap("message", rejected), HttpStatus.BAD_REQUEST);
+		}
 
 		List<AttachFileDTO> list = new ArrayList<>();
-		String uploadFolder = "C:\\upload";
+		String uploadFolder = UPLOAD_ROOT;
 
 		String uploadFolderPath = getFolder();
 		// make folder --------
@@ -215,7 +292,7 @@ public class UploadController {
 
 		log.info("fileName: " + fileName);
 
-		File file = new File("c:\\upload\\" + fileName);
+		File file = new File(UPLOAD_ROOT + "\\" + fileName);
 
 		log.info("file: " + file);
 
@@ -245,7 +322,7 @@ public class UploadController {
 	@ResponseBody
 	public ResponseEntity<Resource> downloadFile(@RequestHeader("User-Agent") String userAgent, String fileName) {
 
-		Resource resource = new FileSystemResource("c:\\upload\\" + fileName);
+		Resource resource = new FileSystemResource(UPLOAD_ROOT + "\\" + fileName);
 
 		if (resource.exists() == false) {
 			return new ResponseEntity<>(HttpStatus.NOT_FOUND);
@@ -297,7 +374,7 @@ public class UploadController {
 		File file;
 
 		try {
-			file = new File("c:\\upload\\" + URLDecoder.decode(fileName, "UTF-8"));
+			file = new File(UPLOAD_ROOT + "\\" + URLDecoder.decode(fileName, "UTF-8"));
 
 			file.delete();
 

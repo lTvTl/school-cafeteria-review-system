@@ -175,4 +175,52 @@ public class CategoryControllerTest {
         org.springframework.test.util.ReflectionTestUtils.setField(home, "dailyReviewService", dailyReviews);
         return home;
     }
+
+	/** 검색어가 있으면 현재 카테고리 안에서 메뉴명 부분일치(대소문자 무시)로 거른다. */
+	@Test
+	@SuppressWarnings("unchecked")
+	public void searchFiltersByNameWithinCategoryOnly() throws Exception {
+		MenuVO other = new MenuVO();
+		other.setMenuId(100L);
+		other.setCategory("MAIN");
+		other.setMenuName("Spicy Pork");
+		mapper.rows.add(other);
+		MvcResult result = mvc.perform(get("/category").param("type", "main").param("q", "  pOrK "))
+				.andExpect(status().isOk()).andExpect(model().attribute("keyword", "pOrK"))
+				.andExpect(model().attribute("menuCount", 1)).andReturn();
+		List<MenuVO> rows = (List<MenuVO>) result.getModelAndView().getModel().get("menuList");
+		assertEquals(1, rows.size());
+		assertEquals("Spicy Pork", rows.get(0).getMenuName());
+		assertEquals("pOrK", mapper.lastKeyword);
+		// Same keyword never leaks rows from other categories.
+		mvc.perform(get("/category").param("type", "side").param("q", "pork"))
+				.andExpect(status().isOk()).andExpect(model().attribute("menuCount", 0));
+	}
+
+	/** 검색어가 없거나 공백이면 검색 조건 없이 기존 동작과 같다. */
+	@Test
+	public void blankSearchBehavesLikeNoSearch() throws Exception {
+		mvc.perform(get("/category").param("type", "main")).andExpect(model().attribute("menuCount", 1));
+		assertNull(mapper.lastKeyword);
+		mvc.perform(get("/category").param("type", "main").param("q", "   "))
+				.andExpect(status().isOk()).andExpect(model().attribute("menuCount", 1));
+		assertNull(mapper.lastKeyword);
+	}
+
+	/** 결과가 없으면 정상 응답과 빈 목록, 입력한 검색어를 모델에 유지한다. */
+	@Test
+	public void searchWithoutMatchIsSuccessfulEmptyResult() throws Exception {
+		MvcResult result = mvc.perform(get("/category").param("type", "main").param("q", "없는메뉴"))
+				.andExpect(status().isOk()).andExpect(model().attribute("menuCount", 0))
+				.andExpect(model().attribute("keyword", "없는메뉴")).andReturn();
+		assertTrue(((List<?>) result.getModelAndView().getModel().get("menuList")).isEmpty());
+		assertFalse(result.getModelAndView().getModel().containsKey("errorMessage"));
+	}
+
+	/** 잘못된 카테고리는 검색어가 있어도 매퍼에 도달하지 않는다. */
+	@Test
+	public void invalidCategoryWithSearchNeverReachesMapper() throws Exception {
+		mvc.perform(get("/category").param("type", "unknown").param("q", "x")).andExpect(status().isBadRequest());
+		assertEquals(0, mapper.calls);
+	}
 }

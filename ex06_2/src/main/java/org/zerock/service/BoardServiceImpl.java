@@ -92,8 +92,8 @@ public class BoardServiceImpl implements BoardService {
 
 	/**
 	 * @brief 게시글 본문과 첨부파일 목록을 수정한다.
-	 * @param board 수정할 게시글 및 첨부파일 정보
-	 * @return 수정 성공 여부
+	 * @param board 수정할 게시글 및 첨부파일 정보. 요청의 writer 값은 무시하고 저장된 작성자로 덮어쓴다.
+	 * @return 수정 성공 여부. 게시글이 없으면 false(첨부파일도 건드리지 않는다).
 	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
 	 * @details Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: attachMapper.deleteAll, board.getBno, mapper.update, board.getAttachList, board.getAttachList().forEach, attach.setBno, attachMapper.insert. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
@@ -102,6 +102,13 @@ public class BoardServiceImpl implements BoardService {
 	public boolean modify(BoardVO board) {
 
 		log.info("modify......" + board);
+
+		BoardVO stored = board.getBno() == null ? null : mapper.read(board.getBno());
+		if (stored == null) {
+			return false;
+		}
+		// Never trust the request's writer: keep the stored author.
+		board.setWriter(stored.getWriter());
 
 		attachMapper.deleteAll(board.getBno());
 

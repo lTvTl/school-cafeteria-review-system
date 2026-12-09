@@ -131,4 +131,43 @@ public class MenuServiceTest {
 		assertEquals("alice", mapper.lastUserid);
 		assertEquals(1, mapper.calls);
 	}
+
+	/** 검색어는 공백 제거 후 LIKE 특수문자(역슬래시, %, _)를 이스케이프해 매퍼에 전달한다. */
+	@Test
+	public void searchKeywordIsTrimmedAndLikeEscaped() {
+		service.getListByCategory("MAIN", "  a%b_c\\d  ");
+		assertEquals("a\\%b\\_c\\\\d", mapper.lastKeyword);
+	}
+
+	/** 검색어가 null/공백이면 조건 없이 조회하고, 긴 검색어는 50자로 제한한다. */
+	@Test
+	public void blankKeywordMeansNoFilterAndLongKeywordIsCapped() {
+		service.getListByCategory("MAIN", null);
+		assertNull(mapper.lastKeyword);
+		service.getListByCategory("MAIN", "   ");
+		assertNull(mapper.lastKeyword);
+		service.getListByCategory("MAIN");
+		assertNull(mapper.lastKeyword);
+		StringBuilder longKeyword = new StringBuilder();
+		for (int i = 0; i < 80; i++) longKeyword.append('가');
+		service.getListByCategory("MAIN", longKeyword.toString());
+		assertEquals(50, mapper.lastKeyword.length());
+	}
+
+	/** 카테고리 검증은 검색어와 무관하게 먼저 수행된다. */
+	@Test
+	public void searchStillRejectsInvalidCategory() {
+		assertThrows(IllegalArgumentException.class, () -> service.getListByCategory("main", "x"));
+		assertEquals(0, mapper.calls);
+	}
+
+	/** 검색은 대소문자를 무시하고 해당 카테고리 안에서만 일치한다. */
+	@Test
+	public void searchMatchesCaseInsensitivelyInsideCategory() {
+		MenuVO a = new MenuVO(); a.setMenuId(1L); a.setCategory("SIDE"); a.setMenuName("Kimchi");
+		MenuVO b = new MenuVO(); b.setMenuId(2L); b.setCategory("MAIN"); b.setMenuName("Kimchi Stew");
+		mapper.rows.add(a); mapper.rows.add(b);
+		assertEquals(1, service.getListByCategory("SIDE", "KIM").size());
+		assertEquals(0, service.getListByCategory("SIDE", "stew").size());
+	}
 }

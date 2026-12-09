@@ -34,6 +34,7 @@ public class StubMenuMapper implements MenuMapper {
 	 * @brief lastUserid: lastUserid 테스트 상태 또는 검증 입력(String).
 	 */
 	public String lastUserid;
+	public String lastKeyword;
 	/**
 	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
 	 * @brief failure: failure 테스트 상태 또는 검증 입력(RuntimeException).
@@ -61,14 +62,19 @@ public class StubMenuMapper implements MenuMapper {
 	 * @return List<MenuVO> 형태의 테스트 보조 결과. 분기별 반환식은 구현 소스를 참조한다.
 	 */
 	@Override
-	public List<MenuVO> getListByCategory(String category, String userid) {
+	public List<MenuVO> getListByCategory(String category, String userid, String keyword) {
 		calls++;
 		lastCategory = category;
 		lastUserid = userid;
+		lastKeyword = keyword;
 		if (failure != null) {
 			throw failure;
 		}
-		return rows.stream().filter(row -> category.equals(row.getCategory())).collect(Collectors.toList());
+		// Mirrors the XML: escaped LIKE pattern is matched case-insensitively as a substring.
+		String needle = keyword == null ? null : keyword.replaceAll("\\\\(.)", "$1").toUpperCase();
+		return rows.stream().filter(row -> category.equals(row.getCategory()))
+				.filter(row -> needle == null || (row.getMenuName() != null && row.getMenuName().toUpperCase().contains(needle)))
+				.collect(Collectors.toList());
 	}
 
 	/**
@@ -93,7 +99,7 @@ public class StubMenuMapper implements MenuMapper {
 	 */
 	@Override
 	public int getCountByCategory(String category) {
-		return getListByCategory(category, null).size();
+		return getListByCategory(category, null, null).size();
 	}
 
 	/**

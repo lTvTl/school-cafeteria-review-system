@@ -111,7 +111,7 @@ public class ReplyServiceImpl implements ReplyService {
 	/**
 	 * @brief 댓글을 삭제하고 해당 게시글의 댓글 수를 1 감소시킨다.
 	 * @param rno 삭제할 댓글 번호
-	 * @return 삭제된 행 수
+	 * @return 삭제된 행 수. 댓글이 없으면 댓글 수를 건드리지 않고 0.
 	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
 	 * @details Spring 트랜잭션 경계에서 변경을 수행한다. 본문에서 호출하는 주요 처리: mapper.read, boardMapper.updateReplyCnt, vo.getBno, mapper.delete.
 	 */
@@ -122,6 +122,9 @@ public class ReplyServiceImpl implements ReplyService {
 		log.info("remove...." + rno);
 
 		ReplyVO vo = mapper.read(rno);
+		if (vo == null) {
+			return 0;
+		}
 
 		boardMapper.updateReplyCnt(vo.getBno(), -1);
 		return mapper.delete(rno);

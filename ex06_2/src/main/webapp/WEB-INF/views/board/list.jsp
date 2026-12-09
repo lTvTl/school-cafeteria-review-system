@@ -73,7 +73,7 @@
 				<div class='row'>
 					<div class="col-lg-12">
 
-						<form id='searchForm' action="/board/list" method='get'>
+						<form id='searchForm' action="${pageContext.request.contextPath}/board/list" method='get'>
 							<select name='type'>
 								<option value=""
 									<c:out value="${pageMaker.cri.type == null?'selected':''}"/>>--</option>
@@ -100,7 +100,7 @@
 								value='<c:out value="${pageMaker.cri.amount}"/>' />
 							<button class='btn btn-default'>검색</button>
 							<c:if test="${not empty pageMaker.cri.keyword}">
-								<a href="/board/list" class="btn btn-default">전체보기</a>
+								<a href="${pageContext.request.contextPath}/board/list" class="btn btn-default">전체보기</a>
 							</c:if>
 						</form>
 					</div>
@@ -147,7 +147,7 @@
 				<!--  end Pagination -->
 			</div>
 
-			<form id='actionForm' action="/board/list" method='get'>
+			<form id='actionForm' action="${pageContext.request.contextPath}/board/list" method='get'>
 				<input type='hidden' name='pageNum' value='${pageMaker.cri.pageNum}'>
 				<input type='hidden' name='amount' value='${pageMaker.cri.amount}'>
 
@@ -224,7 +224,7 @@
 
 						$("#regBtn").on("click", function() {
 
-							self.location = "/board/register";
+							self.location = "${pageContext.request.contextPath}/board/register";
 
 						});
 
@@ -255,7 +255,7 @@
 																	"href")
 															+ "'>");
 											actionForm.attr("action",
-													"/board/get");
+													"${pageContext.request.contextPath}/board/get");
 											actionForm.submit();
 
 										});

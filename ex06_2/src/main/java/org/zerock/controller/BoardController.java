@@ -128,18 +128,18 @@ public class BoardController {
 	}
 
 	/**
-	 * @brief 요청 작성자 필드와 인증 이름을 비교한 뒤 지정 게시글을 수정한다.
-	 * @details 인가식은 요청의 writer를 비교하며 저장된 게시글 작성자를 조회하지 않는다.
-	 *          이 조건의 한계는 문서화 결과 보고서의 게시글 수정 인가 결함을 참조한다.
+	 * @brief DB에 저장된 게시글 작성자 또는 관리자만 지정 게시글을 수정한다.
+	 * @details 인가식은 요청 파라미터 writer가 아니라 bno로 조회한 저장 작성자와 인증 이름을 비교한다
+	 *          (remove와 동일 기준, 관리자 ROLE_ADMIN 허용). 서비스는 작성자를 저장된 값으로 유지한다.
 	 * @param board 수정할 게시글 정보
 	 * @param cri 페이징 및 검색 조건
 	 * @param rttr 리다이렉트 알림 메시지 전달 객체
 	 * @return 게시글 목록 리다이렉트 경로
 	 * @todo [통합] 회원 모듈의 로그인 세션 사용자 정보와 작성자 일치 검증 유지
 	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
-	 * @details Spring 요청 매핑: \@PostMapping("/modify") . 메서드 인가 조건: "principal.username == \#board.writer". 본문에서 호출하는 주요 처리: service.modify, rttr.addFlashAttribute, cri.getListLink. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
+	 * @details Spring 요청 매핑: \@PostMapping("/modify") . 메서드 인가 조건: "isAuthenticated() and (hasRole('ROLE_ADMIN') or authentication.name == @boardServiceImpl.get(\#board.bno)?.writer)". 본문에서 호출하는 주요 처리: service.modify, rttr.addFlashAttribute, cri.getListLink. 조건 분기 1개가 있으며 분기별 반환식과 예외는 메서드 상세 및 구현 소스를 참조한다.
 	 */
-	@PreAuthorize("principal.username == #board.writer")
+	@PreAuthorize("isAuthenticated() and (hasRole('ROLE_ADMIN') or authentication.name == @boardServiceImpl.get(#board.bno)?.writer)")
 	@PostMapping("/modify")
 	public String modify(BoardVO board, Criteria cri, RedirectAttributes rttr) {
 		log.info("modify:" + board);
@@ -198,13 +198,13 @@ public class BoardController {
 		attachList.forEach(attach -> {
 			try {
 				Path file = Paths.get(
-						"C:\\upload\\" + attach.getUploadPath() + "\\" + attach.getUuid() + "_" + attach.getFileName());
+						UploadController.UPLOAD_ROOT + "\\" + attach.getUploadPath() + "\\" + attach.getUuid() + "_" + attach.getFileName());
 
 				Files.deleteIfExists(file);
 
 				if (Files.probeContentType(file).startsWith("image")) {
 
-					Path thumbNail = Paths.get("C:\\upload\\" + attach.getUploadPath() + "\\s_" + attach.getUuid() + "_"
+					Path thumbNail = Paths.get(UploadController.UPLOAD_ROOT + "\\" + attach.getUploadPath() + "\\s_" + attach.getUuid() + "_"
 							+ attach.getFileName());
 
 					Files.delete(thumbNail);

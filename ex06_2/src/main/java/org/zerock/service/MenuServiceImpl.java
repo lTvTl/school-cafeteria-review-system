@@ -50,10 +50,46 @@ public class MenuServiceImpl implements MenuService {
 	 */
 	@Override
 	public List<MenuVO> getListByCategory(String category) {
+		return getListByCategory(category, null);
+	}
+
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief 음식 메뉴 조회: 카테고리와 메뉴명 검색어로 목록을 조회한다.
+	 * @details 검색어는 앞뒤 공백을 제거하고 {@value #MAX_KEYWORD_LENGTH}자로 자른 뒤 LIKE 와일드카드(\\, %, _)를 이스케이프해 매퍼에 전달한다. 비어 있으면 검색 조건 없이 조회한다.
+	 * @param category 메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC).
+	 * @param keyword 메뉴명 검색어.
+	 * @return 조건에 해당하는 데이터 목록.
+	 */
+	@Override
+	public List<MenuVO> getListByCategory(String category, String keyword) {
 		MenuCategory.fromCode(category);
 		Authentication auth = SecurityContextHolder.getContext().getAuthentication();
 		String userid = auth == null || !auth.isAuthenticated() || auth instanceof AnonymousAuthenticationToken ? null : auth.getName();
-		return mapper.getListByCategory(category, userid);
+		return mapper.getListByCategory(category, userid, escapeLike(keyword));
+	}
+
+	/** 검색어 최대 길이. */
+	static final int MAX_KEYWORD_LENGTH = 50;
+
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief 검색어를 정규화하고 LIKE 특수문자를 이스케이프한다(이스케이프 문자는 역슬래시).
+	 * @param keyword 원본 검색어.
+	 * @return 이스케이프된 검색어. null 또는 공백이면 null.
+	 */
+	static String escapeLike(String keyword) {
+		if (keyword == null) {
+			return null;
+		}
+		String trimmed = keyword.trim();
+		if (trimmed.isEmpty()) {
+			return null;
+		}
+		if (trimmed.length() > MAX_KEYWORD_LENGTH) {
+			trimmed = trimmed.substring(0, MAX_KEYWORD_LENGTH);
+		}
+		return trimmed.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_");
 	}
 
 	/**

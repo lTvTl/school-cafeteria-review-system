@@ -28,6 +28,16 @@ public interface MenuService {
 	 */
 	public List<MenuVO> getListByCategory(String category);
 
+	/**
+	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
+	 * @brief 음식 메뉴 조회: 지정 카테고리 안에서 메뉴명 부분일치(대소문자 무시)로 목록을 조회한다.
+	 * @details 구현 클래스에서 검색어 공백 제거·길이 제한·LIKE 이스케이프를 처리한다. 검색어가 null 또는 공백이면 getListByCategory(String)과 같다.
+	 * @param category 메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC).
+	 * @param keyword 메뉴명 검색어. null 또는 공백이면 전체 목록.
+	 * @return 조건에 해당하는 데이터 목록. 없으면 빈 목록.
+	 */
+	public List<MenuVO> getListByCategory(String category, String keyword);
+
 	/** Returns null if the positive menu ID does not exist.
 	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.
 	 * @brief 음식 메뉴 조회: 단건 정보를 조회한다.
