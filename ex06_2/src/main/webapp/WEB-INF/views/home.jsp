@@ -13,7 +13,7 @@
 
 <script>
 
-self.location ="/main";
+self.location ="${pageContext.request.contextPath}/main";
 
 </script>
 

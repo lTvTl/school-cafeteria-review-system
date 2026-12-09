@@ -99,10 +99,8 @@ public class MemberServiceImpl implements MemberService {
 		int randomNum = new java.util.Random().nextInt(900000) + 100000;
 		String code = String.valueOf(randomNum);
 
-		log.info("==================================================");
-		log.info("[학교 웹메일 인증] 수신 이메일: " + schoolEmail);
-		log.info("[학교 웹메일 인증] 발급된 인증번호: " + code);
-		log.info("==================================================");
+		// 인증번호는 로그에 남기지 않고, 이메일은 마스킹한다.
+		log.info("[학교 웹메일 인증] 인증번호 발송 요청: " + maskEmail(schoolEmail));
 
 		// 2. JavaMailSender를 통해 실제 이메일 발송
 		if (mailSender == null) {
@@ -122,6 +120,22 @@ public class MemberServiceImpl implements MemberService {
 		mailSender.send(message);
 
 		return code;
+	}
+
+	/**
+	 * @brief 로그 출력용으로 이메일 아이디 부분을 마스킹한다. 예: ab***@school.ac.kr
+	 * @param email 원본 이메일 주소.
+	 * @return 마스킹된 문자열. null 또는 형식이 맞지 않으면 "***".
+	 */
+	static String maskEmail(String email) {
+		if (email == null) {
+			return "***";
+		}
+		int at = email.indexOf('@');
+		if (at < 1) {
+			return "***";
+		}
+		return email.substring(0, Math.min(2, at)) + "***" + email.substring(at);
 	}
 
 	/**

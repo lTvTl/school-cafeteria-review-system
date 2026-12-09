@@ -49,17 +49,17 @@ public class CustomLoginSuccessHandler implements AuthenticationSuccessHandler {
 
 		if (roleNames.contains("ROLE_ADMIN")) {
 
-			response.sendRedirect("/sample/admin");
+			response.sendRedirect(request.getContextPath() + "/sample/admin");
 			return;
 		}
 
 		if (roleNames.contains("ROLE_MEMBER")) {
 
-			response.sendRedirect("/sample/member");
+			response.sendRedirect(request.getContextPath() + "/sample/member");
 			return;
 		}
 
-		response.sendRedirect("/");
+		response.sendRedirect(request.getContextPath() + "/");
 	}
 }
 

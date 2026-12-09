@@ -23,7 +23,7 @@
       <!-- /.panel-heading -->
       <div class="panel-body">
 
-      <form role="form" action="/board/modify" method="post">
+      <form role="form" action="${pageContext.request.contextPath}/board/modify" method="post">
       	<input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}"/>  
         <input type='hidden' name='pageNum' value='<c:out value="${cri.pageNum }"/>'>
         <input type='hidden' name='amount' value='<c:out value="${cri.amount }"/>'>
@@ -194,7 +194,7 @@ $(document).ready(function() {
 	    
 	    if(operation === 'list'){
 	      //move to list
-	      formObj.attr("action", "/board/list").attr("method","get");
+	      formObj.attr("action", "${pageContext.request.contextPath}/board/list").attr("method","get");
 	      
 	      var pageNumTag = $("input[name='pageNum']").clone();
 	      var amountTag = $("input[name='amount']").clone();
@@ -258,7 +258,7 @@ $(document).ready(function() {
     
     var bno = '<c:out value="${board.bno}"/>';
     
-    $.getJSON("/board/getAttachList", {bno: bno}, function(arr){
+    $.getJSON("${pageContext.request.contextPath}/board/getAttachList", {bno: bno}, function(arr){
     
       console.log(arr);
       
@@ -276,7 +276,7 @@ $(document).ready(function() {
             str += "<span> "+ attach.fileName+"</span>";
             str += "<button type='button' data-file=\'"+fileCallPath+"\' data-type='image' "
             str += "class='btn btn-warning btn-circle'><i class='fa fa-times'></i></button><br>";
-            str += "<img src='/display?fileName="+fileCallPath+"'>";
+            str += "<img src='${pageContext.request.contextPath}/display?fileName="+fileCallPath+"'>";
             str += "</div>";
             str +"</li>";
           }else{
@@ -286,7 +286,7 @@ $(document).ready(function() {
             str += "<span> "+ attach.fileName+"</span><br/>";
             str += "<button type='button' data-file=\'"+fileCallPath+"\' data-type='file' "
             str += " class='btn btn-warning btn-circle'><i class='fa fa-times'></i></button><br>";
-            str += "<img src='/resources/img/attach.png'></a>";
+            str += "<img src='${pageContext.request.contextPath}/resources/img/attach.png'></a>";
             str += "</div>";
             str +"</li>";
           }
@@ -349,7 +349,7 @@ $(document).ready(function() {
     }
     
     $.ajax({
-      url: '/uploadAjaxAction',
+      url: '${pageContext.request.contextPath}/uploadAjaxAction',
       processData: false, 
       contentType: false,data: 
       formData,type: 'POST',
@@ -357,6 +357,10 @@ $(document).ready(function() {
           xhr.setRequestHeader(csrfHeaderName, csrfTokenValue);
       },
       dataType:'json',
+        error: function(xhr){
+          var msg = (xhr.responseJSON && xhr.responseJSON.message) || '파일 업로드에 실패했습니다.';
+          alert(msg);
+        },
         success: function(result){
           console.log(result); 
 		  showUploadResult(result); //업로드 결과 처리 함수 
@@ -384,7 +388,7 @@ $(document).ready(function() {
 			str += "<span> "+ obj.fileName+"</span>";
 			str += "<button type='button' data-file=\'"+fileCallPath+"\' "
 			str += "data-type='image' class='btn btn-warning btn-circle'><i class='fa fa-times'></i></button><br>";
-			str += "<img src='/display?fileName="+fileCallPath+"'>";
+			str += "<img src='${pageContext.request.contextPath}/display?fileName="+fileCallPath+"'>";
 			str += "</div>";
 			str +"</li>";
 		}else{
@@ -396,7 +400,7 @@ $(document).ready(function() {
 			str += "<span> "+ obj.fileName+"</span>";
 			str += "<button type='button' data-file=\'"+fileCallPath+"\' data-type='file' " 
 			str += "class='btn btn-warning btn-circle'><i class='fa fa-times'></i></button><br>";
-			str += "<img src='/resources/img/attach.png'></a>";
+			str += "<img src='${pageContext.request.contextPath}/resources/img/attach.png'></a>";
 			str += "</div>";
 			str +"</li>";
 		}

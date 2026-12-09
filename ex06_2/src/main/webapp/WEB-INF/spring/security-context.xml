@@ -28,9 +28,8 @@
 		<security:intercept-url pattern="/admin/**" access="hasRole('ROLE_ADMIN')" />
 		<security:access-denied-handler ref="customAccessDenied" />
 		<security:form-login login-page="/customLogin" default-target-url="/main" />
-		<security:logout logout-url="/customLogout" invalidate-session="true" />
 		<security:remember-me data-source-ref="dataSource" token-validity-seconds="604800" />
-		<security:logout logout-url="/customLogout" invalidate-session="true" delete-cookies="remember-me,JSESSION_ID" />
+		<security:logout logout-url="/customLogout" invalidate-session="true" delete-cookies="remember-me,JSESSIONID" />
 	</security:http>
 	<security:authentication-manager>
 		<security:authentication-provider user-service-ref="customUserDetailsService">

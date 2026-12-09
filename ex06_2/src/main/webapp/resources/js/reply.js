@@ -7,7 +7,7 @@ var replyService = (function() {
 
 		$.ajax({
 			type : 'post',
-			url : '/replies/new',
+			url : (window.CONTEXT_PATH || '') + '/replies/new',
 			data : JSON.stringify(reply),
 			contentType : "application/json; charset=utf-8",
 			success : function(result, status, xhr) {
@@ -28,7 +28,7 @@ var replyService = (function() {
 //		var bno = param.bno;
 //		var page = param.page || 1;
 //
-//		$.getJSON("/replies/pages/" + bno + "/" + page + ".json",
+//		$.getJSON((window.CONTEXT_PATH || '') + "/replies/pages/" + bno + "/" + page + ".json",
 //				function(data) {
 //					if (callback) {
 //						callback(data);
@@ -47,7 +47,7 @@ var replyService = (function() {
 	    var bno = param.bno;
 	    var page = param.page || 1;
 	    
-	    $.getJSON("/replies/pages/" + bno + "/" + page + ".json",
+	    $.getJSON((window.CONTEXT_PATH || '') + "/replies/pages/" + bno + "/" + page + ".json",
 	        function(data) {
 	    	
 	          if (callback) {
@@ -65,7 +65,7 @@ var replyService = (function() {
 //	function remove(rno, callback, error) {
 //		$.ajax({
 //			type : 'delete',
-//			url : '/replies/' + rno,
+//			url : (window.CONTEXT_PATH || '') + '/replies/' + rno,
 //			success : function(deleteResult, status, xhr) {
 //				if (callback) {
 //					callback(deleteResult);
@@ -87,7 +87,7 @@ var replyService = (function() {
 		    
 	    $.ajax({
 	      type : 'delete',
-	      url : '/replies/' + rno,
+	      url : (window.CONTEXT_PATH || '') + '/replies/' + rno,
 	      
 	      data:  JSON.stringify({rno:rno, replyer:replyer}),
 	      
@@ -113,7 +113,7 @@ var replyService = (function() {
 
 		$.ajax({
 			type : 'put',
-			url : '/replies/' + reply.rno,
+			url : (window.CONTEXT_PATH || '') + '/replies/' + reply.rno,
 			data : JSON.stringify(reply),
 			contentType : "application/json; charset=utf-8",
 			success : function(result, status, xhr) {
@@ -131,7 +131,7 @@ var replyService = (function() {
 
 	function get(rno, callback, error) {
 
-		$.get("/replies/" + rno + ".json", function(result) {
+		$.get((window.CONTEXT_PATH || '') + "/replies/" + rno + ".json", function(result) {
 
 			if (callback) {
 				callback(result);

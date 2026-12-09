@@ -64,7 +64,6 @@
 		update tbl_board
 		set title= #{title},
 		content=#{content},
-		writer = nvl(#{writer, jdbcType=VARCHAR}, 'user00'), <!-- TODO: [통합] 세션 유저 정보로 변경 (작성자 본인 검증 필요) -->
 		updateDate = sysdate
 		where bno = #{bno}
 	</update>

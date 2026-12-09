@@ -15,6 +15,8 @@
 
     <title>SB Admin 2 - Bootstrap Admin Theme</title>
 
+    <script>window.CONTEXT_PATH = "${pageContext.request.contextPath}";</script>
+
     <!-- Bootstrap Core CSS -->
     <link href="${pageContext.request.contextPath}/resources/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 

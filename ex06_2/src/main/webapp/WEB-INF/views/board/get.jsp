@@ -130,7 +130,7 @@
 </form> --%>
 
 
-<form id='operForm' action="/board/modify" method="get">
+<form id='operForm' action="${pageContext.request.contextPath}/board/modify" method="get">
   <input type='hidden' id='bno' name='bno' value='<c:out value="${board.bno}"/>'>
   <input type='hidden' name='pageNum' value='<c:out value="${cri.pageNum}"/>'>
   <input type='hidden' name='amount' value='<c:out value="${cri.amount}"/>'>
@@ -327,7 +327,7 @@
 
 
 
-<script type="text/javascript" src="/resources/js/reply.js"></script>
+<script type="text/javascript" src="${pageContext.request.contextPath}/resources/js/reply.js"></script>
 
 <script>
 
@@ -766,7 +766,7 @@ $(document).ready(function() {
   
   $("button[data-oper='modify']").on("click", function(e){
     
-    operForm.attr("action","/board/modify").submit();
+    operForm.attr("action","${pageContext.request.contextPath}/board/modify").submit();
     
   });
   
@@ -784,7 +784,7 @@ $(document).ready(function() {
   $("button[data-oper='list']").on("click", function(e){
     
     operForm.find("#bno").remove();
-    operForm.attr("action","/board/list")
+    operForm.attr("action","${pageContext.request.contextPath}/board/list")
     operForm.submit();
     
   });  
@@ -801,13 +801,13 @@ $(document).ready(function(){
   
     var bno = '<c:out value="${board.bno}"/>';
     
-    /* $.getJSON("/board/getAttachList", {bno: bno}, function(arr){
+    /* $.getJSON("${pageContext.request.contextPath}/board/getAttachList", {bno: bno}, function(arr){
     
       console.log(arr);
       
       
     }); *///end getjson
-    $.getJSON("/board/getAttachList", {bno: bno}, function(arr){
+    $.getJSON("${pageContext.request.contextPath}/board/getAttachList", {bno: bno}, function(arr){
         
        console.log(arr);
        
@@ -825,14 +825,14 @@ $(document).ready(function(){
            var fileCallPath =  encodeURIComponent( attach.uploadPath+ "/s_"+attach.uuid +"_"+attach.fileName);
            
            str += "<li data-path='"+attach.uploadPath+"' data-uuid='"+attach.uuid+"' data-filename='"+attach.fileName+"' data-type='"+attach.fileType+"' ><div>";
-           str += "<img src='/display?fileName="+fileCallPath+"'>";
+           str += "<img src='${pageContext.request.contextPath}/display?fileName="+fileCallPath+"'>";
            str += "</div>";
            str +"</li>";
          }else{
              
            str += "<li data-path='"+attach.uploadPath+"' data-uuid='"+attach.uuid+"' data-filename='"+attach.fileName+"' data-type='"+attach.fileType+"' ><div>";
            str += "<span> "+ attach.fileName+"</span><br/>";
-           str += "<img src='/resources/img/attach.png'></a>";
+           str += "<img src='${pageContext.request.contextPath}/resources/img/attach.png'></a>";
            str += "</div>";
            str +"</li>";
          }
@@ -858,7 +858,7 @@ $(document).ready(function(){
       showImage(path.replace(new RegExp(/\\/g),"/"));
     }else {
       //download 
-      self.location ="/download?fileName="+path
+      self.location ="${pageContext.request.contextPath}/download?fileName="+path
     }
     
     
@@ -869,7 +869,7 @@ $(document).ready(function(){
     $(".bigPictureWrapper").css("display","flex").show();
     
     $(".bigPicture")
-    .html("<img src='/display?fileName="+fileCallPath+"' >")
+    .html("<img src='${pageContext.request.contextPath}/display?fileName="+fileCallPath+"' >")
     .animate({width:'100%', height: '100%'}, 1000);
     
   }

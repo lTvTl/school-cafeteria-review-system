@@ -26,9 +26,11 @@ public interface MenuMapper {
 	 * @details MyBatis namespace org.zerock.mapper.MenuMapper의 statement getListByCategory에 연결한다. XML 존재·일치 여부는 DB 매핑 문서에서 확인한다. 확인된 XML: src/main/resources/org/zerock/mapper/MenuMapper.xml. SQL 종류: select; 참조 테이블: tbl_bookmark, tbl_menu.
 	 * @param category 메뉴 카테고리 코드(MAIN, SIDE, DESSERT, DRINK, ETC).
 	 * @param userid 회원 식별 아이디.
+	 * @param keyword 메뉴명 검색어(LIKE 이스케이프 \\ 적용 완료). null이면 검색 조건을 적용하지 않는다.
 	 * @return 조건에 해당하는 데이터 목록. 조회 결과가 없을 때의 빈 목록 처리는 구현 및 SQL을 참조한다.
 	 */
-	public List<MenuVO> getListByCategory(@Param("category") String category, @Param("userid") String userid);
+	public List<MenuVO> getListByCategory(@Param("category") String category, @Param("userid") String userid,
+			@Param("keyword") String keyword);
 
 	/**
 	 * 문서화 분석: 실제 선언과 본문을 기준으로 작성.

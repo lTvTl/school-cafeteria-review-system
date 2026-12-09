@@ -93,7 +93,7 @@ public class ReplyController {
 		log.info("modify: " + vo);
 
 		return service.modify(vo) == 1 ? new ResponseEntity<>("success", HttpStatus.OK)
-				: new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
+				: new ResponseEntity<>(HttpStatus.NOT_FOUND);
 
 	}
 
@@ -125,8 +125,9 @@ public class ReplyController {
 
 		log.info("replyer: " + vo.getReplyer());
 
+		// 0 = 이미 없거나 존재하지 않는 댓글
 		return service.remove(rno) == 1 ? new ResponseEntity<>("success", HttpStatus.OK)
-				: new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
+				: new ResponseEntity<>(HttpStatus.NOT_FOUND);
 
 	}
 

@@ -42,3 +42,5 @@
 유저 관리 기능 배포 전 앱 Oracle 계정에서 `admin/01_member_write_limits.sql`을 한 번 실행하세요. 기존 회원은 모두 작성 허용 상태로 시작합니다.
 
 조식·중식 평가 전환: 기존 12번 SQL로 만든 DB는 서버를 중지한 뒤 `menu/15_split_daily_reviews.sql`을 한 번 실행하세요. 기존 학식 전체 리뷰가 삭제되며 메뉴별 리뷰는 유지됩니다. 신규 DB는 최신 12번만 실행합니다.
+
+메뉴 카테고리 확정 컬럼: 신규 설치는 최신 01번에 `tbl_menu.category_confirmed`가 포함되어 있으므로 16번을 실행하지 않습니다. 기존 DB는 Tomcat을 중지한 뒤 앱 스키마에서 `menu/16_add_menu_category_confirmed.sql`을 한 번 실행하세요(이미 컬럼이 있으면 가드가 중단시킴). 이 컬럼이 없으면 `/admin/menu-categories`와 주간 식단 수집(`SchoolMenuImport`)이 ORA-00904로 실패합니다. 기존 행은 `category <> 'ETC'`이면 `'Y'`, 그 외는 `'N'`으로 시작합니다.

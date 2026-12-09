@@ -30,6 +30,9 @@
 				and b.userid = #{userid,jdbcType=VARCHAR}) then 1 else 0 end as bookmarked
 		from tbl_menu m
 		where category = #{category, jdbcType=VARCHAR}
+		<if test="keyword != null and keyword != ''">
+			and upper(m.menu_name) like '%' || upper(#{keyword, jdbcType=VARCHAR}) || '%' escape '\'
+		</if>
 		order by menu_name asc, menu_id asc
 	</select>
 

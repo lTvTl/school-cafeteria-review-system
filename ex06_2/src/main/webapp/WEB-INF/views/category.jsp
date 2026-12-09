@@ -55,11 +55,29 @@
                             <div class="alert alert-warning" role="alert"><c:out value="${errorMessage}" /></div>
                         </c:when>
                         <c:otherwise>
+                            <c:url value="/category" var="categorySearchUrl"/>
+                            <form class="form-inline menu-search" action="<c:out value='${categorySearchUrl}'/>" method="get" role="search" style="margin-bottom: 15px;">
+                                <input type="hidden" name="type" value="<c:out value='${selectedCategory}'/>">
+                                <label class="sr-only" for="menuSearchQ">메뉴명 검색</label>
+                                <input type="text" id="menuSearchQ" name="q" class="form-control" maxlength="50"
+                                       value="<c:out value='${keyword}'/>" placeholder="메뉴명 검색">
+                                <button type="submit" class="btn btn-default"><i class="fa fa-search" aria-hidden="true"></i> 검색</button>
+                                <c:if test="${not empty keyword}">
+                                    <a class="btn btn-link" href="<c:url value='/category'><c:param name='type' value='${selectedCategory}'/></c:url>">검색 해제</a>
+                                </c:if>
+                            </form>
                             <h2 class="h3"><c:out value="${categoryLabel}" /> <small>총 <c:out value="${menuCount}" />개</small></h2>
                             <p class="bookmark-feedback" role="status" aria-live="polite" hidden><span class="bookmark-feedback-text"></span> <a class="bookmark-login" href="<c:url value='/customLogin'/>" hidden>로그인</a></p>
                             <c:choose>
                                 <c:when test="${empty menuList}">
-                                    <div class="well">등록된 음식이 없습니다.</div>
+                                    <c:choose>
+                                        <c:when test="${not empty keyword}">
+                                            <div class="well menu-search-empty">'<c:out value="${keyword}"/>'에 해당하는 검색 결과가 없습니다.</div>
+                                        </c:when>
+                                        <c:otherwise>
+                                            <div class="well">등록된 음식이 없습니다.</div>
+                                        </c:otherwise>
+                                    </c:choose>
                                 </c:when>
                                 <c:otherwise>
                                     <div class="table-responsive">
